@@ -3,7 +3,7 @@
  "version": "2026-11-30",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 3765,
+ "count": 3771,
  "facts": [
   {
    "id": "aw.tourist-levy",
@@ -15341,7 +15341,9 @@
    "checked": "2026-11-30",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lyon.html"
+   ]
   },
   {
    "id": "fr.lyon.taxe-de-sejour-minors",
@@ -15359,7 +15361,9 @@
    "checked": "2026-11-30",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lyon.html"
+   ]
   },
   {
    "id": "fr.national.vat-refund-eligibility",
@@ -15414,6 +15418,46 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "fr.lyon.rhonexpress-fare",
+   "place": "France",
+   "topic": "fare",
+   "claim": "Rhonexpress one-way adult ticket: 17.40 euro at a machine, 16.30 euro online.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhonexpress.fr/fr_FR/tarifs",
+     "title": "Rhônexpress - Billets & Tarifs",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lyon.html"
+   ]
+  },
+  {
+   "id": "fr.lyon.rhonexpress-service",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Rhonexpress runs between Part-Dieu and Lyon-Saint Exupery airport in 30 minutes, every 15 minutes, from 04:25 to 00:00, free for under-12s.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhonexpress.fr/fr_FR",
+     "title": "Rhônexpress - Accueil",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lyon.html"
+   ]
   },
   {
    "id": "pf.vat.lodging",
@@ -31109,7 +31153,9 @@
    "checked": "2026-11-30",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
   },
   {
    "id": "it.bologna.tourist-tax-exemptions",
@@ -31127,7 +31173,9 @@
    "checked": "2026-11-30",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
   },
   {
    "id": "it.national.tax-free-threshold",
@@ -31182,6 +31230,96 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "it.bologna.airport-monorail",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "The Marconi Express monorail links Bologna Airport and Bologna Centrale in 7 minutes and runs from 5:40 to midnight.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bologna-airport.it/en/from-and-to-the-airport/transfer-from-and-to-the-airport/train-to-the-city-centre/?idC=62594",
+     "title": "Bologna Airport - train to the city centre",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.marconiexpress.it/en/information/the-service/",
+     "title": "Marconi Express - the service",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
+  },
+  {
+   "id": "it.bologna.airport-monorail-fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "Marconi Express standard single fare is 12.80 euro and return 23.30 euro; tickets are also valid on Tper urban lines for 75 minutes from validation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marconiexpress.it/en/tickets/fares/",
+     "title": "Marconi Express - fares",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.marconiexpress.it/en/information/faq",
+     "title": "Marconi Express - FAQ",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
+  },
+  {
+   "id": "it.bologna.hotel-roma-location",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Roma, Via D'Azeglio 9, describes itself as 50 metres from Piazza Maggiore.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelroma.biz/",
+     "title": "Hotel Roma Bologna",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
+  },
+  {
+   "id": "it.bologna.hotel-excelsior",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Starhotels Excelsior has 193 rooms and suites and sits opposite Bologna Centrale station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://starhotels.com/en/our-hotels/excelsior-bologna",
+     "title": "Starhotels Excelsior Bologna",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
   },
   {
    "id": "jm.gct.tourism",
