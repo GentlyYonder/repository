@@ -327,6 +327,7 @@
 <ul class="rs-list" id="rs-list"></ul>
 </div>
 <p aria-live="polite" class="rs-next" id="rs-next"></p>
+<p class="rs-pro" id="rs-pro" style="margin:12px 0 0;padding:12px 14px;border-left:4px solid #3BB273;background:rgba(36,86,166,.06);font-size:.97rem"></p>
 <a class="rs-cta" href="checklist-generator.html">Build my full <span id="rs-cta-dest">Japan</span> checklist →</a>
 <p class="rs-micro">Free · no sign-up · saved on this device</p>
 <div aria-live="polite" class="rs-worry" id="rs-worry"></div>
@@ -776,6 +777,16 @@
 
       var gap = null;
       for (var i = 0; i < list.length; i++) { if (!done[list[i].id]) { gap = list[i]; break; } }
+
+      var proEl = document.getElementById('rs-pro');
+      if (proEl) {
+        var dn = DEST[dest].name, track = "if(window.gtag)gtag('event','pro_cta_click',{placement:'ready_score',dest:'" + dest.replace(/'/g, '') + "',pct:" + pct + "});";
+        proEl.innerHTML = (pct < 100
+          ? 'Your ' + dn + ' trip is at <strong>' + pct + '%</strong>. <strong>Ready Score Pro</strong> turns these checks into a plan with a do-by date for each, counted back from the day you leave, in one offline file: $12 one-time. '
+          : 'All done for ' + dn + '. Next trip? <strong>Ready Score Pro</strong> keeps every trip in one offline workbook with do-by dates: $12 one-time. ')
+          + '<a href="ready-score-pro.html" onclick="' + track + '" style="font-weight:700">See Ready Score Pro &rarr;</a>'
+          + ' <span style="color:#5b6478">Pro Live adds a weekly email of tax, fee and entry changes: $59 a year.</span>';
+      }
       nextEl.innerHTML = gap
         ? (function (h) { var ext = /^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''; return 'Next up: <a href="' + h + '"' + ext + '>' + labelFor(gap) + ' &rarr;</a>'; })(hrefFor(gap))
         : "You're ready. Have a wonderful trip. ✈ <a href=\"https://tally.so/r/ZjKJge?dest=" + encodeURIComponent(dest) + "&src=ready100&v=1\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.gtag)gtag('event','contribute_click',{form:'trip',src:'ready100'})\">When you're back, help the next traveler &rarr;</a>";
