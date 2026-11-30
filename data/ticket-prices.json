@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder ticket and tour price index",
- "version": "2026-11-30",
+ "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 305,
+ "count": 309,
  "prices": [
   {
    "attraction": "Amsterdam Canal Cruise",
@@ -102,6 +102,62 @@
    "slot": "",
    "checked": "2026-11-27",
    "link": "https://getyourguide.tpx.lu/qdeXcH9T"
+  },
+  {
+   "attraction": "Capri Boat Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html",
+   "product": "Positano small group, 10 hours, 4 hours on Capri",
+   "seller": "GetYourGuide",
+   "price": "€169",
+   "currency": "EUR",
+   "amount": 169.0,
+   "visit_date": "2027-06-17",
+   "slot": "",
+   "checked": "2026-12-01",
+   "link": "https://getyourguide.tpx.lu/PmwU9psu"
+  },
+  {
+   "attraction": "Capri Boat Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html",
+   "product": "Positano small group with Blue Grotto option",
+   "seller": "GetYourGuide",
+   "price": "€189",
+   "currency": "EUR",
+   "amount": 189.0,
+   "visit_date": "2027-06-17",
+   "slot": "",
+   "checked": "2026-12-01",
+   "link": "https://getyourguide.tpx.lu/PmwU9psu"
+  },
+  {
+   "attraction": "Capri Boat Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html",
+   "product": "Sorrento, 4 hours, no landing on Capri",
+   "seller": "GetYourGuide",
+   "price": "$136.77",
+   "currency": "USD",
+   "amount": 136.77,
+   "visit_date": "2027-06-17",
+   "slot": "",
+   "checked": "2026-12-01",
+   "link": "https://getyourguide.tpx.lu/ajflZagn"
+  },
+  {
+   "attraction": "Capri Boat Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html",
+   "product": "Sorrento, 7.5 hours, 4 hours ashore",
+   "seller": "GetYourGuide",
+   "price": "$173.97",
+   "currency": "USD",
+   "amount": 173.97,
+   "visit_date": "2027-06-17",
+   "slot": "",
+   "checked": "2026-12-01",
+   "link": "https://getyourguide.tpx.lu/ajflZagn"
   },
   {
    "attraction": "Dubai Desert Safari",

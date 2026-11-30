@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder travel fact ledger",
- "version": "2026-11-30",
+ "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 3806,
+ "count": 3892,
  "facts": [
   {
    "id": "aw.tourist-levy",
@@ -1370,6 +1370,86 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-sydney-new-years-eve.html"
    ]
+  },
+  {
+   "id": "au.customs.alcohol",
+   "place": "Australia",
+   "topic": "customs",
+   "claim": "Adults arriving in Australia may bring 2.25 litres of alcohol duty-free.",
+   "value": {
+    "text": "2.25 L (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/duty-free",
+     "title": "Australian Border Force: duty free concessions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.customs.tobacco",
+   "place": "Australia",
+   "topic": "customs",
+   "claim": "Adults arriving in Australia may bring 25 cigarettes or 25 g of tobacco duty-free.",
+   "value": {
+    "text": "25 cigarettes or 25 g"
+   },
+   "sources": [
+    {
+     "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/duty-free",
+     "title": "Australian Border Force: duty free concessions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.customs.goods-allowance",
+   "place": "Australia",
+   "topic": "customs",
+   "claim": "The general goods duty-free allowance is AUD 900 for adults and AUD 450 for children.",
+   "value": {
+    "text": "AUD 900 (AUD 450 child)"
+   },
+   "sources": [
+    {
+     "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/duty-free",
+     "title": "Australian Border Force: duty free concessions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.customs.cash-declaration",
+   "place": "Australia",
+   "topic": "customs",
+   "claim": "Movements of monetary instruments into or out of Australia with a combined value of AUD 10,000 or more must be reported.",
+   "value": {
+    "text": "AUD 10,000 or more"
+   },
+   "sources": [
+    {
+     "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/types-of-imports/importing-precious-metals-coins-jewellery-currency",
+     "title": "Australian Border Force: importing currency",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "at.vienna.ortstaxe",
@@ -6357,6 +6437,86 @@
    ]
   },
   {
+   "id": "ca.customs.alcohol",
+   "place": "Canada",
+   "topic": "customs",
+   "claim": "Visitors to Canada may bring 1.5 litres of wine, 1.14 litres of spirits or 8.5 litres of beer or ale duty-free; minimum age 18 in Alberta, Manitoba and Quebec, 19 elsewhere.",
+   "value": {
+    "text": "1.5 L wine or 1.14 L spirits or 8.5 L beer (18/19+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html",
+     "title": "CBSA: what visitors can bring into Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ca.customs.tobacco",
+   "place": "Canada",
+   "topic": "customs",
+   "claim": "Visitors to Canada may bring 200 cigarettes duty-free (or the equivalent in cigars or other tobacco); minimum age 18 anywhere.",
+   "value": {
+    "text": "200 cigarettes (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html",
+     "title": "CBSA: what visitors can bring into Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ca.customs.goods-allowance",
+   "place": "Canada",
+   "topic": "customs",
+   "claim": "Gifts must be declared; each gift under CAD 60 carries no duties or taxes (gifts cannot be tobacco, vaping products, alcohol or advertising matter).",
+   "value": {
+    "text": "Gifts under CAD 60 each"
+   },
+   "sources": [
+    {
+     "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html",
+     "title": "CBSA: what visitors can bring into Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ca.customs.cash-declaration",
+   "place": "Canada",
+   "topic": "customs",
+   "claim": "Travellers carrying CAD 10,000 or more in currency or monetary instruments must declare it to the CBSA.",
+   "value": {
+    "text": "CAD 10,000 or more"
+   },
+   "sources": [
+    {
+     "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html",
+     "title": "CBSA: what visitors can bring into Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cn.vat-services-6",
    "place": "China",
    "topic": "tax",
@@ -9744,6 +9904,86 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-copenhagen-christmas.html"
    ]
+  },
+  {
+   "id": "eu.customs.alcohol",
+   "place": "European Union",
+   "topic": "customs",
+   "claim": "Travellers arriving in the EU from a non-EU country may bring, free of VAT and excise duties, 4 litres of still wine and 16 litres of beer, plus 1 litre of spirits over 22% vol. (or 2 litres of fortified or sparkling wine); stricter rules apply under 17.",
+   "value": {
+    "text": "4 L still wine + 16 L beer + 1 L spirits (17+)"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm",
+     "title": "Your Europe: alcohol, tobacco and excise duties when entering the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.customs.tobacco",
+   "place": "European Union",
+   "topic": "customs",
+   "claim": "Travellers arriving in the EU from a non-EU country may bring 200 cigarettes or 100 cigarillos (or the equivalent in cigars or tobacco); a higher or lower limit applies depending on the EU country.",
+   "value": {
+    "text": "200 cigarettes or 100 cigarillos"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm",
+     "title": "Your Europe: alcohol, tobacco and excise duties when entering the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.customs.goods-allowance",
+   "place": "European Union",
+   "topic": "customs",
+   "claim": "Other goods are free of VAT and duty for travellers arriving from outside the EU up to EUR 300 per traveller, or EUR 430 for travellers by air and sea (EUR 150 for under-15s in some countries).",
+   "value": {
+    "text": "EUR 430 by air/sea (EUR 300 by land)"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm",
+     "title": "Your Europe: alcohol, tobacco and excise duties when entering the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.customs.cash-declaration",
+   "place": "European Union",
+   "topic": "customs",
+   "claim": "Anyone entering or leaving the EU with EUR 10,000 or more in cash (or equivalent in other currencies, bonds, shares or traveller's cheques) must file a cash declaration; the limit applies to each person individually.",
+   "value": {
+    "text": "EUR 10,000 or more"
+   },
+   "sources": [
+    {
+     "url": "https://taxation-customs.ec.europa.eu/who-needs-declare_en",
+     "title": "European Commission: EU Cash Controls",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "fj.tst.rate-start",
@@ -15695,6 +15935,131 @@
    ]
   },
   {
+   "id": "fr.bordeaux.tourist-tax-2026",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Bordeaux Métropole's 2026 taxe de séjour, all shares included, is per person per night: €5.18 at five-star hotels, €3.74 at four-star, €2.45 at three-star, €1.44 at two-star and €1.15 at one-star, charged from 1 January to 31 December in all 28 communes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.bordeaux-metropole.fr/includes/download/IGSUJH-2026-159-deliberation-des-tarifs-2027-taxe-de-sejour.pdf",
+     "title": "Bordeaux Métropole council deliberation 2026-159 (tariffs from 1 January 2027, with 2026 comparison)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bordeaux.html"
+   ]
+  },
+  {
+   "id": "fr.bordeaux.tourist-tax-surcharges",
+   "place": "France",
+   "topic": "tax",
+   "claim": "The Bordeaux Métropole totals include a 10% additional tax for the Gironde département and a 34% additional tax passed on to the Société du Grand Projet du Sud-Ouest.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.bordeaux-metropole.fr/",
+     "title": "Taxe de séjour de Bordeaux-Métropole",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bordeaux.html"
+   ]
+  },
+  {
+   "id": "fr.bordeaux.tourist-tax-unclassified",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Unclassified accommodation or accommodation awaiting classification in Bordeaux Métropole pays 7.20% of the price per person per night in total, capped at the palace rate of €7.06; children under 18 and stays costing under €30 a night are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.bordeaux-metropole.fr/includes/download/IGSUJH-2026-159-deliberation-des-tarifs-2027-taxe-de-sejour.pdf",
+     "title": "Bordeaux Métropole council deliberation 2026-159",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bordeaux.html"
+   ]
+  },
+  {
+   "id": "fr.bordeaux.tourist-tax-example",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Our arithmetic: a couple staying three nights at a four-star hotel in Bordeaux pays 2 x 3 x EUR 3.74 = EUR 22.44 in city tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.bordeaux-metropole.fr/includes/download/IGSUJH-2026-159-deliberation-des-tarifs-2027-taxe-de-sejour.pdf",
+     "title": "Bordeaux Métropole council deliberation 2026-159",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bordeaux.html"
+   ]
+  },
+  {
+   "id": "fr.bordeaux.tram-f-airport",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Per Bordeaux airport, tram line F runs between the airport and the Gare Saint-Jean via the Hôtel de Ville, reaching the Hôtel de Ville in 35 minutes and the station in 45, every 10 minutes on weekdays and Saturdays and every 15 on Sundays, since 6 December 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bordeaux.aeroport.fr/acces-transports/tram",
+     "title": "Tram - Bordeaux Aéroport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bordeaux.html"
+   ]
+  },
+  {
+   "id": "fr.bordeaux.tbm-fare-2026",
+   "place": "France",
+   "topic": "fare",
+   "claim": "A single TBM ticket costs EUR 1.90 (EUR 15.70 for 10 journeys, per Bordeaux airport) and works on the whole network; TBM says a ticket bought on board costs EUR 2.10.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://aide.infotbm.com/?question=combien-coute-un-trajet-voyage-sur-notre-reseau",
+     "title": "TBM: Quel est le tarif d'un voyage sur notre réseau ?",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.bordeaux.aeroport.fr/acces-transports/tram",
+     "title": "Tram - Bordeaux Aéroport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bordeaux.html"
+   ]
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -21587,6 +21952,66 @@
    ]
   },
   {
+   "id": "hk.customs.alcohol",
+   "place": "Hong Kong",
+   "topic": "customs",
+   "claim": "A passenger aged 18 or above may bring into Hong Kong, for own use, 1 litre of alcoholic liquor above 30% ABV duty-free.",
+   "value": {
+    "text": "1 L spirits over 30% (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/duty-free-concessions/index.html",
+     "title": "Hong Kong Customs: duty-free concessions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.customs.tobacco",
+   "place": "Hong Kong",
+   "topic": "customs",
+   "claim": "A passenger aged 18 or above may bring into Hong Kong duty-free 19 cigarettes, or 1 cigar or 25 grams of cigars, or 25 grams of other manufactured tobacco.",
+   "value": {
+    "text": "19 cigarettes (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/duty-free-concessions/index.html",
+     "title": "Hong Kong Customs: duty-free concessions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.customs.cash-declaration",
+   "place": "Hong Kong",
+   "topic": "customs",
+   "claim": "Arriving at a specified control point with currency and bearer negotiable instruments of a total value more than HKD 120,000 requires a declaration at the Red Channel.",
+   "value": {
+    "text": "More than HKD 120,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.hk/en/faqs/currency-and-bearer-negotiable-instruments/index.html",
+     "title": "Hong Kong Customs: currency and bearer negotiable instruments FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "chains.hilton.third-party-no-points",
    "place": "Hotel chains",
    "topic": "price",
@@ -24749,6 +25174,66 @@
    ]
   },
   {
+   "id": "is.customs.alcohol",
+   "place": "Iceland",
+   "topic": "customs",
+   "claim": "Travellers to Iceland may import duty-free, for example, 1 litre of spirits and 0.75 litre of wine and 3 litres of beer, or 18 litres of beer; minimum age 20 for alcohol.",
+   "value": {
+    "text": "e.g. 1 L spirits + 0.75 L wine + 3 L beer (20+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.skatturinn.is/english/individuals/customs-matters/travelling-to-iceland/duty-free-imports/",
+     "title": "Skatturinn (Iceland Revenue and Customs): duty-free imports",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.customs.tobacco",
+   "place": "Iceland",
+   "topic": "customs",
+   "claim": "Travellers to Iceland may import duty-free 200 cigarettes or 250 g of other tobacco products; minimum age 18.",
+   "value": {
+    "text": "200 cigarettes or 250 g (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.skatturinn.is/english/individuals/customs-matters/travelling-to-iceland/duty-free-imports/",
+     "title": "Skatturinn (Iceland Revenue and Customs): duty-free imports",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.customs.cash-declaration",
+   "place": "Iceland",
+   "topic": "customs",
+   "claim": "Travellers carrying cash of more than EUR 10,000 (or equivalent) when arriving in or departing Iceland must declare it to customs.",
+   "value": {
+    "text": "More than EUR 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.skatturinn.is/english/individuals/customs-matters/travelling-to-iceland/cash-declaration/",
+     "title": "Skatturinn: cash declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -25519,6 +26004,66 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bali-private-pool-villa.html"
    ]
+  },
+  {
+   "id": "id.customs.alcohol",
+   "place": "Indonesia",
+   "topic": "customs",
+   "claim": "Passengers may bring up to 1 litre of alcoholic beverage duty-free (age 21+).",
+   "value": {
+    "text": "1 L"
+   },
+   "sources": [
+    {
+     "url": "https://www.beacukai.go.id/barang-penumpang",
+     "title": "Directorate General of Customs and Excise (Indonesia): passenger goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Quote supplied by WebFetch (Indonesian); curl blocked.",
+   "pages": []
+  },
+  {
+   "id": "id.customs.tobacco",
+   "place": "Indonesia",
+   "topic": "customs",
+   "claim": "Passengers may bring up to 200 cigarettes duty-free (or 25 cigars or 100 g sliced tobacco).",
+   "value": {
+    "text": "200 cigarettes"
+   },
+   "sources": [
+    {
+     "url": "https://www.beacukai.go.id/barang-penumpang",
+     "title": "Directorate General of Customs and Excise (Indonesia): passenger goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Quote supplied by WebFetch (Indonesian).",
+   "pages": []
+  },
+  {
+   "id": "id.customs.goods-allowance",
+   "place": "Indonesia",
+   "topic": "customs",
+   "claim": "Personal goods with a customs value of at most USD 500 per person per arrival are exempt from import duty.",
+   "value": {
+    "text": "USD 500 per arrival"
+   },
+   "sources": [
+    {
+     "url": "https://www.beacukai.go.id/barang-penumpang",
+     "title": "Directorate General of Customs and Excise (Indonesia): passenger goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Quote supplied by WebFetch (Indonesian).",
+   "pages": []
   },
   {
    "id": "ie.vat.hotel-accommodation",
@@ -31771,6 +32316,131 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-turin.html"
+   ]
+  },
+  {
+   "id": "it.capri.boat.gyg-134367",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide 134367 Positano small-group Capri boat tour, 17 Jun 2027, 1 adult: EUR 169 (EUR 189 with Blue Grotto option), 10 hours, max 12, free cancellation until 16 Jun; EUR 10 destination fee paid on spot.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/positano-l697/from-positano-sorrento-coast-and-capri-boat-tour-t134367/",
+     "title": "GetYourGuide: Positano: Capri Small-Group Boat Tour - Light Lunch & Drinks",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html"
+   ]
+  },
+  {
+   "id": "it.capri.blue-grotto.entry",
+   "place": "Italy",
+   "topic": "entry",
+   "claim": "On the listings read, the Blue Grotto entrance ticket (EUR 18-19 per person) is not included in the boat-tour price and is paid on site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/positano-l697/from-positano-sorrento-coast-and-capri-boat-tour-t134367/",
+     "title": "GetYourGuide Positano small-group listing",
+     "kind": "secondary"
+    },
+    {
+     "url": "https://www.viator.com/tours/Capri/Capri-and-Blue-Grotto-Small-Group-Boat-Tour/d4223-334727P16",
+     "title": "Viator: Blue Grotto and Capri Boat Tour with Aperitivo Swim and Snorkel",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html"
+   ]
+  },
+  {
+   "id": "it.capri.boat.gyg-211284",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide 211284 Sorrento Capri boat tour, 17 Jun 2027, 1 adult, shown in USD: 4h no landing $136.77, 5h $163.03, 7.5h $173.97; 4.7 from 3,477 reviews; free cancellation up to 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/capri-l693/from-sorrento-capri-boat-tour-with-blue-grotto-optional-t211284/",
+     "title": "GetYourGuide: From Sorrento: Capri Boat Tour with Optional Blue Grotto",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html"
+   ]
+  },
+  {
+   "id": "it.capri.boat.gyg-1005738",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide 1005738 private Positano-Capri boat cruise, 8 hours, from EUR 720 per group of up to 6 on 17 Jun 2027, free cancellation up to 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/positano-l697/positano-capri-boat-tour-t1005738/",
+     "title": "GetYourGuide: Positano – Capri Boat Cruise",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html"
+   ]
+  },
+  {
+   "id": "it.capri.boat.viator-334727",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "Viator 334727P16 Capri small-group boat tour: up to 12 guests, free cancellation up to 24 hours, Blue Grotto ticket EUR 18 per person on site; price shown in JPY and not tied to 17 Jun, not used.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Capri/Capri-and-Blue-Grotto-Small-Group-Boat-Tour/d4223-334727P16",
+     "title": "Viator: Blue Grotto and Capri Boat Tour with Aperitivo Swim and Snorkel",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html"
+   ]
+  },
+  {
+   "id": "it.capri.boat.kkday-876546",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "KKday 876546 Sorrento Capri, Amalfi and Positano boat trip, 7 hours, free cancellation up to 3 days, sold out when read 1 Dec 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/876546",
+     "title": "KKday: Capri, Amalfi, and Positano Boat Trip with Free Time",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-capri-boat-tour.html"
    ]
   },
   {
@@ -41740,6 +42410,86 @@
    "pages": []
   },
   {
+   "id": "jp.customs.alcohol",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Overseas travellers to Japan have a duty-free allowance of up to three bottles (760 ml each) of alcoholic beverages; persons under 20 get no alcohol or tobacco allowance.",
+   "value": {
+    "text": "3 bottles of 760 ml (20+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+     "title": "Japan Customs: duty-free allowance for accompanied personal effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.tobacco",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Overseas travellers to Japan have a duty-free allowance of up to 200 cigarettes, 50 cigars, 10 packages of heat-not-burn tobacco or 250 g of other tobacco; persons under 20 get none.",
+   "value": {
+    "text": "200 cigarettes or 50 cigars (20+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+     "title": "Japan Customs: duty-free allowance for accompanied personal effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.goods-allowance",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Other articles are duty-free when their total overseas market value is under JPY 200,000 (items under JPY 10,000 are not counted; no allowance for single articles over JPY 200,000).",
+   "value": {
+    "text": "Under JPY 200,000 total"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+     "title": "Japan Customs: duty-free allowance for accompanied personal effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.cash-declaration",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Entering or departing Japan with means of payment exceeding JPY 1,000,000 (or equivalent) requires a customs declaration beforehand (JPY 100,000 if bound for North Korea).",
+   "value": {
+    "text": "Over JPY 1,000,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7305_e.htm",
+     "title": "Japan Customs: export/import of means of payment",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "kr.keta.exemption-2026",
    "place": "South Korea",
    "topic": "entry",
@@ -43419,6 +44169,26 @@
    ]
   },
   {
+   "id": "kr.customs.alcohol",
+   "place": "South Korea",
+   "topic": "customs",
+   "claim": "On top of the general allowance, travellers to Korea may bring 1 bottle of liquor (not more than 1 L and US$400) duty-free; minors under 19 are restricted.",
+   "value": {
+    "text": "1 bottle, max 1 L and USD 400 (19+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?mi=8028&cntntsId=2716",
+     "title": "Korea Customs Service: duty-free allowance for travellers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.klia-ekspres",
    "place": "Kuala Lumpur",
    "topic": "transport",
@@ -43673,6 +44443,46 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-kuala-lumpur.html"
    ]
+  },
+  {
+   "id": "my.customs.goods-allowance",
+   "place": "Malaysia",
+   "topic": "customs",
+   "claim": "General goods allowance by air: total value not exceeding RM 1,000 (RM 500 for other modes), excluding cigarettes and tobacco.",
+   "value": {
+    "text": "RM 1,000 by air (RM 500 other)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide",
+     "title": "Royal Malaysian Customs: traveller's guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Quotes supplied by WebFetch; verify.",
+   "pages": []
+  },
+  {
+   "id": "my.customs.cash-declaration",
+   "place": "Malaysia",
+   "topic": "customs",
+   "claim": "Travellers carrying cash and bearer negotiable instruments amounting to or exceeding USD 10,000 must declare on Customs Form No. 7.",
+   "value": {
+    "text": "USD 10,000 or more"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide",
+     "title": "Royal Malaysian Customs: traveller's guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Quote supplied by WebFetch; verify.",
+   "pages": []
   },
   {
    "id": "mv.green-tax",
@@ -45929,6 +46739,66 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-cabo-san-lucas.html"
    ]
+  },
+  {
+   "id": "mx.customs.alcohol",
+   "place": "Mexico",
+   "topic": "customs",
+   "claim": "Passengers over 18 may bring up to three litres of alcoholic beverages and six litres of wine as part of the baggage allowance.",
+   "value": {
+    "text": "3 L spirits + 6 L wine (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.anam.gob.mx/equipaje-y-franquicia/",
+     "title": "ANAM (Mexico customs): baggage and franquicia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.customs.goods-allowance",
+   "place": "Mexico",
+   "topic": "customs",
+   "claim": "Passengers may bring additional goods, backed by an invoice or receipt, up to USD 500 (or equivalent), whether arriving by land, air or sea.",
+   "value": {
+    "text": "USD 500 with receipt"
+   },
+   "sources": [
+    {
+     "url": "https://www.anam.gob.mx/equipaje-y-franquicia/",
+     "title": "ANAM (Mexico customs): baggage and franquicia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.customs.cash-declaration",
+   "place": "Mexico",
+   "topic": "customs",
+   "claim": "Anyone entering or leaving Mexico carrying more than USD 10,000 (or equivalent) must declare it; carrying it is not a crime, failing to declare it is.",
+   "value": {
+    "text": "More than USD 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.anam.gob.mx/declaracion-de-dinero/",
+     "title": "ANAM (Mexico customs): declaring money",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "me.budva.tourist-tax",
@@ -49664,6 +50534,86 @@
    ]
   },
   {
+   "id": "nz.customs.alcohol",
+   "place": "New Zealand",
+   "topic": "customs",
+   "claim": "Travellers to New Zealand may bring 4.5 litres of wine or beer plus 3 bottles of spirits or liqueur (each up to 1.125 litres) duty-free.",
+   "value": {
+    "text": "4.5 L wine/beer + 3 bottles spirits (max 1.125 L each)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/duty-free-shopping/",
+     "title": "New Zealand Customs: duty-free shopping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.customs.tobacco",
+   "place": "New Zealand",
+   "topic": "customs",
+   "claim": "The duty-free tobacco limit for travellers to New Zealand is 50 cigarettes or 50 grams of cigars or tobacco products.",
+   "value": {
+    "text": "50 cigarettes or 50 g"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/duty-free-shopping/",
+     "title": "New Zealand Customs: duty-free shopping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.customs.goods-allowance",
+   "place": "New Zealand",
+   "topic": "customs",
+   "claim": "GST and duty are payable if goods bought overseas, including gifts, total more than NZD 700; concessions cannot be combined between travellers.",
+   "value": {
+    "text": "NZD 700"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/duty-free-shopping/",
+     "title": "New Zealand Customs: duty-free shopping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.customs.cash-declaration",
+   "place": "New Zealand",
+   "topic": "customs",
+   "claim": "A Border Cash Report is required for cash or stored value instruments worth NZD 10,000 or more (or foreign equivalent) into or out of New Zealand.",
+   "value": {
+    "text": "NZD 10,000 or more"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/border-cash-report-and-stored-value-instruments-report/",
+     "title": "New Zealand Customs: border cash report",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -50607,6 +51557,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-tromso-fjord-whale-tour.html"
    ]
+  },
+  {
+   "id": "no.customs.alcohol",
+   "place": "Norway",
+   "topic": "customs",
+   "claim": "Norway's quota is 1 litre of spirits, 1.5 litres of wine and 2 litres of beer (exchangeable as set out on the page); the alcohol quota is the same for tourists as for residents. Age 18 for beer, wine and tobacco; 20 for drinks over 22%.",
+   "value": {
+    "text": "1 L spirits + 1.5 L wine + 2 L beer (18+/20+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.toll.no/en/goods/alcohol-and-tobacco/quotas",
+     "title": "Norwegian Customs: alcohol and tobacco quotas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.customs.tobacco",
+   "place": "Norway",
+   "topic": "customs",
+   "claim": "For tourists residing outside Norway the tobacco quota is 200 cigarettes or 250 grams of tobacco and 200 cigarette papers (100 cigarettes for residents); age 18.",
+   "value": {
+    "text": "200 cigarettes or 250 g (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.toll.no/en/goods/alcohol-and-tobacco/quotas",
+     "title": "Norwegian Customs: alcohol and tobacco quotas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.customs.cash-declaration",
+   "place": "Norway",
+   "topic": "customs",
+   "claim": "Bringing currency worth more than NOK 25,000 to or from Norway must be declared to Norwegian Customs; failure is fined 20 per cent of the amount.",
+   "value": {
+    "text": "More than NOK 25,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.toll.no/en/goods/currency",
+     "title": "Norwegian Customs: currency",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.customs.goods-allowance",
+   "place": "Philippines",
+   "topic": "customs",
+   "claim": "Travellers bringing in goods with a value of PHP 10,000 or below pay no duties and taxes.",
+   "value": {
+    "text": "PHP 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://customs.gov.ph/guidelines-on-arriving-travelers/",
+     "title": "Philippine Bureau of Customs: guidelines on arriving travelers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.customs.cash-declaration",
+   "place": "Philippines",
+   "topic": "customs",
+   "claim": "When the total foreign currency exceeds USD 10,000 or equivalent, the full amount must be declared to the BOC on arrival or departure.",
+   "value": {
+    "text": "More than USD 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://customs.gov.ph/boc-reiterates-existing-rules-on-currency-declaration-for-travelers/",
+     "title": "Philippine Bureau of Customs: currency declaration for travelers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "pl.krakow.tourist-fee.2026",
@@ -53231,6 +54281,66 @@
    "checked": "2026-11-30",
    "recheck_days": 30,
    "note": "The page gave no final amount; four S$3 steps from S$46.40 would reach S$58.40 from April 2030 (our arithmetic).",
+   "pages": []
+  },
+  {
+   "id": "sg.customs.alcohol",
+   "place": "Singapore",
+   "topic": "customs",
+   "claim": "Travellers aged 18+ who spent at least 2 days outside Singapore (and are not arriving from Malaysia) may bring in duty-free liquor under one option, e.g. 1 litre spirits plus 1 litre wine, or 2 litres of beer.",
+   "value": {
+    "text": "e.g. 1 L spirits + 1 L wine, or 2 L beer (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/",
+     "title": "Singapore Customs: duty-free concession and GST relief",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.customs.tobacco",
+   "place": "Singapore",
+   "topic": "customs",
+   "claim": "There is no duty-free concession or GST import relief for cigarettes and tobacco products in Singapore; all are subject to duty and GST.",
+   "value": {
+    "text": "None (all dutiable)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/",
+     "title": "Singapore Customs: duty-free concession and GST relief",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.customs.goods-allowance",
+   "place": "Singapore",
+   "topic": "customs",
+   "claim": "GST import relief for other goods is up to SGD 500 if away for 2 days or more (SGD 100 if less than 2 days).",
+   "value": {
+    "text": "SGD 500 (2+ days away)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/",
+     "title": "Singapore Customs: duty-free concession and GST relief",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -58619,6 +59729,46 @@
    ]
   },
   {
+   "id": "ch.customs.alcohol",
+   "place": "Switzerland",
+   "topic": "customs",
+   "claim": "Persons aged 17 or more arriving in Switzerland may bring 5 litres of alcoholic drinks up to 18% ABV and 1 litre of more than 18% ABV duty-free, once per day.",
+   "value": {
+    "text": "5 L up to 18% + 1 L over 18% (17+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bazg.admin.ch/en/spirits-import-switzerland",
+     "title": "Swiss Federal Office for Customs: importation of spirits",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.customs.goods-allowance",
+   "place": "Switzerland",
+   "topic": "customs",
+   "claim": "On entering Switzerland, goods for private use or as gifts up to a total value of CHF 150 are VAT-free (tax-free limit), once per person per day.",
+   "value": {
+    "text": "CHF 150 VAT-free"
+   },
+   "sources": [
+    {
+     "url": "https://www.bazg.admin.ch/en/entry-switzerland-documents-levies-customs",
+     "title": "Swiss Federal Office for Customs: entry into Switzerland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -59194,6 +60344,86 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-taipei.html"
    ]
+  },
+  {
+   "id": "tw.customs.alcohol",
+   "place": "Taiwan",
+   "topic": "customs",
+   "claim": "Each arriving person aged 20 or over may bring in 1.5 litres of alcoholic beverages duty-free (1 litre from Mainland China).",
+   "value": {
+    "text": "1.5 L (20+)"
+   },
+   "sources": [
+    {
+     "url": "https://web.customs.gov.tw/etaipei/singlehtml/1367?cntId=c169690278c641edb4c70868eccbb6f6",
+     "title": "Taiwan Customs (Taipei): duty-exempt goods for arriving passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.customs.tobacco",
+   "place": "Taiwan",
+   "topic": "customs",
+   "claim": "Each arriving person aged 20 or over may bring in 200 cigarettes or 25 cigars or 1 pound of tobacco duty-free.",
+   "value": {
+    "text": "200 cigarettes (20+)"
+   },
+   "sources": [
+    {
+     "url": "https://web.customs.gov.tw/etaipei/singlehtml/1367?cntId=c169690278c641edb4c70868eccbb6f6",
+     "title": "Taiwan Customs (Taipei): duty-exempt goods for arriving passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.customs.goods-allowance",
+   "place": "Taiwan",
+   "topic": "customs",
+   "claim": "Each arriving passenger is entitled to a total exemption of NTD 35,000 for personal or household articles, excluding controlled articles, cigarettes and alcohol.",
+   "value": {
+    "text": "NTD 35,000"
+   },
+   "sources": [
+    {
+     "url": "https://web.customs.gov.tw/etaipei/singlehtml/1367?cntId=c169690278c641edb4c70868eccbb6f6",
+     "title": "Taiwan Customs (Taipei): duty-exempt goods for arriving passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.customs.cash-declaration",
+   "place": "Taiwan",
+   "topic": "customs",
+   "claim": "Passengers carrying NTD 100,000, CNY 20,000 or foreign currency of total face value USD 10,000 (or equivalent) must declare to Customs when exceeding the limits.",
+   "value": {
+    "text": "Over NTD 100,000 or USD 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://web.customs.gov.tw/ekeelung/singlehtml/6c16ac26ae8e4ab8a9f79ff892cdb916?cntId=c6997183ba834b7d9175a0668355d580",
+     "title": "Taiwan Customs (Keelung): guide for inbound passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "th.vat-rate",
@@ -61250,6 +62480,46 @@
    ]
   },
   {
+   "id": "tr.customs.goods-allowance",
+   "place": "Türkiye",
+   "topic": "customs",
+   "claim": "Items in accompanied baggage are exempt up to EUR 430 in total real value per passenger (EUR 150 for passengers under 15).",
+   "value": {
+    "text": "EUR 430 (EUR 150 under 15)"
+   },
+   "sources": [
+    {
+     "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+     "title": "Turkish Ministry of Trade: passenger transactions FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.customs.alcohol",
+   "place": "Türkiye",
+   "topic": "customs",
+   "claim": "Passengers' accompanied baggage may include 1 litre of alcohol over 22% or 2 litres of alcohol of 22% or below.",
+   "value": {
+    "text": "1 L over 22% or 2 L up to 22%"
+   },
+   "sources": [
+    {
+     "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+     "title": "Turkish Ministry of Trade: passenger transactions FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "tc.accommodation-tax",
    "place": "Turks and Caicos Islands",
    "topic": "tax",
@@ -62958,6 +64228,66 @@
    ]
   },
   {
+   "id": "ae.customs.alcohol",
+   "place": "United Arab Emirates",
+   "topic": "customs",
+   "claim": "Permitted alcoholic beverages are exempt from customs duties up to 4 litres, or 2 cartons of beer (24 cans of up to 355 ml each).",
+   "value": {
+    "text": "4 L or 2 cartons of beer"
+   },
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+     "title": "UAE Government portal: customs clearance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "u.ae portal figure; Dubai Customs' own guides give a different tobacco figure, so tobacco omitted.",
+   "pages": []
+  },
+  {
+   "id": "ae.customs.goods-allowance",
+   "place": "United Arab Emirates",
+   "topic": "customs",
+   "claim": "Gifts, perfumes and personal luggage are exempt from customs fees if their value does not exceed AED 3,000, in limited non-commercial quantity.",
+   "value": {
+    "text": "AED 3,000"
+   },
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+     "title": "UAE Government portal: customs clearance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.customs.cash-declaration",
+   "place": "United Arab Emirates",
+   "topic": "customs",
+   "claim": "All passengers arriving must declare cash amounts exceeding AED 60,000 (or equivalent in other currencies and traveller's cheques).",
+   "value": {
+    "text": "Over AED 60,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.dubaicustoms.gov.ae/en/mobile/Pages/DutyPayable.aspx",
+     "title": "Dubai Customs: duty payable and declaring money",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "gb.vat.hotel-rooms",
    "place": "United Kingdom",
    "topic": "tax",
@@ -62981,7 +64311,8 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
   {
@@ -63002,7 +64333,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
   {
@@ -63032,7 +64364,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
   {
@@ -63058,7 +64391,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
   {
@@ -63565,7 +64899,8 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-hogmanay.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
   {
@@ -68547,6 +69882,411 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
    ]
+  },
+  {
+   "id": "gb.york.visitor-levy",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "City of York Council's Monitoring Officer told Council on 27 March 2025 there was presently no legislation allowing a mandatory tourism levy, and any voluntary levy would go through the York BID; in November 2025 the combined authority's open letter said the process to introduce a levy would be open, transparent and involve significant consultation; no official page found sets a York levy.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://democracy.york.gov.uk/mgAi.aspx?ID=68547",
+     "title": "City of York Council: motions on notice, 27 March 2025",
+     "kind": "official"
+    },
+    {
+     "url": "https://yorknorthyorks-ca.gov.uk/?p=97618",
+     "title": "York and North Yorkshire Combined Authority: open letter on the visitor levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.rail-london",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "LNER trains from London King's Cross to York take around 2 hours 2 minutes on average over 173 miles; LNER says the Shambles is 15 minutes' walk from York station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lner.co.uk/our-destinations/popular-routes/london-kings-cross-to-york-trains/",
+     "title": "LNER: London King's Cross to York",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.manchester-airport",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Manchester Airport says there are regular services from the centre of York that run directly to the airport, and journeys take just under 2 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.manchesterairport.co.uk/getting-to-and-from/york/",
+     "title": "Manchester Airport: getting to and from York",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.lba-access",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Leeds Bradford Airport says FLYER buses are fast and direct from Leeds, Bradford and Harrogate, run by Transdev, and that connecting buses link the airport to train stations in Leeds, Bradford and Harrogate.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.leedsbradfordairport.co.uk/getting-to-and-from",
+     "title": "Leeds Bradford Airport: getting to and from the airport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.grays-court",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Grays Court, Chapter House Street, York YO1 7JH, in the Minster Quarter: twelve individually designed en-suite bedrooms with views of the courtyard, gardens bounded by the City Walls and York Minster; The Bow Room restaurant; occupied since the 11th century.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://grayscourtyork.com/",
+     "title": "Grays Court: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.judges-lodging",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Judge's Lodging, 9 Lendal, York YO1 8AQ: a grade I listed townhouse described by the hotel as a boutique city inn hotel, with classical boutique bedrooms including air-conditioned rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.judgeslodgingyork.co.uk/",
+     "title": "The Judge's Lodging: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.churchill",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Churchill Hotel, 65 Bootham, York YO30 7DQ: a Grade II* listed Georgian mansion with Dewsnaps Brasserie, The Wellington Bar and a garden.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.churchillhotel.com/",
+     "title": "The Churchill Hotel: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.yha-york",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "YHA York, Water End, YO30 6LP: beds in shared rooms and private rooms; described by the YHA as a 15-minute riverside walk from the city centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.yha.org.uk/hostel/yha-york",
+     "title": "YHA York: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.milner-york",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Milner York: Victorian-era hotel with a swimming pool, sauna and steam rooms, Peachey's Bar & Grill and The Swollen Gambler bar; on-site guest parking £29.50 per 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.themilneryork.com/",
+     "title": "The Milner York: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.bar-convent",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Bar Convent, 17 Blossom Street, York YO24 1AQ: established in 1686, described as the oldest living convent in the UK, with a guest house and café.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.barconvent.co.uk/",
+     "title": "The Bar Convent Guest House: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.travelodge-micklegate",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Travelodge York Central Micklegate, Micklegate YO1 6JG: The Shambles is 6 minutes' walk away; unlimited breakfast in the Bar Café; chargeable parking at the nearby Q-Park Shambles car park (1.88m height restriction).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.travelodge.co.uk/hotels/422/York-Central-Micklegate-hotel",
+     "title": "Travelodge York Central Micklegate: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.indigo",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hotel Indigo York, 88-96 Walmgate: on one of York's oldest streets, with art and decor referring to Rowntree's and Terry's chocolate heritage.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/hotelindigo/hotels/gb/en/york/yoryk/hoteldetail",
+     "title": "Hotel Indigo York: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.premier-inn-layerthorpe",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Premier Inn York City Centre (Layerthorpe), YO31 7YW: 10-minute walk from the Shambles, city walls 0.2 miles, rail station 1.2 miles, guest parking rate £16 per night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.premierinn.com/gb/en/hotels/england/north-yorkshire/york/york-city-centre-layerthorpe.html",
+     "title": "Premier Inn York City Centre (Layerthorpe): official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.hotel-du-vin",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hotel du Vin York, 89 The Mount, York YO24 1AX: a Grade II Georgian mansion with a bistro and bar; parking limited, first come first served at £20 per car per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelduvin.com/locations/york/",
+     "title": "Hotel du Vin York: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.roomzzz",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Roomzzz York City, Terry Avenue, YO23 1FG: 97 serviced apartments overlooking the River Ouse beside Rowntree Park, each with a kitchenette; 20 minutes' walk to the train station; parking from £15 per night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.roomzzz.com/aparthotels/york",
+     "title": "Roomzzz York City: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.york.hotel.middlethorpe",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Middlethorpe Hall, Bishopthorpe Road: built in 1699, set in 20 acres of gardens and parkland 2 miles from York city centre, with a boutique spa and free secure parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.middlethorpe.com/",
+     "title": "Middlethorpe Hall: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
+   ]
+  },
+  {
+   "id": "gb.customs.alcohol",
+   "place": "United Kingdom",
+   "topic": "customs",
+   "claim": "Arriving in Great Britain from outside the UK and EU, an adult may bring 42 litres of beer and cider, 18 litres of still or sparkling wine and 4 litres of spirits over 22% ABV (or 9 litres of products up to 22% ABV), duty-free.",
+   "value": {
+    "text": "18 L wine, 42 L beer, 4 L spirits"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/duty-free-goods/arriving-in-Great-Britain",
+     "title": "GOV.UK: Duty-free goods, arriving in Great Britain",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.customs.tobacco",
+   "place": "United Kingdom",
+   "topic": "customs",
+   "claim": "Arriving in Great Britain from outside the UK and EU, the tobacco allowance is 200 cigarettes (splittable with cigars and other tobacco within one category allowance).",
+   "value": {
+    "text": "200 cigarettes"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/duty-free-goods/arriving-in-Great-Britain",
+     "title": "GOV.UK: Duty-free goods, arriving in Great Britain",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.customs.goods-allowance",
+   "place": "United Kingdom",
+   "topic": "customs",
+   "claim": "Arriving in Great Britain from outside the UK and EU, other goods are duty-free up to a value of GBP 390 (GBP 270 by private plane or boat).",
+   "value": {
+    "text": "GBP 390 (GBP 270 private plane/boat)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/duty-free-goods/arriving-in-Great-Britain",
+     "title": "GOV.UK: Duty-free goods, arriving in Great Britain",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.customs.cash-declaration",
+   "place": "United Kingdom",
+   "topic": "customs",
+   "claim": "Cash of GBP 10,000 or more carried between Great Britain and a country outside the UK must be declared to UK customs (EUR 10,000 for Northern Ireland and non-EU countries).",
+   "value": {
+    "text": "GBP 10,000 or more"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/bringing-cash-into-uk",
+     "title": "GOV.UK: Bringing cash into or out of the UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "us.nyc.hotel-tax",
