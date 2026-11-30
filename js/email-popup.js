@@ -22,6 +22,7 @@
   var SUPPRESS_DAYS = 30;
   var TIME_DELAY_MS = 45000;     // 45s
   var SCROLL_TRIGGER = 0.6;      // 60% of page
+  var GUMROAD_FREE = "https://gentlyyonder.gumroad.com/l/preflight-checklist?wanted=true";  // 2026-11-30: list lives on Gumroad
   var ML_ACTION = "https://assets.mailerlite.com/jsonp/2495161/forms/192338701516277591/subscribe";
   var PDF_PATH = "downloads/travel-now-preflight-checklist.pdf"; // resolved below
 
@@ -99,20 +100,10 @@
       + '<button class="tn-x" aria-label="Close">&times;</button>'
       + '<h2>The pre-flight checklist, free</h2>'
       + '<p><span class="tn-long">Documents, eSIM, carry-on and the security rules people trip over. </span>'
-      + 'A printable PDF, plus one useful travel-prep note a week.</p>'
-      + '<iframe name="tn-ml-sink" style="display:none" title="hidden"></iframe>'
-      + '<form id="tn-pop-form" action="' + ML_ACTION + '" method="post" target="tn-ml-sink">'
-      + '<input class="tn-mail" type="email" name="fields[email]" required '
-      + 'placeholder="your@email.com" aria-label="Email address" autocomplete="email" />'
-      + '<input type="hidden" name="ml-submit" value="1" />'
-      + '<input type="hidden" name="anticsrf" value="true" />'
-      + '<button class="tn-cta" type="submit">Send it</button>'
-      + '</form>'
-      + '<div class="tn-ok" id="tn-pop-ok">'
-      + '<p>Sent. <a href="' + pdf + '" target="_blank" rel="noopener">Download the PDF &rarr;</a> '
-      + 'A copy is on its way to your inbox too.</p>'
-      + '</div>'
-      + '<p class="tn-note">Free. Unsubscribe in one click.</p>'
+      + 'Two printable pages, free from our shop.</p>'
+      + '<a class="tn-cta" id="tn-pop-go" href="' + GUMROAD_FREE + '" target="_blank" rel="noopener" '
+      + 'style="display:inline-block;text-decoration:none;text-align:center">Get the free checklist &rarr;</a>'
+      + '<p class="tn-note">Free. We may send the odd travel-prep update; unsubscribe in one click.</p>'
       + '</div>';
     document.body.appendChild(ov);
     _overlay = ov;
@@ -123,17 +114,10 @@
 
     // Submit posts to MailerLite in the hidden iframe; we swap to the
     // success state locally (the response is cross-origin by design).
-    var form = ov.querySelector("#tn-pop-form");
-    form.addEventListener("submit", function () {
-      var btn = form.querySelector(".tn-cta");
-      btn.disabled = true;
-      btn.textContent = "Sending…";
-      setTimeout(function () {
-        form.style.display = "none";
-        ov.querySelector("#tn-pop-ok").style.display = "block";
-        markSeen();
-        if (window.gtag) gtag("event", "newsletter_signup", { source: "popup" });
-      }, 700);
+    ov.querySelector("#tn-pop-go").addEventListener("click", function () {
+      markSeen();
+      if (window.gtag) gtag("event", "newsletter_signup", { source: "popup_gumroad" });
+      setTimeout(function () { close(ov); }, 300);
     });
   }
 
