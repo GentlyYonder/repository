@@ -3,7 +3,7 @@
  "version": "2026-11-30",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 3753,
+ "count": 3765,
  "facts": [
   {
    "id": "aw.tourist-levy",
@@ -15324,6 +15324,96 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-saint-tropez.html"
    ]
+  },
+  {
+   "id": "fr.lyon.taxe-de-sejour-2026",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Lyon's 2026 tourist tax per person per night: 5.39 euro palaces, 3.96 euro 5-star, 2.86 euro 4-star, 1.87 euro 3-star, 1.10 euro 2-star, 0.88 euro 1-star and guest rooms, plus a 10% departmental tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visiterlyon.com/qui-sommes-nous/la-taxe-de-sejour-a-lyon",
+     "title": "Office de tourisme de Lyon - La taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.lyon.taxe-de-sejour-minors",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Lyon's tourist tax does not apply to children under 18.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visiterlyon.com/qui-sommes-nous/la-taxe-de-sejour-a-lyon",
+     "title": "Office de tourisme de Lyon - La taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.national.vat-refund-eligibility",
+   "place": "France",
+   "topic": "tax",
+   "claim": "French VAT refund (détaxe) is for travellers aged 16+ usually resident outside the EU and in France for under 6 months.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.douane.gouv.fr/dossiers/la-detaxe-pour-les-voyageurs",
+     "title": "Douane française - La détaxe pour les voyageurs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.national.vat-refund-threshold",
+   "place": "France",
+   "topic": "tax",
+   "claim": "French détaxe requires purchases strictly above 100 euro (same retailer, over a maximum of 3 days), and the customs visa must be obtained before the end of the third month after the month of purchase.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.douane.gouv.fr/demarche/vous-achetez-des-marchandises-en-detaxe",
+     "title": "Douane française - Vous achetez des marchandises en détaxe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.louvre.timeslot-closure",
+   "place": "France",
+   "topic": "place",
+   "claim": "The Louvre recommends time-slot bookings, including for free-admission visitors, and is closed on Tuesdays.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.louvre.fr/en/visit/hours-admission",
+     "title": "Musée du Louvre - Hours and admission",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "pf.vat.lodging",
@@ -30984,6 +31074,114 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-vatican-museums-tickets.html"
    ]
+  },
+  {
+   "id": "it.turin.tourist-tax-max-nights",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Turin's imposta di soggiorno applies for at most 7 consecutive nights under the regulation in force from 1 April 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.torino.it/servizi/imposta-soggiorno-per-gestori",
+     "title": "Comune di Torino - Imposta di soggiorno per gestori",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.bologna.tourist-tax-2026",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Bologna's 2026 city tax is tiered by the nightly room price per person: 4 euro (1-30.99), 5.80 euro (31-70.99), 6.50 euro (71-120.99), 7 euro (from 121); campsites and hostels pay a flat 2.80 euro.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bolognawelcome.com/it/informazioni/tassa-di-soggiorno",
+     "title": "Bologna Welcome - Tassa di soggiorno",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.bologna.tourist-tax-exemptions",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Bologna's city tax exempts Bologna residents, children under 14 and enrolled University of Bologna students lodged in student residences.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bolognawelcome.com/it/informazioni/tassa-di-soggiorno",
+     "title": "Bologna Welcome - Tassa di soggiorno",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.national.tax-free-threshold",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Since 1 February 2024 the Italian tax-free shopping threshold for non-EU tourists is 70 euro, down from 154.94 euro.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ministeroturismo.gov.it/tax-free-shopping-dal-1-febbraio-nuovo-regime-santanche-sosteniamo-spinta-del-turismo-internazionale-e-attrattivita-italia/",
+     "title": "Ministero del Turismo - Tax free shopping, dal 1 febbraio nuovo regime",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.national.trenitalia-regional-validity",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "On Trenitalia regional trains the Electronic Regional Ticket is valid for four hours from departure of the chosen train; paper tickets must be validated before departure and the journey completed within four hours of validation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trenitalia.com/en/information/travelling-on-regional-trains.html",
+     "title": "Trenitalia - Travelling on Regional trains",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.florence.uffizi.hours",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Uffizi Gallery is open Tuesday to Sunday 8.15 am to 6.30 pm, closed on Mondays, 1 January and 25 December; the ticket office closes at 5.30 pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.uffizi.it/en/the-uffizi",
+     "title": "Gallerie degli Uffizi - The Uffizi",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "jm.gct.tourism",
@@ -67448,6 +67646,24 @@
    "checked": "2026-11-30",
    "recheck_days": 30,
    "note": "Amounts (75p, £1.30) were read from the fetched gov.wales page by the fetch tool; re-quote the exact rate sentence on next recheck. Councils may only start on 1 April or 1 October.",
+   "pages": []
+  },
+  {
+   "id": "gb.london.tower-bridge.hours",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Tower Bridge Exhibition is open daily 09:30 to 18:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.towerbridge.org.uk/plan-your-visit",
+     "title": "Tower Bridge - Plan your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
