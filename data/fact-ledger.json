@@ -3,7 +3,7 @@
  "version": "2026-11-30",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 3771,
+ "count": 3806,
  "facts": [
   {
    "id": "aw.tourist-levy",
@@ -15457,6 +15457,241 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-lyon.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.tourist-tax-2026",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Marseille's net taxe de séjour per person per night, additional taxes included, on the grid the city's tax portal lists for 2026 (dated from 1 January 2023): palace EUR 5.76, five-star 4.32, four-star 3.24, three-star 2.16, two-star 1.30, one-star 1.08. The portal lists no other 2026 grid and announces new rates only from 1 January 2027 (our reading: the 2023 grid applies throughout 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.ofeaweb.fr/Content/Configuration/marseille/News/2019-10-24_11h45/Tarifs-Taxe-de-Sejour-2023.pdf",
+     "title": "Ville de Marseille: Tarifs taxe de séjour, nets applicables au 1er janvier 2023 (PDF)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.marseille.fr/decouvrir-marseille/une-ville-de-tourisme/la-taxe-de-sejour",
+     "title": "Ville de Marseille: Taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.tourist-tax-2027",
+   "place": "France",
+   "topic": "tax",
+   "claim": "From 1 January 2027, under council deliberation 26/195/AGE of 26 June 2026, Marseille's net taxe de séjour per person per night is: palace EUR 7.06, five-star 5.18, four-star 3.74, three-star 2.45, two-star 1.44, one-star 1.15 (additional 10% and 34% taxes included).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.marseille.fr",
+     "title": "Taxe de séjour Marseille (city portal)",
+     "kind": "official"
+    },
+    {
+     "url": "https://taxedesejour.ofeaweb.fr/Content/configuration/marseille/Tarifs/TS%20TARIFS%202027_DEF.pdf",
+     "title": "Ville de Marseille: Tarifs taxe de séjour applicables au 1er janvier 2027 (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.tourist-tax-example",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Our arithmetic: a couple for four nights in a four-star pays 2 x 4 x EUR 3.24 = EUR 25.92 in 2026, and 2 x 4 x EUR 3.74 = EUR 29.92 on the 2027 grid.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.ofeaweb.fr/Content/Configuration/marseille/News/2019-10-24_11h45/Tarifs-Taxe-de-Sejour-2023.pdf",
+     "title": "Ville de Marseille: Tarifs taxe de séjour (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.tourist-tax-rules",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Marseille charges its taxe de séjour per person and per night to anyone paying for accommodation who is not domiciled in the commune; the host collects it and passes it on.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marseille.fr/decouvrir-marseille/une-ville-de-tourisme/la-taxe-de-sejour",
+     "title": "Ville de Marseille: Taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.airport-a1-fare",
+   "place": "France",
+   "topic": "fare",
+   "claim": "Line A1 (Navette Aéroport - Marseille St Charles) costs EUR 15 when paying by contactless bank card, per RTM's news item of 15 September 2025; the Marseille tourist office's 2026 listing shows 'from EUR 15'. Airport and press notes flag fare changes from 1 July 2026; we found no fare table dated after that.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rtm.fr/actualites/validation-par-carte-bancaire",
+     "title": "RTM: Payez par carte bancaire et voyagez jusqu'à 5 personnes",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.marseille-tourisme.com/en/offers/navette-marseille-aeroport-ligne-91-marseille-1er-en-3382452",
+     "title": "Marseille Tourisme: airport shuttle listing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.airport-a1-service",
+   "place": "France",
+   "topic": "transport",
+   "claim": "The A1 shuttle runs direct by motorway between Marseille Provence Airport and Gare Saint-Charles; the airport gives the journey as 30 to 50 minutes in normal traffic, with a bus every 10 minutes from 7:00 to 20:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marseille.aeroport.fr/parkings-et-acces/acces/bus/marseille-gare-st-charles",
+     "title": "Aéroport Marseille Provence: Marseille Gare St Charles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.hotel-mama-shelter",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Mama Shelter Marseille: 64 rue de la Loubière, 125 rooms over six floors, ground-floor restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mamashelter.com/marseille/",
+     "title": "Mama Shelter Marseille",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.hotel-hermes",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Hermès: 2 rue Bonneterie, 29 rooms, lift, roof solarium and rooftop bar Tuesday to Saturday April to September; Single about 9 m2, Junior about 11 m2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmarseille.com",
+     "title": "Hôtel Hermès Marseille",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.hotel-intercontinental",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "InterContinental Marseille - Hôtel Dieu: 1 place Daviel, 179 rooms and 15 suites, 72 with Old Port views, in the former 18th-century Hôtel-Dieu.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://marseille.intercontinental.com/en/intercontinental-marseille-hotel-dieu/",
+     "title": "InterContinental Marseille - Hôtel Dieu",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.area-endoume",
+   "place": "France",
+   "topic": "place",
+   "claim": "Marseille Tourisme describes Endoume as a seaside district on the west coast bordering Le Pharo, near the small fishing port of Vallon des Auffes and the Corniche Kennedy.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marseille-tourisme.com/en/discover-marseille/culture-heritage/the-districts-of-marseille/endoume-marseille/",
+     "title": "Marseille Tourisme: The Endoume neighbourhood",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
+   ]
+  },
+  {
+   "id": "fr.marseille.area-panier",
+   "place": "France",
+   "topic": "place",
+   "claim": "Marseille Tourisme calls Le Panier the city's most ancient neighbourhood, with colourful little alleyways and the Vieille Charité at its heart.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marseille-tourisme.com/en/discover-marseille/culture-heritage/the-districts-of-marseille/the-panier-district/",
+     "title": "Marseille Tourisme: The Panier district",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-marseille.html"
    ]
   },
   {
@@ -31135,7 +31370,9 @@
    "checked": "2026-11-30",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-turin.html"
+   ]
   },
   {
    "id": "it.bologna.tourist-tax-2026",
@@ -31319,6 +31556,221 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bologna.html"
+   ]
+  },
+  {
+   "id": "it.verona.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Verona's tourist tax for hotels is €1.50 (1 star), €2.00 (2), €3.50 (3), €4.50 (4) and €5.00 (5) per person per night, rates the Comune confirms for 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.verona.it/Amministrazione/Uffici/Ufficio-Imposta-di-Soggiorno",
+     "title": "Comune di Verona: Ufficio Imposta di Soggiorno",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.comune.verona.it/content/download/5754/114834/file/tariffe_2024.pdf",
+     "title": "Comune di Verona: tariffe dal 01/07/2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-verona.html"
+   ]
+  },
+  {
+   "id": "it.verona.tourist-tax-cap",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "The tax is charged for up to four nights per person per month; under-15s and residents are exempt, and over-70s, 15 to 25-year-olds and groups over 25 pay 20% less.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.verona.it/Amministrazione/Uffici/Ufficio-Imposta-di-Soggiorno",
+     "title": "Comune di Verona: Ufficio Imposta di Soggiorno",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.comune.verona.it/ocmultibinary/download/2147/33795/5/afc6bdba6847ed9564a85e6257f5ab0c.pdf/file/Informativa_2024_inglese_QR.pdf",
+     "title": "Comune di Verona: tourist tax information sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-verona.html"
+   ]
+  },
+  {
+   "id": "it.verona.airlink-fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "ATV's Verona Airlink bus links Porta Nuova station and Catullo airport in 15 minutes every 20 minutes; a ticket is €7.00, valid 75 minutes, bought on board without surcharge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atv.verona.it/Autobus_per_aeroporto_Catullo",
+     "title": "ATV Verona: Servizio per Aeroporto Catullo - Verona Airlink",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-verona.html"
+   ]
+  },
+  {
+   "id": "it.verona.arena-festival-2027",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Arena di Verona's own site gives the 104th Opera Festival as running from 11 June to 11 September 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.arena.it/en/magazine/news/104-arena-di-verona-opera-festival-scopri-il-programma-2027/",
+     "title": "Arena di Verona: 104th Opera Festival, 2027 programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-verona.html"
+   ]
+  },
+  {
+   "id": "it.verona.hotel-milano-room-sizes",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Milano & SPA publishes its Premium room at 15 sqm and its Deluxe room at 25 sqm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmilanoverona.com/en/",
+     "title": "Hotel Milano & SPA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-verona.html"
+   ]
+  },
+  {
+   "id": "it.verona.hotel-nh-palazzo-parking",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "NH Collection Palazzo Verona lists on-site parking at €50 a day on limited spaces and says the hotel is in the ZTL.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nh-collection.com/en/hotel/nh-collection-palazzo-verona",
+     "title": "NH Collection Palazzo Verona",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-verona.html"
+   ]
+  },
+  {
+   "id": "it.turin.tourist-tax-rates",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "From 1 April 2026 Turin's city tax per person is €3.00 in 1- and 2-star hotels, €3.50 in 3-star, €4.50 in 4-star and €5.00 in 5-star hotels, €1.00 in hostels and €3.80 in B&Bs, holiday apartments and short-term rentals; children under 13 are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.torino.it/servizi/imposta-soggiorno-per-gestori",
+     "title": "Comune di Torino - Imposta di soggiorno per gestori",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-turin.html"
+   ]
+  },
+  {
+   "id": "it.turin.caselle-train-fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "The train between Torino Porta Susa and Turin airport takes about half an hour, 7 days a week, and costs €3.70 a passenger; on weekdays the first train from Porta Susa is at 05:01 and the last at 21:25, and from the airport 06:00 and 22:28.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-train",
+     "title": "Turin Airport - By train",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/aeroporto-di-torino-caselle.html",
+     "title": "Trenitalia - Aeroporto di Torino Caselle",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-turin.html"
+   ]
+  },
+  {
+   "id": "it.turin.caselle-arriva-bus-fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "The Arriva Italia airport bus from Piazza Carlo Felice 39 (Porta Nuova) costs €7.50 one way (+€1.00 on board), €11 return and €6.50 with the Torino+Piemonte Card, and takes 45 to 50 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-bus",
+     "title": "Turin Airport - By bus",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-turin.html"
+   ]
+  },
+  {
+   "id": "it.turin.caselle-flibco-fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "The Flibco airport bus from Piazza Carlo Felice 18 lists fares from €3.99 one way bought online and €6 bought on the ground, a 30-minute journey; the first bus to the airport is at 3:30 and the last at 22:30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-bus",
+     "title": "Turin Airport - By bus",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-turin.html"
    ]
   },
   {
@@ -62527,6 +62979,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
    ]
@@ -62548,6 +63001,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
    ]
   },
@@ -62603,6 +63057,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-london.html"
    ]
   },
@@ -64510,7 +64965,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
-    "https://gentlyyonder.com/articles/where-to-stay-for-wimbledon.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-wimbledon.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
    ]
   },
   {
@@ -66315,7 +66771,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-glastonbury.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-glastonbury.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
    ]
   },
   {
@@ -66340,7 +66797,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-glastonbury.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-glastonbury.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
    ]
   },
   {
@@ -66360,7 +66818,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-glastonbury.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-glastonbury.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
    ]
   },
   {
@@ -67803,6 +68262,291 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "gb.bath.visitor-levy",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "No overnight visitor levy or city tax is in force in Bath (as of 30 November 2026); the Visitor Levy Bill was introduced in the House of Commons on 4 November 2026 and the West of England Mayoral Combined Authority, which covers Bath, said on 27 November 2026 that a regional levy is expected to be introduced in 2028.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.westofengland-ca.gov.uk/news/visitor-levy-bill-first-sector-survey-launched/",
+     "title": "WECA: Visitor Levy Bill, first sector survey launched",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.westofengland-ca.gov.uk/news/mayor-responds-to-visitor-levy-bill/",
+     "title": "WECA: Mayor responds to Visitor Levy Bill",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.paddington-train",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Great Western Railway lists London Paddington to Bath Spa as 1 hour 20 minutes, direct or with 1 change, with trains running every hour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gwr.com/stations-and-destinations/popular-routes/london-to-bath",
+     "title": "GWR: Trains from London to Bath",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.airport-flyer-a4",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "Bristol Airport Flyer A4 runs hourly to Bath via South Bristol, Keynsham and Saltford; adult single £9.50, adult return £16.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://flyer.bristolairport.co.uk/",
+     "title": "Bristol Airport Flyer",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.clean-air-zone",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Cars and motorbikes are not charged in Bath's Clean Air Zone, regardless of the emissions they produce.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bathnes.gov.uk/bath-clean-air-zone",
+     "title": "Bath & North East Somerset Council: Bath Clean Air Zone",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.roman-baths-price",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Roman Baths advance ticket prices 1 November to 18 December 2026: adult (19+) £26.50 at weekends and bank holidays, £23.50 on weekdays; advance prices are £2 less than tickets bought on the day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.romanbaths.co.uk/tickets",
+     "title": "The Roman Baths: tickets and prices",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.abbey-hotel",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Abbey Hotel Bath is open at North Parade, Bath BA1 1LF; its page describes a 4-star, 65-room hotel a short walk from the Roman Baths, Bath Abbey and Bath Spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.abbeyhotelbath.co.uk/",
+     "title": "Abbey Hotel Bath",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.francis",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Francis Hotel Bath is open on Queen Square, a row of Georgian townhouses, with Emberwood dining and a new spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.francishotel.com/",
+     "title": "Francis Hotel Bath",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.haringtons",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Harington's Boutique Hotel is open at 8-10 Queen Street, on a cobbled side street, with a hot English breakfast daily and self-catering apartments as well as rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://haringtonshotel.co.uk/",
+     "title": "Harington's Boutique Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.royal-crescent",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Royal Crescent Hotel & Spa is open at 16 Royal Crescent, Bath BA1 2LS, with 45 rooms and suites, a spa in a historic Georgian Bath House and the 3 AA Rosette restaurant Montagu's Mews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.royalcrescent.co.uk/",
+     "title": "The Royal Crescent Hotel & Spa",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.brooks",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Brooks Guesthouse is open, a family-owned boutique B&B near the Royal Crescent with twenty-two individually styled en-suite bedrooms; room types include Compact Double.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.brooksguesthouse.com/",
+     "title": "Brooks Guesthouse Bath",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.bath-priory",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Bath Priory is open on Weston Road, Bath BA1 2XT, described as a historic country house and spa with 27 rooms, six suites, a 3 AA Rosette restaurant and a L'Occitane spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thebathpriory.co.uk/",
+     "title": "The Bath Priory",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.dukes",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Dukes Bath is open at Great Pulteney Street, Bath BA2 4DN, describing itself as a boutique Georgian hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dukesbath.co.uk/",
+     "title": "Dukes Bath",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.macdonald",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Macdonald Bath Spa Hotel is open on Sydney Road, Bath BA2 6NS, with landscaped gardens, a hydropool and thermal spa, free parking and electric charging points.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.macdonaldhotels.co.uk/bath",
+     "title": "Macdonald Bath Spa Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
+  },
+  {
+   "id": "gb.bath.hotel.yha",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "YHA Bath is open on Bathwick Hill, Bath BA2 6LA, with dormitory, private and en-suite private rooms, 24-hour reception, breakfast daily 07:30 to 10:00 and free on-street parking on Bathwick Hill.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.yha.org.uk/hostel/yha-bath",
+     "title": "YHA Bath",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
+   ]
   },
   {
    "id": "us.nyc.hotel-tax",
