@@ -3,7 +3,7 @@
  "version": "2026-11-30",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 3735,
+ "count": 3740,
  "facts": [
   {
    "id": "aw.tourist-levy",
@@ -40694,6 +40694,113 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-kyoto-day-tour.html"
    ]
+  },
+  {
+   "id": "jp.tax-free.2026-11",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "From 1 November 2026 Japan's tax-free shopping works as a refund: visitors pay the tax-inclusive price in the shop and the consumption tax is returned only after they leave Japan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html",
+     "title": "Japan Tourism Agency: What is the Refund Method?",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.japan.travel/en/ca/news/changes-are-coming-to-japans-tax-free-shopping/",
+     "title": "JNTO: Changes are coming to Japan's tax-free shopping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 30,
+   "note": "Purchases up to 31 October 2026 follow the earlier tax-exempt system (JTA page).",
+   "pages": []
+  },
+  {
+   "id": "jp.tax-free.customs-90-days",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Under the refund method, visitors must show the goods to customs at the departure airport or port within 90 days of purchase, before boarding, with the passport; the goods cannot be checked into baggage first.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html",
+     "title": "Japan Tourism Agency: What is the Refund Method?",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.japan.travel/en/ca/news/changes-are-coming-to-japans-tax-free-shopping/",
+     "title": "JNTO: Changes are coming to Japan's tax-free shopping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.tax-free.minimum-spend",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "The refund requires purchases of at least ¥5,000 excluding tax at one store on one day, and goods consumed in Japan do not qualify.",
+   "value": {
+    "jpy": 5000
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html",
+     "title": "Japan Tourism Agency: What is the Refund Method?",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.japan.travel/en/ca/news/changes-are-coming-to-japans-tax-free-shopping/",
+     "title": "JNTO: Changes are coming to Japan's tax-free shopping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.vjw",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Visit Japan Web is the Digital Agency's online service for completing Japan's arrival procedures, immigration and customs, plus the tax-free shopping service.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.digital.go.jp/en/services/visit_japan_web-en/",
+     "title": "Digital Agency: Visit Japan Web",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.vjw.free",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Japan Customs states that Visit Japan Web is free of charge and that no payment to Japan Customs is required for customs procedures on arrival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/news/20260528e.html",
+     "title": "Japan Customs: Visit Japan Web notice (28 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-11-30",
+   "recheck_days": 60,
+   "note": "The same notice warns about fake sites that charge fees; official addresses listed by the Digital Agency are vjw.digital.go.jp and services.digital.go.jp/visit-japan-web.",
+   "pages": []
   },
   {
    "id": "kr.keta.exemption-2026",
