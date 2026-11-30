@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Block placeholder/dev preview files if any
+Disallow: /*.backup.css$
+
+Sitemap: https://gentlyyonder.com/sitemap.xml

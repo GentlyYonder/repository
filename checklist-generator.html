@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gently Yonder Checklist Generator</title>
+<meta content="Build a personalised travel prep checklist before you fly." name="description"/>
+<link href="https://gentlyyonder.com/checklist-generator.html" rel="canonical"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#172033" name="theme-color"/>
+<!-- Open Graph ──────────────────────────────────────────────── -->
+<meta content="website" property="og:type"/>
+<meta content="Gently Yonder Checklist Generator" property="og:title"/>
+<meta content="Build a personalised travel prep checklist before you fly." property="og:description"/>
+<meta content="https://gentlyyonder.com/checklist-generator.html" property="og:url"/>
+<meta content="Gently Yonder" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="https://gentlyyonder.com/images/gentlyyonder-og.png" property="og:image"/>
+<meta content="https://gentlyyonder.com/images/gentlyyonder-og.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Trip Checklist Generator" property="og:image:alt"/>
+<!-- Twitter Card ────────────────────────────────────────────── -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Gently Yonder Checklist Generator" name="twitter:title"/>
+<meta content="Build a personalised travel prep checklist before you fly." name="twitter:description"/>
+<meta content="https://gentlyyonder.com/images/gentlyyonder-og.png" name="twitter:image"/>
+<meta content="Trip Checklist Generator" name="twitter:image:alt"/>
+<meta content="@GentlyYonder" name="twitter:site"/>
+<link href="style-v2.css?v=774e07de" rel="stylesheet"/>
+<!-- BEGIN GA4 (managed by add_ga4.py) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gyCfg = { anonymize_ip: true };
+  try {
+    if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
+    if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
+    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+  } catch (e) {}
+  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+</script>
+<!-- END GA4 -->
+<!-- BEGIN favicon (managed by add_favicon.py) -->
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- END favicon -->
+<!-- BEGIN Travelpayouts Drive (managed by add_tp_drive.py) -->
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://tpembars.com/NTQ3OTgy.js?t=547982';
+      document.head.appendChild(script);
+  })();
+</script>
+<!-- END Travelpayouts Drive -->
+</head>
+<body>
+<!-- BEGIN global-nav (managed by add_global_nav.py) -->
+<a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root=""><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="all-guides.html">Guides</a><a href="globe.html">Destinations</a><a href="stay/index.html">Stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking</a><a href="articles/best-travel-esim-2026.html">eSIM</a><a href="articles/best-travel-insurance-2026.html">Insurance</a><a href="tools/index.html">Tools</a></div><form action="search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
+<script defer="" src="js/gy-search.js?v=77c3a4b7"></script>
+<!-- END global-nav -->
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<ol>
+<li><a href="index.html">Gently Yonder</a></li>
+<li><a href="tools/index.html">Tools</a></li>
+<li aria-current="page">Checklist Generator</li>
+</ol>
+</nav>
+<header class="hero article-hero">
+<p class="label">Free tool</p>
+<h1>Trip Checklist Generator</h1>
+<p class="subtitle">Answer five quick questions. Get a personalised travel prep checklist — ready to tick off, print, or copy to your notes.</p>
+</header>
+<main id="main">
+<section class="disclosure">
+<p>
+        Disclosure: Some links on this page are affiliate links.
+        As an Amazon Associate, Gently Yonder may earn from qualifying purchases
+        at no extra cost to you.
+      </p>
+</section>
+<!-- Form section -->
+<section class="list" id="form-section">
+<!-- Trip progress indicator -->
+<div aria-hidden="true" class="trip-progress" id="trip-progress">
+<div class="tp-step active" id="tp-1">
+<div class="tp-dot active">1</div>
+<span class="tp-label">Trip details</span>
+</div>
+<div class="tp-step" id="tp-2">
+<div class="tp-dot">2</div>
+<span class="tp-label">Your checklist</span>
+</div>
+</div>
+<p class="label">Step 1 — Trip Details</p>
+<h2>Tell us about your trip</h2>
+<p style="color:var(--muted);margin-top:-4px;margin-bottom:24px">
+        Fill in what you know. The more detail you give, the more tailored your checklist.
+      </p>
+<form id="checklist-form" novalidate="">
+<div class="form-grid">
+<div class="form-field form-field--full">
+<label for="cl-dest">Destination <span style="font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)">(optional)</span></label>
+<input autocomplete="off" id="cl-dest" placeholder="e.g. Tokyo, Bali, Lisbon, New York" type="text"/>
+<span class="field-hint">Used to personalise document and connectivity tips</span>
+</div>
+<div class="form-field">
+<label for="cl-triplen">Trip length</label>
+<select id="cl-triplen">
+<option value="short">1–3 days</option>
+<option selected="" value="medium">4–7 days</option>
+<option value="week">1–2 weeks</option>
+<option value="long">2+ weeks</option>
+</select>
+</div>
+<div class="form-field">
+<label for="cl-month">Month of travel</label>
+<select id="cl-month">
+<option value="jan">January</option>
+<option value="feb">February</option>
+<option value="mar">March</option>
+<option value="apr">April</option>
+<option value="may">May</option>
+<option value="jun">June</option>
+<option value="jul">July</option>
+<option value="aug">August</option>
+<option value="sep">September</option>
+<option value="oct">October</option>
+<option value="nov">November</option>
+<option value="dec">December</option>
+</select>
+</div>
+<!-- Travel style as visual chips -->
+<div class="form-field form-field--full">
+<label>Travel style</label>
+<div aria-label="Travel style" class="option-chips" id="style-chips" role="group">
+<button class="option-chip active" data-val="city" type="button">
+<span>🏙</span>City / Sightseeing
+              </button>
+<button class="option-chip" data-val="nature" type="button">
+<span>🏔</span>Nature / Hiking
+              </button>
+<button class="option-chip" data-val="beach" type="button">
+<span>🏖</span>Beach / Tropical
+              </button>
+<button class="option-chip" data-val="business" type="button">
+<span>💼</span>Business
+              </button>
+<button class="option-chip" data-val="backpacking" type="button">
+<span>🎒</span>Backpacking
+              </button>
+<button class="option-chip" data-val="family" type="button">
+<span>👨‍👩‍👧</span>Family
+              </button>
+</div>
+<input id="cl-style" type="hidden" value="city"/>
+</div>
+<!-- Flight length as visual chips -->
+<div class="form-field form-field--full">
+<label>Flight length</label>
+<div aria-label="Flight length" class="option-chips" id="flight-chips" role="group">
+<button class="option-chip" data-val="short" type="button">
+<span>🛫</span>Short — under 2h
+              </button>
+<button class="option-chip active" data-val="medium" type="button">
+<span>✈️</span>Medium — 2 to 6h
+              </button>
+<button class="option-chip" data-val="long" type="button">
+<span>🌍</span>Long-haul — 6h+
+              </button>
+</div>
+<input id="cl-flight" type="hidden" value="medium"/>
+</div>
+</div>
+<div class="form-actions">
+<button class="button primary-glow" type="submit">Generate My Checklist →</button>
+</div>
+</form>
+</section>
+<!-- Output -->
+<div aria-live="polite" id="checklist-output" style="display:none"></div>
+<section class="about">
+<h2>About this tool</h2>
+<p>
+        This checklist is a practical starting point for trip preparation.
+        It does not replace official guidance on visas, airline rules,
+        health requirements, or insurance terms. Always verify entry
+        requirements and policies from official sources before travelling.
+      </p>
+<p>
+        Product suggestions are optional ideas based on common travel needs —
+        not requirements. Links are affiliate links. Gently Yonder may earn a
+        small commission at no extra cost to you.
+      </p>
+</section>
+</main>
+<footer>
+<p>Gently Yonder — practical travel prep for smoother trips.</p>
+<a href="index.html">Back to Gently Yonder</a>
+</footer>
+<script>
+  (function () {
+    'use strict';
+
+    /* ── Option chip handlers ──────────────────────────────────────────── */
+    function wireChips(groupId, hiddenInputId) {
+      var group  = document.getElementById(groupId);
+      var hidden = document.getElementById(hiddenInputId);
+      if (!group || !hidden) return;
+
+      group.querySelectorAll('.option-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          group.querySelectorAll('.option-chip').forEach(function (c) {
+            c.classList.remove('active');
+          });
+          this.classList.add('active');
+          hidden.value = this.dataset.val;
+        });
+      });
+    }
+    wireChips('style-chips',  'cl-style');
+    wireChips('flight-chips', 'cl-flight');
+
+    /* ── Set default month ─────────────────────────────────────────────── */
+    (function () {
+      var keys = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+      var sel  = document.getElementById('cl-month');
+      if (sel) sel.value = keys[new Date().getMonth()];
+    })();
+
+    /* ── Product catalog (sourced from site/products.csv) ─────────────── */
+    var P = {
+      esim:          { name: 'Travel SIM card',           desc: 'Useful backup for staying connected abroad',                  url: 'https://www.amazon.com/s?k=travel+sim+card+international&tag=packlightpick-20' },
+      hotspot:       { name: 'Portable Wi-Fi hotspot',    desc: 'Useful when travelling with multiple devices or companions',  url: 'https://www.amazon.com/s?k=portable+wifi+hotspot+travel&tag=packlightpick-20' },
+      toiletryBag:   { name: 'Travel toiletry bag',       desc: 'Useful for keeping liquids and bathroom items easy to find',  url: 'https://www.amazon.com/s?k=travel+toiletry+bag&tag=packlightpick-20' },
+      packingCubes:  { name: 'Packing cubes',             desc: 'Useful for separating clothes and organising your carry-on',  url: 'https://www.amazon.com/s?k=packing+cubes+travel&tag=packlightpick-20' },
+      cablePouch:    { name: 'Cable organiser pouch',     desc: 'Helps keep chargers and small tech accessories together',     url: 'https://www.amazon.com/s?k=cable+organizer+pouch+travel&tag=packlightpick-20' },
+      pillow:        { name: 'Travel pillow',             desc: 'May help make long flights more comfortable',                 url: 'https://www.amazon.com/s?k=travel+pillow+airplane&tag=packlightpick-20' },
+      eyeMask:       { name: 'Eye mask and earplugs',     desc: 'Simple tools for rest on longer flights',                    url: 'https://www.amazon.com/s?k=travel+eye+mask+earplugs&tag=packlightpick-20' },
+      waterBottle:   { name: 'Collapsible water bottle',  desc: 'Useful after security and during long travel days',          url: 'https://www.amazon.com/s?k=collapsible+travel+water+bottle&tag=packlightpick-20' },
+      powerBank:     { name: 'Compact power bank',        desc: 'Useful for keeping devices charged on long travel days',     url: 'https://www.amazon.com/s?k=compact+power+bank+travel&tag=packlightpick-20' },
+      adapter:       { name: 'Universal travel adapter',  desc: 'Helpful in countries with different plug types',             url: 'https://www.amazon.com/s?k=universal+travel+adapter&tag=packlightpick-20' },
+      cable:         { name: 'USB-C charging cable',      desc: 'Keep a spare cable in your carry-on or personal item',       url: 'https://www.amazon.com/s?k=usb+c+charging+cable+travel&tag=packlightpick-20' },
+      passportHolder:{ name: 'Passport holder',           desc: 'Useful for keeping passport and boarding passes together',   url: 'https://www.amazon.com/s?k=passport+holder+travel&tag=packlightpick-20' },
+      rfidWallet:    { name: 'RFID travel wallet',        desc: 'A simple way to organise cards, cash, and documents',        url: 'https://www.amazon.com/s?k=rfid+travel+wallet&tag=packlightpick-20' },
+      luggageTag:    { name: 'Luggage tag',               desc: 'Helpful for identifying bags and adding contact information', url: 'https://www.amazon.com/s?k=luggage+tag+travel&tag=packlightpick-20' },
+      cameraStrap:   { name: 'Camera strap',              desc: 'Useful for walking days and casual travel shooting',         url: 'https://www.amazon.com/s?k=travel+camera+strap&tag=packlightpick-20' },
+      sdCase:        { name: 'SD card case',              desc: 'Helps keep memory cards organised and easy to find',         url: 'https://www.amazon.com/s?k=sd+card+case+travel&tag=packlightpick-20' },
+    };
+
+    /* ── Internal link catalog ────────────────────────────────────────── */
+    var L = {
+      liquids:    { icon: '📋', title: 'Airport Security Liquids Checklist',   desc: 'A simple carry-on liquids guide before security.',                    url: 'articles/airport-security-liquids.html' },
+      packMom:    { icon: '✈️', title: 'Airport Security Packing Moments',     desc: 'How to pack carry-on items by airport checkpoint moment.',            url: 'articles/airport-security-packing-moments.html' },
+      esimGuide:  { icon: '📶', title: 'eSIM Activation & Prep Guide',         desc: 'Check eSIM support and choose a data plan before you fly.',           url: 'articles/esim-activation-and-preparation.html' },
+      edcGuide:   { icon: '🎒', title: 'Everyday Carry Essentials Guide',      desc: 'What to keep in your bag on travel days abroad.',                     url: 'articles/everyday-carry-essentials-for-travel.html' },
+      secEsim:    { icon: '📶', title: 'eSIM & Connectivity Picks',            desc: 'Travel SIM cards, hotspots, and phone prep options.',                 url: 'index.html#esim' },
+      secPacking: { icon: '🎒', title: 'Packing Essentials Picks',            desc: 'Packing cubes, toiletry bags, and cable pouches.',                    url: 'index.html#packing' },
+      secFlight:  { icon: '✈️', title: 'Flight Comfort Picks',                desc: 'Neck pillows, eye masks, and comfort items for flights.',             url: 'index.html#flight' },
+      secPower:   { icon: '🔋', title: 'Power & Charging Picks',              desc: 'Power banks, adapters, and cables to consider.',                      url: 'index.html#power' },
+      secSafety:  { icon: '🛡️', title: 'Travel Safety Picks',                desc: 'Passport holders, RFID wallets, and luggage tags.',                   url: 'index.html#safety' },
+      secCamera:  { icon: '📷', title: 'Camera Travel Gear Picks',            desc: 'Lightweight camera gear for outdoor and city travel days.',            url: 'index.html#camera' },
+    };
+
+    /* ── Month to season ──────────────────────────────────────────────── */
+    var SEASON = {
+      jan:'winter', feb:'winter', dec:'winter',
+      mar:'spring', apr:'spring', may:'spring',
+      jun:'summer', jul:'summer', aug:'summer',
+      sep:'autumn', oct:'autumn', nov:'autumn'
+    };
+
+    /* ── Checklist builder (unchanged logic) ──────────────────────────── */
+    function build(dest, tripLen, month, style, flightLen) {
+      var season    = SEASON[month] || 'spring';
+      var d         = dest.trim() ? dest.trim() : 'your destination';
+      var longTrip  = tripLen === 'week' || tripLen === 'long';
+      var shortTrip = tripLen === 'short';
+
+      var s1 = [
+        'Check your passport — it should be valid for at least 6 months past your return date',
+        'Look up visa and entry requirements for ' + d + ' — rules can change, check official sources',
+        'Confirm your airline\'s carry-on size and weight limits before packing',
+        'Save your booking confirmation and itinerary somewhere accessible offline',
+        'Consider travel insurance that fits your trip type — check the policy details carefully',
+      ];
+      if (style === 'beach')        s1.push('Buy sun protection before leaving — may be cheaper or easier to find at home');
+      if (style === 'nature' || style === 'backpacking') s1.push('Download offline maps for ' + d + ' before leaving home');
+      if (style === 'business')     s1.push('Confirm meeting locations, times, and dress expectations before departure');
+      if (style === 'family')       s1.push('Download entertainment for children on your device before boarding');
+      if (longTrip)                 s1.push('Let your bank know your travel dates and destination country');
+      if (flightLen === 'long')     s1.push('Charge all devices fully the night before — boarding passes and maps need battery');
+
+      var ns1 = ['packMom', 'liquids'];
+
+      var s2 = [
+        'Passport (check expiry date before packing)',
+        'Save a digital backup of your passport — email it to yourself or store in cloud storage',
+        'Check whether local cash is useful in ' + d + ' or if cards are widely accepted',
+        'Know your card\'s foreign transaction fees and daily limits before you travel',
+        'Carry a small amount of local currency for arrival (transport, tips, first purchases)',
+      ];
+      if (style === 'backpacking' || style === 'city') s2.push('Keep emergency cash separate from your main wallet');
+      if (style === 'business')     s2.push('Pack business cards and set up an expense-tracking method before leaving');
+      if (longTrip)                 s2.push('Bring a backup payment card stored separately from your main card');
+      if (style === 'family')       s2.push('Keep copies of travel documents for every family member travelling');
+
+      var ns2 = ['edcGuide', 'secSafety'];
+
+      var s3 = [
+        'Pack one change of clothes in your carry-on in case checked luggage is delayed',
+        'Keep liquids (100 ml or under) in a clear bag near the top of your carry-on',
+        'Use packing cubes or pouches to separate clothes and find things faster',
+        'Keep all cables, adapters, and small tech in one dedicated pouch',
+      ];
+      if (season === 'summer' || style === 'beach')     s3.push('Pack light, breathable fabrics — synthetics and linen dry faster than cotton');
+      if (season === 'winter')                          s3.push('Thin base layers plus one warm mid-layer pack more efficiently than a single bulky item');
+      if (season === 'spring' || season === 'autumn')   s3.push('Pack a light rain layer — shoulder-season weather can change quickly');
+      if (style === 'beach')        s3.push('Swimwear, a quick-dry towel, and a light cover-up for sun and indoor spaces');
+      if (style === 'nature' || style === 'backpacking') s3.push('Prioritise quick-dry, moisture-wicking fabrics for outdoor days');
+      if (style === 'backpacking')  s3.push('Aim for under 7 kg if travelling carry-on only — every kilogram matters on long days');
+      if (style === 'business')     s3.push('Roll formal items around a rigid packing board to minimise creases');
+      if (style === 'family')       s3.push('Pack a separate pouch of daily essentials for each child in your carry-on');
+      if (shortTrip)                s3.push('For a 1–3 day trip, a single carry-on bag is usually enough');
+      if (longTrip)                 s3.push('Check the forecast before finalising packing — weather can vary across a longer trip');
+
+      var ns3 = ['liquids', 'secPacking'];
+      if (style === 'nature' || style === 'beach' || style === 'backpacking')
+        ns3 = ['liquids', 'packMom', 'secPacking'];
+
+      var s4 = [
+        'Check if your phone supports eSIM or research a local SIM option for ' + d,
+        'Save your accommodation address and check-in details somewhere accessible offline',
+        'Download offline maps before leaving — GPS works without mobile data',
+        'Bring a compact power bank — airports and transit can drain your battery quickly',
+        'Pack a spare charging cable in your carry-on or personal item',
+        'Check whether your charger plug type works in ' + d + ' — an adapter may be needed',
+      ];
+      if (style === 'backpacking' || style === 'nature') s4.push('Consider a higher-capacity power bank for multi-day trips away from power sources');
+      if (style === 'business')     s4.push('Test your key work apps and VPN access on local networks — check before departure');
+
+      var ns4 = ['esimGuide', 'secEsim'];
+      if (longTrip || style === 'backpacking' || style === 'nature')
+        ns4 = ['esimGuide', 'secEsim', 'secPower'];
+
+      var s5, p5, ns5;
+      if (flightLen === 'short') {
+        s5 = [
+          'Keep essentials accessible in your personal item — overhead bins fill up fast',
+          'Bring headphones or earbuds for the flight',
+          'A downloaded podcast, playlist, or episode makes short flights easier',
+          'Fill a water bottle after security to stay hydrated',
+        ];
+        p5  = ['waterBottle'];
+        ns5 = ['secFlight'];
+      } else if (flightLen === 'medium') {
+        s5 = [
+          'A travel pillow can help on seats that do not recline much',
+          'Download entertainment before boarding — in-flight Wi-Fi is unreliable',
+          'Bring snacks — airport food is expensive and not always available at boarding gates',
+          'Fill a water bottle after security to stay hydrated during the flight',
+          'Keep essentials (charger, earbuds, snacks) in the seat pocket during boarding',
+        ];
+        p5  = ['pillow', 'waterBottle'];
+        ns5 = ['secFlight', 'secPower'];
+      } else {
+        s5 = [
+          'Travel neck pillow — seat comfort varies widely on long-haul routes',
+          'Eye mask and earplugs — cabin lights and noise can make sleep much harder',
+          'Download films, podcasts, or books before boarding — do not rely on in-flight Wi-Fi',
+          'Stay hydrated throughout the flight — cabin air is dry',
+          'Move around the cabin or stretch your legs periodically on flights over 6 hours',
+          'Bring a light layer — cabin temperatures vary and can get cold, especially overnight',
+          'Fill a water bottle after security to avoid paying for cabin beverages',
+          'Noise-cancelling headphones or earplugs can reduce fatigue noticeably on long routes',
+        ];
+        p5  = ['pillow', 'eyeMask', 'waterBottle'];
+        ns5 = ['secFlight', 'packMom'];
+      }
+
+      var s6 = [
+        'Save your accommodation name, address, and check-in contact offline',
+        'Look up the general emergency services number for ' + d + ' before you arrive',
+        'Check your country\'s travel advisory page for ' + d + ' before departure',
+        'Let someone at home know your rough itinerary and a way to contact you',
+        'Keep a written note of key contacts in case your phone runs out of battery',
+      ];
+      if (style === 'city' || style === 'backpacking') s6.push('Stay alert in busy tourist areas — keep valuables in a front pocket or secure bag');
+      if (style === 'backpacking')  s6.push('A money belt or hidden pouch may help in high-footfall areas');
+      if (style === 'beach')        s6.push('Use a waterproof case or dry bag for valuables near water');
+      if (style === 'family')       s6.push('Agree on a clear meeting point with your group in case anyone gets separated');
+      if (longTrip)                 s6.push('Consider registering your trip with your country\'s foreign travel registration service');
+
+      var ns6 = ['secSafety', 'edcGuide'];
+      if (style === 'family')  ns6 = ['secSafety', 'liquids', 'edcGuide'];
+      if (style === 'nature')  ns6 = ['secSafety', 'secPower', 'edcGuide'];
+
+      return [
+        { icon: '✈️',  title: 'Before You Fly',    items: s1, products: ['luggageTag', 'passportHolder'], nextSteps: ns1 },
+        { icon: '📄',  title: 'Documents & Money', items: s2, products: ['rfidWallet', 'passportHolder'], nextSteps: ns2 },
+        { icon: '🎒',  title: 'Packing Smarter',   items: s3, products: ['packingCubes', 'toiletryBag', 'cablePouch'], nextSteps: ns3 },
+        { icon: '📶',  title: 'Stay Connected',    items: s4, products: ['powerBank', 'adapter', 'esim'], nextSteps: ns4 },
+        { icon: '🛫',  title: 'Flight Comfort',    items: s5, products: p5, nextSteps: ns5 },
+        { icon: '🛡️', title: 'Safer Trip Prep',   items: s6, products: ['rfidWallet', 'luggageTag'], nextSteps: ns6 },
+      ];
+    }
+
+    /* ── Style-specific panel ─────────────────────────────────────────── */
+    function getStylePanel(style) {
+      var panels = {
+        city: {
+          label: 'City trip — useful reading',
+          tips: [
+            'Everyday carry organisation matters on walking-heavy city days — <a href="articles/everyday-carry-essentials-for-travel.html">see the everyday carry guide</a>.',
+            'Packing by airport checkpoint reduces stress at security — <a href="articles/airport-security-packing-moments.html">see the airport packing guide</a>.',
+            'An RFID wallet may help in busy tourist areas — <a href="index.html#safety">see travel safety picks</a>.',
+          ]
+        },
+        nature: {
+          label: 'Nature / hiking trip — useful reading',
+          tips: [
+            'A higher-capacity power bank matters more on multi-day outdoor trips — <a href="index.html#power">see power &amp; charging picks</a>.',
+            'Camera gear for outdoor days: a lightweight strap and SD case are worth considering — <a href="index.html#camera">see camera picks</a>.',
+            'Pack carry-on liquids carefully before your outbound flight — <a href="articles/airport-security-liquids.html">see the carry-on liquids guide</a>.',
+          ]
+        },
+        beach: {
+          label: 'Beach / tropical trip — useful reading',
+          tips: [
+            'Beach trips often mean more liquids (sun cream, aftersun, moisturiser) — <a href="articles/airport-security-liquids.html">check the carry-on liquids guide</a> before packing.',
+            'Light packing is easier with packing cubes and a compact toiletry bag — <a href="index.html#packing">see packing essentials picks</a>.',
+            'Keeping valuables safe near water — a waterproof bag may help — <a href="index.html#safety">see travel safety picks</a>.',
+          ]
+        },
+        business: {
+          label: 'Business trip — useful reading',
+          tips: [
+            'Everyday carry for business travel days: power bank, wallet, and a cable pouch — <a href="articles/everyday-carry-essentials-for-travel.html">see the everyday carry guide</a>.',
+            'Power and charging setup matters when moving between meetings — <a href="index.html#power">see power picks</a>.',
+            'Smart carry-on packing by airport moment saves time at security — <a href="articles/airport-security-packing-moments.html">see the airport packing guide</a>.',
+          ]
+        },
+        backpacking: {
+          label: 'Backpacking — useful reading',
+          tips: [
+            'Everyday carry prep is especially useful when you move locations every day — <a href="articles/everyday-carry-essentials-for-travel.html">see the everyday carry guide</a>.',
+            'Airport packing by moment helps on multi-leg and budget routes — <a href="articles/airport-security-packing-moments.html">see the airport packing guide</a>.',
+            'eSIM or a local SIM saves hassle on long backpacking routes — <a href="articles/esim-activation-and-preparation.html">see the eSIM prep guide</a>.',
+          ]
+        },
+        family: {
+          label: 'Family travel — useful reading',
+          tips: [
+            'Carry-on liquids (including children\'s items) need more thought at security — <a href="articles/airport-security-liquids.html">see the carry-on liquids guide</a>.',
+            'Packing by airport checkpoint can reduce stress when travelling with children — <a href="articles/airport-security-packing-moments.html">see the airport packing guide</a>.',
+            'Everyday carry essentials for family travel days — <a href="articles/everyday-carry-essentials-for-travel.html">see the everyday carry guide</a>.',
+          ]
+        },
+      };
+
+      var p = panels[style];
+      if (!p) return '';
+      return '<div class="style-panel">'
+        + '<strong>' + p.label + '</strong>'
+        + '<ul>'
+        + p.tips.map(function (t) { return '<li>' + t + '</li>'; }).join('')
+        + '</ul>'
+        + '</div>';
+    }
+
+    /* ── Rendering ────────────────────────────────────────────────────── */
+    var _id = 0;
+
+    function renderProduct(key) {
+      var p = P[key];
+      if (!p) return '';
+      return '<article class="product-card">'
+        + '<h4>' + p.name + '</h4>'
+        + '<p>' + p.desc + '</p>'
+        + '<a href="' + p.url + '" class="product-link" target="_blank" rel="nofollow sponsored noopener">View options</a>'
+        + '</article>';
+    }
+
+    function renderNextSteps(keys) {
+      if (!keys || !keys.length) return '';
+      var deduped = keys.filter(function (k, i, a) { return a.indexOf(k) === i && L[k]; });
+      if (!deduped.length) return '';
+      var cards = deduped.map(function (k) {
+        var l = L[k];
+        return '<div class="next-step-card">'
+          + '<div class="ns-icon">' + l.icon + '</div>'
+          + '<h4>' + l.title + '</h4>'
+          + '<p>' + l.desc + '</p>'
+          + '<a href="' + l.url + '">Read more →</a>'
+          + '</div>';
+      }).join('');
+      return '<div class="next-steps">'
+        + '<h3 class="next-steps-heading">Helpful next step</h3>'
+        + '<div class="next-step-grid">' + cards + '</div>'
+        + '</div>';
+    }
+
+    function renderSection(sec, idx) {
+      var itemsHTML = sec.items.map(function (text) {
+        var id = 'cli-' + (_id++);
+        return '<div class="cl-item">'
+          + '<input type="checkbox" class="cl-cb" id="' + id + '">'
+          + '<label class="cl-lbl" for="' + id + '">' + text + '</label>'
+          + '</div>';
+      }).join('');
+
+      var productsHTML = '';
+      if (sec.products && sec.products.length) {
+        var deduped = sec.products.filter(function (k, i, a) { return a.indexOf(k) === i; });
+        var cards   = deduped.map(renderProduct).join('');
+        productsHTML = '<h3>Useful items to consider</h3>'
+          + '<div class="product-grid article-products">' + cards + '</div>';
+      }
+
+      var nextHTML = renderNextSteps(sec.nextSteps);
+
+      return '<section class="list cl-section-reveal" style="transition-delay:' + (idx * 80) + 'ms">'
+        + '<p class="label">' + sec.icon + ' ' + sec.title + '</p>'
+        + '<div class="cl-items">' + itemsHTML + '</div>'
+        + productsHTML
+        + nextHTML
+        + '</section>';
+    }
+
+    function renderAll(sections, dest, tripLen, month, style, flightLen) {
+      _id = 0;
+
+      var tripLabel   = { short:'1–3 days', medium:'4–7 days', week:'1–2 weeks', long:'2+ weeks' }[tripLen] || tripLen;
+      var styleLabel  = { city:'city trip', nature:'nature / hiking', beach:'beach', business:'business', backpacking:'backpacking', family:'family travel' }[style] || style;
+      var flightLabel = { short:'short flight', medium:'medium flight', long:'long-haul' }[flightLen] || flightLen;
+      var monthLabel  = { jan:'January',feb:'February',mar:'March',apr:'April',may:'May',jun:'June',jul:'July',aug:'August',sep:'September',oct:'October',nov:'November',dec:'December' }[month] || month;
+
+      var parts = [tripLabel, styleLabel, monthLabel, flightLabel];
+      if (dest.trim()) parts.unshift(dest.trim());
+      var summaryText = parts.join(' · ');
+
+      var summaryHTML = '<div class="cl-summary">'
+        + '<p class="label">Your checklist — Step 2</p>'
+        + '<p class="cl-summary-text" id="cl-summary-text">' + summaryText + '</p>'
+        + '<div class="cl-progress-bar"><div class="cl-progress-fill" id="cl-fill"></div></div>'
+        + '<p class="cl-progress-text"><span id="cl-done">0</span> of <span id="cl-total">0</span> items checked</p>'
+        + '</div>';
+
+      var saveBarHTML = '<div class="save-bar">'
+        + '<div class="save-bar-text">'
+        + '<strong>Save your checklist</strong>'
+        + '<p>Print it, copy it to your notes, or bookmark this page before you fly.</p>'
+        + '</div>'
+        + '<div class="save-bar-actions">'
+        + '<button id="copy-btn" class="button secondary sm" type="button">📋 Copy checklist</button>'
+        + '<button class="button secondary sm" type="button" onclick="window.print()">🖨 Print</button>'
+        + '</div>'
+        + '</div>';
+
+      var stylePanel  = getStylePanel(style);
+      var sectionsHTML = sections.map(renderSection).join('');
+
+      var actionsHTML = '<div class="cl-actions">'
+        + '<button class="button secondary" type="button" onclick="window.print()">🖨 Print checklist</button>'
+        + '<button class="button secondary" type="button" onclick="doCopy()">📋 Copy checklist</button>'
+        + '<a href="#form-section" class="button secondary">Change trip details</a>'
+        + '</div>';
+
+      var noteHTML = '<div class="tip-box" style="margin-top:28px">'
+        + '<strong>Gently Yonder note:</strong> '
+        + 'This checklist is a starting point. Always check official sources for visa rules, '
+        + 'airline policies, health requirements, and destination-specific guidance. '
+        + 'Product suggestions are optional ideas — not requirements.'
+        + '</div>';
+
+      var out = document.getElementById('checklist-output');
+      out.innerHTML = summaryHTML + saveBarHTML + stylePanel + sectionsHTML + actionsHTML + noteHTML;
+      out.style.display = '';
+
+      // Update trip progress to Step 2
+      var tp1 = document.getElementById('tp-1');
+      var tp2 = document.getElementById('tp-2');
+      if (tp1 && tp2) {
+        tp1.querySelector('.tp-dot').className = 'tp-dot done';
+        tp1.querySelector('.tp-dot').textContent = '✓';
+        tp2.classList.add('active');
+        tp2.querySelector('.tp-dot').className = 'tp-dot active';
+      }
+
+      // Wire copy button
+      var copyBtn = document.getElementById('copy-btn');
+      if (copyBtn) copyBtn.addEventListener('click', doCopy);
+
+      // Wire checkboxes + progress
+      var cbs    = out.querySelectorAll('.cl-cb');
+      var fillEl = document.getElementById('cl-fill');
+      document.getElementById('cl-total').textContent = cbs.length;
+
+      function updateProgress() {
+        var done  = out.querySelectorAll('.cl-cb:checked').length;
+        var total = cbs.length;
+        document.getElementById('cl-done').textContent = done;
+        if (fillEl) fillEl.style.width = (total ? Math.round((done / total) * 100) : 0) + '%';
+      }
+      cbs.forEach(function (cb) {
+        cb.addEventListener('change', function () {
+          var label = this.parentNode.querySelector('.cl-lbl');
+          if (label) label.classList.toggle('done', this.checked);
+          updateProgress();
+        });
+      });
+
+      // Staggered reveal for sections
+      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var reveals = out.querySelectorAll('.cl-section-reveal');
+      if (prefersReduced) {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      } else if ('IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              obs.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.05 });
+        reveals.forEach(function (el) { obs.observe(el); });
+        // Also trigger visible on all after a generous timeout fallback
+        setTimeout(function () {
+          reveals.forEach(function (el) { el.classList.add('visible'); });
+        }, 2000);
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+    }
+
+    /* ── Copy-checklist logic ─────────────────────────────────────────── */
+    function buildCopyText() {
+      var summaryEl = document.getElementById('cl-summary-text');
+      var header    = 'Gently Yonder — Trip Checklist\n';
+      if (summaryEl) header += summaryEl.textContent.trim() + '\n';
+      header += '\n';
+
+      var sections = document.querySelectorAll('#checklist-output .list');
+      var body = '';
+      sections.forEach(function (sec) {
+        var heading = sec.querySelector('.label');
+        if (heading) body += '== ' + heading.textContent.trim() + ' ==\n';
+        sec.querySelectorAll('.cl-lbl').forEach(function (lbl) {
+          var prefix = lbl.classList.contains('done') ? '☑ ' : '☐ ';
+          body += prefix + lbl.textContent.trim() + '\n';
+        });
+        body += '\n';
+      });
+
+      return header + body
+        + 'Generated by Gently Yonder\n'
+        + 'gentlyyonder.com/checklist-generator.html';
+    }
+
+    function flashCopyBtn(msg) {
+      var btns = document.querySelectorAll('#copy-btn, #checklist-output .cl-actions button:nth-child(2)');
+      btns.forEach(function (b) {
+        var orig = b.textContent;
+        b.textContent = msg;
+        setTimeout(function () { b.textContent = orig; }, 2000);
+      });
+    }
+
+    function doCopy() {
+      var text = buildCopyText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(function () { flashCopyBtn('✓ Copied!'); })
+          .catch(function () { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    }
+    window._clDoCopy = doCopy;
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;pointer-events:none';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try {
+        document.execCommand('copy');
+        flashCopyBtn('✓ Copied!');
+      } catch (e) {
+        flashCopyBtn('Copy failed');
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* ── Form handler with generating animation ───────────────────────── */
+    document.getElementById('checklist-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var dest      = document.getElementById('cl-dest').value;
+      var tripLen   = document.getElementById('cl-triplen').value;
+      var month     = document.getElementById('cl-month').value;
+      var style     = document.getElementById('cl-style').value;
+      var flightLen = document.getElementById('cl-flight').value;
+
+      // Show generating spinner briefly for perceived quality
+      var out = document.getElementById('checklist-output');
+      out.innerHTML = '<div class="generating">'
+        + '<div class="spinner"></div>'
+        + '<span>Building your checklist for ' + (dest.trim() || 'your trip') + '…</span>'
+        + '</div>';
+      out.style.display = '';
+
+      out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      setTimeout(function () {
+        var sections = build(dest, tripLen, month, style, flightLen);
+        renderAll(sections, dest, tripLen, month, style, flightLen);
+      }, 520);
+    });
+
+    /* ── Print ────────────────────────────────────────────────────────── */
+    // (handled inline via window.print() in buttons)
+
+  })();
+  </script>
+<!-- BEGIN site-footer (managed by add_footer.py) -->
+<footer class="gy-footer">
+<div class="gy-footer-inner">
+<div class="gy-footer-brand"><a class="gy-footer-logo" href="index.html">Gently Yonder</a><p>An independent travel-preparation publication. We check what we publish against primary sources, and date every guide when it changes.</p></div>
+<nav aria-label="Footer" class="gy-footer-cols"><div class="gy-footer-col"><h2>Guides</h2><a href="all-guides.html">All guides</a><a href="stay/index.html">Where to stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking tours</a><a href="articles/best-travel-esim-2026.html">Travel eSIMs</a><a href="articles/best-travel-insurance-2026.html">Travel insurance</a><a href="index.html#map">Destinations</a></div><div class="gy-footer-col"><h2>Tools</h2><a href="tools/index.html">All tools</a><a href="index.html#ready">Ready Score</a><a href="checklist-generator.html">Checklist generator</a><a href="tools/stay-finder.html">Stay finder</a><a href="tools/ticket-prices.html">Ticket price index</a><a href="travel-changes.html">Rule changes 2027</a><a href="tools/esim-finder.html">eSIM finder</a><a href="gear.html">Gear directory</a></div><div class="gy-footer-col"><h2>About</h2><a href="promise.html">Our promise</a><a href="corrections.html">Corrections</a><a href="about.html">About Gently Yonder</a><a href="contact.html">Contact</a><a href="editors.html">Editors</a><a href="editorial.html">Editorial guidelines</a><a href="methodology.html">How we verify</a><a href="open-data.html">Open data</a><a href="privacy.html">Privacy</a></div></nav>
+</div>
+<div class="gy-footer-legal"><p>Disclosure: some links on this site are affiliate links. If you book or buy through them we may earn a commission, at no extra cost to you; it never decides what we recommend. As an Amazon Associate, Gently Yonder earns from qualifying purchases.</p><p>© 2026 Gently Yonder · <a href="https://x.com/GentlyYonder">@GentlyYonder</a></p></div>
+</footer>
+<!-- END site-footer -->
+<!-- BEGIN Pinterest hover-Save SDK -->
+<script async="" data-pin-hover="true" defer="" src="https://assets.pinterest.com/js/pinit.js"></script>
+<!-- END Pinterest hover-Save SDK -->
+<!-- BEGIN email-popup (managed by add_email_popup.py) -->
+<script data-root="" defer="" src="js/email-popup.js?v=0a46d5cb"></script>
+<!-- END email-popup -->
+<!-- BEGIN gy-reveal (managed by add_reveal_script.py) -->
+<script defer="" src="js/gy-reveal.js?v=013e8842"></script>
+<!-- END gy-reveal -->
+<!-- BEGIN Stay22 LetMeAllez (managed by add_stay22_lma.py) -->
+<script>
+  (function (s, t, a, y, twenty, two) {
+    s.Stay22 = s.Stay22 || {};
+    s.Stay22.params = { lmaID: '6ad4bf479bf3c9ce439c24e8' };
+    twenty = t.createElement(a);
+    two = t.getElementsByTagName(a)[0];
+    twenty.async = 1;
+    twenty.src = y;
+    two.parentNode.insertBefore(twenty, two);
+  })(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
+</script>
+<!-- END Stay22 LetMeAllez -->
+</body>
+</html>
