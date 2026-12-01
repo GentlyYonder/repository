@@ -970,3 +970,7 @@ window.gySaveTrip = function (box, dep) {
     if (b) hit(b, 'page');
   });
 })();
+/* Offline reading (PWA, 2026-12-01): register the service worker once the page has loaded. */
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}

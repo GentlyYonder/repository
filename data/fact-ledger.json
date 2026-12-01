@@ -3,7 +3,7 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4390,
+ "count": 4461,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -1814,6 +1814,106 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.whv.eligibility",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "Australia's Home Affairs says passport holders of China, India, Indonesia, the Philippines and Vietnam must go through a ballot before applying for a first Work and Holiday (subclass 462) visa; other 462 partner countries have annual caps on first visas, listed on the same page.",
+   "value": {
+    "text": "462 ballot: China, India, Indonesia, Philippines, Vietnam"
+   },
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps",
+     "title": "Home Affairs: Status of country caps (Work and Holiday 462)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.whv.length",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "Australia's Home Affairs states that from 1 March 2027 second and third Working Holiday Maker visa applicants (subclasses 417 and 462), except UK passport holders, need an invitation first, and working holiday visa holders may work at most 6 months with any one employer unless an exemption applies.",
+   "value": {
+    "text": "2nd/3rd WHM visa by invitation from 1 Mar 2027; 6-month cap per employer"
+   },
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
+     "title": "Home Affairs: Working Holiday Maker program latest news",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.study.fee",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "The Department of Home Affairs lists the Student visa (subclass 500) application charge as from 2,500 Australian dollars, with concessions in limited circumstances.",
+   "value": {
+    "text": "From AUD 2,500"
+   },
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+     "title": "Home Affairs: Student visa (subclass 500)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.study.work",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "Study Australia (Australian Government) says Student visa holders can work up to 48 hours per fortnight while the course is in session, with no limit for master's by research and doctoral students after the course starts.",
+   "value": {
+    "text": "48 h/fortnight in session"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500",
+     "title": "Study Australia: Student visa (subclass 500)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.study.eligibility",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "Study Australia says applicants generally need to enrol in a course and receive a confirmation of enrolment (CoE) from the education provider before applying.",
+   "value": {
+    "text": "Valid Confirmation of Enrolment (CoE)"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500",
+     "title": "Study Australia: Student visa (subclass 500)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -7611,6 +7711,46 @@
    "pages": []
   },
   {
+   "id": "ca.study.fee",
+   "place": "Canada",
+   "topic": "visa-long",
+   "claim": "The Immigration and Refugee Protection Regulations (section 300) set the study permit processing fee at 150 Canadian dollars.",
+   "value": {
+    "text": "CAD 150"
+   },
+   "sources": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-300.html",
+     "title": "IRPR s.300 (Justice Laws)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Regulation text on Justice Laws; IRCC pages did not load from this environment.",
+   "pages": []
+  },
+  {
+   "id": "ca.study.work",
+   "place": "Canada",
+   "topic": "visa-long",
+   "claim": "IRPR section 186(v) lets eligible full-time study permit holders work off campus no more than 24 hours per week during a regular academic session, and full time in scheduled breaks.",
+   "value": {
+    "text": "24 h/week off campus in session"
+   },
+   "sources": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-186.html",
+     "title": "IRPR s.186 (Justice Laws)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -8652,6 +8792,46 @@
    "recheck_days": 90,
    "note": "",
    "site": "Forbidden City (Palace Museum)",
+   "pages": []
+  },
+  {
+   "id": "cn.study.funds",
+   "place": "China",
+   "topic": "visa-long",
+   "claim": "The Chinese Embassy in Iran lists, for X1 long-term study visas, a bank deposit certificate of no less than 2,500 US dollars per remaining school year, or a scholarship certificate.",
+   "value": {
+    "text": "USD 2,500 per remaining school year"
+   },
+   "sources": [
+    {
+     "url": "https://ir.china-embassy.gov.cn/eng/lsfw_1/qzfw/202512/t20251221_11777594.htm",
+     "title": "Chinese Embassy in Iran: visa application requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "One embassy's checklist (Dec 2025); other posts may differ.",
+   "pages": []
+  },
+  {
+   "id": "cn.study.eligibility",
+   "place": "China",
+   "topic": "visa-long",
+   "claim": "The Chinese Embassy in Iran asks X1 long-term study applicants for a photocopy of the JW201 or JW202 study confirmation form and the school's admission letter.",
+   "value": {
+    "text": "JW201/JW202 form + admission letter"
+   },
+   "sources": [
+    {
+     "url": "https://ir.china-embassy.gov.cn/eng/lsfw_1/qzfw/202512/t20251221_11777594.htm",
+     "title": "Chinese Embassy in Iran: visa application requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "One embassy's checklist (Dec 2025).",
    "pages": []
   },
   {
@@ -10898,6 +11078,66 @@
    "pages": []
   },
   {
+   "id": "cz.whv.age",
+   "place": "Czechia",
+   "topic": "visa-long",
+   "claim": "The Czech foreign ministry's page for Australians says the programme is open to Czech citizens aged 18 to 30 and Australians aged 18 to 26.",
+   "value": {
+    "text": "Australians 18-26 (Czechs 18-30)"
+   },
+   "sources": [
+    {
+     "url": "https://mzv.gov.cz/sydney/en/visa_consular_information/visa_information/long_stay_visas/the_youth_work_and_holidays_programme.html",
+     "title": "Czech Embassy in Canberra: Youth Work and Holiday Programme for Australian citizens",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.whv.length",
+   "place": "Czechia",
+   "topic": "visa-long",
+   "claim": "The Czech foreign ministry's page says stays are limited to twelve months from visa issue and are not extended or repeated.",
+   "value": {
+    "text": "12 months, no extension"
+   },
+   "sources": [
+    {
+     "url": "https://mzv.gov.cz/sydney/en/visa_consular_information/visa_information/long_stay_visas/the_youth_work_and_holidays_programme.html",
+     "title": "Czech Embassy in Canberra: Youth Work and Holiday Programme for Australian citizens",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.whv.eligibility",
+   "place": "Czechia",
+   "topic": "visa-long",
+   "claim": "The Czech foreign ministry's page says the Czech-Australia programme has a yearly quota of 500 participants.",
+   "value": {
+    "text": "Quota 500 a year (Australia scheme)"
+   },
+   "sources": [
+    {
+     "url": "https://mzv.gov.cz/sydney/en/visa_consular_information/visa_information/long_stay_visas/the_youth_work_and_holidays_programme.html",
+     "title": "Czech Embassy in Canberra: Youth Work and Holiday Programme for Australian citizens",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "dk.copenhagen.tourist-tax.none",
    "place": "Denmark",
    "topic": "tax",
@@ -11711,6 +11951,76 @@
    "recheck_days": 90,
    "note": "",
    "city": "Copenhagen",
+   "pages": []
+  },
+  {
+   "id": "dk.whv.age",
+   "place": "Denmark",
+   "topic": "visa-long",
+   "claim": "New to Denmark says Japanese applicants must be at least 18 and no older than 31 when applying, while Australian applicants must be at least 18 and not have turned 36.",
+   "value": {
+    "text": "Japan: 18-31; Australia: 18-35"
+   },
+   "sources": [
+    {
+     "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Working-Holiday/Working-Holiday-Japan",
+     "title": "New to Denmark: Working Holiday for Japanese citizens",
+     "kind": "official"
+    },
+    {
+     "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Working-Holiday/Working-Holiday",
+     "title": "New to Denmark: Working Holiday - Australia, Canada, New Zealand or South Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.whv.funds",
+   "place": "Denmark",
+   "topic": "visa-long",
+   "claim": "New to Denmark requires Japanese applicants to document funds equivalent to DKK 15,000 and Australian applicants DKK 18,000, plus return-ticket funds of DKK 5,000.",
+   "value": {
+    "text": "Japan DKK 15,000; Australia DKK 18,000 (+5,000 ticket)"
+   },
+   "sources": [
+    {
+     "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Working-Holiday/Working-Holiday-Japan",
+     "title": "New to Denmark: Working Holiday for Japanese citizens",
+     "kind": "official"
+    },
+    {
+     "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Working-Holiday/Working-Holiday",
+     "title": "New to Denmark: Working Holiday - Australia, Canada, New Zealand or South Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.whv.length",
+   "place": "Denmark",
+   "topic": "visa-long",
+   "claim": "New to Denmark says the working holiday permit is for up to a year in Denmark.",
+   "value": {
+    "text": "Up to 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Working-Holiday/Working-Holiday",
+     "title": "New to Denmark: Working Holiday - Australia, Canada, New Zealand or South Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
    "pages": []
   },
   {
@@ -18447,6 +18757,26 @@
    "pages": []
   },
   {
+   "id": "fr.study.fee",
+   "place": "France",
+   "topic": "visa-long",
+   "claim": "The official CVEC portal says the student campus life contribution (CVEC) is 105 euros for the 2026-2027 academic year.",
+   "value": {
+    "text": "EUR 105 (CVEC 2026-27)"
+   },
+   "sources": [
+    {
+     "url": "https://cvec.etudiant.gouv.fr/",
+     "title": "CVEC portal (etudiant.gouv.fr)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "CVEC only; the visa fee is not covered here.",
+   "pages": []
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -21547,6 +21877,106 @@
    "recheck_days": 90,
    "note": "",
    "site": "Neuschwanstein",
+   "pages": []
+  },
+  {
+   "id": "de.whv.age",
+   "place": "Germany",
+   "topic": "visa-long",
+   "claim": "Germany's Federal Foreign Office says working holiday applicants must be aged 18 to 30, except citizens of the Republic of Korea, who may be up to 34.",
+   "value": {
+    "text": "18-30; Korea up to 34"
+   },
+   "sources": [
+    {
+     "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/06-workingholiday/606672",
+     "title": "German Federal Foreign Office: What exactly is the Working Holiday programme?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.whv.length",
+   "place": "Germany",
+   "topic": "visa-long",
+   "claim": "Germany's Federal Foreign Office says working holiday programmes allow stays of up to twelve months.",
+   "value": {
+    "text": "Up to 12 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/06-workingholiday/606672",
+     "title": "German Federal Foreign Office: What exactly is the Working Holiday programme?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.whv.eligibility",
+   "place": "Germany",
+   "topic": "visa-long",
+   "claim": "Germany's Federal Foreign Office lists working holiday programmes with Argentina, Australia, Brazil, Chile, Hong Kong, Israel, Japan, South Korea, New Zealand, Taiwan and Uruguay.",
+   "value": {
+    "text": "11 partner countries/territories"
+   },
+   "sources": [
+    {
+     "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/06-workingholiday/606672",
+     "title": "German Federal Foreign Office: What exactly is the Working Holiday programme?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.study.work",
+   "place": "Germany",
+   "topic": "visa-long",
+   "claim": "Section 16b(3) of the Residence Act (German original) caps student employment at 140 working days a year, with student side jobs not counted.",
+   "value": {
+    "text": "140 working days/year"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+     "title": "AufenthG s.16b (Gesetze im Internet)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Quote is the German original; the English translation on the same site is outdated.",
+   "pages": []
+  },
+  {
+   "id": "de.study.length",
+   "place": "Germany",
+   "topic": "visa-long",
+   "claim": "Section 16b(2) of the Residence Act says a student residence permit is usually issued for two years at first issue and extension, and should not be under one year.",
+   "value": {
+    "text": "Usually 2 years, extendable"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+     "title": "AufenthG s.16b (Gesetze im Internet)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Quote is the German original.",
    "pages": []
   },
   {
@@ -25880,6 +26310,91 @@
    "pages": []
   },
   {
+   "id": "hu.whv.age",
+   "place": "Hungary",
+   "topic": "visa-long",
+   "claim": "Hungary's Hong Kong consulate (for Hong Kong SAR applicants) requires applicants to be 18 or over and not yet 30.",
+   "value": {
+    "text": "Hong Kong SAR: 18 to 29"
+   },
+   "sources": [
+    {
+     "url": "https://hongkong.mfa.gov.hu/en/working-holiday-whs-visas",
+     "title": "Consulate General of Hungary in Hong Kong: Working Holiday (WHS) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hu.whv.funds",
+   "place": "Hungary",
+   "topic": "visa-long",
+   "claim": "Hungary's missions require maintenance funds of HKD 25,000 for Hong Kong SAR applicants and USD 3,000 for Taiwan applicants.",
+   "value": {
+    "text": "HK SAR: HKD 25,000; Taiwan: USD 3,000"
+   },
+   "sources": [
+    {
+     "url": "https://hongkong.mfa.gov.hu/en/working-holiday-whs-visas",
+     "title": "Consulate General of Hungary in Hong Kong: Working Holiday (WHS) visa",
+     "kind": "official"
+    },
+    {
+     "url": "https://tajpej.mfa.gov.hu/en/working-holiday",
+     "title": "Hungarian Trade Office Taipei: Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hu.whv.fee",
+   "place": "Hungary",
+   "topic": "visa-long",
+   "claim": "Hungary's Taipei office (for Taiwan applicants) lists a temporary residence permit application fee of 110 euros.",
+   "value": {
+    "text": "Taiwan: EUR 110"
+   },
+   "sources": [
+    {
+     "url": "https://tajpej.mfa.gov.hu/en/working-holiday",
+     "title": "Hungarian Trade Office Taipei: Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hu.whv.length",
+   "place": "Hungary",
+   "topic": "visa-long",
+   "claim": "Hungary's Hong Kong consulate says the visa is valid for 90 days within 365 days and holders should not work for one employer over 6 months.",
+   "value": {
+    "text": "90 days in 365; 6-month employer cap"
+   },
+   "sources": [
+    {
+     "url": "https://hongkong.mfa.gov.hu/en/working-holiday-whs-visas",
+     "title": "Consulate General of Hungary in Hong Kong: Working Holiday (WHS) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "is.accommodation-tax",
    "place": "Iceland",
    "topic": "tax",
@@ -28163,6 +28678,46 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.whv.fee",
+   "place": "Iceland",
+   "topic": "visa-long",
+   "claim": "Iceland's Directorate of Immigration lists the working holiday application fee as 40,000 ISK for applicants from Andorra, Canada, Chile and the UK, with no fee for citizens of Japan.",
+   "value": {
+    "text": "40,000 ISK; none for Japan"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/permit-for-working-holiday",
+     "title": "Ísland.is (Directorate of Immigration): Residence permit for Working Holiday / Youth Mobility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.whv.eligibility",
+   "place": "Iceland",
+   "topic": "visa-long",
+   "claim": "Iceland's Directorate of Immigration grants working holiday / youth mobility residence permits under bilateral agreements with Andorra, Canada, Chile, Japan and the United Kingdom.",
+   "value": {
+    "text": "Andorra, Canada, Chile, Japan, UK"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/permit-for-working-holiday",
+     "title": "Ísland.is (Directorate of Immigration): Residence permit for Working Holiday / Youth Mobility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -35999,6 +36554,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.study.funds",
+   "place": "Italy",
+   "topic": "visa-long",
+   "claim": "The Italian Embassy in Hanoi says proof of sufficient means for an Italian study visa must be not less than 848.32 euros per month, equal to 10,179.85 euros per year.",
+   "value": {
+    "text": "EUR 10,179.85 per year"
+   },
+   "sources": [
+    {
+     "url": "https://ambhanoi.esteri.it/en/italia-e-vietnam/diplomazia-culturale/studiare-in-italia/pre-enrollments-and-student-visas/",
+     "title": "Italian Embassy Hanoi: Pre-enrollments and student visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Italian Foreign Ministry sites publish the same yearly figure for 2026-27 and 2027-28; consulates keep their own checklists.",
    "pages": []
   },
   {
@@ -48281,6 +48856,66 @@
    "pages": []
   },
   {
+   "id": "jp.study.work",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "Study in Japan (run by the Japan Student Services Organization, a government agency) says students with 'Student' status who hold permission to work part time may work within 28 hours a week, up to eight hours a day in long school holidays.",
+   "value": {
+    "text": "28 h/week with permission (8 h/day in long holidays)"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/",
+     "title": "Study in Japan: Part-Time Work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Study in Japan is the government-run study portal; permission must be applied for first.",
+   "pages": []
+  },
+  {
+   "id": "jp.study.length",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "Study in Japan states that the 'Student' status of residence is granted for a period set by the Minister of Justice for each applicant, not exceeding 4 years and 3 months.",
+   "value": {
+    "text": "Up to 4 years 3 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/",
+     "title": "Study in Japan: Immigration and Students Visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.study.eligibility",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "Study in Japan says an international student first applies for a Certificate of Eligibility (COE) at a regional immigration services bureau, usually through the accepting school, then applies for the visa with the COE.",
+   "value": {
+    "text": "Certificate of Eligibility via the school"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/",
+     "title": "Study in Japan: Immigration and Students Visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -50202,6 +50837,146 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.whv.age",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Korean Consulate General in Sydney lists the H-1 age requirement as 18-30 at application for Australians, with a note that the range changes to 18-35 effective 1 September 2026.",
+   "value": {
+    "text": "Australians: 18-30, 18-35 from 1 Sep 2026"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/au-sydney-en/brd/m_2367/view.do?seq=760608&page=1",
+     "title": "Korean Consulate General in Sydney: H-1 visa (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.whv.fee",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Korean Consulate General in Sydney lists the H-1 visa fee as 588 Australian dollars (Australian applicants).",
+   "value": {
+    "text": "Australians: A$588"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/au-sydney-en/brd/m_2367/view.do?seq=760608&page=1",
+     "title": "Korean Consulate General in Sydney: H-1 visa (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.whv.length",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Korean Consulate General in Sydney says H-1 holders may work a maximum of 6 months with the same employer.",
+   "value": {
+    "text": "6-month employer cap"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/au-sydney-en/brd/m_2367/view.do?seq=760608&page=1",
+     "title": "Korean Consulate General in Sydney: H-1 visa (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.whv.eligibility",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Korean Consulate General in Sydney says only Australian passport holders can apply for the H-1 visa in Australia.",
+   "value": {
+    "text": "Australian passport holders (in Australia)"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/au-sydney-en/brd/m_2367/view.do?seq=760608&page=1",
+     "title": "Korean Consulate General in Sydney: H-1 visa (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.study.work",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "Study in Korea (Korean government portal) says part-time work is limited to 30 hours a week for undergraduate students and 35 for graduate students, under the relaxed permit rules.",
+   "value": {
+    "text": "30 h (undergrad) / 35 h (graduate) per week"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do?tab=part-time",
+     "title": "Study in Korea: Employment system for foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Applies to students who meet the language and permit criteria described on the page.",
+   "pages": []
+  },
+  {
+   "id": "kr.study.length",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "Study in Korea says the D-2 visa for international students allows a stay of up to 2 years per issuance, with extensions varying by program.",
+   "value": {
+    "text": "Up to 2 years per issuance"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyinkorea.go.kr/ko/plan/visaAndStay.do",
+     "title": "Study in Korea: Student visa and stay status",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.study.eligibility",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "Study in Korea lists a standard admission letter issued by the university president or dean among the D-2 visa documents, alongside proof of financial ability.",
+   "value": {
+    "text": "Standard admission letter + proof of funds"
+   },
+   "sources": [
+    {
+     "url": "https://www.studyinkorea.go.kr/ko/plan/visaAndStay.do",
+     "title": "Study in Korea: Student visa and stay status",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -56420,6 +57195,126 @@
    "pages": []
   },
   {
+   "id": "nl.whv.age",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The Dutch IND requires working holiday applicants to be at least 18 and no older than 30 at the time of application.",
+   "value": {
+    "text": "18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "title": "IND (Netherlands): Residence permit Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.whv.length",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The Dutch IND says the working holiday residence permit is valid for a maximum of 1 year and cannot be extended.",
+   "value": {
+    "text": "Max 1 year, no extension"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "title": "IND (Netherlands): Residence permit Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.whv.fee",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The Dutch IND lists the working holiday residence permit application cost as 85 euros.",
+   "value": {
+    "text": "€85"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "title": "IND (Netherlands): Residence permit Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.whv.funds",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The Dutch IND sets no fixed sum for working holiday applicants: they must estimate how much money they need and have enough during their stay.",
+   "value": {
+    "text": "No fixed sum; applicant estimates need"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "title": "IND (Netherlands): Residence permit Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.whv.eligibility",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The Dutch IND limits working holiday permits to nationals of listed countries and territories, with a yearly maximum of 200 each from Japan and South Korea.",
+   "value": {
+    "text": "Listed nationalities; Japan and South Korea 200 each"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "title": "IND (Netherlands): Residence permit Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.study.work",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The IND says students with a student residence permit may work no more than 16 hours a week or only in the summer months, with a work permit from UWV.",
+   "value": {
+    "text": "16 h/week or summer only"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/about-us/background-articles/international-students-and-the-ind",
+     "title": "IND: International students and the IND",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -58252,6 +59147,86 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.whv.age",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI says Japanese citizens under 31 and Canadian citizens under 36 can be granted a working holiday residence permit in Norway.",
+   "value": {
+    "text": "Japan under 31; Canada under 36"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/want-to-apply/work-immigration/exchange-programmes-culture-and-organisational-work/",
+     "title": "UDI (Norway): Exchange programmes, culture and organisational work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.whv.length",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI says Japanese working holiday permit holders can be granted a permit for a maximum of one year in total, while Australians get one year at a time, up to two years in total.",
+   "value": {
+    "text": "Japan 1 year; Australia up to 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/want-to-apply/work-immigration/exchange-programmes-culture-and-organisational-work/",
+     "title": "UDI (Norway): Exchange programmes, culture and organisational work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.whv.funds",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI requires Japanese, Australian and New Zealand working holiday applicants to have enough money for the first three months, NOK 46,464 on its page.",
+   "value": {
+    "text": "Enough money for first 3 months (NOK 46,464)"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/want-to-apply/work-immigration/exchange-programmes-culture-and-organisational-work/",
+     "title": "UDI (Norway): Exchange programmes, culture and organisational work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.whv.eligibility",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI says it can grant up to 300 Argentines a working holiday residence permit each year; the 2026 quota was reached and applications reopen in January 2027.",
+   "value": {
+    "text": "Argentina: 300 a year (2026 full)"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/want-to-apply/work-immigration/exchange-programmes-culture-and-organisational-work/",
+     "title": "UDI (Norway): Exchange programmes, culture and organisational work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -61530,6 +62505,91 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Regime is run by Police/ICA, not Singapore Customs.",
+   "pages": []
+  },
+  {
+   "id": "sg.whv.age",
+   "place": "Singapore",
+   "topic": "visa-long",
+   "claim": "Singapore's Ministry of Manpower says Work Holiday Programme applicants must be aged 18 to 25 at the time of application.",
+   "value": {
+    "text": "18 to 25"
+   },
+   "sources": [
+    {
+     "url": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/eligibility",
+     "title": "Ministry of Manpower (Singapore): Eligibility for Work Holiday Programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.whv.length",
+   "place": "Singapore",
+   "topic": "visa-long",
+   "claim": "Singapore's Ministry of Manpower says the Work Holiday Pass lets you stay and work for up to 6 months.",
+   "value": {
+    "text": "Up to 6 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/eligibility",
+     "title": "Ministry of Manpower (Singapore): Eligibility for Work Holiday Programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.whv.eligibility",
+   "place": "Singapore",
+   "topic": "visa-long",
+   "claim": "Singapore's Ministry of Manpower limits the Work Holiday Programme to undergraduates and graduates of recognised universities in ten listed countries or regions, with capacity of 2,000 pass holders at any one time.",
+   "value": {
+    "text": "University students/grads of 10 listed places; 2,000 cap"
+   },
+   "sources": [
+    {
+     "url": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/eligibility",
+     "title": "Ministry of Manpower (Singapore): Eligibility for Work Holiday Programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.study.fee",
+   "place": "Singapore",
+   "topic": "visa-long",
+   "claim": "ICA charges a non-refundable 45 Singapore dollar processing fee for a Student's Pass application at institutes of higher learning, plus a 60 dollar issuance fee.",
+   "value": {
+    "text": "SGD 45 processing + SGD 60 issuance"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student's-pass-application-renewal/institutes-of-higher-learning",
+     "title": "ICA: Student's Pass for institutes of higher learning",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.ica.gov.sg/reside/STP/collect",
+     "title": "ICA: Completion of formalities and issuance of Student's Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
    "pages": []
   },
   {
@@ -65677,6 +66737,66 @@
    "pages": []
   },
   {
+   "id": "es.whv.length",
+   "place": "Spain",
+   "topic": "visa-long",
+   "claim": "Spain's Sydney consulate describes the Australian working holiday scheme as a stay of 12 months in Spain.",
+   "value": {
+    "text": "12 months (Australia)"
+   },
+   "sources": [
+    {
+     "url": "https://www.exteriores.gob.es/Consulados/sydney/en/ServiciosConsulares/Paginas/Work-and-Holiday.aspx",
+     "title": "Consulate General of Spain in Sydney: Working Holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "es.whv.eligibility",
+   "place": "Spain",
+   "topic": "visa-long",
+   "claim": "Spain's Sydney consulate says the working holiday scheme is for Australian citizens resident in Australia, with 3,400 places a year.",
+   "value": {
+    "text": "Australia only (this page); 3,400 places"
+   },
+   "sources": [
+    {
+     "url": "https://www.exteriores.gob.es/Consulados/sydney/en/ServiciosConsulares/Paginas/Work-and-Holiday.aspx",
+     "title": "Consulate General of Spain in Sydney: Working Holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "es.study.funds",
+   "place": "Spain",
+   "topic": "visa-long",
+   "claim": "The Spanish Embassy in Canberra says the minimum funds for a study visa are 100% of IPREM per month, which is 600 euros per month in 2026, plus 75% for a first family member.",
+   "value": {
+    "text": "EUR 600 per month (2026)"
+   },
+   "sources": [
+    {
+     "url": "https://www.exteriores.gob.es/Embajadas/canberra/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+     "title": "Spanish Embassy Canberra: Study visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Consulates publish their own checklists; amounts follow IPREM.",
+   "pages": []
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -68877,6 +69997,126 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.age",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs requires Japanese working holiday applicants to be between 18 and 30.",
+   "value": {
+    "text": "Japan: 18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-7570-aeb40-2.html",
+     "title": "Taiwan Bureau of Consular Affairs: Guidelines for Japanese nationals, working holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.funds",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs requires Japanese applicants to show at least 200,000 yen.",
+   "value": {
+    "text": "Japan: ¥200,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-7570-aeb40-2.html",
+     "title": "Taiwan Bureau of Consular Affairs: Guidelines for Japanese nationals, working holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.fee",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says working holiday visa fees are waived for Japanese nationals.",
+   "value": {
+    "text": "Japan: fee waived"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-7570-aeb40-2.html",
+     "title": "Taiwan Bureau of Consular Affairs: Guidelines for Japanese nationals, working holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.length",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says each entry allows up to 180 days, and total stay may not exceed one year, for Japanese applicants.",
+   "value": {
+    "text": "Japan: 180 days per entry, 1 year total"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-7570-aeb40-2.html",
+     "title": "Taiwan Bureau of Consular Affairs: Guidelines for Japanese nationals, working holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.eligibility",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs requires Japanese applicants to be Japanese nationals residing in Japan and to hold a Japanese passport.",
+   "value": {
+    "text": "Japan nationals residing in Japan"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-7570-aeb40-2.html",
+     "title": "Taiwan Bureau of Consular Affairs: Guidelines for Japanese nationals, working holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.study.work",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's regulations on employing foreign workers say a student with permission to work must not work more than 20 hours a week except during summer and winter vacations.",
+   "value": {
+    "text": "20 h/week (not in vacations)"
+   },
+   "sources": [
+    {
+     "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=N0090027",
+     "title": "Taiwan Laws & Regulations Database: Employment of Foreign Workers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Type D covers foreign students; a work permit is needed first.",
    "pages": []
   },
   {
@@ -79502,6 +80742,186 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.whv.age",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK sets the Youth Mobility Scheme age limit at 18 to 35 for people from Australia, Canada, New Zealand and South Korea, and 18 to 30 for the other eligible countries and territories.",
+   "value": {
+    "text": "18-35 (AU, CA, NZ, KR); 18-30 others"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/youth-mobility/eligibility",
+     "title": "GOV.UK: Youth Mobility Scheme visa eligibility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.whv.length",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK says the Youth Mobility Scheme visa lasts up to 24 months, and only people from Australia, Canada or New Zealand can extend by one year after the 2-year period.",
+   "value": {
+    "text": "Up to 24 months; +1 year for AU, CA, NZ"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/youth-mobility",
+     "title": "GOV.UK: Youth Mobility Scheme visa overview",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.whv.fee",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK lists the Youth Mobility Scheme visa application fee as 340 pounds, plus the healthcare surcharge, which is usually 776 pounds per year.",
+   "value": {
+    "text": "£340 + healthcare surcharge"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/youth-mobility",
+     "title": "GOV.UK: Youth Mobility Scheme visa overview",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.whv.funds",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK requires Youth Mobility Scheme applicants to have at least 2,530 pounds in a bank account.",
+   "value": {
+    "text": "£2,530 in savings"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/youth-mobility/eligibility",
+     "title": "GOV.UK: Youth Mobility Scheme visa eligibility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.whv.eligibility",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK says people with a Hong Kong SAR passport or from Taiwan must be selected in the Youth Mobility Scheme ballot before they can apply.",
+   "value": {
+    "text": "Ballot for Hong Kong SAR and Taiwan"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/youth-mobility/eligibility",
+     "title": "GOV.UK: Youth Mobility Scheme visa eligibility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.study.fee",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK lists the Student visa application fee as 558 pounds from outside the UK; the same amount applies to extend or switch from inside the UK.",
+   "value": {
+    "text": "GBP 558"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/student-visa",
+     "title": "GOV.UK: Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.study.length",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK says a student aged 18 or over on a degree-level course can usually stay up to 5 years, and up to 2 years if the course is below degree level.",
+   "value": {
+    "text": "Up to 5 years (degree level)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/student-visa",
+     "title": "GOV.UK: Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.study.eligibility",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK says applicants must have been offered a place on a course by a licensed student sponsor, among other requirements.",
+   "value": {
+    "text": "Offer from a licensed student sponsor"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/student-visa",
+     "title": "GOV.UK: Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.study.work",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "The Immigration Rules (Appendix Student) allow a full-time degree-level student sponsored by a higher education provider with a track record of compliance 20 hours a week in term time, full-time outside term time; below degree level it is 10 hours.",
+   "value": {
+    "text": "20 h/week in term (degree level)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+     "title": "Immigration Rules: Appendix Student",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -93042,6 +94462,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.study.work",
+   "place": "United States",
+   "topic": "visa-long",
+   "claim": "8 CFR 214.2(f)(9)(i) says on-campus employment for F-1 students must not exceed 20 hours a week while school is in session.",
+   "value": {
+    "text": "20 h/week on campus in session"
+   },
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title8-vol1/xml/CFR-2023-title8-vol1-sec214-2.xml",
+     "title": "8 CFR 214.2 (2023 edition, govinfo.gov)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "2023 edition of the regulation on govinfo.gov; recheck for later amendments.",
    "pages": []
   },
   {

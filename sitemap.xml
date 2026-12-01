@@ -2786,11 +2786,23 @@
   </url>
   <url>
     <loc>https://gentlyyonder.com/tools/rail-pass-rules.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://gentlyyonder.com/tools/park-and-site-reservations.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gentlyyonder.com/tools/working-holiday-visas.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gentlyyonder.com/tools/student-visas.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

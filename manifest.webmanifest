@@ -1,0 +1,20 @@
+{
+  "name": "Gently Yonder: smarter travel prep",
+  "short_name": "Gently Yonder",
+  "description": "Trip prep with checked facts: Ready Score, rule changes, duty-free, driving and pet rules, offline.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8F4E9",
+  "theme_color": "#172033",
+  "icons": [
+    {"src": "/favicon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/favicon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Ready Score", "url": "/#ready"},
+    {"name": "Rule changes", "url": "/travel-changes.html"},
+    {"name": "Rule tables", "url": "/tools/index.html"}
+  ]
+}
