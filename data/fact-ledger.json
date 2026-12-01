@@ -3,7 +3,7 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4227,
+ "count": 4289,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -63,6 +63,66 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "Embassy-specific fee.",
+   "pages": []
+  },
+  {
+   "id": "ar.pets.documents",
+   "place": "Arge",
+   "topic": "pets",
+   "claim": "SENASA requires an International Veterinary Certificate (CVI) or an official legalized passport to enter with a dog or cat.",
+   "value": {
+    "text": "CVI or official legalized passport"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+     "title": "Argentina SENASA: Ingresos con perros y/o gatos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.pets.rabies",
+   "place": "Arge",
+   "topic": "pets",
+   "claim": "For first-time vaccinated animals, SENASA requires the rabies vaccine to be given at least 21 days before entry.",
+   "value": {
+    "text": "Primary rabies shot 21+ days before entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+     "title": "Argentina SENASA: Ingresos con perros y/o gatos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.pets.rule-health-certificate",
+   "place": "Arge",
+   "topic": "pets",
+   "claim": "SENASA requires a health certificate issued within 10 days before the CVI issue date.",
+   "value": {
+    "text": "Health check within 10 days of CVI"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+     "title": "Argentina SENASA: Ingresos con perros y/o gatos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -1694,6 +1754,27 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.uluru.reserve-rule-climb-ban",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "The Uluṟu climb closed permanently on 26 October 2019, and visitors who attempt it face penalties under national environmental law.",
+   "value": {
+    "text": "Climbing banned since 26 Oct 2019"
+   },
+   "sources": [
+    {
+     "url": "https://parksaustralia.gov.au/uluru/discover/culture/uluru-climb/",
+     "title": "Parks Australia: Uluṟu climb closure",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Uluru",
    "pages": []
   },
   {
@@ -5004,6 +5085,68 @@
    "pages": []
   },
   {
+   "id": "br.pets.documents",
+   "place": "Brazil",
+   "topic": "pets",
+   "claim": "MAPA requires an International Veterinary Certificate (CVI) or official passport from the origin country's veterinary authority for dogs and cats entering Brazil.",
+   "value": {
+    "text": "CVI or official passport"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/entrar-no-brasil",
+     "title": "Brazil MAPA: Entrar no Brasil (animais de estimacao)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.angkor.reserve-rule-photo",
+   "place": "Cambodia",
+   "topic": "place",
+   "claim": "Angkor 3-day and 7-day passes need a photo for identification; the 1-day pass does not, and children under 12 need no ticket.",
+   "value": {
+    "text": "Photo for 3- and 7-day passes"
+   },
+   "sources": [
+    {
+     "url": "https://www.angkorenterprise.gov.kh/en/faqs",
+     "title": "Angkor Enterprise: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Angkor",
+   "pages": []
+  },
+  {
+   "id": "kh.angkor.reserve-rule-hours",
+   "place": "Cambodia",
+   "topic": "place",
+   "claim": "Angkor Temples Park passes allow entry from 5:00 AM and closing is at 6:30 PM.",
+   "value": {
+    "text": "Entry 5:00 AM, closing 6:30 PM"
+   },
+   "sources": [
+    {
+     "url": "https://www.angkorenterprise.gov.kh/en/available-tickets",
+     "title": "Angkor Enterprise: available tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Angkor",
+   "pages": []
+  },
+  {
    "id": "ca.quebec.tax-on-lodging",
    "place": "Canada",
    "topic": "tax",
@@ -7279,6 +7422,95 @@
    "pages": []
   },
   {
+   "id": "ca.moraine-lake.reserve-rule-vehicle-ban",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Moraine Lake Road is closed to personal vehicles year-round; access is by Parks Canada shuttle, licensed commercial operators or Moraine Lake Lodge guests.",
+   "value": {
+    "text": "No private vehicles; shuttle only"
+   },
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise",
+     "title": "Parks Canada: visiting Lake Louise and Moraine Lake",
+     "kind": "official"
+    },
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise/faq",
+     "title": "Parks Canada: Lake Louise and Moraine Lake shuttle FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Moraine Lake",
+   "pages": []
+  },
+  {
+   "id": "ca.moraine-lake.reserve-reservation",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parks Canada shuttle seats to Moraine Lake must be reserved in advance; in 2026, 40% were released at launch and 60% two days before departure.",
+   "value": {
+    "text": "Reserve ahead; 60% of seats released 2 days before"
+   },
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise",
+     "title": "Parks Canada: visiting Lake Louise and Moraine Lake",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Moraine Lake",
+   "pages": []
+  },
+  {
+   "id": "ca.moraine-lake.reserve-fee",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "The Parks Canada Moraine Lake shuttle has a non-refundable reservation fee of C$3.50 online or C$5.50 by phone, and the ticket does not include the national park entry fee",
+   "value": {
+    "text": "Reservation fee C$3.50 online; park entry extra"
+   },
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise",
+     "title": "Parks Canada: visiting Lake Louise and Moraine Lake",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Moraine Lake",
+   "pages": []
+  },
+  {
+   "id": "ca.lake-louise.reserve-rule-parking",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parking at the Lake Louise Lakeshore lot is limited and often fills before sunrise, with vehicles turned away when full.",
+   "value": {
+    "text": "Lakeshore lot fills before sunrise"
+   },
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise",
+     "title": "Parks Canada: visiting Lake Louise and Moraine Lake",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Lake Louise",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -7336,6 +7568,66 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Page dated 2018.",
+   "pages": []
+  },
+  {
+   "id": "cl.pets.microchip",
+   "place": "Chile",
+   "topic": "pets",
+   "claim": "SAG requires permanent individual identification by tattoo or ISO 11784/11785 microchip, matching the number on the veterinary certificate.",
+   "value": {
+    "text": "ISO microchip or tattoo, matching the certificate"
+   },
+   "sources": [
+    {
+     "url": "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-perros-gatos-y-hurones-mascotas-animales-de-compania-tradicionales",
+     "title": "Chile SAG: Ingreso de perros, gatos y hurones mascotas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cl.pets.rabies",
+   "place": "Chile",
+   "topic": "pets",
+   "claim": "SAG requires first-time rabies-vaccinated animals to be immunized at least 21 days before entering Chile.",
+   "value": {
+    "text": "Primary rabies shot 21+ days before entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-perros-gatos-y-hurones-mascotas-animales-de-compania-tradicionales",
+     "title": "Chile SAG: Ingreso de perros, gatos y hurones mascotas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cl.pets.documents",
+   "place": "Chile",
+   "topic": "pets",
+   "claim": "SAG says the International Veterinary Certificate (CVI) is valid for 10 days, extendable by up to 5 days depending on travel conditions.",
+   "value": {
+    "text": "CVI valid 10 days (+5 max)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-perros-gatos-y-hurones-mascotas-animales-de-compania-tradicionales",
+     "title": "Chile SAG: Ingreso de perros, gatos y hurones mascotas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -9031,6 +9323,48 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.plitvice.reserve-reservation",
+   "place": "Croatia",
+   "topic": "place",
+   "claim": "Plitvice Lakes National Park strongly recommends buying tickets online and entering within the time period chosen at purchase.",
+   "value": {
+    "text": "Buy online; time window on ticket"
+   },
+   "sources": [
+    {
+     "url": "https://np-plitvicka-jezera.hr/en/faq/",
+     "title": "Plitvice Lakes National Park: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Plitvice Lakes",
+   "pages": []
+  },
+  {
+   "id": "hr.plitvice.reserve-rule-entrance",
+   "place": "Croatia",
+   "topic": "place",
+   "claim": "At Plitvice Lakes tickets are validated at the entrance chosen when buying; entering the park zone with an inactive ticket counts as having no valid ticket.",
+   "value": {
+    "text": "Validate at the entrance chosen when booking"
+   },
+   "sources": [
+    {
+     "url": "https://np-plitvicka-jezera.hr/en/faq/",
+     "title": "Plitvice Lakes National Park: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Plitvice Lakes",
    "pages": []
   },
   {
@@ -11071,6 +11405,48 @@
    "recheck_days": 90,
    "note": "",
    "city": "Copenhagen",
+   "pages": []
+  },
+  {
+   "id": "ec.galapagos.reserve-fee",
+   "place": "Ecuador",
+   "topic": "place",
+   "claim": "The Galápagos Transit Control Card (TCT), obtained before travel and kept until leaving the archipelago, costs US$20.",
+   "value": {
+    "text": "TCT US$20"
+   },
+   "sources": [
+    {
+     "url": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
+     "title": "Galápagos National Park Directorate: arrival information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Galápagos",
+   "pages": []
+  },
+  {
+   "id": "ec.galapagos.reserve-rule-entry-documents",
+   "place": "Ecuador",
+   "topic": "place",
+   "claim": "To enter Galápagos by air, visitors need valid ID or passport and a personal, non-transferable return air ticket between the mainland and the province.",
+   "value": {
+    "text": "Valid ID plus personal return air ticket"
+   },
+   "sources": [
+    {
+     "url": "https://www.gobiernogalapagos.gob.ec/preguntas-y-respuestas-frecuentes-control-migratorio-tct/",
+     "title": "Galápagos Government Council: migration control and TCT FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Galápagos",
    "pages": []
   },
   {
@@ -20616,6 +20992,53 @@
    "pages": []
   },
   {
+   "id": "de.neuschwanstein.reserve-fee",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "Neuschwanstein Castle admission in 2026 is €21 regular and €20 reduced, with a €2.50 booking fee online; children under 18 enter free.",
+   "value": {
+    "text": "€21 (€20 reduced) + €2.50 online fee"
+   },
+   "sources": [
+    {
+     "url": "https://www.neuschwanstein.de/englisch/tourist/admiss.htm",
+     "title": "Bavarian Palace Administration: Neuschwanstein admission",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Neuschwanstein",
+   "pages": []
+  },
+  {
+   "id": "de.neuschwanstein.reserve-reservation",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "Neuschwanstein tickets are best bought in advance from the official online shop; day-of tickets at the Hohenschwangau Ticket Centre often sell out early, and reservations there are generally not possible.",
+   "value": {
+    "text": "Buy online ahead; same-day tickets often sold out"
+   },
+   "sources": [
+    {
+     "url": "https://www.neuschwanstein.de/englisch/tourist/admiss.htm",
+     "title": "Bavarian Palace Administration: Neuschwanstein admission",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hohenschwangau.de/en/visitor-information-2-2",
+     "title": "Hohenschwangau ticket centre: visitor information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Neuschwanstein",
+   "pages": []
+  },
+  {
    "id": "gr.climate-fee-rates",
    "place": "Greece",
    "topic": "tax",
@@ -27170,6 +27593,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Rental firms often exclude F-roads in their cover; check the contract.",
+   "pages": []
+  },
+  {
+   "id": "in.pets.rabies",
+   "place": "India",
+   "topic": "pets",
+   "claim": "AQCS requires rabies vaccination more than one month but within 12 months before embarkation for dogs aged three months or older and for cats.",
+   "value": {
+    "text": "Rabies shot >1 month, <12 months before travel"
+   },
+   "sources": [
+    {
+     "url": "https://aqcsindia.gov.in/Home/ImportExportProcedures",
+     "title": "India AQCS: Import and export procedures",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -34647,6 +35090,53 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.pompeii.reserve-quota",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Pompeii has a daily limit of 20,000 admissions, split between 15,000 in the first time slot and 5,000 in the second.",
+   "value": {
+    "text": "20,000 a day (15,000 + 5,000 by slot)"
+   },
+   "sources": [
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+     "title": "Pompeii Archaeological Park: regulations for visitors",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Pompeii",
+   "pages": []
+  },
+  {
+   "id": "it.pompeii.reserve-rule-nominative",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Pompeii tickets carry the holder's name and entry slot, are personal and non-transferable, and staff may check ID; a mismatch means refused entry with no refund.",
+   "value": {
+    "text": "Named ticket; ID checked; mismatch refused"
+   },
+   "sources": [
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+     "title": "Pompeii Archaeological Park: regulations for visitors",
+     "kind": "official"
+    },
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+     "title": "Pompeii Archaeological Park: timetables and tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Pompeii",
    "pages": []
   },
   {
@@ -46569,6 +47059,111 @@
    "pages": []
   },
   {
+   "id": "jp.mt-fuji.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Mount Fuji climbers pay a Hiking Fee of 4,000 yen on all four trails in the 2026 season.",
+   "value": {
+    "text": "Hiking Fee 4,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.fujisan-climb.jp/en/things-to-know-before-climbing",
+     "title": "Mt. Fuji climbing official website: things to know before climbing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Mount Fuji",
+   "pages": []
+  },
+  {
+   "id": "jp.mt-fuji.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Mount Fuji climbers register and reserve through a web system; this is separate from any mountain hut booking.",
+   "value": {
+    "text": "Web registration required; hut booked separately"
+   },
+   "sources": [
+    {
+     "url": "https://www.fujisan-climb.jp/en/things-to-know-before-climbing",
+     "title": "Mt. Fuji climbing official website: things to know before climbing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Mount Fuji",
+   "pages": []
+  },
+  {
+   "id": "jp.mt-fuji.reserve-rule-gate-hours",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Entry to Mount Fuji's trails is not permitted from 2 PM to 3 AM the following day, except for guests staying at mountain huts.",
+   "value": {
+    "text": "No entry 2 PM to 3 AM (hut guests excepted)"
+   },
+   "sources": [
+    {
+     "url": "https://www.fujisan-climb.jp/en/things-to-know-before-climbing",
+     "title": "Mt. Fuji climbing official website: things to know before climbing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Mount Fuji",
+   "pages": []
+  },
+  {
+   "id": "jp.mt-fuji.reserve-rule-vehicle-ban",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "On Mount Fuji's Shizuoka-side Fujinomiya and Subashiri routes private cars are barred from the road to the 5th station during set summer dates; the Gotemba route has no such ban.",
+   "value": {
+    "text": "Fujinomiya and Subashiri: private-car ban in season; Gotemba: none"
+   },
+   "sources": [
+    {
+     "url": "https://www.fujisan-climb.jp/en/comparison-of-routes",
+     "title": "Mt. Fuji climbing official website: comparison of routes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Mount Fuji",
+   "pages": []
+  },
+  {
+   "id": "jo.petra.reserve-rule-passport",
+   "place": "Jordan",
+   "topic": "place",
+   "claim": "Petra visitors must show a valid passport at the ticket office; daytime admission is free for children under 12, and multi-day tickets must be used on consecutive days.",
+   "value": {
+    "text": "Passport at ticket office; under-12s free by day"
+   },
+   "sources": [
+    {
+     "url": "https://www.visitpetra.jo/en/Petrafees",
+     "title": "Visit Petra: Petra fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Petra",
+   "pages": []
+  },
+  {
    "id": "kr.keta.exemption-2026",
    "place": "South Korea",
    "topic": "entry",
@@ -48389,6 +48984,86 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.pets.microchip",
+   "place": "South Korea",
+   "topic": "pets",
+   "claim": "APQA says microchips implanted in dogs and cats must be ISO-compliant (ISO 11784 and 11785).",
+   "value": {
+    "text": "ISO 11784/11785 microchip"
+   },
+   "sources": [
+    {
+     "url": "https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+     "title": "Korea APQA: Bringing cats and dogs to the Republic of Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.pets.rabies",
+   "place": "South Korea",
+   "topic": "pets",
+   "claim": "APQA requires a microchip and a rabies-neutralizing antibody test for cats and dogs aged 90 days or older from countries that are not rabies-free.",
+   "value": {
+    "text": "Microchip + rabies antibody test (90 days+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+     "title": "Korea APQA: Bringing cats and dogs to the Republic of Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.pets.quarantine",
+   "place": "South Korea",
+   "topic": "pets",
+   "claim": "APQA says animals lacking a matching microchip or an adequate antibody titer may be held in extended quarantine at the owner's expense; the average extension is 10 days.",
+   "value": {
+    "text": "Extended hold averages 10 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+     "title": "Korea APQA: Bringing cats and dogs to the Republic of Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.pets.documents",
+   "place": "South Korea",
+   "topic": "pets",
+   "claim": "APQA says animals arriving without a health certificate from the exporting country's government must return to the exporting country at the owner's cost.",
+   "value": {
+    "text": "Government health certificate required"
+   },
+   "sources": [
+    {
+     "url": "https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+     "title": "Korea APQA: Bringing cats and dogs to the Republic of Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -55038,6 +55713,48 @@
    "pages": []
   },
   {
+   "id": "nz.milford-track.reserve-reservation",
+   "place": "New Zealand",
+   "topic": "place",
+   "claim": "In the 1 November 2026 to 30 April 2027 Great Walks season Milford Track huts must be booked online, and transport at both ends must be booked in advance.",
+   "value": {
+    "text": "Book huts online; transport booked ahead"
+   },
+   "sources": [
+    {
+     "url": "https://www.doc.govt.nz/milfordtrack",
+     "title": "DOC: Milford Track",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Milford Track",
+   "pages": []
+  },
+  {
+   "id": "nz.milford-track.reserve-rule-direction",
+   "place": "New Zealand",
+   "topic": "place",
+   "claim": "The Milford Track can only be walked in one direction, over three nights and four days.",
+   "value": {
+    "text": "One direction only, 3 nights"
+   },
+   "sources": [
+    {
+     "url": "https://www.doc.govt.nz/milfordtrack",
+     "title": "DOC: Milford Track",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Milford Track",
+   "pages": []
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -56249,6 +56966,95 @@
    "pages": []
   },
   {
+   "id": "pe.machu-picchu.reserve-reservation",
+   "place": "Peru",
+   "topic": "place",
+   "claim": "Online entry tickets for Machu Picchu are sold through the Peruvian state's visitor-management platform, and the ticket office in Machu Picchu Pueblo sells the next day's entry in person.",
+   "value": {
+    "text": "Buy online at tuboleto.cultura.pe; in-person tickets are for next-day entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.machupicchu.gob.pe/boletos-de-ingreso-online/",
+     "title": "Machupicchu official page (Dirección Desconcentrada de Cultura Cusco): online tickets",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.machupicchu.gob.pe/compra-boletos-presencial/",
+     "title": "Machupicchu official page (Dirección Desconcentrada de Cultura Cusco): in-person tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Machu Picchu",
+   "pages": []
+  },
+  {
+   "id": "pe.machu-picchu.reserve-quota",
+   "place": "Peru",
+   "topic": "place",
+   "claim": "The Cusco culture directorate sells up to 1,000 tickets a day in person at its Machu Picchu Pueblo ticket office, within the site's admission capacity.",
+   "value": {
+    "text": "Up to 1,000 in-person tickets a day"
+   },
+   "sources": [
+    {
+     "url": "https://www.machupicchu.gob.pe/compra-boletos-presencial/",
+     "title": "Machupicchu official page (Dirección Desconcentrada de Cultura Cusco): in-person tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Machu Picchu",
+   "pages": []
+  },
+  {
+   "id": "pe.machu-picchu.reserve-rule-circuits",
+   "place": "Peru",
+   "topic": "place",
+   "claim": "Since 1 June 2024 Machu Picchu visits follow three circuits grouping ten routes; a ticket is bought for a circuit and route.",
+   "value": {
+    "text": "3 circuits, 10 routes"
+   },
+   "sources": [
+    {
+     "url": "https://www.machupicchu.gob.pe/circuitos-y-rutas-de-visita/",
+     "title": "Machupicchu official page (Dirección Desconcentrada de Cultura Cusco): circuits and routes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Machu Picchu",
+   "pages": []
+  },
+  {
+   "id": "pe.machu-picchu.reserve-rule-bags",
+   "place": "Peru",
+   "topic": "place",
+   "claim": "Machu Picchu bans bags over 40x35x20 cm, trekking poles, tripods, baby strollers and food inside the site.",
+   "value": {
+    "text": "Bags over 40x35x20 cm, poles, tripods, strollers, food banned"
+   },
+   "sources": [
+    {
+     "url": "https://www.machupicchu.gob.pe/normas-de-conducta/",
+     "title": "Machupicchu official page (Dirección Desconcentrada de Cultura Cusco): rules of conduct",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Machu Picchu",
+   "pages": []
+  },
+  {
    "id": "ph.customs.goods-allowance",
    "place": "Philippines",
    "topic": "customs",
@@ -56325,6 +57131,106 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.pets.documents",
+   "place": "Philippines",
+   "topic": "pets",
+   "claim": "BAI requires an approved Sanitary and Phytosanitary Import Clearance (SPSIC) for every dog and cat entering the Philippines.",
+   "value": {
+    "text": "SPSIC import clearance required"
+   },
+   "sources": [
+    {
+     "url": "https://www.bai.gov.ph/Stakeholders/PetImport",
+     "title": "Philippines BAI: Bringing dogs and cats into the Philippines",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.pets.microchip",
+   "place": "Philippines",
+   "topic": "pets",
+   "claim": "The BAI SPSIC application asks for the animal's microchip number along with vaccination records and a photo.",
+   "value": {
+    "text": "Microchip number on SPSIC application"
+   },
+   "sources": [
+    {
+     "url": "https://www.bai.gov.ph/Stakeholders/PetImport",
+     "title": "Philippines BAI: Bringing dogs and cats into the Philippines",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.pets.rabies",
+   "place": "Philippines",
+   "topic": "pets",
+   "claim": "BAI says rabies vaccinations, initial or booster, must have been given at least 14 days before the SPSIC application.",
+   "value": {
+    "text": "Rabies shot 14+ days before SPSIC application"
+   },
+   "sources": [
+    {
+     "url": "https://www.bai.gov.ph/Stakeholders/PetImport",
+     "title": "Philippines BAI: Bringing dogs and cats into the Philippines",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.pets.rule-import-limit",
+   "place": "Philippines",
+   "topic": "pets",
+   "claim": "BAI limits a single importer to three dogs or cats a year (repeat imports of the same microchipped animals excepted).",
+   "value": {
+    "text": "Max 3 animals per importer per year"
+   },
+   "sources": [
+    {
+     "url": "https://www.bai.gov.ph/Stakeholders/PetImport",
+     "title": "Philippines BAI: Bringing dogs and cats into the Philippines",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.pets.rule-titer-2027",
+   "place": "Philippines",
+   "topic": "pets",
+   "claim": "BAI says that from 1 January 2027 all SPSIC applications must meet rabies neutralizing antibody titer test requirements; it is not required now.",
+   "value": {
+    "text": "Rabies titer required from 1 Jan 2027"
+   },
+   "sources": [
+    {
+     "url": "https://www.bai.gov.ph/Stakeholders/PetImport",
+     "title": "Philippines BAI: Bringing dogs and cats into the Philippines",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -63149,6 +64055,111 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Another metropolitan page may state 24 days a year; recheck the limit.",
+   "pages": []
+  },
+  {
+   "id": "es.alhambra.reserve-rule-id",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Alhambra tickets are personal and non-transferable and must be shown with an official personal identification document.",
+   "value": {
+    "text": "Named ticket plus ID"
+   },
+   "sources": [
+    {
+     "url": "https://www.alhambra-patronato.es/en/visit/faq",
+     "title": "Alhambra and Generalife Trust: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Alhambra",
+   "pages": []
+  },
+  {
+   "id": "es.alhambra.reserve-quota",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Entry to the Alhambra's Nasrid Palaces is capped at 300 people every half hour, and latecomers are refused.",
+   "value": {
+    "text": "300 people per half hour; no late entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.alhambra-patronato.es/en/visit/faq",
+     "title": "Alhambra and Generalife Trust: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Alhambra",
+   "pages": []
+  },
+  {
+   "id": "es.sagrada-familia.reserve-reservation",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Sagrada Família tickets can currently be bought roughly two months before the visit.",
+   "value": {
+    "text": "About two months ahead"
+   },
+   "sources": [
+    {
+     "url": "https://sagradafamilia.org/en/faqs",
+     "title": "Sagrada Família: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Sagrada Família",
+   "pages": []
+  },
+  {
+   "id": "es.sagrada-familia.reserve-rule-id",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Sagrada Família tickets are named, personal and non-transferable, the details cannot be changed after booking, and visitors must show official photo ID.",
+   "value": {
+    "text": "Named ticket; photo ID at entrance"
+   },
+   "sources": [
+    {
+     "url": "https://sagradafamilia.org/en/faqs",
+     "title": "Sagrada Família: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Sagrada Família",
+   "pages": []
+  },
+  {
+   "id": "es.sagrada-familia.reserve-rule-time-slot",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Sagrada Família tickets are valid only for the time chosen, and latecomers cannot enter.",
+   "value": {
+    "text": "Valid only for the chosen time"
+   },
+   "sources": [
+    {
+     "url": "https://sagradafamilia.org/en/faqs",
+     "title": "Sagrada Família: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Sagrada Família",
    "pages": []
   },
   {
@@ -89634,6 +90645,300 @@
    "recheck_days": 90,
    "note": "",
    "city": "Nashville",
+   "pages": []
+  },
+  {
+   "id": "us.nps-nonresident.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "In 2026 non-US residents aged 16 and over pay a US$100 per-person nonresident fee on top of entrance fees at 11 parks, including Yellowstone, Yosemite, Zion, Grand Canyon, Glacier and Rocky Mountain; a US$250 nonresident annual pass covers it.",
+   "value": {
+    "text": "US$100 per person (16+) at 11 parks; US$250 annual pass"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/aboutus/nonresident-fees.htm",
+     "title": "NPS: nonresident fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "US national parks",
+   "pages": []
+  },
+  {
+   "id": "us.rocky-mountain.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Rocky Mountain National Park required timed-entry reservations from 9 a.m. to 2 p.m. daily in the 2026 season, released on Recreation.gov a month at a time.",
+   "value": {
+    "text": "Timed entry 9 a.m.-2 p.m. in season; Recreation.gov"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm",
+     "title": "NPS: Rocky Mountain timed entry permit system",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Rocky Mountain National Park",
+   "pages": []
+  },
+  {
+   "id": "us.rocky-mountain.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A Rocky Mountain timed-entry reservation costs a US$2 Recreation.gov processing fee, and a park entrance pass is still required.",
+   "value": {
+    "text": "US$2 processing fee plus entrance fee"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm",
+     "title": "NPS: Rocky Mountain timed entry permit system",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Rocky Mountain National Park",
+   "pages": []
+  },
+  {
+   "id": "us.rocky-mountain.reserve-rule-transfer",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Rocky Mountain timed-entry reservations are non-transferable and non-refundable.",
+   "value": {
+    "text": "Non-transferable, non-refundable"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm",
+     "title": "NPS: Rocky Mountain timed entry permit system",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Rocky Mountain National Park",
+   "pages": []
+  },
+  {
+   "id": "us.arches.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Arches National Park did not require advance timed-entry reservations in 2026; visitors could enter at any time during operating hours.",
+   "value": {
+    "text": "No timed entry in 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/arch/learn/news/news02182026.htm",
+     "title": "NPS: Arches lifts entry reservation requirement for 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Arches National Park",
+   "pages": []
+  },
+  {
+   "id": "us.mount-rainier.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Mount Rainier National Park did not use timed-entry reservations anywhere in the park in 2026.",
+   "value": {
+    "text": "No timed entry in 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/learn/news/mount-rainier-national-park-will-not-require-timed-entry-reservations-in-2026.htm",
+     "title": "NPS: Mount Rainier will not require timed entry in 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Mount Rainier National Park",
+   "pages": []
+  },
+  {
+   "id": "us.yosemite.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Yosemite National Park did not require an entrance reservation in 2026.",
+   "value": {
+    "text": "No entrance reservation in 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yose/planyourvisit/permitsandreservations.htm",
+     "title": "NPS: Yosemite permits and reservations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Yosemite National Park",
+   "pages": []
+  },
+  {
+   "id": "us.glacier.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Glacier National Park did not require vehicle reservations in 2026 but piloted a ticketed-only shuttle and three-hour timed parking at Logan Pass.",
+   "value": {
+    "text": "No vehicle reservation in 2026; Logan Pass shuttle ticketed"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/glac/planyourvisit/vehicle-reservations.htm",
+     "title": "NPS: Glacier vehicle reservations in 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Glacier National Park",
+   "pages": []
+  },
+  {
+   "id": "us.zion.angels-landing.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Hiking the chains section of Angels Landing in Zion requires a permit won by lottery; the seasonal lottery opens months ahead.",
+   "value": {
+    "text": "Permit lottery; chains section only"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
+     "title": "NPS: Angels Landing permits and hiking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Zion Angels Landing",
+   "pages": []
+  },
+  {
+   "id": "us.zion.angels-landing.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "An Angels Landing lottery application costs US$6 and is non-refundable.",
+   "value": {
+    "text": "US$6 per application"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
+     "title": "NPS: Angels Landing permits and hiking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Zion Angels Landing",
+   "pages": []
+  },
+  {
+   "id": "us.zion.angels-landing.reserve-rule-id",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Angels Landing permits are not transferable, and hikers may be asked to show the permit confirmation and identification on the trail.",
+   "value": {
+    "text": "Permit non-transferable; ID may be checked"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
+     "title": "NPS: Angels Landing permits and hiking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Zion Angels Landing",
+   "pages": []
+  },
+  {
+   "id": "us.half-dome.reserve-quota",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Half Dome allows a maximum of 300 hikers a day beyond the base of the subdome, about 225 day hikers and 75 backpackers.",
+   "value": {
+    "text": "300 a day (about 225 day hikers, 75 backpackers)"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm",
+     "title": "NPS: Half Dome permits for day hikers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Half Dome",
+   "pages": []
+  },
+  {
+   "id": "us.half-dome.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A permit is required to hike Half Dome seven days a week when the cables are up; day-hiker permits are won by lottery, with a preseason lottery applied for in March.",
+   "value": {
+    "text": "Permit required daily; preseason lottery 1-31 March"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm",
+     "title": "NPS: Half Dome permits for day hikers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Half Dome",
+   "pages": []
+  },
+  {
+   "id": "us.half-dome.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Half Dome day-hiker permits cost US$10 per application plus US$10 per person once a permit is awarded.",
+   "value": {
+    "text": "US$10 per application plus US$10 per person"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm",
+     "title": "NPS: Half Dome permits for day hikers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Half Dome",
    "pages": []
   },
   {
