@@ -3,7 +3,7 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4289,
+ "count": 4352,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -8471,6 +8471,90 @@
    ]
   },
   {
+   "id": "cn.forbidden-city.reserve-rule-no-onsite",
+   "place": "China",
+   "topic": "place",
+   "claim": "The Palace Museum in Beijing does not sell tickets on the day of the visit, so tickets must be booked in advance.",
+   "value": {
+    "text": "No same-day tickets"
+   },
+   "sources": [
+    {
+     "url": "https://intl.dpm.org.cn/visit.html",
+     "title": "The Palace Museum (Beijing): Visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Forbidden City (Palace Museum)",
+   "pages": []
+  },
+  {
+   "id": "cn.forbidden-city.reserve-rule-passport",
+   "place": "China",
+   "topic": "place",
+   "claim": "Foreign visitors to the Palace Museum in Beijing must provide passport numbers when booking online.",
+   "value": {
+    "text": "Passport number when booking"
+   },
+   "sources": [
+    {
+     "url": "https://intl.dpm.org.cn/visit.html",
+     "title": "The Palace Museum (Beijing): Visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Forbidden City (Palace Museum)",
+   "pages": []
+  },
+  {
+   "id": "cn.forbidden-city.reserve-rule-closed-monday",
+   "place": "China",
+   "topic": "place",
+   "claim": "The Palace Museum is open Tuesday to Sunday throughout the year and on Mondays that are national holidays.",
+   "value": {
+    "text": "Closed Mondays (except holidays)"
+   },
+   "sources": [
+    {
+     "url": "https://intl.dpm.org.cn/visit.html",
+     "title": "The Palace Museum (Beijing): Visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Forbidden City (Palace Museum)",
+   "pages": []
+  },
+  {
+   "id": "cn.forbidden-city.reserve-fee",
+   "place": "China",
+   "topic": "place",
+   "claim": "The Palace Museum entrance is CNY 60 in the high season (1 April to 31 October) and CNY 40 in the low season (1 November to 31 March).",
+   "value": {
+    "text": "CNY 60 high / CNY 40 low"
+   },
+   "sources": [
+    {
+     "url": "https://intl.dpm.org.cn/visit.html",
+     "title": "The Palace Museum (Beijing): Visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Forbidden City (Palace Museum)",
+   "pages": []
+  },
+  {
    "id": "co.nomad.income",
    "place": "Colombia",
    "topic": "visa-long",
@@ -9365,6 +9449,48 @@
    "recheck_days": 90,
    "note": "",
    "site": "Plitvice Lakes",
+   "pages": []
+  },
+  {
+   "id": "hr.dubrovnik-walls.reserve-rule-open-days",
+   "place": "Croatia",
+   "topic": "place",
+   "claim": "The Dubrovnik City Walls are open every day of the year except Christmas Day (25 December).",
+   "value": {
+    "text": "Closed only 25 Dec"
+   },
+   "sources": [
+    {
+     "url": "https://www.citywallsdubrovnik.hr/faq/",
+     "title": "Dubrovnik City Walls (Society of Friends of Dubrovnik Antiquities): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Dubrovnik City Walls",
+   "pages": []
+  },
+  {
+   "id": "hr.dubrovnik-walls.reserve-reservation",
+   "place": "Croatia",
+   "topic": "place",
+   "claim": "Dubrovnik City Walls tickets can be bought in advance through the official webshop of the Society of Friends of Dubrovnik Antiquities.",
+   "value": {
+    "text": "Advance tickets via official webshop"
+   },
+   "sources": [
+    {
+     "url": "https://www.citywallsdubrovnik.hr/faq/",
+     "title": "Dubrovnik City Walls (Society of Friends of Dubrovnik Antiquities): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Dubrovnik City Walls",
    "pages": []
   },
   {
@@ -17933,6 +18059,111 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.louvre.reserve-reservation",
+   "place": "France",
+   "topic": "place",
+   "claim": "The Louvre requires a reservation for all visitors from 19 December 2026 to 4 January 2027, except listed cardholders.",
+   "value": {
+    "text": "Reservation required 19 Dec-4 Jan"
+   },
+   "sources": [
+    {
+     "url": "https://www.louvre.fr/en/visit/hours-admission",
+     "title": "Louvre Museum: Hours and admission",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "site": "Louvre",
+   "pages": []
+  },
+  {
+   "id": "fr.louvre.reserve-rule-closed-days",
+   "place": "France",
+   "topic": "place",
+   "claim": "The Louvre is closed on 1 January, 1 May and 25 December, and remains open on other public holidays unless they fall on a Tuesday.",
+   "value": {
+    "text": "Closed 1 Jan, 1 May, 25 Dec"
+   },
+   "sources": [
+    {
+     "url": "https://www.louvre.fr/en/visit/hours-admission",
+     "title": "Louvre Museum: Hours and admission",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Louvre",
+   "pages": []
+  },
+  {
+   "id": "fr.louvre.reserve-rule-last-entry",
+   "place": "France",
+   "topic": "place",
+   "claim": "Last entry at the Louvre is 1 hour before closing, and exits are final.",
+   "value": {
+    "text": "Last entry 1 h before closing"
+   },
+   "sources": [
+    {
+     "url": "https://www.louvre.fr/en/visit/hours-admission",
+     "title": "Louvre Museum: Hours and admission",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Louvre",
+   "pages": []
+  },
+  {
+   "id": "fr.versailles.reserve-reservation",
+   "place": "France",
+   "topic": "place",
+   "claim": "All visitors to the Palace of Versailles must book a time slot; admission within half an hour of the slot is guaranteed only for tickets bought online.",
+   "value": {
+    "text": "Time slot required"
+   },
+   "sources": [
+    {
+     "url": "https://en.chateauversailles.fr/plan-your-visit/tickets-and-prices",
+     "title": "Palace of Versailles: Tickets and prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Palace of Versailles",
+   "pages": []
+  },
+  {
+   "id": "fr.versailles.reserve-rule-free-entry",
+   "place": "France",
+   "topic": "place",
+   "claim": "Visitors eligible for free admission to Versailles (under 18, or under 26 residing in the EU) must still book a time slot online.",
+   "value": {
+    "text": "Free entry still needs a slot"
+   },
+   "sources": [
+    {
+     "url": "https://en.chateauversailles.fr/plan-your-visit/tickets-and-prices",
+     "title": "Palace of Versailles: Tickets and prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Palace of Versailles",
    "pages": []
   },
   {
@@ -27616,6 +27847,90 @@
    "pages": []
   },
   {
+   "id": "in.taj-mahal.reserve-rule-closed-friday",
+   "place": "India",
+   "topic": "place",
+   "claim": "The Taj Mahal in Agra is closed to visitors on Fridays and open the other days of the week.",
+   "value": {
+    "text": "Closed Fridays"
+   },
+   "sources": [
+    {
+     "url": "https://www.tajmahal.gov.in/",
+     "title": "Taj Mahal official website (Government of Uttar Pradesh)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Taj Mahal",
+   "pages": []
+  },
+  {
+   "id": "in.taj-mahal.reserve-rule-hours",
+   "place": "India",
+   "topic": "place",
+   "claim": "Visiting hours at the Taj Mahal run from 30 minutes before sunrise up to 30 minutes before sunset.",
+   "value": {
+    "text": "Sunrise-30 min to sunset-30 min"
+   },
+   "sources": [
+    {
+     "url": "https://www.tajmahal.gov.in/",
+     "title": "Taj Mahal official website (Government of Uttar Pradesh)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Taj Mahal",
+   "pages": []
+  },
+  {
+   "id": "in.taj-mahal.reserve-reservation",
+   "place": "India",
+   "topic": "place",
+   "claim": "Taj Mahal entry tickets can be bought online through the Archaeological Survey of India website, and window ticketing is also available.",
+   "value": {
+    "text": "Online (ASI) or window"
+   },
+   "sources": [
+    {
+     "url": "https://www.tajmahal.gov.in/",
+     "title": "Taj Mahal official website (Government of Uttar Pradesh)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Taj Mahal",
+   "pages": []
+  },
+  {
+   "id": "in.taj-mahal.reserve-rule-drones-tripods",
+   "place": "India",
+   "topic": "place",
+   "claim": "Drones are strictly prohibited in and around the Taj Mahal, and tripods are not allowed inside without permission from the Archaeological Survey of India.",
+   "value": {
+    "text": "No drones; tripods need permission"
+   },
+   "sources": [
+    {
+     "url": "https://www.tajmahal.gov.in/",
+     "title": "Taj Mahal official website (Government of Uttar Pradesh)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Taj Mahal",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -35137,6 +35452,153 @@
    "recheck_days": 90,
    "note": "",
    "site": "Pompeii",
+   "pages": []
+  },
+  {
+   "id": "it.colosseum.reserve-reservation",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Colosseum tickets require reservation of an entry time slot, with sales opening 30 days before the visit.",
+   "value": {
+    "text": "Time slot compulsory; sales 30 days ahead"
+   },
+   "sources": [
+    {
+     "url": "https://parcocolosseo.it/en/info/opening-times-and-tickets/",
+     "title": "Parco archeologico del Colosseo: Opening times and tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Colosseum",
+   "pages": []
+  },
+  {
+   "id": "it.colosseum.reserve-rule-free-days",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Admission to the Colosseum archaeological park is free on the first Sunday of the month and on 25 April, 2 June and 4 November.",
+   "value": {
+    "text": "Free first Sunday + 3 dates"
+   },
+   "sources": [
+    {
+     "url": "https://parcocolosseo.it/en/info/opening-times-and-tickets/",
+     "title": "Parco archeologico del Colosseo: Opening times and tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Colosseum",
+   "pages": []
+  },
+  {
+   "id": "it.colosseum.reserve-rule-closed-days",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Colosseum archaeological park is closed on 25 December 2026 and 1 January 2027.",
+   "value": {
+    "text": "Closed 25 Dec, 1 Jan"
+   },
+   "sources": [
+    {
+     "url": "https://parcocolosseo.it/en/info/opening-times-and-tickets/",
+     "title": "Parco archeologico del Colosseo: Opening times and tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Colosseum",
+   "pages": []
+  },
+  {
+   "id": "it.colosseum.reserve-rule-arena-ticket",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Full Experience ticket covering the Colosseum underground and arena is valid for 2 consecutive days, while the standard Colosseum ticket excludes the arena.",
+   "value": {
+    "text": "Arena ticket valid 2 days"
+   },
+   "sources": [
+    {
+     "url": "https://parcocolosseo.it/en/info/opening-times-and-tickets/",
+     "title": "Parco archeologico del Colosseo: Opening times and tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Colosseum",
+   "pages": []
+  },
+  {
+   "id": "it.last-supper.reserve-reservation",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Reservation is always mandatory for all types of tickets to Leonardo's Last Supper in Milan.",
+   "value": {
+    "text": "Reservation always mandatory"
+   },
+   "sources": [
+    {
+     "url": "https://cenacolovinciano.org/en/",
+     "title": "Museo del Cenacolo Vinciano: official website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Last Supper (Milan)",
+   "pages": []
+  },
+  {
+   "id": "it.uffizi.reserve-rule-vasari-named",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Uffizi plus Vasari Corridor ticket is nominative, personal and non-transferable, with mandatory reservation, and non-refundable.",
+   "value": {
+    "text": "Named, reservation mandatory"
+   },
+   "sources": [
+    {
+     "url": "https://www.uffizi.it/en/tickets",
+     "title": "Gallerie degli Uffizi: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Uffizi Gallery",
+   "pages": []
+  },
+  {
+   "id": "it.uffizi.reserve-fee",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The regular Uffizi single named ticket costs 25 euro bought on the day and 29 euro bought before the date of entry.",
+   "value": {
+    "text": "EUR 25 on the day / EUR 29 advance"
+   },
+   "sources": [
+    {
+     "url": "https://www.uffizi.it/en/tickets",
+     "title": "Gallerie degli Uffizi: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Uffizi Gallery",
    "pages": []
   },
   {
@@ -47143,6 +47605,237 @@
    "pages": []
   },
   {
+   "id": "jp.ghibli-museum.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "All admission to the Ghibli Museum in Mitaka is by advance reservation only, with no reservation or ticket purchase at the museum.",
+   "value": {
+    "text": "Advance reservation only"
+   },
+   "sources": [
+    {
+     "url": "https://www.ghibli-museum.jp/en/tickets/",
+     "title": "Ghibli Museum, Mitaka: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Ghibli Museum",
+   "pages": []
+  },
+  {
+   "id": "jp.ghibli-museum.reserve-rule-sale-date",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Ghibli Museum tickets for a given month go on sale at 10 a.m. JST on the 10th of the month before.",
+   "value": {
+    "text": "10th, 10 a.m. JST, month before"
+   },
+   "sources": [
+    {
+     "url": "https://www.ghibli-museum.jp/en/tickets/",
+     "title": "Ghibli Museum, Mitaka: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Ghibli Museum",
+   "pages": []
+  },
+  {
+   "id": "jp.ghibli-museum.reserve-rule-resale",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Ghibli Museum does not allow tickets to be purchased for resale.",
+   "value": {
+    "text": "No resale"
+   },
+   "sources": [
+    {
+     "url": "https://www.ghibli-museum.jp/en/tickets/",
+     "title": "Ghibli Museum, Mitaka: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Ghibli Museum",
+   "pages": []
+  },
+  {
+   "id": "jp.teamlab-planets.reserve-rule-no-onsite",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "teamLab Planets TOKYO does not sell tickets on site, so tickets must be bought in advance.",
+   "value": {
+    "text": "Not sold on site"
+   },
+   "sources": [
+    {
+     "url": "https://www.teamlab.art/e/planets/",
+     "title": "teamLab Planets TOKYO: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "teamLab Planets TOKYO",
+   "pages": []
+  },
+  {
+   "id": "jp.teamlab-planets.reserve-rule-change",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Tickets bought through the teamLab Planets TOKYO Ticket Store can be changed up to 3 times, no later than 2 hours before the admission time.",
+   "value": {
+    "text": "Change up to 3 times, 2 h before"
+   },
+   "sources": [
+    {
+     "url": "https://www.teamlab.art/e/planets/",
+     "title": "teamLab Planets TOKYO: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "teamLab Planets TOKYO",
+   "pages": []
+  },
+  {
+   "id": "jp.katsura-villa.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Visiting Katsura Imperial Villa in Kyoto requires a guided tour, and the tour must be applied for in advance because capacity is limited.",
+   "value": {
+    "text": "Guided tour, apply in advance"
+   },
+   "sources": [
+    {
+     "url": "https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/visit",
+     "title": "Imperial Household Agency: Katsura Imperial Villa visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Katsura Imperial Villa",
+   "pages": []
+  },
+  {
+   "id": "jp.katsura-villa.reserve-rule-english-slots",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Katsura Imperial Villa has English guided tour time slots for foreign visitors only, at 9:20, 11:20, 13:20, 15:20 and 16:20.",
+   "value": {
+    "text": "English tours 5 slots daily"
+   },
+   "sources": [
+    {
+     "url": "https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/visit",
+     "title": "Imperial Household Agency: Katsura Imperial Villa visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Katsura Imperial Villa",
+   "pages": []
+  },
+  {
+   "id": "jp.shugakuin-villa.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Visiting Shugakuin Imperial Villa in Kyoto requires a guided tour, and the tour must be applied for in advance because capacity is limited.",
+   "value": {
+    "text": "Guided tour, apply in advance"
+   },
+   "sources": [
+    {
+     "url": "https://kyoto-gosho.kunaicho.go.jp/en/shugakuin-rikyu/visit",
+     "title": "Imperial Household Agency: Shugakuin Imperial Villa visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Shugakuin Imperial Villa",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto-imperial-palace.reserve-rule-open",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Kyoto Imperial Palace is open to all visitors and no advance application is needed (unlike Katsura, Shugakuin and Sento).",
+   "value": {
+    "text": "No application needed"
+   },
+   "sources": [
+    {
+     "url": "https://sankan.kunaicho.go.jp/english/",
+     "title": "Imperial Household Agency: Visit Guide for the Imperial Palace and Kyoto palaces",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Kyoto Imperial Palace",
+   "pages": []
+  },
+  {
+   "id": "jp.imperial-palace-tokyo.reserve-rule-window",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Online advance applications for the Tokyo Imperial Palace guided tour open at 5.00 a.m. JST on the 1st of the month before the visit.",
+   "value": {
+    "text": "Opens 1st of prior month, 5 a.m. JST"
+   },
+   "sources": [
+    {
+     "url": "https://sankan.kunaicho.go.jp/english/",
+     "title": "Imperial Household Agency: Visit Guide for the Imperial Palace and Kyoto palaces",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Imperial Palace (Tokyo) guided tour",
+   "pages": []
+  },
+  {
+   "id": "jp.imperial-palace-tokyo.reserve-quota",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Tokyo Imperial Palace tour has walk-in registration at Kikyo-mon Gate, first come first served, 300 tickets, one ticket per person, with a valid ID.",
+   "value": {
+    "text": "300 walk-in tickets"
+   },
+   "sources": [
+    {
+     "url": "https://sankan.kunaicho.go.jp/english/",
+     "title": "Imperial Household Agency: Visit Guide for the Imperial Palace and Kyoto palaces",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Imperial Palace (Tokyo) guided tour",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -55153,6 +55846,90 @@
    "pages": []
   },
   {
+   "id": "nl.anne-frank-house.reserve-reservation",
+   "place": "Netherlands",
+   "topic": "place",
+   "claim": "The Anne Frank House can only be visited with a ticket bought online for a specific time slot, including children and discount-card holders.",
+   "value": {
+    "text": "Online timed ticket only"
+   },
+   "sources": [
+    {
+     "url": "https://www.annefrank.org/en/museum/tickets/",
+     "title": "Anne Frank House: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Anne Frank House",
+   "pages": []
+  },
+  {
+   "id": "nl.anne-frank-house.reserve-rule-sale-date",
+   "place": "Netherlands",
+   "topic": "place",
+   "claim": "Anne Frank House tickets are released every Tuesday at 10am CET for visits six weeks later.",
+   "value": {
+    "text": "Tuesdays 10am CET, 6 weeks ahead"
+   },
+   "sources": [
+    {
+     "url": "https://www.annefrank.org/en/museum/tickets/",
+     "title": "Anne Frank House: Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Anne Frank House",
+   "pages": []
+  },
+  {
+   "id": "nl.van-gogh-museum.reserve-reservation",
+   "place": "Netherlands",
+   "topic": "place",
+   "claim": "Van Gogh Museum tickets are available online only, and all visitors need a ticket with a start time.",
+   "value": {
+    "text": "Online only, timed"
+   },
+   "sources": [
+    {
+     "url": "https://www.vangoghmuseum.nl/en/plan-your-visit/tickets",
+     "title": "Van Gogh Museum: Tickets and ticket prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Van Gogh Museum",
+   "pages": []
+  },
+  {
+   "id": "nl.van-gogh-museum.reserve-fee",
+   "place": "Netherlands",
+   "topic": "place",
+   "claim": "Van Gogh Museum admission is 25 euro per person, free for under-18s.",
+   "value": {
+    "text": "EUR 25"
+   },
+   "sources": [
+    {
+     "url": "https://www.vangoghmuseum.nl/en/plan-your-visit/tickets",
+     "title": "Van Gogh Museum: Tickets and ticket prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Van Gogh Museum",
+   "pages": []
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -55752,6 +56529,69 @@
    "recheck_days": 90,
    "note": "",
    "site": "Milford Track",
+   "pages": []
+  },
+  {
+   "id": "nz.tongariro-crossing.reserve-reservation",
+   "place": "New Zealand",
+   "topic": "place",
+   "claim": "The Department of Conservation recommends booking for anyone using any part of the Tongariro Alpine Crossing, at no cost to book.",
+   "value": {
+    "text": "Booking recommended, free"
+   },
+   "sources": [
+    {
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/",
+     "title": "Department of Conservation: Tongariro Alpine Crossing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Tongariro Alpine Crossing",
+   "pages": []
+  },
+  {
+   "id": "nz.tongariro-crossing.reserve-rule-parking",
+   "place": "New Zealand",
+   "topic": "place",
+   "claim": "Parking at the Tongariro Alpine Crossing road-ends is limited to a 4-hour maximum, and DOC suggests booking a shuttle.",
+   "value": {
+    "text": "4 h parking maximum"
+   },
+   "sources": [
+    {
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/",
+     "title": "Department of Conservation: Tongariro Alpine Crossing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Tongariro Alpine Crossing",
+   "pages": []
+  },
+  {
+   "id": "nz.tongariro-crossing.reserve-rule-shuttle",
+   "place": "New Zealand",
+   "topic": "place",
+   "claim": "A track booking is needed to use a shuttle or guided walk service on the Tongariro Alpine Crossing.",
+   "value": {
+    "text": "Track booking needed for shuttle"
+   },
+   "sources": [
+    {
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/",
+     "title": "Department of Conservation: Tongariro Alpine Crossing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Tongariro Alpine Crossing",
    "pages": []
   },
   {
@@ -64163,6 +65003,90 @@
    "pages": []
   },
   {
+   "id": "es.park-guell.reserve-rule-visitor-cap",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Access to Park Güell in Barcelona is limited to 1400 visitors per hour.",
+   "value": {
+    "text": "1,400 visitors per hour"
+   },
+   "sources": [
+    {
+     "url": "https://parkguell.barcelona/en/planning-your-visit/faqs",
+     "title": "Park Güell official website: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Park Güell",
+   "pages": []
+  },
+  {
+   "id": "es.park-guell.reserve-reservation",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Park Güell tickets are nominal, personal and non-transferable, and online booking lets you pick a date and time slot up to three months ahead.",
+   "value": {
+    "text": "Named timed ticket; book up to 3 months ahead"
+   },
+   "sources": [
+    {
+     "url": "https://parkguell.barcelona/en/planning-your-visit/faqs",
+     "title": "Park Güell official website: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Park Güell",
+   "pages": []
+  },
+  {
+   "id": "es.park-guell.reserve-rule-max-tickets",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "A person can buy a maximum of 7 Park Güell tickets per transaction.",
+   "value": {
+    "text": "7 tickets per transaction"
+   },
+   "sources": [
+    {
+     "url": "https://parkguell.barcelona/en/planning-your-visit/faqs",
+     "title": "Park Güell official website: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Park Güell",
+   "pages": []
+  },
+  {
+   "id": "es.park-guell.reserve-rule-groups",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Groups of 8 or more people must register and book in the organised groups section for Park Güell.",
+   "value": {
+    "text": "Groups of 8+ must book separately"
+   },
+   "sources": [
+    {
+     "url": "https://parkguell.barcelona/en/planning-your-visit/faqs",
+     "title": "Park Güell official website: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Park Güell",
+   "pages": []
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -68997,6 +69921,90 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.grand-palace.reserve-fee",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "Foreign visitors pay 500 baht for the Grand Palace in Bangkok, including Wat Phra Kaew; tickets are sold from 8:30 to 15:30.",
+   "value": {
+    "text": "500 baht"
+   },
+   "sources": [
+    {
+     "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+     "title": "The Grand Palace (Bureau of the Royal Household): Practical Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Grand Palace Bangkok",
+   "pages": []
+  },
+  {
+   "id": "th.grand-palace.reserve-rule-dress-code",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "The Grand Palace requires appropriate dress: sleeveless shirts, vests, see-through tops and short pants are on its list of clothes not allowed.",
+   "value": {
+    "text": "No sleeveless tops or short pants"
+   },
+   "sources": [
+    {
+     "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+     "title": "The Grand Palace (Bureau of the Royal Household): Practical Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Grand Palace Bangkok",
+   "pages": []
+  },
+  {
+   "id": "th.grand-palace.reserve-rule-drone",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "Flying a drone over the Grand Palace area in Bangkok is not allowed.",
+   "value": {
+    "text": "No drones"
+   },
+   "sources": [
+    {
+     "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+     "title": "The Grand Palace (Bureau of the Royal Household): Practical Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Grand Palace Bangkok",
+   "pages": []
+  },
+  {
+   "id": "th.grand-palace.reserve-rule-hours",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "The Grand Palace in Bangkok is open daily from 8:30 AM to 4:30 PM.",
+   "value": {
+    "text": "Daily 8:30-16:30"
+   },
+   "sources": [
+    {
+     "url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+     "title": "The Grand Palace (Bureau of the Royal Household): Practical Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Grand Palace Bangkok",
    "pages": []
   },
   {
@@ -77712,6 +78720,69 @@
    "recheck_days": 90,
    "note": "",
    "pass": "BritRail Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.stonehenge.reserve-rule-advance-booking",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Stonehenge tickets can be booked online until midnight the day before the visit to get the advance discount, and tickets are valid all day.",
+   "value": {
+    "text": "Book online to midnight day before"
+   },
+   "sources": [
+    {
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/prices-and-opening-times/",
+     "title": "English Heritage: Stonehenge prices and opening times",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Stonehenge",
+   "pages": []
+  },
+  {
+   "id": "gb.edinburgh-castle.reserve-rule-sell-out",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Edinburgh Castle tickets often sell out far in advance, especially over the summer, and online booking is advised to guarantee entry.",
+   "value": {
+    "text": "Book ahead in summer"
+   },
+   "sources": [
+    {
+     "url": "https://www.edinburghcastle.scot/plan-your-visit",
+     "title": "Edinburgh Castle (Historic Environment Scotland): Plan your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Edinburgh Castle",
+   "pages": []
+  },
+  {
+   "id": "gb.edinburgh-castle.reserve-rule-hours",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Edinburgh Castle is open from 9.30am daily.",
+   "value": {
+    "text": "Open from 9.30am daily"
+   },
+   "sources": [
+    {
+     "url": "https://www.edinburghcastle.scot/plan-your-visit",
+     "title": "Edinburgh Castle (Historic Environment Scotland): Plan your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Edinburgh Castle",
    "pages": []
   },
   {
@@ -90939,6 +92010,258 @@
    "recheck_days": 90,
    "note": "",
    "site": "Half Dome",
+   "pages": []
+  },
+  {
+   "id": "us.statue-of-liberty.reserve-rule-ferry",
+   "place": "United States",
+   "topic": "place",
+   "claim": "There is no NPS entrance fee for the Statue of Liberty and Ellis Island, but a ferry ticket from Statue City Cruises, the only NPS-authorized ferry provider, is required.",
+   "value": {
+    "text": "Ferry ticket required"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/stli/planyourvisit/fees.htm",
+     "title": "National Park Service: Statue of Liberty fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Statue of Liberty",
+   "pages": []
+  },
+  {
+   "id": "us.alcatraz.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The National Park Service charges no entrance fee for Alcatraz Island, but a ferry ticket from Alcatraz City Cruises is required to visit.",
+   "value": {
+    "text": "Ferry ticket required, no entrance fee"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/alca/planyourvisit/fees.htm",
+     "title": "National Park Service: Alcatraz fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Alcatraz",
+   "pages": []
+  },
+  {
+   "id": "us.alcatraz.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A ferry ticket must be bought to visit Alcatraz, and the National Park Service strongly recommends booking ahead.",
+   "value": {
+    "text": "Ferry ticket needed; book ahead"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/alca/planyourvisit/fees.htm",
+     "title": "National Park Service: Alcatraz fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Alcatraz",
+   "pages": []
+  },
+  {
+   "id": "us.yellowstone.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A private vehicle entrance pass for Yellowstone costs $35 and gives unlimited entry for seven consecutive days.",
+   "value": {
+    "text": "$35 per vehicle, 7 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yell/planyourvisit/fees.htm",
+     "title": "National Park Service: Yellowstone fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Yellowstone",
+   "pages": []
+  },
+  {
+   "id": "us.yellowstone.reserve-rule-pets",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Pets are not allowed on Yellowstone boardwalks, hiking trails, the backcountry or thermal areas.",
+   "value": {
+    "text": "No pets on trails or boardwalks"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yell/planyourvisit/pets.htm",
+     "title": "National Park Service: Yellowstone pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Yellowstone",
+   "pages": []
+  },
+  {
+   "id": "us.yellowstone.reserve-rule-wildlife-distance",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Visitors to Yellowstone must keep at least 100 yards (91 m) from bears and 25 yards (23 m) from other animals such as bison and elk.",
+   "value": {
+    "text": "100 yd from bears, 25 yd from other animals"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/yell/planyourvisit/safety.htm",
+     "title": "National Park Service: Yellowstone safety",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Yellowstone",
+   "pages": []
+  },
+  {
+   "id": "us.grand-canyon.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A private vehicle entrance pass for Grand Canyon National Park costs $35 and admits the vehicle and all passengers.",
+   "value": {
+    "text": "$35 per vehicle"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/grca/planyourvisit/fees.htm",
+     "title": "National Park Service: Grand Canyon fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Grand Canyon",
+   "pages": []
+  },
+  {
+   "id": "us.grand-canyon.reserve-rule-hermit-road",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Hermit Road at the Grand Canyon South Rim is closed to private vehicles from 1 March through 30 November 2026; the shuttle and commercial tours are the only motorised access.",
+   "value": {
+    "text": "Closed to private cars 1 Mar-30 Nov"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm",
+     "title": "National Park Service: Grand Canyon shuttle buses",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "site": "Grand Canyon",
+   "pages": []
+  },
+  {
+   "id": "us.grand-canyon-backcountry.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Grand Canyon backcountry permits cost $10 per permit or lottery application plus a nightly charge of $15 per person below the rim and $4 above the rim.",
+   "value": {
+    "text": "$10 + $15/person/night below rim"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+     "title": "National Park Service: Grand Canyon backcountry permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Grand Canyon backcountry",
+   "pages": []
+  },
+  {
+   "id": "us.havasupai.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Reservations are required before entering the Havasupai Indian Reservation, and reservation requests far exceed campground spaces.",
+   "value": {
+    "text": "Reservation required"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/grca/planyourvisit/havasupai.htm",
+     "title": "National Park Service: Havasupai Tribe Reservation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Havasupai",
+   "pages": []
+  },
+  {
+   "id": "us.havasupai.reserve-rule-no-day-hiking",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Day hiking to Supai and Mooney Falls is no longer permitted at Havasupai.",
+   "value": {
+    "text": "No day hikes"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/grca/planyourvisit/havasupai.htm",
+     "title": "National Park Service: Havasupai Tribe Reservation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Havasupai",
+   "pages": []
+  },
+  {
+   "id": "us.havasupai.reserve-rule-stay-length",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Havasupai campground and lodging reservations are based on three-day stays.",
+   "value": {
+    "text": "3-day stays"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/grca/planyourvisit/havasupai.htm",
+     "title": "National Park Service: Havasupai Tribe Reservation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Havasupai",
    "pages": []
   },
   {
