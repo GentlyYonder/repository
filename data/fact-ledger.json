@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4456,
+ "count": 4465,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -48866,6 +48866,132 @@
    "pages": []
   },
   {
+   "id": "jp.railpass.japan-rail-pass-price-ordinary",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "Japan Rail Pass Ordinary (Standard) car prices when purchased online on the official site: 7 days 50,000 yen, 14 days 80,000 yen, 21 days 100,000 yen for adults (children 25,000 / 40,000 / 50,000 yen); buying at an overseas agency costs more (7 days 53,000 yen).",
+   "value": {
+    "text": "7 days 50,000 yen, 14 days 80,000 yen, 21 days 100,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://japanrailpass.net/en/purchase/price/",
+     "title": "Types and prices | JAPAN RAIL PASS",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Japan Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.japan-rail-pass-price-green",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "Japan Rail Pass Green car prices when purchased online on the official site: 7 days 70,000 yen, 14 days 110,000 yen, 21 days 140,000 yen for adults (children 35,000 / 55,000 / 70,000 yen); overseas agencies charge more (7 days 74,000 yen).",
+   "value": {
+    "text": "7 days 70,000 yen, 14 days 110,000 yen, 21 days 140,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://japanrailpass.net/en/purchase/price/",
+     "title": "Types and prices | JAPAN RAIL PASS",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Japan Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-hiroshima-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West Kansai-Hiroshima Area Pass (5 days): adult 17,000 yen, child (6-11) 8,500 yen; prices are subject to change.",
+   "value": {
+    "text": "5 days 17,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+     "title": "Kansai-Hiroshima Pass | West Japan Railway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-Hiroshima Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-mini-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West Kansai Mini Pass (3 days): adult 3,000 yen, child (6-11) 1,500 yen; prices are subject to change.",
+   "value": {
+    "text": "3 days 3,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansaimini/",
+     "title": "Kansai Mini Pass | West Japan Railway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai Mini Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-mini-pass-eligibility",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The JR West Kansai Mini Pass is for foreign-passport holders entering Japan as a Temporary Visitor; Japanese nationals, including those with foreign permanent residence, cannot use it, and the passport must be shown to receive the pass.",
+   "value": {
+    "text": "Foreign passport + Temporary Visitor status"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansaimini/",
+     "title": "Kansai Mini Pass | West Japan Railway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai Mini Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-kyushu-rail-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR Kyushu Rail Pass adult prices: All Kyushu 3 days 22,000 yen, 5 days 24,000 yen, 7 days 26,000 yen; Northern Kyushu 3 days 15,000 yen, 5 days 17,000 yen; Southern Kyushu 3 days 12,000 yen (child half price).",
+   "value": {
+    "text": "All Kyushu 3 days 22,000 yen, 5 days 24,000 yen, 7 days 26,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrkyushu.co.jp/english/railpass/",
+     "title": "Find Your Pass | JR Kyushu",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Kyushu Rail Pass",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -69012,6 +69138,48 @@
    "pages": []
   },
   {
+   "id": "ch.railpass.swiss-travel-pass-price-adult",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "Swiss Travel Pass 2026 adult (25+) prices, valid 1 Jan - 31 Dec 2026: 3 days CHF 254 (2nd) / 405 (1st), 4 days 309 / 492, 6 days 399 / 634, 8 days 439 / 697, 15 days 499 / 787.",
+   "value": {
+    "text": "3 days CHF 254 (2nd class), 405 (1st)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mystsnet.com/all-in-one-travel-services-tickets-and-passes/swiss-travel-pass/",
+     "title": "Swiss Travel Pass | Swiss Travel System",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Swiss Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "ch.railpass.swiss-travel-pass-price-youth",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "Swiss Travel Pass 2026 youth (16-24) prices: 3 days CHF 179 (2nd) / 285 (1st), 4 days 218 / 346, 6 days 282 / 447, 8 days 311 / 492, 15 days 356 / 557.",
+   "value": {
+    "text": "3 days CHF 179 (2nd class), 285 (1st)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mystsnet.com/all-in-one-travel-services-tickets-and-passes/swiss-travel-pass/",
+     "title": "Swiss Travel Pass | Swiss Travel System",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Swiss Travel Pass",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -80843,6 +81011,27 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.britrail-pass-rule-durations",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "BritRail Great Britain Pass durations: Flexible 2, 3, 4 or 8 days valid within 1 month (15 days within 2 months); Consecutive 2, 3, 4, 8, 15, 22 days or 1 month.",
+   "value": {
+    "text": "Flexible 2-15 days; Consecutive 2 days-1 month"
+   },
+   "sources": [
+    {
+     "url": "https://www.britrail.com/britrail-passes/britrail-pass/",
+     "title": "BritRail Great Britain Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "BritRail Pass",
    "pages": []
   },
   {
