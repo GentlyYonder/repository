@@ -7,7 +7,7 @@
 <meta name="description" content="Free, dated data on tourist taxes, fees and entry rules: a one-line embed for your site and static JSON files, each fact with its official source and checked date. CC BY 4.0." />
 <link rel="canonical" href="https://gentlyyonder.com/developers.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css" />
+<link rel="stylesheet" href="style-v2.css?v=774e07de" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -26,8 +26,8 @@
 </head>
 <body>
 <!-- BEGIN global-nav (managed by add_global_nav.py) -->
-<a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root=""><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="all-guides.html">Guides</a><a href="globe.html">Destinations</a><a href="stay/index.html">Stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking</a><a href="articles/best-travel-esim-2026.html">eSIM</a><a href="articles/best-travel-insurance-2026.html">Insurance</a><a href="tools/index.html">Tools</a><a href="ready-score-pro.html">Pro</a></div><form action="search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
-<script defer="" src="js/gy-search.js"></script>
+<a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root=""><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="all-guides.html">Guides</a><a href="globe.html">Destinations</a><a href="stay/index.html">Stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking</a><a href="articles/best-travel-esim-2026.html">eSIM</a><a href="articles/best-travel-insurance-2026.html">Insurance</a><a href="tools/index.html">Tools</a><a href="field-notes.html">Field notes</a><a href="ready-score-pro.html">Pro</a></div><form action="search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
+<script defer="" src="js/gy-search.js?v=77c3a4b7"></script>
 <!-- END global-nav -->
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
@@ -48,13 +48,29 @@ site with one line of code, or read the same data as static JSON. It is free und
 <div id="gy-prev"></div>
 <p>The script is 2 KB, has no cookies or tracking, and draws plain HTML you can style. It reads the same file as the API below,
 so it updates when we publish. Works in any page that allows a script tag, including WordPress custom HTML blocks.</p>
-<h2 id="api">2. Read it as JSON</h2>
+<h2 id="rules">2. Embed a rule table for a place</h2>
+<p>The same works for our rule tables: duty-free allowances, driving rules, pet entry rules, digital nomad visas and, for
+hosts, short-term rental rules by city.</p>
+<p><label for="gy-t"><b>Table:</b></label> <select id="gy-t" style="font:inherit;padding:4px 6px"><option value="customs">Duty-free allowances</option><option value="driving">Driving rules</option><option value="pets">Pet travel rules</option><option value="visa-long">Digital nomad visas</option><option value="str">Short-term rental rules (by city)</option></select>
+<label for="gy-p" style="margin-left:12px"><b>Place:</b></label> <select id="gy-p" style="font:inherit;padding:4px 6px"></select></p>
+<pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px"><code id="gy-rcode"></code></pre>
+<p><button id="gy-rcopy" type="button" style="padding:6px 14px;border:1px solid #172033;background:#fff;border-radius:3px;cursor:pointer;font:inherit">Copy the code</button> <span id="gy-rok" aria-live="polite"></span></p>
+<div id="gy-rprev"></div>
+<script>(function(){var P={"customs": ["Australia", "Canada", "European Union", "Hong Kong", "Iceland", "Indonesia", "Japan", "Malaysia", "Mexico", "New Zealand", "Norway", "Philippines", "Singapore", "South Korea", "Switzerland", "Taiwan", "Türkiye", "United Arab Emirates", "United Kingdom"], "driving": ["Australia", "Austria", "Canada", "Croatia", "Czechia", "France", "Germany", "Iceland", "Italy", "Japan", "Mexico", "New Zealand", "Norway", "Slovenia", "South Korea", "Spain", "Switzerland", "Thailand", "United Kingdom"], "pets": ["Canada", "European Union", "Hong Kong", "Iceland", "Japan", "Mexico", "Norway", "Singapore", "Switzerland", "Taiwan", "United Arab Emirates", "United Kingdom"], "visa-long": ["Barbados", "Brazil", "Colombia", "Costa Rica", "Croatia", "Estonia", "Hungary", "Indonesia", "Japan", "Malaysia", "Philippines", "Portugal", "South Korea", "Spain", "Taiwan", "United Arab Emirates"], "str": ["Barcelona", "Berlin", "Dublin", "Edinburgh", "Honolulu", "Kyoto", "London", "Madrid", "Melbourne", "New York City", "Osaka", "Paris", "San Francisco", "Singapore", "Sydney", "Tokyo", "Vienna"]};var t=document.getElementById('gy-t'),p=document.getElementById('gy-p'),c=document.getElementById('gy-rcode'),v=document.getElementById('gy-rprev');
+function fill(){p.innerHTML=(P[t.value]||[]).map(function(x){return '<option>'+x+'</option>'}).join('');upd();}
+function upd(){var s='<div data-gy-rules="'+t.value+'" data-gy-place="'+p.value+'"></div>\n<script src="https://gentlyyonder.com/embed/rules.js" async></'+'script>';c.textContent=s;
+v.innerHTML='<div data-gy-rules="'+t.value+'" data-gy-place="'+p.value+'"></div>';var e=document.createElement('script');e.src='embed/rules.js?'+Date.now();document.body.appendChild(e);}
+t.onchange=fill;p.onchange=upd;fill();document.getElementById('gy-rcopy').onclick=function(){try{navigator.clipboard.writeText(c.textContent);document.getElementById('gy-rok').textContent='Copied.';
+if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catch(e){}};})();</script>
+<h2 id="api">3. Read it as JSON</h2>
 <ul>
 <li><a href="api/v1/index.json"><code>/api/v1/index.json</code></a>: the list of endpoints, the version and the licence.</li>
 <li><a href="api/v1/changes.json"><code>/api/v1/changes.json</code></a>: every dated change, oldest first.</li>
 <li><code>/api/v1/places/&lt;place&gt;.json</code>: every checked fact for one of 69 places (taxes, fares, transport, entry, prices, hotels), for example
 <a href="api/v1/places/japan.json"><code>japan.json</code></a>.</li>
 <li><a href="api/v1/ticket-prices.json"><code>/api/v1/ticket-prices.json</code></a>: dated ticket prices for major attractions, also shown on our <a href="tools/ticket-prices.html">price index</a>.</li>
+<li><code>/api/v1/topics/&lt;topic&gt;.json</code>: every checked rule for one table: <code>customs</code>, <code>driving</code>, <code>pets</code>, <code>visa-long</code> or <code>str</code>, for example
+<a href="api/v1/topics/str.json"><code>str.json</code></a>.</li>
 <li><a href="travel-changes.xml">RSS feed</a> of the changes, for feed readers and newsletter tools.</li>
 </ul>
 <p>Static files over HTTPS, no key, no rate limit beyond fair use; cache them for a day. CORS is open, so a browser can read them directly.</p>
@@ -73,7 +89,7 @@ so it updates when we publish. Works in any page that allows a script tag, inclu
  &quot;source&quot;: &quot;https://files.parisjetaime.com/pro/taxe-de-sejour-paris-2026.pdf&quot;,
  &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#fr.paris.tourist-tax-2026&quot;
 }</code></pre>
-<h2 id="terms">3. Licence, accuracy and updates</h2>
+<h2 id="terms">4. Licence, accuracy and updates</h2>
 <ul>
 <li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Credit "Gently Yonder" with a link to <a href="open-data.html">gentlyyonder.com/open-data.html</a> or the tracker.</li>
 <li>Every fact is rechecked against its source on a schedule; the <code>checked</code> date tells you when. Fixes are logged in public on our <a href="corrections.html">corrections page</a>.</li>
@@ -89,7 +105,7 @@ and tell us what you are building. If you put the embed or the data on your site
 <footer class="gy-footer">
 <div class="gy-footer-inner">
 <div class="gy-footer-brand"><a class="gy-footer-logo" href="index.html">Gently Yonder</a><p>An independent travel-preparation publication. We check what we publish against primary sources, and date every guide when it changes.</p></div>
-<nav aria-label="Footer" class="gy-footer-cols"><div class="gy-footer-col"><h2>Guides</h2><a href="all-guides.html">All guides</a><a href="stay/index.html">Where to stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking tours</a><a href="articles/best-travel-esim-2026.html">Travel eSIMs</a><a href="articles/best-travel-insurance-2026.html">Travel insurance</a><a href="index.html#map">Destinations</a></div><div class="gy-footer-col"><h2>Tools</h2><a href="tools/index.html">All tools</a><a href="index.html#ready">Ready Score</a><a href="checklist-generator.html">Checklist generator</a><a href="tools/stay-finder.html">Stay finder</a><a href="tools/ticket-prices.html">Ticket price index</a><a href="travel-changes.html">Rule changes 2027</a><a href="tools/esim-finder.html">eSIM finder</a><a href="gear.html">Gear directory</a></div><div class="gy-footer-col"><h2>About</h2><a href="promise.html">Our promise</a><a href="corrections.html">Corrections</a><a href="about.html">About Gently Yonder</a><a href="contact.html">Contact</a><a href="editors.html">Editors</a><a href="editorial.html">Editorial guidelines</a><a href="methodology.html">How we verify</a><a href="open-data.html">Open data</a><a href="partners.html">Partners (earn 25%)</a><a href="privacy.html">Privacy</a></div></nav>
+<nav aria-label="Footer" class="gy-footer-cols"><div class="gy-footer-col"><h2>Guides</h2><a href="all-guides.html">All guides</a><a href="stay/index.html">Where to stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking tours</a><a href="articles/best-travel-esim-2026.html">Travel eSIMs</a><a href="articles/best-travel-insurance-2026.html">Travel insurance</a><a href="index.html#map">Destinations</a></div><div class="gy-footer-col"><h2>Tools</h2><a href="tools/index.html">All tools</a><a href="index.html#ready">Ready Score</a><a href="checklist-generator.html">Checklist generator</a><a href="tools/stay-finder.html">Stay finder</a><a href="tools/ticket-prices.html">Ticket price index</a><a href="travel-changes.html">Rule changes 2027</a><a href="tools/esim-finder.html">eSIM finder</a><a href="gear.html">Gear directory</a></div><div class="gy-footer-col"><h2>About</h2><a href="promise.html">Our promise</a><a href="corrections.html">Corrections</a><a href="about.html">About Gently Yonder</a><a href="contact.html">Contact</a><a href="editors.html">Editors</a><a href="editorial.html">Editorial guidelines</a><a href="methodology.html">How we verify</a><a href="open-data.html">Open data</a><a href="field-notes.html">Field notes</a><a href="hosts.html">For hosts</a><a href="partners.html">Partners (earn 25%)</a><a href="privacy.html">Privacy</a></div></nav>
 </div>
 <div class="gy-footer-legal"><p>Disclosure: some links on this site are affiliate links. If you book or buy through them we may earn a commission, at no extra cost to you; it never decides what we recommend. As an Amazon Associate, Gently Yonder earns from qualifying purchases.</p><p>© 2026 Gently Yonder · <a href="https://x.com/GentlyYonder">@GentlyYonder</a></p></div>
 </footer>
@@ -99,6 +115,6 @@ function upd(){var v=c.value,k=Math.max(1,Math.min(20,parseInt(n.value||'6',10))
 code.textContent=s;prev.innerHTML='<div data-gy-changes="'+v+'" data-gy-limit="'+k+'"></div>';var e=document.createElement('script');e.src='embed/changes.js?'+Date.now();document.body.appendChild(e);}
 c.onchange=upd;n.onchange=upd;upd();document.getElementById('gy-copy').onclick=function(){try{navigator.clipboard.writeText(code.textContent);document.getElementById('gy-ok').textContent='Copied.';
 if(window.gtag)gtag('event','embed_code_copy',{place:c.value});}catch(e){}};})();</script>
-<script defer src="js/gy-reveal.js"></script>
+<script defer src="js/gy-reveal.js?v=013e8842"></script>
 </body>
 </html>

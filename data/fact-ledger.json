@@ -1489,6 +1489,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Sydney",
    "pages": []
   },
   {
@@ -1509,6 +1510,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Sydney",
    "pages": []
   },
   {
@@ -1529,6 +1531,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Melbourne",
    "pages": []
   },
   {
@@ -2580,6 +2583,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Vienna",
    "pages": []
   },
   {
@@ -2600,6 +2604,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Vienna",
    "pages": []
   },
   {
@@ -16827,6 +16832,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Paris",
    "pages": []
   },
   {
@@ -16852,6 +16858,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Paris",
    "pages": []
   },
   {
@@ -16872,6 +16879,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Paris",
    "pages": []
   },
   {
@@ -19802,6 +19810,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Berlin",
    "pages": []
   },
   {
@@ -19822,6 +19831,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Berlin",
    "pages": []
   },
   {
@@ -28218,6 +28228,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Dublin",
    "pages": []
   },
   {
@@ -28238,6 +28249,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Dublin",
    "pages": []
   },
   {
@@ -43837,6 +43849,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Tokyo",
    "pages": []
   },
   {
@@ -43857,6 +43870,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Osaka",
    "pages": []
   },
   {
@@ -43877,6 +43891,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Kyoto",
    "pages": []
   },
   {
@@ -43902,6 +43917,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Tokyo",
    "pages": []
   },
   {
@@ -43927,6 +43943,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Osaka",
    "pages": []
   },
   {
@@ -43947,6 +43964,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Kyoto",
    "pages": []
   },
   {
@@ -56251,6 +56269,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Singapore",
    "pages": []
   },
   {
@@ -56271,6 +56290,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Singapore",
    "pages": []
   },
   {
@@ -59954,6 +59974,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Madrid",
    "pages": []
   },
   {
@@ -59979,6 +60000,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Barcelona",
    "pages": []
   },
   {
@@ -72831,6 +72853,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "London",
    "pages": []
   },
   {
@@ -72851,6 +72874,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Edinburgh",
    "pages": []
   },
   {
@@ -72871,6 +72895,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Edinburgh",
    "pages": []
   },
   {
@@ -85341,6 +85366,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "New York City",
    "pages": []
   },
   {
@@ -85361,6 +85387,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "New York City",
    "pages": []
   },
   {
@@ -85381,6 +85408,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "San Francisco",
    "pages": []
   },
   {
@@ -85406,6 +85434,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "San Francisco",
    "pages": []
   },
   {
@@ -85426,6 +85455,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "San Francisco",
    "pages": []
   },
   {
@@ -85446,6 +85476,7 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "city": "Honolulu",
    "pages": []
   },
   {
