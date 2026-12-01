@@ -3,7 +3,7 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4461,
+ "count": 4459,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -1487,30 +1487,10 @@
    ]
   },
   {
-   "id": "au.syd.nye.shangrila-views-2026",
-   "place": "Australia",
-   "topic": "hotel",
-   "claim": "Shangri-La Sydney's New Year's Eve 2026 offer terms: minimum length of stay applies, full non-refundable non-transferable prepayment; Barangaroo rooms do not see the Bridge or Opera House, Opera City View rooms see the Opera House but not the Bridge, Harbour Bridge rooms and suites see Circular Quay and the Bridge; room allocation cannot be guaranteed.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.shangri-la.com/sydney/shangrila/offer-detail/rooms-suites/new-years-eve-2026/",
-     "title": "Shangri-La Sydney: New Year's Eve 2026",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-01",
-   "recheck_days": 21,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-sydney-new-years-eve.html"
-   ]
-  },
-  {
    "id": "au.syd.nye.yha-w-packages-2026",
    "place": "Australia",
    "topic": "hotel",
-   "claim": "YHA Sydney Harbour's NYE package: 7-night minimum, rooftop event 6.30pm-12.30am (18+), continental breakfast, prepaid non-refundable, rooftop limited to package holders after 4pm on 31 Dec. W Sydney's NYE offer: 2-night minimum including 31 Dec 2026, A$200 credit at 29/30, breakfast for two, prepaid non-refundable.",
+   "claim": "YHA Sydney Harbour's NYE package: 7-night minimum on all NYE bookings, adult-only rooftop event (18+) with a welcome drink, food and live music, full payment at booking and non-refundable, and the rooftop is limited to package holders from 4pm on 31 December 2026 to 7am on 1 January 2027. W Sydney's offer could not be re-checked (page returns 403).",
    "value": null,
    "sources": [
     {
@@ -1524,7 +1504,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-01",
+   "checked": "2026-12-01",
    "recheck_days": 21,
    "note": "",
    "pages": [
@@ -4095,7 +4075,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -4115,7 +4095,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -4255,7 +4235,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "Re-checked 2026-11-03: unchanged; LIESA still says the popular stands (Sectors 12 and 13) sale will be announced.",
    "pages": [
@@ -4567,7 +4547,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "The VFS portal (Cloudflare) blocked automated access, so the fee was confirmed only on the ministry pages (updated 10/04/2025 and 02/05/2024). Recheck on the portal before publishing.",
    "pages": [
@@ -21259,7 +21239,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -21284,7 +21264,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -21309,7 +21289,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -21329,7 +21309,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -21354,7 +21334,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -23973,7 +23953,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -23998,7 +23978,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -24073,7 +24053,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30300,7 +30280,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "Recheck in January 2027 for the full programme.",
    "pages": [
@@ -30325,7 +30305,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -30345,7 +30325,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -30365,7 +30345,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -30385,7 +30365,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -35051,7 +35031,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -38792,7 +38772,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-07",
+   "checked": "2026-12-01",
    "recheck_days": 45,
    "note": "",
    "pages": [
@@ -39074,9 +39054,14 @@
      "url": "https://www.hakubaescal.com/winter-en/information/2026/10/01/opening-date-announced-for-the-2026-27-season/",
      "title": "ABLE Hakuba GORYU: opening date announced for the 2026-27 season (1 October 2026)",
      "kind": "operator"
+    },
+    {
+     "url": "https://www.hakubagoryu.jp/en/information/news/11863/",
+     "title": "2026–27 Season Opening Date Announcement (Able Hakuba Goryu, new domain)",
+     "kind": "operator"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "Re-checked 2026-10-26: Goryu's announcement still gives 21 November.",
    "pages": [
@@ -39121,7 +39106,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "Re-checked 2026-10-26: the hotel's site says grand opening on 15 December 2026, reservations accepted.",
    "pages": [
@@ -39141,7 +39126,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-08",
+   "checked": "2026-12-01",
    "recheck_days": 45,
    "note": "Recheck in mid-November for the 2026-27 timetable; the page still showed the 2025-26 period.",
    "pages": [
@@ -39161,7 +39146,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-08",
+   "checked": "2026-12-01",
    "recheck_days": 45,
    "note": "Recheck when the 2026-27 timetable and fares are posted.",
    "pages": [
@@ -40930,7 +40915,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -40950,7 +40935,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "Bell times may still be last year's; recheck early December. 2027-01-01 is a Friday.",
    "pages": [
@@ -41141,7 +41126,7 @@
    "id": "jp.tokyo.new-year.hotel.keio-plaza",
    "place": "Japan",
    "topic": "hotel",
-   "claim": "Keio Plaza Hotel Tokyo (2-2-1 Nishi-Shinjuku) lists New Year 2027 plans of one to three nights between 31 Dec and 3 Jan, a countdown concert on the night of 31 Dec, New Year's Eve soba, an osechi breakfast on 1 Jan and dinner buffets on 31 Dec and 1 Jan; its example plan prices start at 594,000 yen.",
+   "claim": "Keio Plaza Hotel Tokyo (2-2-1 Nishi-Shinjuku) lists New Year 2027 plans of one to three nights between 31 Dec and 3 Jan, a countdown concert on the night of 31 Dec, New Year's Eve soba, an osechi breakfast on 1 Jan and dinner buffets on 31 Dec and 1 Jan; its per-room plan prices start from 141,000 yen (Plaza Standard, one guest, with breakfast) and run to 1,054,000 yen (Premier Grand Suite, two guests).",
    "value": null,
    "sources": [
     {
@@ -41150,7 +41135,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -41175,7 +41160,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -41195,7 +41180,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -54988,7 +54973,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-10-27",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "A coalition plan, not law: recheck for a council decision (gemeenteraad) before quoting as settled.",
    "pages": [
@@ -56338,7 +56323,7 @@
    "id": "nl.amsterdam.nye-2025-museumplein-show",
    "place": "Netherlands",
    "topic": "place",
-   "claim": "I amsterdam's New Year's Eve page (last updated 27 December 2025) described last year's plan: an electric fireworks display on Museumplein for up to 60,000 spectators, live acts from 23:00, countdown from 23:50, a children's programme from 19:00, and a Sloterplas show from 00:00 to 00:10.",
+   "claim": "I amsterdam's New Year's Eve page (last updated 27 November 2026) now describes the 2026-27 plan: an electric fireworks display on Museumplein for up to 60,000 spectators, live acts from 23:00, countdown from 23:50, the Electric Fireworks Junior children's programme from 19:00, and a Sloterplas show from 00:00 to 00:10.",
    "value": null,
    "sources": [
     {
@@ -56347,7 +56332,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-08",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -56367,7 +56352,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-08",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "Archive is the 2024-25 version; GVB's 2025-26 version could not be read.",
    "pages": [
@@ -56637,7 +56622,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-08",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61631,16 +61616,21 @@
    "id": "sg.nye.mbsc-edition",
    "place": "Singapore",
    "topic": "place",
-   "claim": "The Marina Bay Singapore Countdown 2026 edition ran on New Year's Eve 2025; the organiser's site had no page for the 31 December 2026 edition when checked on 5 November 2026.",
+   "claim": "The organiser's site now has a Marina Bay Singapore Countdown 2027 page (last updated 24 November 2026) for the New Year's Eve 2026 edition, themed Resonance; the 2026 edition page (for New Year's Eve 2025) now returns 404.",
    "value": null,
    "sources": [
     {
      "url": "https://www.marinabaycountdown.gov.sg/about/marina-bay-singapore-countdown-2026/",
      "title": "Marina Bay Singapore Countdown: About (last updated 26 November 2025)",
      "kind": "official"
+    },
+    {
+     "url": "https://www.marinabaycountdown.gov.sg/about/marina-bay-singapore-countdown-2027/",
+     "title": "Marina Bay Singapore Countdown 2027",
+     "kind": "official"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61721,7 +61711,7 @@
    "id": "sg.nye.road-closures",
    "place": "Singapore",
    "topic": "transport",
-   "claim": "Last year Bayfront Avenue, Esplanade Drive and part of Fullerton Road closed fully from 6pm on 31 December 2025 to 2am on 1 January 2026, with more roads around Marina Boulevard and Raffles Avenue closed from 10pm.",
+   "claim": "For the night of 31 December 2026 the Marina Bay Countdown road-closures page (last updated 1 December 2026) lists Bayfront Avenue towards Temasek Avenue as fully closed from 6pm on 31 December 2026 to 2am on 1 January 2027, further Bayfront Avenue, Esplanade Drive and Fullerton Road sections closed to the same time, Esplanade Drive towards Nicoll Highway fully closed from 9pm, and Raffles Avenue fully closed from 10pm.",
    "value": null,
    "sources": [
     {
@@ -61730,7 +61720,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61795,7 +61785,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -62005,7 +61995,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -69064,7 +69054,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "The City updates the event pages through November and December; recheck before 31 December. Re-checked 2026-10-26: unchanged; the schedule also lists 8.30pm pylon projections, 8.45pm Welcome to Country and 9.15pm Sydney Harbour Lights.",
    "pages": [
@@ -69095,7 +69085,7 @@
    "id": "syd.nye.vantage-points-2026",
    "place": "Sydney",
    "topic": "stat",
-   "claim": "The City lists 48 vantage points for 2026; Lower Bradfield Park's paid tickets go on sale at 9am on 7 October, the Opera House Forecourt's free tickets at 10am on 26 December, and Clark, Goat and Shark islands, Bradleys Head and Strickland Estate were sold out by 5 October.",
+   "claim": "The City now lists 49 vantage points for 2026; Lower Bradfield Park's paid tickets are sold out, the Opera House Forecourt's free tickets are listed for 10am on 26 December, and Clark, Goat and Shark islands and Strickland Estate show Sold Out.",
    "value": null,
    "sources": [
     {
@@ -69109,7 +69099,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-26",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "Re-checked 2026-10-26: Opera House Forecourt free tickets still from 10am 26 December.",
    "pages": [
@@ -73373,7 +73363,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -73393,27 +73383,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
-   "recheck_days": 7,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-dubai-new-years-eve.html"
-   ]
-  },
-  {
-   "id": "ae.dubai.nye.emaar-public-2025",
-   "place": "United Arab Emirates",
-   "topic": "place",
-   "claim": "Emaar's Downtown Dubai public viewing areas for the night of 31 December 2025 were free on a first-come, first-served basis with no tickets or badges, and Emaar said road closures would begin as early as 4 PM.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://mydubainewyear.emaar.com/en/public/",
-     "title": "Emaar: Public viewing areas (Emaar NYE 2026 page, event of 31 December 2025)",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-04",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -73433,7 +73403,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -73444,7 +73414,7 @@
    "id": "ae.dubai.nye.emaar-faq-2025",
    "place": "United Arab Emirates",
    "topic": "transport",
-   "claim": "Emaar's FAQ for the 2025 event said a hotel guest's badge is valid only for their own hotel and that the Metro to Dubai Mall would be operational but may close depending on crowd conditions.",
+   "claim": "Emaar's FAQ (now the 2026-27 edition, 'Emaar NYE 2027') says hotel access badges grant access to the booked venue only, not to Burj Park or other reserved areas, and that the Burj Khalifa/Dubai Mall Metro Station remains operational but may close at full capacity.",
    "value": null,
    "sources": [
     {
@@ -73453,7 +73423,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -73473,7 +73443,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -73493,7 +73463,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -75893,7 +75863,7 @@
    "id": "gb.london.nye.availability",
    "place": "United Kingdom",
    "topic": "place",
-   "claim": "On 20 November 2026 the Mayor's event page described the first of two ticket batches as on sale now and said the second batch would be released at 12 noon on Friday 20 November; live Ticketmaster availability was not checked.",
+   "claim": "On 1 December 2026 the Mayor's event page said tickets were released in two batches and the second and final batch was now on sale; live Ticketmaster availability was not checked.",
    "value": null,
    "sources": [
     {
@@ -75907,7 +75877,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "recheck_days": 3,
    "note": "Recheck for the second batch date and any sold-out notice; update the booking wording.",
    "pages": [
@@ -75958,7 +75928,7 @@
    "id": "gb.london.nye.tfl-2025-plan",
    "place": "United Kingdom",
    "topic": "transport",
-   "claim": "TfL had not published a 2026 New Year's Eve plan on 3 November 2026 (its major works and events calendar listed none for 31 December). Last year's release of 2 December 2025 said services would run all night apart from planned closures, some central stations might close at short notice or at busy times, some central buses would be diverted from about midday, some bridges would close to pedestrians and some Santander Cycles docking stations would be unavailable, and advised people not to travel to the Victoria Embankment area without a ticket; it did not mention free travel.",
+   "claim": "TfL's release of 2 December 2025 said services would run all night on New Year's Eve apart from planned closures, some central stations might close at short notice or at busy times, some central buses would be diverted from about midday, some bridges would close to pedestrians and some Santander Cycles docking stations would be unavailable, and advised people not to travel to the Victoria Embankment area without a ticket; it did not mention free travel. TfL's major works and events page for 31 December returned 404 on 1 December 2026, so no 2026 plan could be confirmed.",
    "value": null,
    "sources": [
     {
@@ -75972,7 +75942,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "Replace with TfL's 2026 plan when published.",
    "pages": [
@@ -87027,7 +86997,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-22",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -87047,7 +87017,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-22",
+   "checked": "2026-12-01",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -87313,7 +87283,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-29",
+   "checked": "2026-12-01",
    "recheck_days": 14,
    "note": "Easter 28 March 2027 and Ash Wednesday 10 February are the editors' arithmetic; New Orleans & Company matches 9 February.",
    "pages": [
@@ -87324,7 +87294,7 @@
    "id": "us.nola.mardi-gras.parade-list-2027",
    "place": "United States",
    "topic": "place",
-   "claim": "New Orleans & Company's 2027 parade list (read 28 Oct 2026) gives the krewes by date from 6 January to 9 February, and says 2027 parade dates and final routes are coming soon; the City's Mardi Gras page showed 'Stay tuned!' under upcoming parades.",
+   "claim": "New Orleans & Company's Mardi Gras 2027 parade schedule (read 1 Dec 2026) now lists each krewe's parade by date from 6 January to 9 February 2027 (Mardi Gras Day, 9 February 2027) and no longer says dates and routes are coming soon; the City's Mardi Gras page still showed 'Stay tuned!' under upcoming parades.",
    "value": null,
    "sources": [
     {
@@ -87338,7 +87308,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-01",
    "recheck_days": 7,
    "note": "Provisional list; recheck from mid-December and January for the final schedule and routes.",
    "pages": [
