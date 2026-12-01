@@ -3,7 +3,7 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4024,
+ "count": 4178,
  "facts": [
   {
    "id": "aw.tourist-levy",
@@ -234,6 +234,46 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
    ]
+  },
+  {
+   "id": "aw.nomad.length",
+   "place": "Aruba",
+   "topic": "visa-long",
+   "claim": "The Aruba Tourism Authority's One Happy Workation page (US site) gives a minimum stay of one week and a maximum of 90 days.",
+   "value": {
+    "text": "1 week to 90 days"
+   },
+   "sources": [
+    {
+     "url": "https://aruba.com/us/one-happy-workation",
+     "title": "Aruba Tourism Authority: One Happy Workation (US)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Programme is a visitor stay, not a visa.",
+   "pages": []
+  },
+  {
+   "id": "aw.nomad.eligibility",
+   "place": "Aruba",
+   "topic": "visa-long",
+   "claim": "On the US version of the One Happy Workation page, eligibility is stated for U.S. nationals with a valid passport.",
+   "value": {
+    "text": "U.S. nationals with a valid passport"
+   },
+   "sources": [
+    {
+     "url": "https://aruba.com/us/one-happy-workation",
+     "title": "Aruba Tourism Authority: One Happy Workation (US)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "US page only; other national sites differ.",
+   "pages": []
   },
   {
    "id": "au.gst.accommodation",
@@ -1535,6 +1575,48 @@
    "pages": []
   },
   {
+   "id": "au.byron-bay.str-cap",
+   "place": "Australia",
+   "topic": "str",
+   "claim": "In most of Byron Shire (NSW), non-hosted short-term rental under the exempt pathway is capped at 60 days a year, with two 365-day precincts.",
+   "value": {
+    "text": "60 nights a year (non-hosted)"
+   },
+   "sources": [
+    {
+     "url": "https://www.planning.nsw.gov.au/policy-and-legislation/housing/short-term-rental-accommodation/byron-shire",
+     "title": "NSW Planning: Short-term rental accommodation, Byron Shire",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Byron Bay",
+   "pages": []
+  },
+  {
+   "id": "au.byron-bay.str-change",
+   "place": "Australia",
+   "topic": "str",
+   "claim": "Byron Shire's 60-day cap on non-hosted short-term rental took effect on 23 September 2024.",
+   "value": {
+    "text": "60-day cap from 23 Sep 2024"
+   },
+   "sources": [
+    {
+     "url": "https://www.planning.nsw.gov.au/policy-and-legislation/housing/short-term-rental-accommodation/byron-shire",
+     "title": "NSW Planning: Short-term rental accommodation, Byron Shire",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Byron Bay",
+   "pages": []
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -2646,6 +2728,46 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-the-bahamas.html"
    ]
+  },
+  {
+   "id": "bs.nomad.length",
+   "place": "The Bahamas",
+   "topic": "visa-long",
+   "claim": "The Bahamas Extended Access Travel Stay (BEATS) FAQ describes a permit that expires 12 months from issue, with annual renewals considered for up to three years.",
+   "value": {
+    "text": "12 months, renewable up to 3 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.bahamasbeats.com/faq",
+     "title": "Bahamas BEATS (official programme site): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bs.nomad.fee",
+   "place": "The Bahamas",
+   "topic": "visa-long",
+   "claim": "The BEATS FAQ lists a total of $1,025 USD for an individual professional applicant (application fee $25 plus permit fee $1,000).",
+   "value": {
+    "text": "$1,025 USD for one professional"
+   },
+   "sources": [
+    {
+     "url": "https://www.bahamasbeats.com/faq",
+     "title": "Bahamas BEATS (official programme site): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "bkk.arrivals-2025",
@@ -4734,6 +4856,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "br.nomad.length",
+   "place": "Brazil",
+   "topic": "visa-long",
+   "claim": "The Brazilian Embassy in Doha lists initial residence of up to 1 year for digital nomads (RN 45/2021).",
+   "value": {
+    "text": "Up to 1 year initially"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/embaixada-doha/english/vitem-xiv-digital-nomad",
+     "title": "Brazilian Embassy in Doha: VITEM XIV Digital Nomad",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Embassy page; a second year may be renewed per Helsinki embassy page.",
    "pages": []
   },
   {
@@ -6907,6 +7049,111 @@
    "pages": []
   },
   {
+   "id": "ca.toronto.str-cap",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Toronto, an operator registered for entire-unit short-term rentals may rent the home for at most 180 nights per calendar year.",
+   "value": {
+    "text": "180 nights a year (entire home)"
+   },
+   "sources": [
+    {
+     "url": "https://www.toronto.ca/community-people/housing-shelter/rental-housing-rights-information/short-term-rentals/short-term-rental-operators-hosts/",
+     "title": "City of Toronto: Short-Term Rental Operators/Hosts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Toronto",
+   "pages": []
+  },
+  {
+   "id": "ca.toronto.str-registration",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Toronto, short-term rentals are permitted only in a principal residence, and operators must register with the City.",
+   "value": {
+    "text": "City registration; principal residence only"
+   },
+   "sources": [
+    {
+     "url": "https://www.toronto.ca/community-people/housing-shelter/rental-housing-rights-information/short-term-rentals/short-term-rental-operators-hosts/",
+     "title": "City of Toronto: Short-Term Rental Operators/Hosts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Toronto",
+   "pages": []
+  },
+  {
+   "id": "ca.toronto.str-tax",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "Toronto operators must collect and remit a 6% Municipal Accommodation Tax on short-term rentals of less than 28 consecutive days.",
+   "value": {
+    "text": "6% Municipal Accommodation Tax"
+   },
+   "sources": [
+    {
+     "url": "https://www.toronto.ca/community-people/housing-shelter/rental-housing-rights-information/short-term-rentals/short-term-rental-operators-hosts/",
+     "title": "City of Toronto: Short-Term Rental Operators/Hosts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Toronto",
+   "pages": []
+  },
+  {
+   "id": "ca.montreal.str-cap",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Montreal, a principal residence may be rented to tourists only from 10 June to 10 September, for stays of 31 days or less.",
+   "value": {
+    "text": "10 June to 10 September only"
+   },
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/how-to/rent-your-principal-residence-to-tourists",
+     "title": "Ville de Montreal: Rent your principal residence to tourists",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Montreal",
+   "pages": []
+  },
+  {
+   "id": "ca.montreal.str-registration",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Montreal, a host renting a principal residence to tourists must get a city host permit and renew it each year.",
+   "value": {
+    "text": "City host permit, renewed yearly"
+   },
+   "sources": [
+    {
+     "url": "https://montreal.ca/en/how-to/rent-your-principal-residence-to-tourists",
+     "title": "Ville de Montreal: Rent your principal residence to tourists",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Montreal",
+   "pages": []
+  },
+  {
    "id": "cn.vat-services-6",
    "place": "China",
    "topic": "tax",
@@ -8705,6 +8952,46 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-curacao.html"
    ]
+  },
+  {
+   "id": "cw.nomad.fee",
+   "place": "Curaçao",
+   "topic": "visa-long",
+   "claim": "The @HOME in Curaçao FAQ lists total costs of ANG 535 (about USD 294) per remote worker or digital nomad application.",
+   "value": {
+    "text": "ANG 535 (about USD 294)"
+   },
+   "sources": [
+    {
+     "url": "https://athomeincuracao.com/faq/",
+     "title": "@HOME in Curaçao: Frequently asked questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cw.nomad.length",
+   "place": "Curaçao",
+   "topic": "visa-long",
+   "claim": "The @HOME in Curaçao FAQ says the remote worker permit grants 6 months of stay, with an extension of another 6 months, for a maximum of 1 year.",
+   "value": {
+    "text": "6 months + 6 months (max 1 year)"
+   },
+   "sources": [
+    {
+     "url": "https://athomeincuracao.com/faq/",
+     "title": "@HOME in Curaçao: Frequently asked questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "cz.prague.accommodation-fee",
@@ -10561,6 +10848,27 @@
    ]
   },
   {
+   "id": "dk.copenhagen.str-cap",
+   "place": "Denmark",
+   "topic": "str",
+   "claim": "In Copenhagen, an owner may let their own full-year home to holiday guests for 30 days per calendar year, or 70 days through an intermediary.",
+   "value": {
+    "text": "30 days a year (70 via intermediary)"
+   },
+   "sources": [
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/oplysninger-om-byggeri-og-ejendom/bopaelspligt",
+     "title": "Koebenhavns Kommune: Regler for bopaelspligt i Koebenhavn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Copenhagen",
+   "pages": []
+  },
+  {
    "id": "ee.nomad.fee",
    "place": "Estonia",
    "topic": "visa-long",
@@ -10718,6 +11026,90 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.railpass.global-pass-rule-reservation",
+   "place": "European Union",
+   "topic": "fare",
+   "claim": "Interrail/Eurail Global Pass does not include seat reservations; most high-speed and night trains require a reservation at an extra cost.",
+   "value": {
+    "text": "Reservations extra on most high-speed/night trains"
+   },
+   "sources": [
+    {
+     "url": "https://www.eurail.com/en/eurail-passes/global-pass",
+     "title": "Interrail Global Pass conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Interrail / Eurail Global Pass",
+   "pages": []
+  },
+  {
+   "id": "eu.railpass.global-pass-eligibility",
+   "place": "European Union",
+   "topic": "fare",
+   "claim": "The Interrail/Eurail Global Pass gives residents of the 33 pass-network countries travel in their country of residence only for one outbound and one inbound journey.",
+   "value": {
+    "text": "Home-country use limited for residents"
+   },
+   "sources": [
+    {
+     "url": "https://www.eurail.com/en/eurail-passes/global-pass",
+     "title": "Interrail Global Pass conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Interrail / Eurail Global Pass",
+   "pages": []
+  },
+  {
+   "id": "eu.railpass.global-pass-coverage",
+   "place": "European Union",
+   "topic": "fare",
+   "claim": "Youth Global Pass fares apply to travellers aged 12 to 27, Senior fares to age 60 and over, and children aged 4 to 11 travel free with a Child Pass when accompanied by an adult.",
+   "value": {
+    "text": "Youth 12-27, senior 60+, child 4-11 free"
+   },
+   "sources": [
+    {
+     "url": "https://www.eurail.com/en/eurail-passes/global-pass",
+     "title": "Interrail Global Pass conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Interrail / Eurail Global Pass",
+   "pages": []
+  },
+  {
+   "id": "eu.railpass.global-pass-rule-mobile-pass",
+   "place": "European Union",
+   "topic": "fare",
+   "claim": "Mobile Interrail/Eurail Passes are delivered by email; paper passes take longer.",
+   "value": {
+    "text": "Mobile pass sent by email"
+   },
+   "sources": [
+    {
+     "url": "https://www.eurail.com/en/eurail-passes/ordering-info",
+     "title": "Interrail Pass: ordering information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Interrail / Eurail Global Pass",
    "pages": []
   },
   {
@@ -10879,6 +11271,46 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-fiji.html"
    ]
+  },
+  {
+   "id": "fj.pets.quarantine",
+   "place": "Fiji",
+   "topic": "pets",
+   "claim": "Fiji's Biosecurity Authority says cats and dogs that require post-entry quarantine must arrive on an international flight into Nadi or Nausori.",
+   "value": {
+    "text": "Quarantine animals arrive Nadi/Nausori by air"
+   },
+   "sources": [
+    {
+     "url": "https://www.baf.com.fj/?p=1183",
+     "title": "Biosecurity Authority of Fiji: Post Entry Quarantine Facility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fj.pets.documents",
+   "place": "Fiji",
+   "topic": "pets",
+   "claim": "Fiji's Biosecurity Authority says an import permit from BAF is received before booking the Post Entry Quarantine Facility, and a permit does not guarantee a kennel.",
+   "value": {
+    "text": "BAF import permit, then quarantine booking"
+   },
+   "sources": [
+    {
+     "url": "https://www.baf.com.fj/?p=1183",
+     "title": "Biosecurity Authority of Fiji: Post Entry Quarantine Facility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "fi.vat.accommodation-rate",
@@ -19835,6 +20267,90 @@
    "pages": []
   },
   {
+   "id": "de.munich.str-cap",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Munich, an owner may offer their own home as a holiday flat for up to 8 weeks (56 days) per calendar year; more is misuse of housing.",
+   "value": {
+    "text": "8 weeks (56 days) a year"
+   },
+   "sources": [
+    {
+     "url": "https://stadt.muenchen.de/service/info/fachbereich-bestandssicherung/1076745/",
+     "title": "Landeshauptstadt Muenchen: Vollzug der Zweckentfremdungssatzung",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Munich",
+   "pages": []
+  },
+  {
+   "id": "de.munich.str-penalty",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Munich, misuse of housing under the Zweckentfremdungssatzung can be fined up to 500,000 euros per violation.",
+   "value": {
+    "text": "Up to 500,000 euros per violation"
+   },
+   "sources": [
+    {
+     "url": "https://stadt.muenchen.de/service/info/fachbereich-bestandssicherung/1076745/",
+     "title": "Landeshauptstadt Muenchen: Vollzug der Zweckentfremdungssatzung",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Munich",
+   "pages": []
+  },
+  {
+   "id": "de.hamburg.str-registration",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Hamburg, a Wohnraumschutznummer is mandatory when housing is let short term to changing guests, and it must appear in every listing.",
+   "value": {
+    "text": "Wohnraumschutznummer required"
+   },
+   "sources": [
+    {
+     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnraumschutz/faqs-zur-kurzzeitvermietung-und-zum-wohnraumschutz-in-hamburg-1172220",
+     "title": "Freie und Hansestadt Hamburg: FAQs zur Kurzzeitvermietung und zum Wohnraumschutz",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Hamburg",
+   "pages": []
+  },
+  {
+   "id": "de.hamburg.str-cap",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Hamburg, short-term letting without a permit is allowed for up to eight weeks per year.",
+   "value": {
+    "text": "8 weeks a year without permit"
+   },
+   "sources": [
+    {
+     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/wohnen/wohnraumschutz/faqs-zur-kurzzeitvermietung-und-zum-wohnraumschutz-in-hamburg-1172220",
+     "title": "Freie und Hansestadt Hamburg: FAQs zur Kurzzeitvermietung und zum Wohnraumschutz",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Hamburg",
+   "pages": []
+  },
+  {
    "id": "gr.climate-fee-rates",
    "place": "Greece",
    "topic": "tax",
@@ -26289,6 +26805,69 @@
    "pages": []
   },
   {
+   "id": "is.reykjavik.str-cap",
+   "place": "Iceland",
+   "topic": "str",
+   "claim": "In Iceland, including Reykjavik, each individual may rent out home accommodation for at most 90 days and 2,000,000 krónur per calendar year.",
+   "value": {
+    "text": "90 days or 2m ISK a year"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/homestay",
+     "title": "Island.is (District Commissioner): Homestay, information and application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Reykjavik",
+   "pages": []
+  },
+  {
+   "id": "is.reykjavik.str-penalty",
+   "place": "Iceland",
+   "topic": "str",
+   "claim": "In Iceland, including Reykjavik, renting out an unregistered property can bring an administrative fine of up to one million krónur per violation.",
+   "value": {
+    "text": "Up to 1m ISK per violation"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/homestay",
+     "title": "Island.is (District Commissioner): Homestay, information and application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Reykjavik",
+   "pages": []
+  },
+  {
+   "id": "is.reykjavik.str-tax",
+   "place": "Iceland",
+   "topic": "str",
+   "claim": "In Iceland, including Reykjavik, income from home accommodation is taxed as financial income with no deductions.",
+   "value": {
+    "text": "Taxed as financial income"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/homestay",
+     "title": "Island.is (District Commissioner): Homestay, information and application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Reykjavik",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -27158,6 +27737,46 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.nomad.length",
+   "place": "Indonesia",
+   "topic": "visa-long",
+   "claim": "Indonesia's official eVisa FAQ for the E33G remote worker visa lists a stay of up to 1 year.",
+   "value": {
+    "text": "Up to 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923",
+     "title": "Indonesia eVisa (Directorate General of Immigration): E33G FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.nomad.fee",
+   "place": "Indonesia",
+   "topic": "visa-long",
+   "claim": "Indonesia's official eVisa FAQ for the E33G remote worker visa lists a cost of 7,000,000 (1 Year); the page gives no currency symbol in the text.",
+   "value": {
+    "text": "7,000,000 for 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923",
+     "title": "Indonesia eVisa (Directorate General of Immigration): E33G FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Currency not shown in extracted text (likely rupiah); confirm on page.",
    "pages": []
   },
   {
@@ -28250,6 +28869,46 @@
    "recheck_days": 90,
    "note": "",
    "city": "Dublin",
+   "pages": []
+  },
+  {
+   "id": "ie.pets.rule-entry-points",
+   "place": "Ireland",
+   "topic": "pets",
+   "claim": "Ireland says pets from non-EU countries may only enter through Cork Airport, Dublin Airport, Dublin Port, Shannon Airport, Ringaskiddy port or Rosslare Ferry Port.",
+   "value": {
+    "text": "Six designated entry points only"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.ie/en/service/28ae66-pet-travel",
+     "title": "Department of Agriculture, Food and the Marine (Ireland): Pet travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.pets.documents",
+   "place": "Ireland",
+   "topic": "pets",
+   "claim": "Ireland says pets entering must comply with EU Regulation 576/2013 and arrive with original paperwork.",
+   "value": {
+    "text": "EU Regulation 576/2013; original paperwork"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.ie/en/service/28ae66-pet-travel",
+     "title": "Department of Agriculture, Food and the Marine (Ireland): Pet travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -33623,6 +34282,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.nomad.income",
+   "place": "Italy",
+   "topic": "visa-long",
+   "claim": "The Consulate General of Italy in New York says in its (2024-dated) digital nomad visa page that the minimum legal income is no less than 24,789 euros per year.",
+   "value": {
+    "text": "24,789 euros a year (NY consulate, written 2024)"
+   },
+   "sources": [
+    {
+     "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+     "title": "Consulate General of Italy in New York: Digital nomad / remote worker visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Page says 'at the time of this writing in 2024'; the figure is indexed and may be higher now.",
    "pages": []
   },
   {
@@ -43968,6 +44647,1583 @@
    "pages": []
   },
   {
+   "id": "jp.national.str-housing",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The Private Lodging Business Act (Japan Tourism Agency) says a home used for private lodging must have a kitchen, bathroom, toilet and washstand.",
+   "value": {
+    "text": "Kitchen, bath, toilet, washstand"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-main-home",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The Japan Tourism Agency lists residence requirements: the home must be someone's current main home, or be advertised to new residents (including after a lease ends).",
+   "value": {
+    "text": "Main home or advertised for rent"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/minpaku/law1_en.html",
+     "title": "MLIT / Japan Tourism Agency: About the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-manager",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Where the owner is absent while guests stay, or the notified lodging has more than 5 rooms, the operator must entrust a registered Private Lodging Administrator.",
+   "value": {
+    "text": "Registered manager if host absent or over 5 rooms"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-manager-registration",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Private Lodging Administrators must be registered with the Minister of Land, Infrastructure, Transport and Tourism.",
+   "value": {
+    "text": "Managers registered with MLIT"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/minpaku/law1_en.html",
+     "title": "MLIT / Japan Tourism Agency: About the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-fire-safety",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Operators must install emergency lighting, display the evacuation route and take other measures for fire or disaster safety.",
+   "value": {
+    "text": "Emergency lighting, evacuation route"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-guest-register",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Operators must keep a lodgers' registry created after identity verification, kept for 3 years, listing name, address, occupation and dates.",
+   "value": {
+    "text": "Guest register kept 3 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-guest-register-foreign",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "For guests with no fixed address in Japan, the registry must also list nationality and passport number.",
+   "value": {
+    "text": "Nationality and passport number recorded"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-floor-space",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Operators must secure at least 3.3 square metres of floor space per guest in the lodging room.",
+   "value": {
+    "text": "3.3 m2 per guest"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-foreign-language",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Operators must give guests foreign-language guidance on equipment use and on what number to dial in a fire or disaster.",
+   "value": {
+    "text": "Foreign-language guidance required"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-reporting",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Operators report guest nights, guest numbers and a nationality breakdown to the prefectural governor every two months.",
+   "value": {
+    "text": "Report every 2 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-day-count",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "For the 180-night cap, a year runs from noon on 1 April to noon on 1 April, counted per registered lodging.",
+   "value": {
+    "text": "Year: 1 Apr noon to 1 Apr noon"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/minpaku/law1_en.html",
+     "title": "MLIT / Japan Tourism Agency: About the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-local-limits",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The Act lets local governments limit the period of private lodging in defined areas by ordinance, so local rules can be stricter than 180 nights.",
+   "value": {
+    "text": "Local ordinances can restrict periods"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/index_en.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.str-rule-tokku-end",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Osaka City ended new applications for special-zone minpaku (tokku minpaku) on 29 May 2026; facilities certified by that date may keep operating.",
+   "value": {
+    "text": "New tokku minpaku applications ended 29 May 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000664114.html",
+     "title": "Osaka City: end of new applications for special-zone minpaku",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.osaka.lg.jp/kenko/page/0000382418.html",
+     "title": "Osaka City: minpaku and other lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.str-rule-three-routes",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Osaka City says charging for lodging requires a Hotels and Inns Act licence, special-zone certification, or a Private Lodging Business Act notification.",
+   "value": {
+    "text": "Licence, special-zone cert. or notification"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.osaka.lg.jp/kenko/page/0000382418.html",
+     "title": "Osaka City: minpaku and other lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.str-rule-residential-zones",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Kyoto City says private lodging in exclusively residential zones is in principle limited to 15 January noon to 16 March noon, within the 180-night cap.",
+   "value": {
+    "text": "Residential zones: mid-Jan to mid-Mar only"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000312078.html",
+     "title": "Kyoto City: minpaku (private lodging) rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Kyoto",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.str-rule-onsite-manager",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Kyoto City says a home with the host absent in principle needs an on-site response manager based at the home or within 10 minutes' walk.",
+   "value": {
+    "text": "On-site manager when host absent"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000312078.html",
+     "title": "Kyoto City: minpaku (private lodging) rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Kyoto",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.str-rule-lodging-law-route",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Kyoto City says minpaku needs either a Hotels and Inns Act licence or a Private Lodging Business Act notification, and sets its own city rules by ordinance.",
+   "value": {
+    "text": "Licence or notification plus city rules"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000312078.html",
+     "title": "Kyoto City: minpaku (private lodging) rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Kyoto",
+   "pages": []
+  },
+  {
+   "id": "jp.shinjuku.str-rule-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Shinjuku Ward says in exclusively residential zones private lodging cannot run from Monday noon to Friday noon; elsewhere the 180-night cap applies on any day.",
+   "value": {
+    "text": "Residential zones: no Mon noon to Fri noon"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.shinjuku.lg.jp/kenkou/eisei03_002086.html",
+     "title": "Shinjuku City: private lodging business and Shinjuku rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Shinjuku",
+   "pages": []
+  },
+  {
+   "id": "jp.shinjuku.str-rule-neighbour-notice",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Shinjuku Ward requires written notice to neighbours at least 7 days before filing the notification, reported to the ward.",
+   "value": {
+    "text": "Written neighbour notice 7 days before filing"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.shinjuku.lg.jp/kenkou/eisei03_002086.html",
+     "title": "Shinjuku City: private lodging business and Shinjuku rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Shinjuku",
+   "pages": []
+  },
+  {
+   "id": "jp.chuo.str-rule-weekend-only",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Chuo Ward makes the whole ward a restricted area: private lodging is limited to stays from Saturday noon to Monday noon.",
+   "value": {
+    "text": "Whole ward: Sat noon to Mon noon only"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.chuo.lg.jp/a0030/kenkouiryou/eisei/seikatsueisei/minpaku/jyutakujyukuhakujigyojyorei.html",
+     "title": "Chuo City: rules for private lodging business",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Chuo",
+   "pages": []
+  },
+  {
+   "id": "jp.minato.str-rule-periods",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Minato Ward bars host-absent private lodging in restricted zones from 11 Jan to 20 Mar, 11 Apr to 10 Jul and 1 Sep to 20 Dec (noon to noon).",
+   "value": {
+    "text": "Host-absent, restricted zones: three closed periods"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.minato.tokyo.jp/kankyoueiseishidou/minpaku2.html",
+     "title": "Minato City: private lodging (minpaku) for operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Minato",
+   "pages": []
+  },
+  {
+   "id": "jp.minato.str-rule-zones",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Minato Ward applies its restriction to host-absent lodging in low-rise and mid/high-rise exclusively residential zones and the Bunkyo (school) special district.",
+   "value": {
+    "text": "Residential zones and school districts"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.minato.tokyo.jp/kankyoueiseishidou/minpaku2.html",
+     "title": "Minato City: private lodging (minpaku) for operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Minato",
+   "pages": []
+  },
+  {
+   "id": "jp.taito.str-change-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Taito Ward restricts weekday operation, for host-present and host-absent homes, for new notifications from 1 October 2026; existing notifications up to 30 September 2026 are exempt.",
+   "value": {
+    "text": "New from 1 Oct 2026: weekdays restricted"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_003.html",
+     "title": "Taito City: ordinance revision on private lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 30,
+   "note": "",
+   "city": "Taito",
+   "pages": []
+  },
+  {
+   "id": "jp.taito.str-change-zero-day",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Taito Ward will bar new private lodging in exclusively residential zones and school districts from 1 January 2027 (zero-day rule); the ward cites a July 2026 national technical advice.",
+   "value": {
+    "text": "New notifications banned in some zones from 1 Jan 2027"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_003.html",
+     "title": "Taito City: ordinance revision on private lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 30,
+   "note": "",
+   "city": "Taito",
+   "pages": []
+  },
+  {
+   "id": "jp.shibuya.str-change-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Shibuya Ward revised its private lodging ordinance and rules and issues a separate handbook for notifications filed from 1 July 2026.",
+   "value": {
+    "text": "Rules revised; new handbook from 1 Jul 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.shibuya.tokyo.jp/kenko/eisei/kankyo/minpaku.html",
+     "title": "Shibuya City: private lodging (minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 30,
+   "note": "",
+   "city": "Shibuya",
+   "pages": []
+  },
+  {
+   "id": "jp.sapporo.str-rule-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Sapporo City restricts private lodging through its own ordinance and a public notice designating restricted areas.",
+   "value": {
+    "text": "City ordinance with designated restricted areas"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.sapporo.jp/keizai/kanko/news2/seigenkuiki.html",
+     "title": "Sapporo City: restricted areas under the private lodging ordinance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Sapporo",
+   "pages": []
+  },
+  {
+   "id": "jp.sapporo.str-rule-fire-certificate",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Sapporo City Fire Department says starting minpaku needs a fire law compliance notice issued by the local fire station.",
+   "value": {
+    "text": "Fire compliance certificate required"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.sapporo.jp/shobo/yobo/shido/minpaku.html",
+     "title": "Sapporo City Fire Dept: minpaku and fire law",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Sapporo",
+   "pages": []
+  },
+  {
+   "id": "jp.hokkaido.str-rule-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Hokkaido says its ordinance bars private lodging in designated areas (around schools, residential zones) for certain periods.",
+   "value": {
+    "text": "Prefectural ordinance: closed periods in set areas"
+   },
+   "sources": [
+    {
+     "url": "https://www.pref.hokkaido.lg.jp/kz/kkd/minpaku/notification.html",
+     "title": "Hokkaido: minpaku portal, starting a minpaku",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Hokkaido",
+   "pages": []
+  },
+  {
+   "id": "jp.hokkaido.str-change-areas-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Hokkaido announced that restricted-area notices change for several municipalities from 1 April 2026.",
+   "value": {
+    "text": "Restricted-area lists changed from 1 Apr 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.pref.hokkaido.lg.jp/kz/kkd/minpaku/notification.html",
+     "title": "Hokkaido: minpaku portal, starting a minpaku",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Hokkaido",
+   "pages": []
+  },
+  {
+   "id": "jp.okinawa.str-rule-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Okinawa Prefecture has an ordinance restricting private lodging (in force 15 June 2018, amended 31 March 2020).",
+   "value": {
+    "text": "Prefectural restriction ordinance"
+   },
+   "sources": [
+    {
+     "url": "https://www.pref.okinawa.lg.jp/iryokenko/eiseiyakuji/1006591/1006594/1006595.html",
+     "title": "Okinawa Prefecture: private lodging business",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Okinawa",
+   "pages": []
+  },
+  {
+   "id": "jp.okinawa.str-registration",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Okinawa, notification is made mainly through the national minpaku system and documents go to the local public health centre.",
+   "value": {
+    "text": "National system; local health centre"
+   },
+   "sources": [
+    {
+     "url": "https://www.pref.okinawa.lg.jp/iryokenko/eiseiyakuji/1006591/1006594/1006595.html",
+     "title": "Okinawa Prefecture: private lodging business",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Okinawa",
+   "pages": []
+  },
+  {
+   "id": "jp.nomad.family",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "MOFA says the spouse or child of a Digital Nomad visa holder may accompany for up to six months and must document the relationship.",
+   "value": {
+    "text": "Spouse and child allowed, same 6 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+     "title": "Ministry of Foreign Affairs of Japan: Designated activities (Digital Nomad)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nomad.insurance",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "MOFA asks for proof of insurance against death, injury or illness in Japan, with medical compensation of JPY 10 million or more.",
+   "value": {
+    "text": "Insurance, medical cover JPY 10m+"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+     "title": "Ministry of Foreign Affairs of Japan: Designated activities (Digital Nomad)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nomad.income-proof",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "MOFA lists tax payment certificates, income certificates, employment contracts or business contracts as income proof.",
+   "value": {
+    "text": "Tax, income certificate or contract"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+     "title": "Ministry of Foreign Affairs of Japan: Designated activities (Digital Nomad)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nomad.countries",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "MOFA says eligibility depends on a list of eligible countries or regions published by the Immigration Services Agency.",
+   "value": {
+    "text": "Only listed countries/regions"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+     "title": "Ministry of Foreign Affairs of Japan: Designated activities (Digital Nomad)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nomad.coe",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "MOFA notes a Certificate of Eligibility smooths processing but does not guarantee a visa.",
+   "value": {
+    "text": "COE helps; no guarantee"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
+     "title": "Ministry of Foreign Affairs of Japan: Designated activities (Digital Nomad)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.microchip-iso",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says the microchip should comply with ISO 11784 and 11785 (15-digit numeric code).",
+   "value": {
+    "text": "ISO 11784/11785, 15 digits"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.vaccine-timing",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says the first rabies vaccination must be at 91 days old or more and the second at least 30 days after the first.",
+   "value": {
+    "text": "1st shot from 91 days; 2nd 30+ days later"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.titer",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS requires a rabies antibody titer of at least 0.5 IU/ml, tested at a designated laboratory; a lower result means retesting.",
+   "value": {
+    "text": "0.5 IU/ml or more"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.titer-validity",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says arrival must fall within the antibody test's validity period of 2 years from blood sampling.",
+   "value": {
+    "text": "Test valid 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.waiting-period",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says the animal must arrive after 180 days from blood sampling; a shorter wait is made up in detention.",
+   "value": {
+    "text": "180 days from blood sample"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.clinical-inspection",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS requires a vet's clinical inspection within 10 days before boarding.",
+   "value": {
+    "text": "Vet check within 10 days of boarding"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.late-notice",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says a notification submitted less than 40 days before arrival is in principle not accepted.",
+   "value": {
+    "text": "Under 40 days' notice not accepted"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.detention-costs",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says non-compliant animals are detained up to 180 days and the importer bears care, feeding and all costs.",
+   "value": {
+    "text": "Detention up to 180 days at owner's cost"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.entry-airports",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says dogs can enter Japan only through designated airports and seaports.",
+   "value": {
+    "text": "Designated ports only (dogs)"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+     "title": "MAFF AQS: Import dogs and cats into Japan (non-designated regions)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.assistance-dogs",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says assistance dogs must meet the same import requirements as other dogs.",
+   "value": {
+    "text": "Same rules for assistance dogs"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/index.html",
+     "title": "MAFF AQS: Import and export quarantine of dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.pets.penalty",
+   "place": "Japan",
+   "topic": "pets",
+   "claim": "MAFF AQS says a person who fails to have a dog inspected may face up to three years in prison or a fine up to JPY 3 million; for a cat, a fine up to JPY 300,000.",
+   "value": {
+    "text": "Dog: up to 3 yrs or JPY 3m; cat: JPY 300,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.maff.go.jp/aqs/english/animal/dog/index.html",
+     "title": "MAFF AQS: Import and export quarantine of dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.perfume",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Japan Customs gives each adult a duty-free perfume allowance of up to 2 ounces (about 56 ml).",
+   "value": {
+    "text": "2 ounces (about 56 ml)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+     "title": "Japan Customs: duty-free allowance for accompanied personal effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.tobacco-mixed",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "If a traveller carries more than one kind of tobacco, the total duty-free allowance is 250 g.",
+   "value": {
+    "text": "250 g total if mixed"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+     "title": "Japan Customs: duty-free allowance for accompanied personal effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.children",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Children under 6 get no duty-free allowance except for items clearly for children, such as toys.",
+   "value": {
+    "text": "Under 6: toys and child items only"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+     "title": "Japan Customs: duty-free allowance for accompanied personal effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.commercial",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Commodities and commercial samples are not treated as personal use and are subject to duty or tax.",
+   "value": {
+    "text": "Commercial goods taxed"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+     "title": "Japan Customs: information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.cash-items",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Customs declaration over JPY 1,000,000 counts cash, checks including traveller's checks, promissory notes and securities together.",
+   "value": {
+    "text": "Cash, cheques and securities counted together"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7305_e.htm",
+     "title": "Japan Customs: export/import of means of payment",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.gold-declaration",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Gold of over 90% purity weighing more than 1 kg in total must be declared.",
+   "value": {
+    "text": "Gold over 1 kg"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7305_e.htm",
+     "title": "Japan Customs: export/import of means of payment",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.medicine-quantity",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Japan Customs says medicine and cosmetics have quantity limits; for example medicines about two months' use.",
+   "value": {
+    "text": "Medicines: about 2 months' supply"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+     "title": "Japan Customs: information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.prohibited-drugs",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Japan Customs prohibits narcotics including stimulants and cannabis; the Stimulants Control Act also covers raw materials for stimulant drugs.",
+   "value": {
+    "text": "Narcotics and stimulants prohibited"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+     "title": "Japan Customs: information for passengers",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1801_e.htm",
+     "title": "Japan Customs: other laws and ordinances referred to by Customs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.prohibited-other",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Japan Customs also prohibits firearms and ammunition, counterfeit currency and items infringing intellectual property rights.",
+   "value": {
+    "text": "Firearms, counterfeits, IP-infringing goods"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+     "title": "Japan Customs: information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.plants-animals",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Plants and animals must be presented for quarantine inspection before the Customs examination.",
+   "value": {
+    "text": "Plants/animals: quarantine first"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+     "title": "Japan Customs: information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.customs.tax-free-export",
+   "place": "Japan",
+   "topic": "customs",
+   "claim": "Tax-free goods must be exported; unexported goods incur consumption tax at customs.",
+   "value": {
+    "text": "Export tax-free goods or pay tax"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+     "title": "Japan Customs: information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.japan-rail-pass-eligibility",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Japan Rail Pass can be exchanged and used only by foreign visitors who enter Japan with 'Temporary Visitor' status; it cannot be issued to Japanese citizens living abroad.",
+   "value": {
+    "text": "Temporary Visitor status only"
+   },
+   "sources": [
+    {
+     "url": "https://japanrailpass.net/en/about_jrp/riyou/",
+     "title": "JAPAN RAIL PASS: Eligibility for use",
+     "kind": "official"
+    },
+    {
+     "url": "https://japanrailpass.net/en/purchase/online/",
+     "title": "JAPAN RAIL PASS: Purchase online",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Japan Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.japan-rail-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Japan Rail Pass comes in Green Car and Standard Car versions, each for 7, 14 or 21 days.",
+   "value": {
+    "text": "Green or Standard; 7/14/21 days"
+   },
+   "sources": [
+    {
+     "url": "https://japanrailpass.net/en/about_jrp.html",
+     "title": "JAPAN RAIL PASS: About",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Japan Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.japan-rail-pass-rule-nozomi-supplement",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Japan Rail Pass does not cover Nozomi or Mizuho Shinkansen trains; holders must buy a separate Nozomi/Mizuho ticket, sold only to pass holders, for each ride.",
+   "value": {
+    "text": "Nozomi/Mizuho need a separate ticket"
+   },
+   "sources": [
+    {
+     "url": "https://japanrailpass.net/en/use/conditions-for-use/",
+     "title": "JAPAN RAIL PASS: Conditions for use",
+     "kind": "official"
+    },
+    {
+     "url": "https://japanrailpass.net/en/use/special-ticket/",
+     "title": "JAPAN RAIL PASS: Use of NOZOMI/MIZUHO trains",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Japan Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.japan-rail-pass-rule-activation",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "A Japan Rail Pass bought online is picked up in Japan at a JR ticket office or a designated reserved-seat machine, before the start date or during the valid period, with a passport showing Temporary Visitor status.",
+   "value": {
+    "text": "Pick up in Japan with passport"
+   },
+   "sources": [
+    {
+     "url": "https://japanrailpass.net/en/purchase/online/",
+     "title": "JAPAN RAIL PASS: Purchase online",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Japan Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-hiroshima-pass-eligibility",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The JR West Kansai-Hiroshima Area Pass requires a passport issued by a foreign government, which must be presented to receive the pass.",
+   "value": {
+    "text": "Foreign passport holders, Temporary Visitor"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+     "title": "JR-West: Kansai-Hiroshima Area Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-Hiroshima Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-hiroshima-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The JR West Kansai-Hiroshima Area Pass gives unlimited rides from Kansai to Hiroshima and includes the JR West Miyajima Ferry.",
+   "value": {
+    "text": "Kansai to Hiroshima, incl. Miyajima ferry"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+     "title": "JR-West: Kansai-Hiroshima Area Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-Hiroshima Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-hiroshima-pass-rule-exchange",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "An exchange order or e-ticket for a JR West rail pass bought outside Japan must be exchanged in Japan within 3 months of issue.",
+   "value": {
+    "text": "Exchange within 3 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+     "title": "JR-West: Kansai-Hiroshima Area Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-Hiroshima Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-mini-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The JR West Kansai Mini Pass is a 3-day unlimited-ride pass for Kyoto, Universal Studios Japan, Osaka, Namba, Kobe and Nara; limited express trains such as HARUKA need a separate ticket.",
+   "value": {
+    "text": "3-day, Kyoto/Osaka/Kobe/Nara area"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/global/en/ticket/pass/kansaimini/",
+     "title": "JR-West: Kansai Mini Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai Mini Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-hokkaido-rail-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Hokkaido Rail Pass 5-day adult price is 22,000 yen when bought in advance (exchange order outside Japan or JR-EAST Train Reservation).",
+   "value": {
+    "text": "22,000 yen (5-day, adult, pre-purchase)"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-hokkaido-rail-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Hokkaido Rail Pass covers all JR Hokkaido lines except the Hokkaido Shinkansen, for 5, 7 or 10 consecutive days from a start date you choose.",
+   "value": {
+    "text": "All JR Hokkaido lines, 5/7/10 days; no Hokkaido Shinkansen"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-hokkaido-rail-pass-eligibility",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "All non-Japanese passport holders can use JR Hokkaido rail passes, and a valid passport must be shown at exchange or purchase.",
+   "value": {
+    "text": "Non-Japanese passport holders"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-sapporo-noboribetsu-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Sapporo-Noboribetsu Area Pass costs 10,000 yen for adults when bought in advance, valid for 4 days.",
+   "value": {
+    "text": "10,000 yen (4-day, adult, pre-purchase)"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Sapporo-Noboribetsu Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-sapporo-furano-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Sapporo-Furano Area Pass costs 11,000 yen for adults when bought in advance, valid for 4 days.",
+   "value": {
+    "text": "11,000 yen (4-day, adult, pre-purchase)"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Sapporo-Furano Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-rail-pass-rule-reserved-seats",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "On JR Hokkaido limited express trains every seat is reserved, so rail pass holders must get a reserved seat ticket before boarding.",
+   "value": {
+    "text": "All limited express seats reserved"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-hokkaido-rail-pass-change",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "From 20 October 2026 JR Hokkaido adds passport-reader ticket machines at Sapporo and New Chitose Airport stations to buy or exchange rail passes without a counter queue.",
+   "value": {
+    "text": "Passport-reader machines from 20 Oct 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+     "title": "JR Hokkaido: Rail passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Hokkaido Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-kyushu-rail-pass-eligibility",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR Kyushu Rail Pass users must show their passport when boarding to prove they are international visitors.",
+   "value": {
+    "text": "Passport with temporary visitor stamp"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+     "title": "JR Kyushu: Rail Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Kyushu Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-kyushu-rail-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR Kyushu Rail Pass is sold as All, Northern or Southern Kyushu versions; it must be used on consecutive days, and child price (ages 6 to 11) is half the adult price.",
+   "value": {
+    "text": "All/Northern/Southern Kyushu; consecutive days"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+     "title": "JR Kyushu: Rail Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Kyushu Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-kyushu-rail-pass-rule-reservation-fee",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "Seat reservations made in advance through JR Kyushu Rail Pass Online Booking cost 1,000 yen per section on Shinkansen and limited express trains (1,500 yen on sightseeing trains); reservations made in Kyushu on the pass are free.",
+   "value": {
+    "text": "1,000 yen per section if booked in advance"
+   },
+   "sources": [
+    {
+     "url": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+     "title": "JR Kyushu: Rail Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR Kyushu Rail Pass",
+   "pages": []
+  },
+  {
    "id": "kr.keta.exemption-2026",
    "place": "South Korea",
    "topic": "entry",
@@ -46496,6 +48752,46 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-mauritius.html"
    ]
+  },
+  {
+   "id": "mu.nomad.length",
+   "place": "Mauritius",
+   "topic": "visa-long",
+   "claim": "The Mauritius Passport and Immigration Office says the Premium Visa allows a non-citizen to stay for one year, renewable.",
+   "value": {
+    "text": "1 year, renewable"
+   },
+   "sources": [
+    {
+     "url": "https://passport.govmu.org/passport/?page_id=595",
+     "title": "Passport and Immigration Office Mauritius: Premium Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.nomad.fee",
+   "place": "Mauritius",
+   "topic": "visa-long",
+   "claim": "The Mauritius Passport and Immigration Office says the Premium Visa is free of cost.",
+   "value": {
+    "text": "Free of cost"
+   },
+   "sources": [
+    {
+     "url": "https://passport.govmu.org/passport/?page_id=595",
+     "title": "Passport and Immigration Office Mauritius: Premium Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "mel.half-price-fares-2026",
@@ -53407,6 +55703,27 @@
    "pages": []
   },
   {
+   "id": "no.oslo.str-cap",
+   "place": "Norway",
+   "topic": "str",
+   "claim": "Under Norway's condominium act, which applies in Oslo, short-term letting of an entire housing unit is not allowed for more than 90 nights a year unless bylaws set 60 to 120.",
+   "value": {
+    "text": "90 nights a year (condo sections)"
+   },
+   "sources": [
+    {
+     "url": "https://lovdata.no/dokument/LTI/lov/2019-04-10-13",
+     "title": "Lovdata: Lov om endringar i eigarseksjonslova mv. (korttidsutleige)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Oslo",
+   "pages": []
+  },
+  {
    "id": "ph.customs.goods-allowance",
    "place": "Philippines",
    "topic": "customs",
@@ -54564,6 +56881,27 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "pt.porto.str-registration",
+   "place": "Portugal",
+   "topic": "str",
+   "claim": "In Porto, local accommodation is registered by prior notice on the Portal Gov.pt, and the council may object within 60 working days, or 90 in a containment area.",
+   "value": {
+    "text": "Prior notice on Gov.pt; 60/90 working days"
+   },
+   "sources": [
+    {
+     "url": "https://portaldomunicipe.cm-porto.pt/pt/-/alojamento-local-registo-da-atividade",
+     "title": "Camara Municipal do Porto: Alojamento local - registo da atividade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Porto",
    "pages": []
   },
   {
@@ -56747,6 +59085,27 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-cape-town.html"
    ]
+  },
+  {
+   "id": "za.cape-town.str-tax",
+   "place": "South Africa",
+   "topic": "str",
+   "claim": "In Cape Town, premises used mainly for commercial short-term letting must pay commercial property rates under the City's Rates Policy.",
+   "value": {
+    "text": "Commercial rates if mainly commercial STL"
+   },
+   "sources": [
+    {
+     "url": "https://www.capetown.gov.za/Media-and-news/Proposed%20Short-Term%20Letting%20By-law%20aims%20to%20improve%20Rates%20Policy%20compliance%20for%20commercial-scale%20short-term%20letting",
+     "title": "City of Cape Town: Proposed Short-Term Letting By-law",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Cape Town",
+   "pages": []
   },
   {
    "id": "es.barcelona.tourist-tax-2026",
@@ -60004,6 +62363,90 @@
    "pages": []
   },
   {
+   "id": "es.malaga.str-cap",
+   "place": "Spain",
+   "topic": "str",
+   "claim": "Malaga suspended new tourist-use flats for a maximum of three years while it amends its general plan (nota of 22 Aug 2025).",
+   "value": {
+    "text": "New tourist flats suspended up to 3 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.malaga.eu/el-ayuntamiento/notas-de-prensa/detalle-de-la-nota-de-prensa/index.html?id=176369",
+     "title": "Ayuntamiento de Malaga: Manana entra en vigor la suspension de nuevas viviendas de uso turistico",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Malaga",
+   "pages": []
+  },
+  {
+   "id": "es.seville.str-cap",
+   "place": "Spain",
+   "topic": "str",
+   "claim": "Under Andalusia's tourist-flat decree, councils such as Seville may set limits on the maximum number of tourist flats per building, area or zone.",
+   "value": {
+    "text": "Councils may cap tourist flats by zone"
+   },
+   "sources": [
+    {
+     "url": "https://www.juntadeandalucia.es/boja/2024/24/50",
+     "title": "Junta de Andalucia (BOJA): Decreto 31/2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Seville",
+   "pages": []
+  },
+  {
+   "id": "es.palma.str-cap",
+   "place": "Spain",
+   "topic": "str",
+   "claim": "On the Balearic Islands, including Palma, the tourist-containment decree bans creating new tourist places in multi-family buildings.",
+   "value": {
+    "text": "No new tourist places in multi-family buildings"
+   },
+   "sources": [
+    {
+     "url": "https://www.caib.es/sites/contencioturistica/es/introduccion",
+     "title": "Govern de les Illes Balears: Decreto de contención turística",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Palma",
+   "pages": []
+  },
+  {
+   "id": "es.palma.str-penalty",
+   "place": "Spain",
+   "topic": "str",
+   "claim": "On the Balearic Islands, including Palma, the decree sets fines for unregulated tourist offers of up to 500,000 euros for the most serious cases.",
+   "value": {
+    "text": "Up to 500,000 euros (very serious)"
+   },
+   "sources": [
+    {
+     "url": "https://www.caib.es/sites/contencioturistica/es/introduccion",
+     "title": "Govern de les Illes Balears: Decreto de contención turística",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Palma",
+   "pages": []
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -60802,6 +63245,27 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-stockholm.html"
    ]
+  },
+  {
+   "id": "se.stockholm.str-tax",
+   "place": "Sweden",
+   "topic": "str",
+   "claim": "In Sweden, including Stockholm, a person letting out a private home can usually claim a standard deduction of 40,000 kronor per home.",
+   "value": {
+    "text": "40,000 SEK standard deduction"
+   },
+   "sources": [
+    {
+     "url": "https://www.skatteverket.se/privat/fastigheterochbostad/hyrautprivatbostad.4.233f91f71260075abe8800033479.html",
+     "title": "Skatteverket: Hyra ut privatbostad",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Stockholm",
+   "pages": []
   },
   {
    "id": "ch.zurich.city-tax",
@@ -61926,6 +64390,153 @@
    "pages": []
   },
   {
+   "id": "ch.geneva.str-cap",
+   "place": "Switzerland",
+   "topic": "str",
+   "claim": "In the canton of Geneva, letting an entire owned home via a platform is limited to 90 days per year.",
+   "value": {
+    "text": "90 days a year (whole home)"
+   },
+   "sources": [
+    {
+     "url": "https://www.ge.ch/louer-mon-logement-plateforme-hebergement-type-airbnb/louer-logement-entier-quand-est-proprietaire",
+     "title": "Republique et canton de Geneve: Louer un logement entier quand on est proprietaire",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Geneva",
+   "pages": []
+  },
+  {
+   "id": "ch.zurich.str-change",
+   "place": "Switzerland",
+   "topic": "str",
+   "claim": "Zurich's rule that short-term let flats no longer count toward the required housing share took effect on 1 September 2026.",
+   "value": {
+    "text": "In force from 1 Sep 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/09/regelung-fuer-kurzzeitig-vermietete-wohnungen-tritt-in-kraft.html",
+     "title": "Stadt Zuerich: Regelung fuer kurzzeitig vermietete Wohnungen tritt in Kraft",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Zurich",
+   "pages": []
+  },
+  {
+   "id": "ch.zurich.str-registration",
+   "place": "Switzerland",
+   "topic": "str",
+   "claim": "In Zurich, owners must report flats that are regularly let commercially for under a year.",
+   "value": {
+    "text": "Owners must report such uses"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/09/regelung-fuer-kurzzeitig-vermietete-wohnungen-tritt-in-kraft.html",
+     "title": "Stadt Zuerich: Regelung fuer kurzzeitig vermietete Wohnungen tritt in Kraft",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Zurich",
+   "pages": []
+  },
+  {
+   "id": "ch.railpass.swiss-travel-pass-eligibility",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "The Swiss Travel Pass requires permanent residence outside Switzerland or Liechtenstein.",
+   "value": {
+    "text": "Residents outside Switzerland/Liechtenstein only"
+   },
+   "sources": [
+    {
+     "url": "https://www.mystsnet.com/all-in-one-travel-services-tickets-and-passes/swiss-travel-pass/",
+     "title": "Swiss Travel System: Swiss Travel Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Swiss Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "ch.railpass.swiss-travel-pass-coverage",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "The Swiss Travel Pass covers unlimited travel by train, bus and boat for 3, 4, 6, 8 or 15 consecutive days, plus public transport in more than 90 towns and cities and free entry to over 500 museums.",
+   "value": {
+    "text": "Train, bus, boat; 3/4/6/8/15 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.mystsnet.com/all-in-one-travel-services-tickets-and-passes/swiss-travel-pass/",
+     "title": "Swiss Travel System: Swiss Travel Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Swiss Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "ch.railpass.swiss-travel-pass-rule-reservation",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "Panoramic trains such as the Glacier Express and Bernina Express need a seat reservation and/or supplement on top of the Swiss Travel Pass.",
+   "value": {
+    "text": "Reservation/supplement on panoramic trains"
+   },
+   "sources": [
+    {
+     "url": "https://www.mystsnet.com/all-in-one-travel-services-tickets-and-passes/swiss-travel-pass/",
+     "title": "Swiss Travel System: Swiss Travel Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Swiss Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "ch.railpass.swiss-travel-pass-rule-purchase-window",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "A Swiss Travel Pass can be bought up to 11 months before the first day of validity and is issued as an electronic ticket; children aged 6 to 15 travel free with a parent via the Swiss Family Card.",
+   "value": {
+    "text": "Buy up to 11 months ahead; e-ticket"
+   },
+   "sources": [
+    {
+     "url": "https://www.mystsnet.com/all-in-one-travel-services-tickets-and-passes/swiss-travel-pass/",
+     "title": "Swiss Travel System: Swiss Travel Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Swiss Travel Pass",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -62700,6 +65311,132 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.railpass.thsr-pass-3-day-price",
+   "place": "Taiwan",
+   "topic": "fare",
+   "claim": "The THSR 3-Day Pass gives unlimited Taiwan High Speed Rail rides for three consecutive days at NT$2,200 for adults and NT$1,100 for children.",
+   "value": {
+    "text": "NT$2,200 adult / NT$1,100 child"
+   },
+   "sources": [
+    {
+     "url": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=3",
+     "title": "THSR Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "THSR Pass",
+   "pages": []
+  },
+  {
+   "id": "tw.railpass.thsr-pass-flexible-2-day-price",
+   "place": "Taiwan",
+   "topic": "fare",
+   "claim": "The THSR Flexible 2-Day Pass covers any two days within a designated seven-day period at NT$2,500 for adults and NT$1,250 for children.",
+   "value": {
+    "text": "NT$2,500 adult / NT$1,250 child"
+   },
+   "sources": [
+    {
+     "url": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=3",
+     "title": "THSR Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "THSR Pass",
+   "pages": []
+  },
+  {
+   "id": "tw.railpass.thsr-pass-eligibility",
+   "place": "Taiwan",
+   "topic": "fare",
+   "claim": "The THSR Pass is only for short-term entry foreign visitors; people who entered Taiwan on an R.O.C. passport or a valid alien resident certificate are not eligible.",
+   "value": {
+    "text": "Short-term entry foreign visitors only"
+   },
+   "sources": [
+    {
+     "url": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=3",
+     "title": "THSR Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "THSR Pass",
+   "pages": []
+  },
+  {
+   "id": "tw.railpass.thsr-pass-coverage",
+   "place": "Taiwan",
+   "topic": "fare",
+   "claim": "THSR Passes are valid in standard class (reserved or non-reserved) but not in business class.",
+   "value": {
+    "text": "Standard class only"
+   },
+   "sources": [
+    {
+     "url": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=3",
+     "title": "THSR Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "THSR Pass",
+   "pages": []
+  },
+  {
+   "id": "tw.railpass.thsr-pass-rule-reservation",
+   "place": "Taiwan",
+   "topic": "fare",
+   "claim": "THSR Pass holders must complete a seat reservation before boarding to ride in a reserved seat, at no extra charge; bookings must be made at least 1 hour before departure.",
+   "value": {
+    "text": "Free reservation; book 1 hour before departure"
+   },
+   "sources": [
+    {
+     "url": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=3",
+     "title": "THSR Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "THSR Pass",
+   "pages": []
+  },
+  {
+   "id": "tw.railpass.thsr-pass-rule-activation",
+   "place": "Taiwan",
+   "topic": "fare",
+   "claim": "A THSR Pass order number and redeem code are valid for 90 days from the payment date.",
+   "value": {
+    "text": "Redeem code valid 90 days from payment"
+   },
+   "sources": [
+    {
+     "url": "https://pass.thsrc.com.tw/oatsb2c/home.do?G=3",
+     "title": "THSR Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "THSR Pass",
    "pages": []
   },
   {
@@ -64283,6 +67020,86 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.nomad.income",
+   "place": "Thailand",
+   "topic": "visa-long",
+   "claim": "The Royal Thai Embassy in Washington DC lists, for the Destination Thailand Visa (DTV), bank statements with an ending balance of no less than 500,000 THB.",
+   "value": {
+    "text": "500,000 THB ending balance (Washington embassy page)"
+   },
+   "sources": [
+    {
+     "url": "https://washingtondc.thaiembassy.org/en/page/dtv-visa",
+     "title": "Royal Thai Embassy, Washington DC: Destination Thailand Visa (DTV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Embassy-specific; other Thai embassies word the document list differently.",
+   "pages": []
+  },
+  {
+   "id": "th.nomad.length",
+   "place": "Thailand",
+   "topic": "visa-long",
+   "claim": "The Royal Thai Embassy in Helsinki states the DTV is valid for 5 years, multiple entries, with 180 days per entry.",
+   "value": {
+    "text": "5-year visa, 180 days per entry (Helsinki embassy page)"
+   },
+   "sources": [
+    {
+     "url": "https://helsinki.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv",
+     "title": "Royal Thai Embassy, Helsinki: Destination Thailand Visa (DTV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.nomad.fee",
+   "place": "Thailand",
+   "topic": "visa-long",
+   "claim": "The Royal Thai Embassy in Helsinki lists a DTV visa fee of 350 Euro (fees differ by embassy).",
+   "value": {
+    "text": "350 Euro (Helsinki embassy page)"
+   },
+   "sources": [
+    {
+     "url": "https://helsinki.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv",
+     "title": "Royal Thai Embassy, Helsinki: Destination Thailand Visa (DTV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Fee is set per embassy and currency; Helsinki page only.",
+   "pages": []
+  },
+  {
+   "id": "th.nomad.eligibility",
+   "place": "Thailand",
+   "topic": "visa-long",
+   "claim": "The Royal Thai Embassy in Helsinki lists workcation (digital nomad, remote worker, freelancer) among the DTV purposes of visit.",
+   "value": {
+    "text": "Workcation is a listed DTV purpose"
+   },
+   "sources": [
+    {
+     "url": "https://helsinki.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv",
+     "title": "Royal Thai Embassy, Helsinki: Destination Thailand Visa (DTV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -72896,6 +75713,69 @@
    "recheck_days": 90,
    "note": "",
    "city": "Edinburgh",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.britrail-pass-eligibility",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "BritRail Passes can be bought only by non-UK residents; anyone who has lived in the UK for six months or more is not eligible.",
+   "value": {
+    "text": "Non-UK residents only"
+   },
+   "sources": [
+    {
+     "url": "https://www.britrail.com/britrail-passes/eligibility-conditions-of-use/",
+     "title": "BritRail: Eligibility & Conditions of Use",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "BritRail Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.britrail-pass-coverage",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "The BritRail Great Britain Pass is valid on National Rail services in England, Wales and Scotland. Eurostar, the London Underground and buses are excluded.",
+   "value": {
+    "text": "England, Wales, Scotland; no Eurostar/Underground"
+   },
+   "sources": [
+    {
+     "url": "https://www.britrail.com/britrail-passes/britrail-pass/",
+     "title": "BritRail Great Britain Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "BritRail Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.britrail-pass-rule-reservation",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "Seat reservations on certain journeys may be compulsory with a BritRail Pass, with normal fees payable; it is not necessary to validate the pass to reserve.",
+   "value": {
+    "text": "Reservations may be compulsory, fees extra"
+   },
+   "sources": [
+    {
+     "url": "https://www.britrail.com/britrail-passes/eligibility-conditions-of-use/",
+     "title": "BritRail: Eligibility & Conditions of Use",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "BritRail Pass",
    "pages": []
   },
   {
@@ -85477,6 +88357,318 @@
    "recheck_days": 90,
    "note": "",
    "city": "Honolulu",
+   "pages": []
+  },
+  {
+   "id": "us.hawaii.pets-quarantine",
+   "place": "United States",
+   "topic": "pets",
+   "claim": "Hawaii requires dogs, cats and other carnivores arriving from outside the state to complete either the 120-day or the 5 Day Or Less rabies quarantine.",
+   "value": {
+    "text": "120-day or 5 Day Or Less quarantine"
+   },
+   "sources": [
+    {
+     "url": "https://hdoa.hawaii.gov/ai/aqs/faq/",
+     "title": "Hawaii Department of Agriculture: Animal Quarantine FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.hawaii.pets-rabies",
+   "place": "United States",
+   "topic": "pets",
+   "claim": "To qualify for Hawaii's 5 Day Or Less quarantine, the Hawaii Department of Agriculture lists at least two lifetime rabies vaccines, an OIE-FAVN blood test result above 0.5 IU/ml and a 30-day pre-arrival waiting period.",
+   "value": {
+    "text": "2 vaccines, FAVN >0.5 IU/ml, 30-day wait"
+   },
+   "sources": [
+    {
+     "url": "https://hdoa.hawaii.gov/ai/aqs/faq/",
+     "title": "Hawaii Department of Agriculture: Animal Quarantine FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.hawaii.pets-microchip",
+   "place": "United States",
+   "topic": "pets",
+   "claim": "Hawaii's Department of Agriculture says a pet's microchip is required to identify the pet with the rabies blood sample sent for the OIE-FAVN test.",
+   "value": {
+    "text": "Microchip identifies the FAVN blood sample"
+   },
+   "sources": [
+    {
+     "url": "https://hdoa.hawaii.gov/ai/aqs/faq/",
+     "title": "Hawaii Department of Agriculture: Animal Quarantine FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.chicago.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Chicago, every shared housing unit needs an approved city registration number to operate short-term rentals of 31 days or fewer.",
+   "value": {
+    "text": "Registration number per unit"
+   },
+   "sources": [
+    {
+     "url": "https://www.chicago.gov/city/en/depts/bacp/supp_info/sharedhousingandaccomodationslicensing.html",
+     "title": "City of Chicago BACP: Shared Housing Registrations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Chicago",
+   "pages": []
+  },
+  {
+   "id": "us.chicago.str-tax",
+   "place": "United States",
+   "topic": "str",
+   "claim": "Chicago charges a 4.5% hotel accommodation tax and a 6% shared housing surcharge on short-term rentals.",
+   "value": {
+    "text": "4.5% + 6% surcharge"
+   },
+   "sources": [
+    {
+     "url": "https://www.chicago.gov/city/en/depts/bacp/supp_info/sharedhousingandaccomodationslicensing.html",
+     "title": "City of Chicago BACP: Shared Housing Registrations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Chicago",
+   "pages": []
+  },
+  {
+   "id": "us.boston.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "Short-term rentals in Boston must be registered with the City.",
+   "value": {
+    "text": "City registration required"
+   },
+   "sources": [
+    {
+     "url": "https://www.boston.gov/departments/inspectional-services/short-term-rentals",
+     "title": "City of Boston: Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Boston",
+   "pages": []
+  },
+  {
+   "id": "us.washington-dc.str-cap",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Washington DC, a vacation rental where the host is absent is capped at 90 nights per calendar year.",
+   "value": {
+    "text": "90 nights a year (host absent)"
+   },
+   "sources": [
+    {
+     "url": "https://dlcp.dc.gov/page/operating-short-term-rental-district-columbia",
+     "title": "DC DLCP: Operating a Short-Term Rental in the District of Columbia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Washington DC",
+   "pages": []
+  },
+  {
+   "id": "us.washington-dc.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Washington DC, a licensed short-term rental must be owned by an individual and be the host's primary residence.",
+   "value": {
+    "text": "License; owner's primary residence"
+   },
+   "sources": [
+    {
+     "url": "https://dlcp.dc.gov/page/operating-short-term-rental-district-columbia",
+     "title": "DC DLCP: Operating a Short-Term Rental in the District of Columbia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Washington DC",
+   "pages": []
+  },
+  {
+   "id": "us.austin.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Austin, all short-term rental owners and operators must hold a city license, valid for two years.",
+   "value": {
+    "text": "City license, 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.austintexas.gov/str",
+     "title": "City of Austin: Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Austin",
+   "pages": []
+  },
+  {
+   "id": "us.austin.str-change",
+   "place": "United States",
+   "topic": "str",
+   "claim": "Austin's regulations for online platforms that host short-term rentals took effect on 1 July 2026.",
+   "value": {
+    "text": "Platform rules from 1 Jul 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.austintexas.gov/str",
+     "title": "City of Austin: Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Austin",
+   "pages": []
+  },
+  {
+   "id": "us.denver.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Denver, hosts need a city license to offer a short-term rental in their primary residence.",
+   "value": {
+    "text": "City license; primary residence"
+   },
+   "sources": [
+    {
+     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-Licenses/Short-Term-Rentals",
+     "title": "City and County of Denver: Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Denver",
+   "pages": []
+  },
+  {
+   "id": "us.seattle.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Seattle, operators of short-term rentals need both a city business license tax certificate and a regulatory license for short-term rentals.",
+   "value": {
+    "text": "Business license + STR license"
+   },
+   "sources": [
+    {
+     "url": "https://www.seattle.gov/business-regulations/short-term-rentals",
+     "title": "City of Seattle: Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Seattle",
+   "pages": []
+  },
+  {
+   "id": "us.new-orleans.str-change",
+   "place": "United States",
+   "topic": "str",
+   "claim": "New Orleans ended residential short-term rental licenses after 1 July 2023; hosts outside commercial zones need a non-commercial permit.",
+   "value": {
+    "text": "Residential STR permits ended 1 Jul 2023"
+   },
+   "sources": [
+    {
+     "url": "https://nola.gov/next/short-term-rental-administration/announcements/changes-to-str-laws/",
+     "title": "City of New Orleans: Changes to STR Laws",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "New Orleans",
+   "pages": []
+  },
+  {
+   "id": "us.nashville.str-change",
+   "place": "United States",
+   "topic": "str",
+   "claim": "Nashville's new online short-term rental permit application process became effective on 11 March 2026.",
+   "value": {
+    "text": "New online permit process, 11 Mar 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.nashville.gov/departments/codes/short-term-rentals/apply-short-term-rental-property-permit",
+     "title": "Nashville.gov: Apply for Short Term Rental Property Permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Nashville",
+   "pages": []
+  },
+  {
+   "id": "us.nashville.str-cap",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Nashville, a short-term rental property permit covers at most four sleeping rooms.",
+   "value": {
+    "text": "Max 4 sleeping rooms per permit"
+   },
+   "sources": [
+    {
+     "url": "https://www.nashville.gov/departments/codes/short-term-rentals/apply-short-term-rental-property-permit",
+     "title": "Nashville.gov: Apply for Short Term Rental Property Permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Nashville",
    "pages": []
   },
   {

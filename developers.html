@@ -7,7 +7,7 @@
 <meta name="description" content="Free, dated data on tourist taxes, fees and entry rules: a one-line embed for your site and static JSON files, each fact with its official source and checked date. CC BY 4.0." />
 <link rel="canonical" href="https://gentlyyonder.com/developers.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css?v=774e07de" />
+<link rel="stylesheet" href="style-v2.css" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -27,12 +27,12 @@
 <body>
 <!-- BEGIN global-nav (managed by add_global_nav.py) -->
 <a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root=""><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="all-guides.html">Guides</a><a href="globe.html">Destinations</a><a href="stay/index.html">Stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking</a><a href="articles/best-travel-esim-2026.html">eSIM</a><a href="articles/best-travel-insurance-2026.html">Insurance</a><a href="tools/index.html">Tools</a><a href="field-notes.html">Field notes</a><a href="ready-score-pro.html">Pro</a></div><form action="search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
-<script defer="" src="js/gy-search.js?v=77c3a4b7"></script>
+<script defer="" src="js/gy-search.js"></script>
 <!-- END global-nav -->
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
 <h1>Travel tax and entry rule data, free to embed or read as JSON</h1>
-<p class="subtitle">58 dated changes and 4,024 checked facts for 69 places, each with its official source and the day we checked it.</p>
+<p class="subtitle">69 dated changes and 4,178 checked facts for 69 places, each with its official source and the day we checked it.</p>
 </header>
 <main id="main">
 <section class="article">
@@ -40,7 +40,7 @@
 before they travel. Our tracker lists those changes with the official page each one rests on. You can show it on your
 site with one line of code, or read the same data as static JSON. It is free under CC BY 4.0: link back to us when you use it.</p>
 <h2 id="embed">1. Embed the changes for a country</h2>
-<p><label for="gy-c"><b>Country:</b></label> <select id="gy-c" style="font:inherit;padding:4px 6px"><option value="all">All places</option><option value="Austria">Austria</option><option value="Bhutan">Bhutan</option><option value="France">France</option><option value="French Polynesia">French Polynesia</option><option value="Ireland">Ireland</option><option value="Italy">Italy</option><option value="Jamaica">Jamaica</option><option value="Japan">Japan</option><option value="Melbourne">Melbourne</option><option value="Mexico">Mexico</option><option value="Netherlands">Netherlands</option><option value="Norway">Norway</option><option value="Poland">Poland</option><option value="Seychelles">Seychelles</option><option value="Singapore">Singapore</option><option value="Spain">Spain</option><option value="Sri Lanka">Sri Lanka</option><option value="Thailand">Thailand</option><option value="United Kingdom">United Kingdom</option><option value="United States">United States</option><option value="Vietnam">Vietnam</option></select>
+<p><label for="gy-c"><b>Country:</b></label> <select id="gy-c" style="font:inherit;padding:4px 6px"><option value="all">All places</option><option value="Australia">Australia</option><option value="Austria">Austria</option><option value="Bhutan">Bhutan</option><option value="France">France</option><option value="French Polynesia">French Polynesia</option><option value="Ireland">Ireland</option><option value="Italy">Italy</option><option value="Jamaica">Jamaica</option><option value="Japan">Japan</option><option value="Melbourne">Melbourne</option><option value="Mexico">Mexico</option><option value="Netherlands">Netherlands</option><option value="Norway">Norway</option><option value="Poland">Poland</option><option value="Seychelles">Seychelles</option><option value="Singapore">Singapore</option><option value="Spain">Spain</option><option value="Sri Lanka">Sri Lanka</option><option value="Switzerland">Switzerland</option><option value="Thailand">Thailand</option><option value="United Kingdom">United Kingdom</option><option value="United States">United States</option><option value="Vietnam">Vietnam</option></select>
 <label for="gy-n" style="margin-left:12px"><b>Rows:</b></label> <input id="gy-n" type="number" min="1" max="20" value="6" style="width:4em;font:inherit;padding:4px 6px"></p>
 <pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px"><code id="gy-code"></code></pre>
 <p><button id="gy-copy" type="button" style="padding:6px 14px;border:1px solid #172033;background:#fff;border-radius:3px;cursor:pointer;font:inherit">Copy the code</button> <span id="gy-ok" aria-live="polite"></span></p>
@@ -56,7 +56,7 @@ hosts, short-term rental rules by city.</p>
 <pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px"><code id="gy-rcode"></code></pre>
 <p><button id="gy-rcopy" type="button" style="padding:6px 14px;border:1px solid #172033;background:#fff;border-radius:3px;cursor:pointer;font:inherit">Copy the code</button> <span id="gy-rok" aria-live="polite"></span></p>
 <div id="gy-rprev"></div>
-<script>(function(){var P={"customs": ["Australia", "Canada", "European Union", "Hong Kong", "Iceland", "Indonesia", "Japan", "Malaysia", "Mexico", "New Zealand", "Norway", "Philippines", "Singapore", "South Korea", "Switzerland", "Taiwan", "Türkiye", "United Arab Emirates", "United Kingdom"], "driving": ["Australia", "Austria", "Canada", "Croatia", "Czechia", "France", "Germany", "Iceland", "Italy", "Japan", "Mexico", "New Zealand", "Norway", "Slovenia", "South Korea", "Spain", "Switzerland", "Thailand", "United Kingdom"], "pets": ["Canada", "European Union", "Hong Kong", "Iceland", "Japan", "Mexico", "Norway", "Singapore", "Switzerland", "Taiwan", "United Arab Emirates", "United Kingdom"], "visa-long": ["Barbados", "Brazil", "Colombia", "Costa Rica", "Croatia", "Estonia", "Hungary", "Indonesia", "Japan", "Malaysia", "Philippines", "Portugal", "South Korea", "Spain", "Taiwan", "United Arab Emirates"], "str": ["Barcelona", "Berlin", "Dublin", "Edinburgh", "Honolulu", "Kyoto", "London", "Madrid", "Melbourne", "New York City", "Osaka", "Paris", "San Francisco", "Singapore", "Sydney", "Tokyo", "Vienna"]};var t=document.getElementById('gy-t'),p=document.getElementById('gy-p'),c=document.getElementById('gy-rcode'),v=document.getElementById('gy-rprev');
+<script>(function(){var P={"customs": ["Australia", "Canada", "European Union", "Hong Kong", "Iceland", "Indonesia", "Japan", "Malaysia", "Mexico", "New Zealand", "Norway", "Philippines", "Singapore", "South Korea", "Switzerland", "Taiwan", "Türkiye", "United Arab Emirates", "United Kingdom"], "driving": ["Australia", "Austria", "Canada", "Croatia", "Czechia", "France", "Germany", "Iceland", "Italy", "Japan", "Mexico", "New Zealand", "Norway", "Slovenia", "South Korea", "Spain", "Switzerland", "Thailand", "United Kingdom"], "pets": ["Canada", "European Union", "Fiji", "Hong Kong", "Iceland", "Ireland", "Japan", "Mexico", "Norway", "Singapore", "Switzerland", "Taiwan", "United Arab Emirates", "United Kingdom", "United States"], "visa-long": ["Aruba", "Barbados", "Brazil", "Colombia", "Costa Rica", "Croatia", "Curaçao", "Estonia", "Hungary", "Indonesia", "Italy", "Japan", "Malaysia", "Mauritius", "Philippines", "Portugal", "South Korea", "Spain", "Taiwan", "Thailand", "The Bahamas", "United Arab Emirates"], "str": ["Austin", "Barcelona", "Berlin", "Boston", "Byron Bay", "Cape Town", "Chicago", "Chuo", "Copenhagen", "Denver", "Dublin", "Edinburgh", "Geneva", "Hamburg", "Hokkaido", "Honolulu", "Kyoto", "London", "Madrid", "Malaga", "Melbourne", "Minato", "Montreal", "Munich", "Nashville", "National", "New Orleans", "New York City", "Okinawa", "Osaka", "Oslo", "Palma", "Paris", "Porto", "Reykjavik", "San Francisco", "Sapporo", "Seattle", "Seville", "Shibuya", "Shinjuku", "Singapore", "Stockholm", "Sydney", "Taito", "Tokyo", "Toronto", "Vienna", "Washington DC", "Zurich"]};var t=document.getElementById('gy-t'),p=document.getElementById('gy-p'),c=document.getElementById('gy-rcode'),v=document.getElementById('gy-rprev');
 function fill(){p.innerHTML=(P[t.value]||[]).map(function(x){return '<option>'+x+'</option>'}).join('');upd();}
 function upd(){var s='<div data-gy-rules="'+t.value+'" data-gy-place="'+p.value+'"></div>\n<script src="https://gentlyyonder.com/embed/rules.js" async></'+'script>';c.textContent=s;
 v.innerHTML='<div data-gy-rules="'+t.value+'" data-gy-place="'+p.value+'"></div>';var e=document.createElement('script');e.src='embed/rules.js?'+Date.now();document.body.appendChild(e);}
@@ -77,17 +77,17 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
 <h3>Fields in a change</h3>
 <div class="gy-scroll"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>fact</code></td><td>Stable id of the fact in our ledger</td></tr><tr><td><code>place / country</code></td><td>City or area, and the country it belongs to</td></tr><tr><td><code>date</code></td><td>ISO date the change applies from</td></tr><tr><td><code>status</code></td><td>in-force, scheduled (adopted), planned or proposed</td></tr><tr><td><code>kind / change</code></td><td>Type of change and a one-line summary</td></tr><tr><td><code>claim</code></td><td>The full checked statement</td></tr><tr><td><code>checked</code></td><td>The day we last checked it against the source</td></tr><tr><td><code>source</code></td><td>The official page it rests on</td></tr><tr><td><code>link</code></td><td>Its entry on our public tracker</td></tr></tbody></table></div>
 <pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px;font-size:.85rem"><code>{
- &quot;fact&quot;: &quot;fr.paris.tourist-tax-2026&quot;,
- &quot;place&quot;: &quot;Paris&quot;,
- &quot;country&quot;: &quot;France&quot;,
- &quot;date&quot;: &quot;2026-01-01&quot;,
+ &quot;fact&quot;: &quot;us.new-orleans.str-change&quot;,
+ &quot;place&quot;: &quot;New Orleans&quot;,
+ &quot;country&quot;: &quot;United States&quot;,
+ &quot;date&quot;: &quot;2023-07-01&quot;,
  &quot;status&quot;: &quot;in-force&quot;,
- &quot;kind&quot;: &quot;Tourist tax&quot;,
- &quot;change&quot;: &quot;Taxe de séjour up to €15.93 a night at palaces&quot;,
- &quot;when&quot;: &quot;1 January 2026&quot;,
- &quot;checked&quot;: &quot;2026-10-08&quot;,
- &quot;source&quot;: &quot;https://files.parisjetaime.com/pro/taxe-de-sejour-paris-2026.pdf&quot;,
- &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#fr.paris.tourist-tax-2026&quot;
+ &quot;kind&quot;: &quot;Short-term rental rule&quot;,
+ &quot;change&quot;: &quot;Residential STR permits ended; non-commercial permit needed&quot;,
+ &quot;when&quot;: &quot;1 July 2023&quot;,
+ &quot;checked&quot;: &quot;2026-12-01&quot;,
+ &quot;source&quot;: &quot;https://nola.gov/next/short-term-rental-administration/announcements/changes-to-str-laws/&quot;,
+ &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#us.new-orleans.str-change&quot;
 }</code></pre>
 <h2 id="terms">4. Licence, accuracy and updates</h2>
 <ul>
@@ -115,6 +115,6 @@ function upd(){var v=c.value,k=Math.max(1,Math.min(20,parseInt(n.value||'6',10))
 code.textContent=s;prev.innerHTML='<div data-gy-changes="'+v+'" data-gy-limit="'+k+'"></div>';var e=document.createElement('script');e.src='embed/changes.js?'+Date.now();document.body.appendChild(e);}
 c.onchange=upd;n.onchange=upd;upd();document.getElementById('gy-copy').onclick=function(){try{navigator.clipboard.writeText(code.textContent);document.getElementById('gy-ok').textContent='Copied.';
 if(window.gtag)gtag('event','embed_code_copy',{place:c.value});}catch(e){}};})();</script>
-<script defer src="js/gy-reveal.js?v=013e8842"></script>
+<script defer src="js/gy-reveal.js"></script>
 </body>
 </html>
