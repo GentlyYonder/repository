@@ -91,7 +91,12 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
  &quot;source&quot;: &quot;https://nola.gov/next/short-term-rental-administration/announcements/changes-to-str-laws/&quot;,
  &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#us.new-orleans.str-change&quot;
 }</code></pre>
-<h2 id="terms">4. Licence, accuracy and updates</h2>
+<h2 id="mcp">4. Use it from an AI assistant (MCP)</h2>
+<p>Our free <a href="mcp/gentlyyonder_mcp.py">MCP server</a> gives an AI assistant (Claude Desktop or any MCP client) three
+read-only tools over the same data: <code>rule_changes</code>, <code>travel_rules</code> and <code>place_facts</code>. Every
+answer carries the official source and the date we checked it. Install with <code>pip install "mcp[cli]"</code>, then add:</p>
+<pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px"><code>{"mcpServers": {"gentlyyonder": {"command": "python", "args": ["/path/to/gentlyyonder_mcp.py"]}}}</code></pre>
+<h2 id="terms">5. Licence, accuracy and updates</h2>
 <ul>
 <li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Credit "Gently Yonder" with a link to <a href="open-data.html">gentlyyonder.com/open-data.html</a> or the tracker.</li>
 <li>Every fact is rechecked against its source on a schedule; the <code>checked</code> date tells you when. Fixes are logged in public on our <a href="corrections.html">corrections page</a>.</li>
