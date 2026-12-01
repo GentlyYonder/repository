@@ -3,8 +3,68 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4178,
+ "count": 4227,
  "facts": [
+  {
+   "id": "ar.nomad.length",
+   "place": "Arge",
+   "topic": "visa-long",
+   "claim": "Argentina's official service page for the digital nomad transitory residence gives 180 days, extendable for an equal period.",
+   "value": {
+    "text": "180 days, extendable for the same period"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+     "title": "Argentina.gob.ar: Obtener una residencia transitoria como Nómada Digital",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.nomad.eligibility",
+   "place": "Arge",
+   "topic": "visa-long",
+   "claim": "Argentina's official service page limits the digital nomad residence to nationals of countries that do not require a tourist visa.",
+   "value": {
+    "text": "Only nationals of visa-free (tourist) countries"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+     "title": "Argentina.gob.ar: Obtener una residencia transitoria como Nómada Digital",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.nomad.fee",
+   "place": "Arge",
+   "topic": "visa-long",
+   "claim": "The Argentine Embassy in Ireland (Dublin) lists a procedure cost of Euros 200 for the digital nomad visa, with a 180-day stay extendable for a similar period.",
+   "value": {
+    "text": "Euros 200 (Dublin embassy page)"
+   },
+   "sources": [
+    {
+     "url": "https://eirla.cancilleria.gob.ar/en/new-digital-nomad-visa-tie-art-24h",
+     "title": "Argentine Embassy in Ireland: Digital nomad visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "Embassy-specific fee.",
+   "pages": []
+  },
   {
    "id": "aw.tourist-levy",
    "place": "Aruba",
@@ -1614,6 +1674,26 @@
    "recheck_days": 90,
    "note": "",
    "city": "Byron Bay",
+   "pages": []
+  },
+  {
+   "id": "au.driving.licence-qld",
+   "place": "Australia",
+   "topic": "driving",
+   "claim": "Queensland says a visitor with a valid overseas licence can drive, must keep to the licence class and conditions and show it to police on request.",
+   "value": {
+    "text": "Valid overseas licence OK for visitors"
+   },
+   "sources": [
+    {
+     "url": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/driving",
+     "title": "Queensland Government: driving on an interstate or overseas licence",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -3424,6 +3504,31 @@
    "pages": []
   },
   {
+   "id": "be.driving.zones",
+   "place": "Be",
+   "topic": "driving",
+   "claim": "Foreign-plated cars (except Dutch) must be registered, free of charge, for the Brussels low-emission zone, and once more for the Flemish zones (Ghent, Antwerp).",
+   "value": {
+    "text": "Register foreign plates (free)"
+   },
+   "sources": [
+    {
+     "url": "https://stad.gent/en/mobility-ghent/low-emission-zone-ghent/5-lez-tips-people-visiting-ghent-antwerp-and-brussels",
+     "title": "City of Ghent: LEZ tips for visitors to Ghent, Antwerp and Brussels",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.visit.brussels/en/visitors/plan-your-trip/practical-info/low-emission-zone",
+     "title": "visit.brussels: Low Emission Zone",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "visit.brussels is the Brussels-Capital Region tourism agency.",
+   "pages": []
+  },
+  {
    "id": "bm.hotel-occupancy-tax",
    "place": "Bermuda",
    "topic": "tax",
@@ -4876,6 +4981,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "Embassy page; a second year may be renewed per Helsinki embassy page.",
+   "pages": []
+  },
+  {
+   "id": "br.customs.goods-allowance",
+   "place": "Brazil",
+   "topic": "customs",
+   "claim": "Brazil's Receita Federal exempts accompanied baggage within a duty-free allowance of US$ 1,000 for arrivals by air or sea (US$ 500 by land, river or lake); the quota is individual and cannot be pooled.",
+   "value": {
+    "text": "US$1,000 by air/sea"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/travellers-guide/arriving-in-brazill/exemptions-quotas-quantity-limits-and-duty-free",
+     "title": "Receita Federal: Exemptions, quotas, quantity limits and duty free",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -7154,6 +7279,66 @@
    "pages": []
   },
   {
+   "id": "cl.customs.alcohol",
+   "place": "Chile",
+   "topic": "customs",
+   "claim": "Aduanas de Chile's traveller allowance covers up to 2.5 litres of alcoholic drinks without declaration or tax; alcohol and cigarettes only for people over 18.",
+   "value": {
+    "text": "2.5 L (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.cl/aduanas-en-aeropuerto/aduana/2018-12-28/084619.html",
+     "title": "Aduanas de Chile: Aduanas en aeropuerto",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Page dated 2018; Chilean customs press releases since repeat the same figures.",
+   "pages": []
+  },
+  {
+   "id": "cl.customs.tobacco",
+   "place": "Chile",
+   "topic": "customs",
+   "claim": "Aduanas de Chile's traveller allowance covers 400 cigarettes without declaration or tax, for people over 18.",
+   "value": {
+    "text": "400 cigarettes (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.cl/aduanas-en-aeropuerto/aduana/2018-12-28/084619.html",
+     "title": "Aduanas de Chile: Aduanas en aeropuerto",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Page dated 2018.",
+   "pages": []
+  },
+  {
+   "id": "cl.customs.goods-allowance",
+   "place": "Chile",
+   "topic": "customs",
+   "claim": "Aduanas de Chile's traveller allowance covers up to 300 dollars in gifts without declaration or tax.",
+   "value": {
+    "text": "US$300 gifts"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.cl/aduanas-en-aeropuerto/aduana/2018-12-28/084619.html",
+     "title": "Aduanas de Chile: Aduanas en aeropuerto",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Page dated 2018.",
+   "pages": []
+  },
+  {
    "id": "cn.vat-services-6",
    "place": "China",
    "topic": "tax",
@@ -8251,6 +8436,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "cr.driving.licence",
+   "place": "Costa Rica",
+   "topic": "driving",
+   "claim": "Costa Rica's tourism board says a legal home licence is enough to drive for three months, no international licence needed.",
+   "value": {
+    "text": "Home licence, 3 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.visitcostarica.com/faqs",
+     "title": "Visit Costa Rica (ICT): FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Rental firms may ask for more.",
    "pages": []
   },
   {
@@ -12351,6 +12556,26 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-rovaniemi-snowmobile-safari.html"
    ]
+  },
+  {
+   "id": "fi.driving.licence",
+   "place": "Finland",
+   "topic": "driving",
+   "claim": "Traficom says visitors may drive in Finland on a valid licence from a Geneva/Vienna Convention country (plus Hong Kong, Macao, Taiwan), and must show an international permit or official translation to police unless the licence is clear.",
+   "value": {
+    "text": "Convention-country licence OK for visits"
+   },
+   "sources": [
+    {
+     "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence",
+     "title": "Traficom: driving in Finland with a foreign driving licence",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "fr.paris.tourist-tax-2026",
@@ -17315,6 +17540,26 @@
    "pages": []
   },
   {
+   "id": "fr.driving.licence",
+   "place": "France",
+   "topic": "driving",
+   "claim": "France lets a visitor on a non-EU/EEA licence drive for a short stay (under 6 months) if the licence is valid and in French or accompanied by an international permit or official translation.",
+   "value": {
+    "text": "Valid licence + IDP or translation"
+   },
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2611",
+     "title": "Service-Public.fr: driving in France with a foreign licence on a short stay",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -20348,6 +20593,26 @@
    "recheck_days": 90,
    "note": "",
    "city": "Hamburg",
+   "pages": []
+  },
+  {
+   "id": "de.driving.licence",
+   "place": "Germany",
+   "topic": "driving",
+   "claim": "The German Federal Foreign Office (embassy page) states a foreign licence is valid in Germany while the stay is temporary.",
+   "value": {
+    "text": "Valid for a temporary stay"
+   },
+   "sources": [
+    {
+     "url": "https://phnom-penh.diplo.de/kh-de/service/foreign-driving-licences-1267112",
+     "title": "German Embassy Phnom Penh: validity of foreign driving licences in Germany",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -24641,6 +24906,26 @@
    "pages": []
   },
   {
+   "id": "hu.driving.vignette",
+   "place": "Hungary",
+   "topic": "driving",
+   "claim": "Hungary sells its motorway e-vignette electronically; validity runs from the start date you choose and is not retroactive.",
+   "value": {
+    "text": "E-vignette, not retroactive"
+   },
+   "sources": [
+    {
+     "url": "https://nemzetimobilfizetes.gov.hu/?p=3283",
+     "title": "National Mobile Payment Plc (state-owned authorised e-vignette reseller): e-vignette fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "State-owned authorised reseller page; nemzetiutdij.hu is JS-only. Prices are in a table, not quoted.",
+   "pages": []
+  },
+  {
    "id": "is.accommodation-tax",
    "place": "Iceland",
    "topic": "tax",
@@ -26868,6 +27153,26 @@
    "pages": []
   },
   {
+   "id": "is.driving.froads",
+   "place": "Iceland",
+   "topic": "driving",
+   "claim": "Promote Iceland says F-roads are open only for a short time in summer and a four-wheel-drive jeep with good ground clearance is advised for highland driving.",
+   "value": {
+    "text": "F-roads: 4x4, summer only"
+   },
+   "sources": [
+    {
+     "url": "https://www.visiticeland.com/article/driving-in-iceland/",
+     "title": "Visit Iceland (Promote Iceland): driving in Iceland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Rental firms often exclude F-roads in their cover; check the contract.",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -27777,6 +28082,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "Currency not shown in extracted text (likely rupiah); confirm on page.",
+   "pages": []
+  },
+  {
+   "id": "id.driving.licence",
+   "place": "Indonesia",
+   "topic": "driving",
+   "claim": "Indonesia's tourism ministry says foreigners can drive with an international driving permit plus a home licence, and a permit issued abroad may need endorsing in Jakarta.",
+   "value": {
+    "text": "IDP + home licence"
+   },
+   "sources": [
+    {
+     "url": "https://www.indonesia.travel/us/en/general-information/local-law",
+     "title": "Indonesia.travel: local law, driving",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -34302,6 +34627,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "Page says 'at the time of this writing in 2024'; the figure is indexed and may be higher now.",
+   "pages": []
+  },
+  {
+   "id": "it.driving.zones-milan",
+   "place": "Italy",
+   "topic": "driving",
+   "claim": "Milan's Area C is a limited traffic zone in the centre that requires a paid daily ticket; plate-reading gates control entry.",
+   "value": {
+    "text": "Paid daily ticket, plate gates"
+   },
+   "sources": [
+    {
+     "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-c",
+     "title": "Comune di Milano: Area C",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -48028,6 +48373,26 @@
    "pages": []
   },
   {
+   "id": "kr.customs.tobacco",
+   "place": "South Korea",
+   "topic": "customs",
+   "claim": "Beyond the basic allowance, an adult traveller arriving in Korea may bring in 200 cigarette sticks duty-free (plus 20 ml of nicotine liquid); under-19s get no exemption for liquor or cigarettes.",
+   "value": {
+    "text": "200 cigarettes (19+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?mi=8069&cntntsId=2743",
+     "title": "Korea Customs Service: Customs clearance procedure for passenger belongings",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.klia-ekspres",
    "place": "Kuala Lumpur",
    "topic": "transport",
@@ -48340,6 +48705,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.driving.licence",
+   "place": "Malaysia",
+   "topic": "driving",
+   "claim": "Tourism Malaysia says tourists living outside Malaysia and South East Asia must obtain an International Driving Permit to drive.",
+   "value": {
+    "text": "IDP needed (non-SE Asia)"
+   },
+   "sources": [
+    {
+     "url": "https://www.malaysia.travel/about-malaysia/getting-around",
+     "title": "Tourism Malaysia: getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -51385,6 +51770,26 @@
    ]
   },
   {
+   "id": "ma.driving.licence",
+   "place": "Morocco",
+   "topic": "driving",
+   "claim": "The UK government says Morocco no longer accepts the 1949 IDP, requires the 1968 version with the UK licence, and a Moroccan licence after one year.",
+   "value": {
+    "text": "1968 IDP; Moroccan licence after 1 year (per UK gov)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+     "title": "GOV.UK: Morocco travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "UK-specific advice.",
+   "pages": []
+  },
+  {
    "id": "nl.amsterdam.tourist-tax",
    "place": "Netherlands",
    "topic": "tax",
@@ -54053,6 +54458,26 @@
    "pages": []
   },
   {
+   "id": "nl.driving.licence",
+   "place": "Netherlands",
+   "topic": "driving",
+   "claim": "The Dutch vehicle authority RDW says a tourist (not a resident) may drive in the Netherlands on a foreign licence.",
+   "value": {
+    "text": "Tourists may drive on foreign licence"
+   },
+   "sources": [
+    {
+     "url": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/driving-with-a-foreign-driving-licence",
+     "title": "RDW: driving with a foreign driving licence",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -55724,6 +56149,106 @@
    "pages": []
   },
   {
+   "id": "om.customs.tobacco",
+   "place": "Oman",
+   "topic": "customs",
+   "claim": "Oman Customs lists up to 400 cigarettes as exempt for travellers who are not frequent crossers.",
+   "value": {
+    "text": "400 cigarettes"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.om/en/traveller-services/",
+     "title": "Royal Oman Police, Directorate General of Customs: Traveller services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "om.customs.alcohol",
+   "place": "Oman",
+   "topic": "customs",
+   "claim": "Oman Customs lists up to 2 litres of wine and 48 cans of beer for non-Muslim travellers; Muslims are not allowed.",
+   "value": {
+    "text": "2 L wine + 48 beer cans (non-Muslims)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.om/en/traveller-services/",
+     "title": "Royal Oman Police, Directorate General of Customs: Traveller services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "om.customs.goods-allowance",
+   "place": "Oman",
+   "topic": "customs",
+   "claim": "Oman Customs exempts gifts carried by travellers up to a value of 300 riyals.",
+   "value": {
+    "text": "300 riyals gifts"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.om/en/traveller-services/",
+     "title": "Royal Oman Police, Directorate General of Customs: Traveller services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "om.customs.cash-declaration",
+   "place": "Oman",
+   "topic": "customs",
+   "claim": "Travellers arriving in or leaving Oman must declare currency, bearer securities, banknotes or convertible precious metals or gemstones exceeding 6000 riyals.",
+   "value": {
+    "text": "Declare above 6,000 riyals"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.om/en/traveller-services/",
+     "title": "Royal Oman Police, Directorate General of Customs: Traveller services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pe.customs.goods-allowance",
+   "place": "Peru",
+   "topic": "customs",
+   "claim": "SUNAT exempts goods for the traveller's own use or consumption and gifts, not presumed commercial, up to US$ 500 in total value.",
+   "value": {
+    "text": "US$500"
+   },
+   "sources": [
+    {
+     "url": "https://www.sunat.gob.pe/orientacionaduanera/viajeros/equipaje_bienes.html",
+     "title": "SUNAT: Bienes considerados como equipaje inafectos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ph.customs.goods-allowance",
    "place": "Philippines",
    "topic": "customs",
@@ -56902,6 +57427,66 @@
    "recheck_days": 90,
    "note": "",
    "city": "Porto",
+   "pages": []
+  },
+  {
+   "id": "pt.driving.tolls",
+   "place": "Portugal",
+   "topic": "driving",
+   "claim": "Portugal's official toll portal says a foreign-registered car on exclusively electronic toll roads must have an activated means of payment.",
+   "value": {
+    "text": "Activate payment for foreign plates"
+   },
+   "sources": [
+    {
+     "url": "https://www.portugaltolls.com/en?tid=591",
+     "title": "PT Tolls (Infraestruturas de Portugal): foreign-registered vehicles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sa.customs.tobacco",
+   "place": "Saudi Arabia",
+   "topic": "customs",
+   "claim": "ZATCA says up to 200 regular cigarettes are exempt from customs duties and taxes; 200 to 2,400 cigarettes need Saudi Food and Drug Authority approval and duty on the whole quantity.",
+   "value": {
+    "text": "200 cigarettes"
+   },
+   "sources": [
+    {
+     "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/Quantity-Tobaacco.aspx",
+     "title": "ZATCA: Personal quantities of tobacco products",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sa.customs.cash-declaration",
+   "place": "Saudi Arabia",
+   "topic": "customs",
+   "claim": "ZATCA's traveller guidance requires travellers to disclose cash, transferable financial instruments or metals when the total exceeds SAR 40,000 on arrival or departure.",
+   "value": {
+    "text": "Declare above SAR 40,000"
+   },
+   "sources": [
+    {
+     "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/disclosure-amounts.aspx",
+     "title": "ZATCA: Guidelines for travelers (disclosure amounts)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Some older ZATCA pages still cite SAR 60,000; this page is the newer figure.",
    "pages": []
   },
   {
@@ -58632,6 +59217,26 @@
    "pages": []
   },
   {
+   "id": "sg.customs.cash-declaration",
+   "place": "Singapore",
+   "topic": "customs",
+   "claim": "Travellers entering or leaving Singapore with physical currency and bearer negotiable instruments above S$20,000 must file an online declaration with the Singapore Police Force, via the Immigration & Checkpoints Authority channels.",
+   "value": {
+    "text": "Declare above S$20,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/immigration-and-clearance/travelling-with-cash",
+     "title": "Singapore ICA: Travelling with cash",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Regime is run by Police/ICA, not Singapore Customs.",
+   "pages": []
+  },
+  {
    "id": "si.driving.vignette",
    "place": "Slovenia",
    "topic": "driving",
@@ -59105,6 +59710,86 @@
    "recheck_days": 90,
    "note": "",
    "city": "Cape Town",
+   "pages": []
+  },
+  {
+   "id": "za.driving.licence",
+   "place": "South Africa",
+   "topic": "driving",
+   "claim": "The South African embassy in Washington says a valid US licence is accepted if it has the holder's photo and signature and is printed in English.",
+   "value": {
+    "text": "Photo + signature + English"
+   },
+   "sources": [
+    {
+     "url": "https://dirco.gov.za/washingtondc/drivers-licenses/",
+     "title": "DIRCO, South African Embassy Washington: driver's licenses",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Statement is for US licences; other nationalities differ.",
+   "pages": []
+  },
+  {
+   "id": "za.customs.alcohol",
+   "place": "South Africa",
+   "topic": "customs",
+   "claim": "Duty-free for travellers arriving in South Africa: no more than 2 litres of wine and 1 litre in total of other alcoholic beverages per person; not for under-18s.",
+   "value": {
+    "text": "2 L wine + 1 L other (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sars.gov.za/customs-and-excise/travellers/arrival-in-sa/",
+     "title": "SARS: Arrival in SA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "za.customs.tobacco",
+   "place": "South Africa",
+   "topic": "customs",
+   "claim": "Duty-free for travellers arriving in South Africa: no more than 200 cigarettes and 20 cigars, plus 250 g of cigarette or pipe tobacco, per person; not for under-18s.",
+   "value": {
+    "text": "200 cigarettes + 20 cigars + 250 g (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sars.gov.za/customs-and-excise/travellers/arrival-in-sa/",
+     "title": "SARS: Arrival in SA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "za.customs.goods-allowance",
+   "place": "South Africa",
+   "topic": "customs",
+   "claim": "Travellers to South Africa may bring new or used goods in accompanied baggage worth up to R10 000 per person, once per 30 days after an absence of at least 48 hours.",
+   "value": {
+    "text": "R10,000 per 30 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.sars.gov.za/customs-and-excise/travellers/arrival-in-sa/",
+     "title": "SARS: Arrival in SA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -62447,6 +63132,26 @@
    "pages": []
   },
   {
+   "id": "es.driving.zones-barcelona",
+   "place": "Spain",
+   "topic": "driving",
+   "claim": "Barcelona's city air-quality page says a foreign-plated vehicle must register beforehand to enter the low-emission zone, and one that does not meet the requirements needs daily permits (ten a year on that page).",
+   "value": {
+    "text": "Register foreign plates first"
+   },
+   "sources": [
+    {
+     "url": "https://ajuntament.barcelona.cat/qualitataire/en/low-emission-zone/vehicles-foreign-number-plate",
+     "title": "Ajuntament de Barcelona: vehicles with a foreign number plate",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Another metropolitan page may state 24 days a year; recheck the limit.",
+   "pages": []
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -62725,6 +63430,66 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-sri-lanka.html"
    ]
+  },
+  {
+   "id": "lk.driving.licence",
+   "place": "Sri Lanka",
+   "topic": "driving",
+   "claim": "The UK government says visitors need a 1949 IDP and a Sri Lankan recognition permit to drive a hire vehicle.",
+   "value": {
+    "text": "1949 IDP + recognition permit (per UK gov)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security",
+     "title": "GOV.UK: Sri Lanka travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Sri Lanka also issues temporary licences at the airport since 2025 (official airport.lk page not fetchable); UK-specific advice.",
+   "pages": []
+  },
+  {
+   "id": "lk.customs.alcohol",
+   "place": "Sri Lanka",
+   "topic": "customs",
+   "claim": "Sri Lanka Customs lists two regular-size bottles of wine and one and a half litres of spirits as the baggage exemption for tourists; the larger 2.5 L figure is for residents.",
+   "value": {
+    "text": "2 bottles wine + 1.5 L spirits"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.lk/personal/travellers/",
+     "title": "Sri Lanka Customs: Travellers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lk.customs.goods-allowance",
+   "place": "Sri Lanka",
+   "topic": "customs",
+   "claim": "Sri Lanka Customs exempts tourists' souvenirs and small quantities of perfume up to a value of US$250 when not meant for commercial purpose.",
+   "value": {
+    "text": "US$250 souvenirs"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.lk/personal/travellers/",
+     "title": "Sri Lanka Customs: Travellers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "se.stockholm.no-tourist-tax",
@@ -63265,6 +64030,26 @@
    "recheck_days": 90,
    "note": "",
    "city": "Stockholm",
+   "pages": []
+  },
+  {
+   "id": "se.driving.licence",
+   "place": "Sweden",
+   "topic": "driving",
+   "claim": "The Swedish Transport Agency says a non-EEA licence stays valid in Sweden until you have been a registered resident for more than a year, and one not in English, German or French needs a certified translation.",
+   "value": {
+    "text": "Valid until 1 year of residence"
+   },
+   "sources": [
+    {
+     "url": "https://transportstyrelsen.se/en/road/driving-licences/i-have-a-driving-licence",
+     "title": "Transportstyrelsen: foreign driving licence",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "Translation rule applies only where the licence does not follow the road-traffic conventions and is not in English, German or French.",
    "pages": []
   },
   {
@@ -64537,6 +65322,26 @@
    "pages": []
   },
   {
+   "id": "ch.customs.cash-declaration",
+   "place": "Switzerland",
+   "topic": "customs",
+   "claim": "Switzerland sets no limit on cash carried in or out, but anyone carrying or suspected of carrying CHF 10,000 or more will be asked to disclose identity, source, intended use and beneficial owner if checked.",
+   "value": {
+    "text": "No limit; CHF 10,000+ disclosed if asked"
+   },
+   "sources": [
+    {
+     "url": "https://www.bazg.admin.ch/en/cash-foreign-currency-securities",
+     "title": "Swiss FOCBS (BAZG): Notes and coins, foreign currencies, bearer negotiable instruments",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -65437,6 +66242,26 @@
    "recheck_days": 90,
    "note": "",
    "pass": "THSR Pass",
+   "pages": []
+  },
+  {
+   "id": "tw.driving.licence",
+   "place": "Taiwan",
+   "topic": "driving",
+   "claim": "The UK government says a UK visitor needs a 1949 IDP validated at a Taiwan Motor Vehicles Office; the validated IDP lasts up to 12 months.",
+   "value": {
+    "text": "IDP validated at MVO, up to 12 months (per UK gov)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security",
+     "title": "GOV.UK: Taiwan travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "UK-specific advice.",
    "pages": []
   },
   {
@@ -67104,6 +67929,66 @@
    "pages": []
   },
   {
+   "id": "th.customs.alcohol",
+   "place": "Thailand",
+   "topic": "customs",
+   "claim": "Thai Customs lists no more than 1 litre of alcoholic beverage as exempt from duty for arriving passengers; the excess must be dropped in the box provided by Customs.",
+   "value": {
+    "text": "1 L"
+   },
+   "sources": [
+    {
+     "url": "https://apps.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&ini_menu=menu_pbc&lang=en&left_menu=menu_pbc_02_01&left_menu=menu_pbc_02_02&root_left_menu=menu_pbc_02&root_left_menu=menu_pbc_02&vdi=151f31333d4f515b4f",
+     "title": "Thai Customs Department: Importation of alcoholic beverages and cigarettes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.customs.tobacco",
+   "place": "Thailand",
+   "topic": "customs",
+   "claim": "Thai Customs lists no more than 200 cigarettes, or 250 g of tobacco, as exempt from duty for arriving passengers.",
+   "value": {
+    "text": "200 cigarettes or 250 g"
+   },
+   "sources": [
+    {
+     "url": "https://apps.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&ini_menu=menu_pbc&lang=en&left_menu=menu_pbc_02_01&left_menu=menu_pbc_02_02&root_left_menu=menu_pbc_02&root_left_menu=menu_pbc_02&vdi=151f31333d4f515b4f",
+     "title": "Thai Customs Department: Importation of alcoholic beverages and cigarettes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.customs.goods-allowance",
+   "place": "Thailand",
+   "topic": "customs",
+   "claim": "Personal belongings in reasonable quantity worth no more than 20,000 baht in total, and not prohibited or restricted, are exempt from duty for arriving passengers in Thailand.",
+   "value": {
+    "text": "20,000 baht"
+   },
+   "sources": [
+    {
+     "url": "https://apps.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&ini_menu=menu_pbc&lang=en&left_menu=menu_pbc_02_01&left_menu=menu_pbc_02_02&root_left_menu=menu_pbc_02&root_left_menu=menu_pbc_02&vdi=151f31333d4f515b4f",
+     "title": "Thai Customs Department: Importation of alcoholic beverages and cigarettes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "tr.accommodation-tax-rate",
    "place": "Türkiye",
    "topic": "tax",
@@ -67625,6 +68510,26 @@
     {
      "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
      "title": "Turkish Ministry of Trade: passenger transactions FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.customs.tobacco",
+   "place": "Türkiye",
+   "topic": "customs",
+   "claim": "Türkiye's Ministry of Trade list for accompanied baggage allows 600 cigarettes (plus 100 cigarillos, 50 cigars or 250 g of tobacco) per passenger; under-18s get no tobacco or alcohol exemption.",
+   "value": {
+    "text": "600 cigarettes (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+     "title": "Turkish Ministry of Trade: Passenger transactions FAQ",
      "kind": "official"
     }
    ],
@@ -69524,6 +70429,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.driving.licence",
+   "place": "United Arab Emirates",
+   "topic": "driving",
+   "claim": "The UK government says UK photocard licence holders can drive in the UAE; paper licence holders may need a photocard or the right IDP.",
+   "value": {
+    "text": "UK photocard licence OK (per UK gov)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
+     "title": "GOV.UK: UAE travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "UK-specific advice; other nationalities differ; Dubai rental firms often ask for an IDP.",
    "pages": []
   },
   {
@@ -75776,6 +76701,46 @@
    "recheck_days": 90,
    "note": "",
    "pass": "BritRail Pass",
+   "pages": []
+  },
+  {
+   "id": "uy.nomad.length",
+   "place": "Ur",
+   "topic": "visa-long",
+   "claim": "Uruguay's Ministry of the Interior says the provisional identity card, also applicable to digital nomads, allows work for a maximum of 180 days, renewable for another 180.",
+   "value": {
+    "text": "180 days, renewable for 180 more"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/types-of-residencies-in-uruguay",
+     "title": "Uruguay Ministry of the Interior: Types of residencies",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.nomad.eligibility",
+   "place": "Ur",
+   "topic": "visa-long",
+   "claim": "Uruguay XXI (state agency) says the nomad provisional identity document is intended for people who are self-employed or work for companies abroad.",
+   "value": {
+    "text": "Self-employed or working for companies abroad"
+   },
+   "sources": [
+    {
+     "url": "https://www.uruguayxxi.gub.uy/en/news/article/digital-nomads-will-be-able-to-legally-live-and-work-in-uruguay/",
+     "title": "Uruguay XXI: Digital nomads will be able to legally live and work in Uruguay",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
    "pages": []
   },
   {
@@ -90187,6 +91152,26 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-da-nang.html"
    ]
+  },
+  {
+   "id": "vn.driving.licence",
+   "place": "Vietnam",
+   "topic": "driving",
+   "claim": "The UK government tells UK licence holders they need the 1968 international driving permit plus their UK licence to drive in Vietnam.",
+   "value": {
+    "text": "1968 IDP + home licence (per UK gov)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security",
+     "title": "GOV.UK: Vietnam travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "UK-specific advice; other governments (e.g. US) say differently; recheck.",
+   "pages": []
   },
   {
    "id": "world.survey.greetwell-ai-2026",
