@@ -3,7 +3,7 @@
  "version": "2026-12-01",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4352,
+ "count": 4390,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -1778,6 +1778,46 @@
    "pages": []
   },
   {
+   "id": "au.driving.limit-alcohol-nsw",
+   "place": "Australia",
+   "topic": "driving",
+   "claim": "In NSW a blood alcohol level of 0.05 to 0.079 is a low range PCA offence; fully licensed drivers from interstate or overseas must be under 0.05.",
+   "value": {
+    "text": "Under 0.05 BAC"
+   },
+   "sources": [
+    {
+     "url": "https://www.nsw.gov.au/driving-boating-and-transport/driving-nsw/demerits-penalties-and-offences/offences/alcohol-and-drug-offences/drink-and-drug-driving-penalties",
+     "title": "NSW Government: drink and drug driving penalties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.driving.child-seats-nsw",
+   "place": "Australia",
+   "topic": "driving",
+   "claim": "In NSW children up to 6 months must use a rear-facing seat, and children aged 4 to 7 must use a forward-facing seat with harness or a booster; suggested seatbelt minimum height is 145 cm.",
+   "value": {
+    "text": "Under 7: restraint; 145 cm suggested for belt"
+   },
+   "sources": [
+    {
+     "url": "https://www.nsw.gov.au/driving-boating-and-transport/driving-nsw/roads-safety-and-rules/safe-driving/child-seats",
+     "title": "NSW Government: child car seats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -2848,6 +2888,46 @@
    "recheck_days": 90,
    "note": "",
    "city": "Vienna",
+   "pages": []
+  },
+  {
+   "id": "at.driving.limit-speed",
+   "place": "Austria",
+   "topic": "driving",
+   "claim": "In Austria cars may do at most 100 km/h on country roads and 130 km/h on motorways (100 km/h when towing a light trailer).",
+   "value": {
+    "text": "130 km/h motorway"
+   },
+   "sources": [
+    {
+     "url": "https://www.oesterreich.gv.at/de/lebenslagen/Ich-besitze-ein-Kraftfahrzeug/Unterwegs-mit-dem-Kraftfahrzeug",
+     "title": "oesterreich.gv.at: driving a motor vehicle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.driving.kit-winter-tyres",
+   "place": "Austria",
+   "topic": "driving",
+   "claim": "In Austria vehicles up to 3.5 tonnes must have winter tyres from 1 November to 15 April in wintry road conditions.",
+   "value": {
+    "text": "1 Nov-15 Apr in wintry conditions"
+   },
+   "sources": [
+    {
+     "url": "https://www.oesterreich.gv.at/de/lebenslagen/Ich-besitze-ein-Kraftfahrzeug/Unterwegs-mit-dem-Kraftfahrzeug",
+     "title": "oesterreich.gv.at: driving a motor vehicle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -7511,6 +7591,26 @@
    "pages": []
   },
   {
+   "id": "ca.driving.limit-alcohol-bc",
+   "place": "Canada",
+   "topic": "driving",
+   "claim": "In British Columbia police can issue a driving prohibition for a blood alcohol content of 0.05 or more.",
+   "value": {
+    "text": "0.05 BAC"
+   },
+   "sources": [
+    {
+     "url": "https://www2.gov.bc.ca//gov/content/transportation/driving-and-cycling/roadsafetybc/prohibitions/alcohol",
+     "title": "Government of BC: alcohol-related driving prohibitions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -9491,6 +9591,86 @@
    "recheck_days": 90,
    "note": "",
    "site": "Dubrovnik City Walls",
+   "pages": []
+  },
+  {
+   "id": "hr.driving.limit-alcohol",
+   "place": "Croatia",
+   "topic": "driving",
+   "claim": "In Croatia the blood alcohol limit is 0.05%, and zero for drivers under 24.",
+   "value": {
+    "text": "0.05% blood"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/croatia/safety-and-security",
+     "title": "GOV.UK travel advice: Croatia, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.driving.kit-vest",
+   "place": "Croatia",
+   "topic": "driving",
+   "claim": "A fluorescent vest must be carried inside the car (not in the boot) in Croatia and worn when attending to a breakdown.",
+   "value": {
+    "text": "Vest inside the car"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/croatia/safety-and-security",
+     "title": "GOV.UK travel advice: Croatia, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.driving.kit-winter-tyres",
+   "place": "Croatia",
+   "topic": "driving",
+   "claim": "In Croatia winter tyres are required between 15 November and 15 April, and headlights must be dipped from 1 November to 31 March.",
+   "value": {
+    "text": "Winter tyres 15 Nov-15 Apr"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/croatia/safety-and-security",
+     "title": "GOV.UK travel advice: Croatia, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.driving.tolls",
+   "place": "Croatia",
+   "topic": "driving",
+   "claim": "At Croatian motorway toll plazas the toll is paid in cash, by ETC device or by listed bank cards.",
+   "value": {
+    "text": "Cash, ETC or listed cards"
+   },
+   "sources": [
+    {
+     "url": "https://www.hac.hr/en/toll",
+     "title": "Hrvatske autoceste: toll",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -18167,6 +18347,106 @@
    "pages": []
   },
   {
+   "id": "fr.driving.limit-alcohol",
+   "place": "France",
+   "topic": "driving",
+   "claim": "In France driving with 0.5 g/l of alcohol in the blood or more (0.25 mg per litre of breath) is an offence.",
+   "value": {
+    "text": "0.5 g/l blood (0.25 mg/l breath)"
+   },
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2881?lang=en",
+     "title": "Service-Public.fr: drinking and driving",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.driving.kit-vest-triangle",
+   "place": "France",
+   "topic": "driving",
+   "claim": "A car driven in France must carry a high-visibility vest and an approved warning triangle.",
+   "value": {
+    "text": "Vest + triangle required"
+   },
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459?lang=en",
+     "title": "Service-Public.fr: mandatory equipment in the car",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.driving.kit-breathalyser",
+   "place": "France",
+   "topic": "driving",
+   "claim": "Carrying a breathalyser in the car is not mandatory in France.",
+   "value": {
+    "text": "Breathalyser not required"
+   },
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459?lang=en",
+     "title": "Service-Public.fr: mandatory equipment in the car",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.driving.kit-winter-tyres",
+   "place": "France",
+   "topic": "driving",
+   "claim": "Between 1 November and 31 March, cars in certain mountain municipalities of France must carry winter tyres or snow chains.",
+   "value": {
+    "text": "1 Nov-31 Mar, mountain areas: winter tyres or chains"
+   },
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459?lang=en",
+     "title": "Service-Public.fr: mandatory equipment in the car",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.driving.child-seats",
+   "place": "France",
+   "topic": "driving",
+   "claim": "In France a child under 10 must ride in the rear in an approved child restraint suited to its size and weight, with limited exceptions.",
+   "value": {
+    "text": "Under 10: rear seat, approved restraint"
+   },
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F628?lang=en",
+     "title": "Service-Public.fr: seat belt and car seat rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -22585,6 +22865,26 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-mykonos.html"
    ]
+  },
+  {
+   "id": "gr.driving.tolls",
+   "place": "Greece",
+   "topic": "driving",
+   "claim": "On Attiki Odos tolls can be paid in cash or by bank card (except Diners and American Express) in a lane with a toll collector.",
+   "value": {
+    "text": "Cash or bank card (not Diners/Amex)"
+   },
+   "sources": [
+    {
+     "url": "https://www.aodos.gr/en/diodia-e-pass/tolls/",
+     "title": "Attiki Odos: tolls",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "hk.arrivals-2025",
@@ -27827,6 +28127,46 @@
    "pages": []
   },
   {
+   "id": "is.driving.limit-speed",
+   "place": "Iceland",
+   "topic": "driving",
+   "claim": "In Iceland the speed limit is 90 km/h on paved highways outside urban areas and 80 km/h on gravel roads.",
+   "value": {
+    "text": "90 km/h paved, 80 km/h gravel"
+   },
+   "sources": [
+    {
+     "url": "https://www.vegagerdin.is/en/home/exploring-iceland/driving-safely-in-iceland",
+     "title": "Icelandic Road and Coastal Administration: driving safely in Iceland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.driving.rule-headlights",
+   "place": "Iceland",
+   "topic": "driving",
+   "claim": "In Iceland dipped headlights must be kept on year-round.",
+   "value": {
+    "text": "Dipped headlights year-round"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/iceland/safety-and-security",
+     "title": "GOV.UK travel advice: Iceland, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "in.pets.rabies",
    "place": "India",
    "topic": "pets",
@@ -29991,6 +30331,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.driving.limit-alcohol",
+   "place": "Ireland",
+   "topic": "driving",
+   "claim": "In Ireland the legal limit for fully licensed drivers is 50 mg of alcohol per 100 ml of blood; professional and learner drivers have a 20 mg limit.",
+   "value": {
+    "text": "50 mg/100 ml blood"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.ie/en/department-of-transport/publications/driving-in-ireland/",
+     "title": "Department of Transport: Driving in Ireland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -35599,6 +35959,46 @@
    "recheck_days": 90,
    "note": "",
    "site": "Uffizi Gallery",
+   "pages": []
+  },
+  {
+   "id": "it.driving.limit-alcohol",
+   "place": "Italy",
+   "topic": "driving",
+   "claim": "In Italy a blood alcohol level between 0.5 and 0.8 g/l is punished with a fine of 500 to 2,000 euro and licence suspension of 3 to 6 months.",
+   "value": {
+    "text": "0.5 g/l"
+   },
+   "sources": [
+    {
+     "url": "https://www.poliziadistato.it/articolo/codice-della-strada--giro-di-vite-su-alcol-e-velocita",
+     "title": "Polizia di Stato: alcohol and speed rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.driving.tolls",
+   "place": "Italy",
+   "topic": "driving",
+   "claim": "Italian motorway tolls can be paid in cash at manned and automated toll booths; lanes reserved for Telepass customers are signed with a yellow background.",
+   "value": {
+    "text": "Cash at booths; Telepass lanes separate"
+   },
+   "sources": [
+    {
+     "url": "https://www.autostrade.it/en/servizi-al-cliente/pedaggio/metodi-di-pagamento/contanti",
+     "title": "Autostrade per l'Italia: cash payment",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -47836,6 +48236,51 @@
    "pages": []
   },
   {
+   "id": "jp.driving.limit-alcohol",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "Driving in Japan with breath alcohol of 0.15 mg per litre or more counts as drunk driving (shiki-obi unten), punishable by up to 3 years in prison or a fine of up to 500,000 yen; any alcohol is prohibited by law while driving.",
+   "value": {
+    "text": "0.15 mg/l breath"
+   },
+   "sources": [
+    {
+     "url": "https://www.npa.go.jp/bureau/traffic/insyu/info.html",
+     "title": "National Police Agency: drink driving",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/torishimari/inshu_info/inshu_bassoku.html",
+     "title": "Tokyo Metropolitan Police: drink driving penalties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.child-seats",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "A driver in Japan may not carry a child under 6 without a child seat (Road Traffic Act art. 71-3).",
+   "value": {
+    "text": "Under 6: child seat required"
+   },
+   "sources": [
+    {
+     "url": "https://www.npa.go.jp/bureau/traffic/anzen/childseat.html",
+     "title": "National Police Agency: child seats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -53158,6 +53603,26 @@
    "pages": []
   },
   {
+   "id": "ma.driving.limit-alcohol",
+   "place": "Morocco",
+   "topic": "driving",
+   "claim": "In Morocco a driver found with any alcohol in their system faces a fine and possible imprisonment.",
+   "value": {
+    "text": "Zero tolerance"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+     "title": "GOV.UK travel advice: Morocco, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "nl.amsterdam.tourist-tax",
    "place": "Netherlands",
    "topic": "tax",
@@ -55930,6 +56395,31 @@
    "pages": []
   },
   {
+   "id": "nl.driving.limit-alcohol",
+   "place": "Netherlands",
+   "topic": "driving",
+   "claim": "In the Netherlands it is an offence to drive with a blood alcohol level of 0.05% (0.5 promille) or more; newer licence holders have a stricter limit.",
+   "value": {
+    "text": "0.05% blood (0.5 promille)"
+   },
+   "sources": [
+    {
+     "url": "https://www.government.nl/themes/transport/mobility-and-road-safety/road-safety/alcohol-drugs-and-driving",
+     "title": "Government of the Netherlands: alcohol, drugs and driving",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.rijksoverheid.nl/onderwerpen/verkeersveiligheid/vraag-en-antwoord/mag-ik-met-alcohol-op-deelnemen-aan-het-verkeer",
+     "title": "Rijksoverheid: alcohol in traffic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -56592,6 +57082,26 @@
    "recheck_days": 90,
    "note": "",
    "site": "Tongariro Alpine Crossing",
+   "pages": []
+  },
+  {
+   "id": "nz.driving.limit-alcohol",
+   "place": "New Zealand",
+   "topic": "driving",
+   "claim": "In New Zealand the limit for drivers aged 20 and over is 250 micrograms of alcohol per litre of breath or 50 mg per 100 ml of blood.",
+   "value": {
+    "text": "250 mcg/l breath, 50 mg/100 ml blood"
+   },
+   "sources": [
+    {
+     "url": "https://www.police.govt.nz/advice-services/driving-and-road-safety/being-safe-road-rules-and-reasons",
+     "title": "New Zealand Police: road rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -57703,6 +58213,46 @@
    "recheck_days": 90,
    "note": "",
    "city": "Oslo",
+   "pages": []
+  },
+  {
+   "id": "no.driving.kit-winter-tyres",
+   "place": "Norway",
+   "topic": "driving",
+   "claim": "In Norway in winter, from 1 November to the first Sunday after Easter Monday, tyres must have a tread depth of at least 3 millimetres.",
+   "value": {
+    "text": "3 mm tread, 1 Nov-after Easter"
+   },
+   "sources": [
+    {
+     "url": "https://www.vegvesen.no/en/vehicles/own-and-maintain/tyre-requirements/",
+     "title": "Norwegian Public Roads Administration: tyre requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.driving.rule-headlights",
+   "place": "Norway",
+   "topic": "driving",
+   "claim": "In Norway dipped headlights must be on in the daytime all year round, everywhere.",
+   "value": {
+    "text": "Dipped headlights always on"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security",
+     "title": "GOV.UK travel advice: Norway, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -61539,6 +62089,26 @@
    "pages": []
   },
   {
+   "id": "za.driving.limit-speed",
+   "place": "South Africa",
+   "topic": "driving",
+   "claim": "South African freeway speed limit is 120 km/h and 100 km/h on other public roads outside urban areas.",
+   "value": {
+    "text": "120 km/h freeway"
+   },
+   "sources": [
+    {
+     "url": "https://www.arrivealive.co.za/speed-limits-and-the-law",
+     "title": "Arrive Alive (RTMC road safety campaign): speed limits and the law",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "es.barcelona.tourist-tax-2026",
    "place": "Spain",
    "topic": "tax",
@@ -65087,6 +65657,26 @@
    "pages": []
   },
   {
+   "id": "es.driving.child-seats",
+   "place": "Spain",
+   "topic": "driving",
+   "claim": "In Spain children must use an approved child restraint system until their height exceeds 135 cm, installed in the rear seats with three exceptions.",
+   "value": {
+    "text": "Until 135 cm"
+   },
+   "sources": [
+    {
+     "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/normas-basicas-de-circulacion/",
+     "title": "DGT: basic traffic rules for foreign tourists",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -65985,6 +66575,51 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Translation rule applies only where the licence does not follow the road-traffic conventions and is not in English, German or French.",
+   "pages": []
+  },
+  {
+   "id": "se.driving.limit-alcohol",
+   "place": "Sweden",
+   "topic": "driving",
+   "claim": "In Sweden it is illegal to drive with a blood alcohol level of 0.2 per mille or higher.",
+   "value": {
+    "text": "0.2 per mille blood"
+   },
+   "sources": [
+    {
+     "url": "https://www.transportstyrelsen.se/sv/vagtrafik/korkort/har-korkort/villkor-och-medicinska-krav/korkort-och-alkohol/",
+     "title": "Transportstyrelsen: licence and alcohol",
+     "kind": "official"
+    },
+    {
+     "url": "https://polisen.se/en/laws-and-regulations/traffic-violations/",
+     "title": "Swedish Police: traffic violations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.driving.kit-winter-tyres",
+   "place": "Sweden",
+   "topic": "driving",
+   "claim": "In Sweden all vehicles must have winter tyres from 1 December to 31 March, and at other times designated by the police.",
+   "value": {
+    "text": "1 Dec-31 Mar winter tyres"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security",
+     "title": "GOV.UK travel advice: Sweden, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -67277,6 +67912,26 @@
    "pages": []
   },
   {
+   "id": "ch.driving.limit-alcohol",
+   "place": "Switzerland",
+   "topic": "driving",
+   "claim": "In Switzerland you may not drive with a blood alcohol level of over 0.05%.",
+   "value": {
+    "text": "0.05% blood"
+   },
+   "sources": [
+    {
+     "url": "https://www.ch.ch/en/travel-and-emigrate/holidays-in-switzerland/how-to-behave-in-road-traffic/alcohol-in-road-traffic-and-navigation/",
+     "title": "ch.ch: alcohol in road traffic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -68197,6 +68852,31 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "UK-specific advice.",
+   "pages": []
+  },
+  {
+   "id": "tw.driving.limit-alcohol",
+   "place": "Taiwan",
+   "topic": "driving",
+   "claim": "In Taiwan a breath alcohol reading above 0.15 mg/L, or blood alcohol above 0.03%, is treated as drunk driving by the road safety authority.",
+   "value": {
+    "text": "0.15 mg/L breath, 0.03% blood"
+   },
+   "sources": [
+    {
+     "url": "https://168.motc.gov.tw/theme/ndd/post/2003031129633",
+     "title": "MOTC Road Safety Portal: drink-driving standards",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security",
+     "title": "GOV.UK travel advice: Taiwan, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -72468,6 +73148,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "UK-specific advice; other nationalities differ; Dubai rental firms often ask for an IDP.",
+   "pages": []
+  },
+  {
+   "id": "ae.driving.limit-alcohol",
+   "place": "United Arab Emirates",
+   "topic": "driving",
+   "claim": "In the UAE it is illegal to drink and drive, no matter how small the amount.",
+   "value": {
+    "text": "Zero tolerance"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
+     "title": "GOV.UK travel advice: the UAE, road travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -78783,6 +79483,26 @@
    "recheck_days": 90,
    "note": "",
    "site": "Edinburgh Castle",
+   "pages": []
+  },
+  {
+   "id": "gb.driving.child-seats",
+   "place": "United Kingdom",
+   "topic": "driving",
+   "claim": "In the UK children must normally use a child car seat until they are 12 years old or 135 centimetres tall, whichever comes first.",
+   "value": {
+    "text": "Until 12 yrs or 135 cm"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/child-car-seats-the-rules",
+     "title": "GOV.UK: child car seats, the rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -92262,6 +92982,66 @@
    "recheck_days": 90,
    "note": "",
    "site": "Havasupai",
+   "pages": []
+  },
+  {
+   "id": "us.driving.limit-alcohol-ca",
+   "place": "United States",
+   "topic": "driving",
+   "claim": "In California it is illegal to drive with a BAC of 0.08% or higher (21 and over); 0.01% under 21.",
+   "value": {
+    "text": "0.08% BAC"
+   },
+   "sources": [
+    {
+     "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/",
+     "title": "California DMV: driver handbook, alcohol and drugs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.driving.child-seats-ca",
+   "place": "United States",
+   "topic": "driving",
+   "claim": "In California children under 8 must be in a car seat or booster in the back seat; at 8 or 4'9\" they may use a safety belt.",
+   "value": {
+    "text": "Under 8: back seat, car/booster seat"
+   },
+   "sources": [
+    {
+     "url": "https://www.chp.ca.gov/programs-services/programs/child-safety-seats/",
+     "title": "California Highway Patrol: child safety seats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.driving.tolls-florida",
+   "place": "United States",
+   "topic": "driving",
+   "claim": "In Florida, TOLL-BY-PLATE is not available for rental cars; renters use their own SunPass, a portable transponder, or the rental company's toll programme.",
+   "value": {
+    "text": "Rentals: no toll-by-plate"
+   },
+   "sources": [
+    {
+     "url": "https://floridasturnpike.com/tolls/rental-vehicles/",
+     "title": "Florida's Turnpike Enterprise: rental vehicles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
