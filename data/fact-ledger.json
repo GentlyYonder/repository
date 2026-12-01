@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder travel fact ledger",
- "version": "2026-12-01",
+ "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4459,
+ "count": 4456,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -4045,7 +4045,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Ash Wednesday 10 February is the editors' arithmetic from the Tuesday.",
    "pages": [
@@ -4170,7 +4170,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -4190,7 +4190,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -4215,7 +4215,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -4300,7 +4300,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck for the official 2027 bloco programme from mid-January.",
    "pages": [
@@ -4385,7 +4385,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "2026 plan; the 2027 operation had not been announced. MetrôRio's own notice could not be opened; the state announcement is reported by Agência Brasil.",
    "pages": [
@@ -13631,7 +13631,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -15887,7 +15887,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck for any change to the programme and for 2027 prices.",
    "pages": [
@@ -15898,7 +15898,7 @@
    "id": "fr.nice-carnival.programme-2027",
    "place": "France",
    "topic": "place",
-   "claim": "The 2027 official programme lists, all in the Masséna enclosure around the Albert I garden (Place Masséna, 06000 Nice) except La Carnavalina: Sat 13 Feb La Carnavalina (free) and Opening Parade of Lights (21:00, no end time given); Tue 16 Feb Carnival Parade of Lights 20:30-22:00; Wed 17 Feb flower parade 14:30-16:00; Sat 20 Feb flower parade 14:30-16:00 and Carnival Parade of Lights 20:30-22:00; Sun 21 Feb Carnival Parade 'd'aqui' 14:30-16:00 (daytime, local folk groups, 'the best option for families and small children'); Tue 23 Feb Carnival Parade of Lights 20:30-22:00; Wed 24 Feb flower parade 14:30-16:00; Sat 27 Feb flower parade 14:30-16:00 and Closing Carnival Parade of Lights 20:30-22:00. That is ten parades on eight days. The 13 Feb Carnavalina page reads 'From 14:00 to 18:00, City center | Starting at 1 PM - Free'.",
+   "claim": "The 2027 official programme lists, all in the Masséna Event Enclosure (Place Masséna, 06000 Nice) except La Carnavalina: Sat 13 Feb La Carnavalina (free) and Opening Parade of Lights (21:00, no end time given); Tue 16 Feb Carnival Parade of Lights 20:30-22:00; Wed 17 Feb flower parade 14:30-16:00; Sat 20 Feb flower parade 14:30-16:00 and Carnival Parade of Lights 20:30-22:00; Sun 21 Feb Carnival Parade 'd'aqui' 14:30-16:00 (daytime, local folk groups, 'the best option for families and small children'); Tue 23 Feb Carnival Parade of Lights 20:30-22:00; Wed 24 Feb flower parade 14:30-16:00; Sat 27 Feb flower parade 14:30-16:00 and Closing Carnival Parade of Lights 20:30-22:00. That is ten parades on eight days. The 13 Feb Carnavalina page now reads 'From 14:00 to 17:00, City center | Starting at 1 PM - Free'.",
    "value": null,
    "sources": [
     {
@@ -15937,7 +15937,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Carnavalina time wording on the official page is ambiguous (14:00-18:00 vs 'Starting at 1 PM'); article gives 14:00 to 18:00.",
    "pages": [
@@ -15968,7 +15968,7 @@
    "id": "fr.nice-carnival.tickets-2027",
    "place": "France",
    "topic": "price",
-   "claim": "The organisers' 'Prices and point of sale' page says its public prices 'are currently being updated and will be available very soon' (checked 1 Nov 2026); it lists a main ticket office on the Promenade du Paillon, ticketing during events on the south side of the Promenade des Anglais opposite No. 5, online booking with a 2-show package, and automatic kiosks for promenade-only tickets at Nicetoile, the Carrefour Lingostière gallery and the Metropolitan Tourist Office (5 Promenade des Anglais). Children of all ages need a ticket in the pedestrian zone or stands; under-6 free but ticketed; in the stands 3-5 year-olds need a seat and 0-2 sit on a lap with a ticket requested by email. The online ticket shop (indiv.themisweb.fr) redirected to a maintenance page on 1 Nov 2026.",
+   "claim": "The organisers' 'Prices and point of sale' page (checked 1 Dec 2026) now lists public grandstand prices (the page does not state the year): Carnival Parade d'Aqui adult EUR 25 in Grandstand A (Place Masséna) and EUR 22 in B (Promenade des Anglais); Parade of Lights adult EUR 30 (A) and EUR 25 (B); child 6-12 EUR 10 (A) / EUR 8 (B); a 2-show package (1 Carnival Parade + 1 Flower Parade, excluding Saturdays) adult EUR 50 (A and C) / EUR 45 (B). It lists a main ticket office on the Promenade du Paillon, ticketing during events on the south side of the Promenade des Anglais opposite No. 5, online booking with a 2-show package, and automatic kiosks for promenade-only tickets at Nicetoile, the Carrefour Lingostière gallery and the Metropolitan Tourist Office (5 Promenade des Anglais). Children of all ages need a ticket in the pedestrian zone or stands; under-6 free but ticketed; in the stands 3-5 year-olds need a seat and 0-2 sit on a lap with a ticket requested by email.",
    "value": null,
    "sources": [
     {
@@ -15982,7 +15982,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 7,
    "note": "Recheck for 2027 public prices and for the ticket shop. Editor: if prices are published before this goes live, add them.",
    "pages": [
@@ -16027,7 +16027,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "The page names no edition and may describe a previous year's arrangements; article says so and tells readers to check Lignes d'Azur.",
    "pages": [
@@ -16067,7 +16067,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Theme not published on the official pages I read (a third-party listing mentions 'Douce France', not used).",
    "pages": [
@@ -16092,7 +16092,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -16182,7 +16182,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-01",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -21200,7 +21200,7 @@
    "id": "de.berlin.nye.2026-status",
    "place": "Germany",
    "topic": "place",
-   "claim": "berlin.de's event listing for the Silvesterparty am Brandenburger Tor 2026 (updated 17 November 2026) gives 31 December 2026, entry from 8pm, free, on the Platz des 18. März and the Straße des 17. Juni, motto \"Yeah 27!\"; it does not say whether tickets are needed. On 16 September 2026 the Berliner Kurier reported that the Senate Chancellery had confirmed to it a free party with DJs and fireworks for 2026/27.",
+   "claim": "berlin.de's event listing for the Silvesterparty am Brandenburger Tor 2026 (updated 24 November 2026) gives 31 December 2026, entry from 8pm, on the Platz des 18. März and the Straße des 17. Juni, motto \"Yeah 27!\", midnight fireworks and a DJ set until 1am; admission is free but a ticket is required (Eintritt kostenlos, Ticket erforderlich), with tickets available from mid-December. On 16 September 2026 the Berliner Kurier reported that the Senate Chancellery had confirmed to it a free party with DJs and fireworks for 2026/27.",
    "value": null,
    "sources": [
     {
@@ -21214,7 +21214,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -23838,7 +23838,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 7,
    "note": "Re-checked 2026-11-03: the 7 Sept 2026 notice stands; programme and start time not yet published.",
    "pages": [
@@ -23933,7 +23933,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Opening hours for 2027 not published; recheck late January.",
    "pages": [
@@ -24008,7 +24008,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Last year's arrangements; recheck for 2027 notices in early February.",
    "pages": [
@@ -24028,7 +24028,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -30393,26 +30393,6 @@
    ]
   },
   {
-   "id": "ie.dublin-st-patricks-day.map-2026-grandstands",
-   "place": "Ireland",
-   "topic": "place",
-   "claim": "The festival's parade map page (images uploaded March 2026) lists grandstands at Parnell Square North, the GPO, O'Connell Bridge, Westmoreland Street, Christchurch Cathedral and St Patrick's Cathedral.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://stpatricksfestival.ie/the-parade-map-and-route/",
-     "title": "St. Patrick's Festival: the parade map and route",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-11-02",
-   "recheck_days": 30,
-   "note": "Read from the map data embedded in the page; the page's map is the 2026 version. Recheck once the 2027 map is published.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-dublin-st-patricks-day.html"
-   ]
-  },
-  {
    "id": "ie.dublin-st-patricks-day.vat-rate",
    "place": "Ireland",
    "topic": "tax",
@@ -30490,7 +30470,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Stop list and timetable box may be stale (box dated 2022); fare line read in the browser.",
    "pages": [
@@ -30510,7 +30490,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30535,7 +30515,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30555,7 +30535,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30575,7 +30555,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30595,7 +30575,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30615,7 +30595,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30635,7 +30615,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30655,7 +30635,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30675,7 +30655,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30686,7 +30666,7 @@
    "id": "ie.dublin-st-patricks-day.hotel-maldron",
    "place": "Ireland",
    "topic": "hotel",
-   "claim": "Maldron Hotel Smithfield: 4 star, 92 bedrooms including triple and quad rooms, 'with the Luas just moments away'.",
+   "claim": "Maldron Hotel Smithfield: the hotel's page says 'With the Luas just moments away', names Henry Street, O'Connell Street and the 3Arena as nearby, and says Croke Park is within walking distance; the page gives no star rating or room count.",
    "value": null,
    "sources": [
     {
@@ -30695,7 +30675,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30715,7 +30695,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30735,7 +30715,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30746,7 +30726,7 @@
    "id": "ie.dublin-st-patricks-day.hotel-clayton",
    "place": "Ireland",
    "topic": "hotel",
-   "claim": "Clayton Hotel Cardiff Lane: '4 Star Hotel Dublin Docklands', complimentary access to a 22-metre pool described as one of the largest in Dublin, separate kids' pool, 3Arena and Aviva Stadium within easy walking distance; page gives no address or room count.",
+   "claim": "Clayton Hotel Cardiff Lane: complimentary access to a 22-metre pool described as 'one of the largest swimming pools in Dublin city', a separate kids' pool, 3Arena and Aviva Stadium within easy walking distance; the page gives no star rating, address or room count.",
    "value": null,
    "sources": [
     {
@@ -30755,7 +30735,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -30775,7 +30755,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -32063,7 +32043,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck for the 2027 programme, theme and opening-weekend events.",
    "pages": [
@@ -32083,7 +32063,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -32103,7 +32083,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -32128,7 +32108,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck in mid-December and January for the official 2027 programme.",
    "pages": [
@@ -32203,7 +32183,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -32223,7 +32203,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -32313,7 +32293,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "The Comune's own pages (cda.ve.it, live.comune.venezia.it) are behind bot protection and could not be opened by script; the claim was taken from the Comune's release as shown in search extracts and confirmed in La Voce di Venezia, Nordest24 and QdP. Editor: open cda.ve.it in a browser and confirm before publishing.",
    "pages": [
@@ -32743,7 +32723,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Recheck from February 2027 for the 2027 programme (the 2026 notice came 22 days before Palm Sunday).",
    "pages": [
@@ -32763,7 +32743,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Absence claim: recheck.",
    "pages": [
@@ -32793,7 +32773,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Third-party guides say the Square is open without a ticket for Palm Sunday, Easter Mass and Urbi et Orbi; no official statement found, so the article does not say it.",
    "pages": [
@@ -32858,7 +32838,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Mayor has publicly asked for more room to raise the tax (press, not an official rate change); recheck before publishing.",
    "pages": [
@@ -35002,7 +34982,7 @@
    "id": "it.cinque-terre.trail-status-2026-11-03",
    "place": "Italy",
    "topic": "transport",
-   "claim": "On the park's trail page (message of 19 November 2026, 11:48, no weather alert) section 592-1 Riomaggiore-Manarola (Via dell'Amore) was listed Turistico, 592-2 Manarola-Corniglia Escursionistico (it was Chiuso on 3 November), and 592-3 Corniglia-Vernazza and 592-4 Vernazza-Monterosso Esperto.",
+   "claim": "On the park's trail page (message of 1 December 2026, 10:52, no weather alert) section 592-1 Riomaggiore-Manarola (Via dell'Amore) was listed Turistico, 592-2 Manarola-Corniglia Chiuso (it was Escursionistico on 19 November and Chiuso on 3 November), and 592-3 Corniglia-Vernazza and 592-4 Vernazza-Monterosso Esperto.",
    "value": null,
    "sources": [
     {
@@ -35011,7 +34991,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -37604,7 +37584,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-06",
+   "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "The organisers post the full 2027 programme from mid-December 2026; recheck then.",
    "pages": [
@@ -37750,7 +37730,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-06",
+   "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "Confirm on 1 November 2026 that the 3% rate applies as announced.",
    "pages": [
@@ -37919,7 +37899,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-06",
+   "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "",
    "pages": [
@@ -38004,7 +37984,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-06",
+   "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "Recheck in November 2026 that the hotel has reopened under the Mercure name.",
    "pages": [
@@ -38091,7 +38071,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Ends 15 December 2026 or earlier if the budget runs out. After that, remove the discount section, the verdict's last sentence, the title's 'and the Kyushu Discount', the FAQ item, the where-to-stay-in-japan pointer and the tax-page sentence. Re-checked 2026-10-26 on the campaign site: still running, bookings to 15 December 2026, latest notice 8 October (extra hotel-direct quota); it ends early if the budget runs out.",
    "pages": [
@@ -38194,26 +38174,6 @@
    ],
    "checked": "2026-10-06",
    "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-fukuoka.html"
-   ]
-  },
-  {
-   "id": "jp.fukuoka.sumo-nov-2026",
-   "place": "Japan",
-   "topic": "stat",
-   "claim": "The November Grand Sumo Tournament runs from 8 to 22 November 2026 at Fukuoka Kokusai Center; advance tickets went on sale on 19 September 2026.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.sumo.or.jp/EnTicket/year_schedule/",
-     "title": "Japan Sumo Association: tournament schedule",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-11-03",
-   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-fukuoka.html"
@@ -38503,7 +38463,7 @@
    "id": "jp.kyoto.autumn-forecast-2026",
    "place": "Japan",
    "topic": "stat",
-   "claim": "The Japan Weather Association's first 2026 autumn-leaf forecast (1 October 2026) expects Arashiyama at its best from about 13 November and gives its usual best as mid-November to early December; Weathernews' first forecast (3 September 2026) put Arashiyama's peak around 24 November. Weathernews expects later than normal across Japan, the JWA normal or later.",
+   "claim": "The Japan Weather Association's latest 2026 autumn-leaf forecast (4th, 11 November 2026) expects Arashiyama at its best from 17 November; Weathernews' first forecast (3 September 2026) put Arashiyama's peak around 24 November and expected a later-than-normal season across Japan.",
    "value": null,
    "sources": [
     {
@@ -38522,7 +38482,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 21,
    "note": "Forecasts are updated through October and November; update the figures or say which edition. Re-checked 2026-10-26: JWA spot page (issued 25 October) still gives Arashiyama from 13 November.",
    "pages": [
@@ -38628,7 +38588,7 @@
    "id": "jp.tokyo.autumn-forecast-2026",
    "place": "Japan",
    "topic": "stat",
-   "claim": "The Japan Weather Association's first 2026 autumn-leaf forecast (1 October 2026) gives the Jingu Gaien ginkgo avenue late November to early December (usual: mid-November to early December), Rikugien early to mid-December (usual: late November to mid-December) and Koishikawa Korakuen early December (usual: late November to early December); Ueno Park's usual best is mid-November to early December.",
+   "claim": "The Japan Weather Association's latest 2026 autumn-leaf forecast (4th, 11 November 2026) gives the Jingu Gaien ginkgo avenue late November to early December, Rikugien from 1 December, Koishikawa Korakuen early December and Ueno Park late November to early December.",
    "value": null,
    "sources": [
     {
@@ -38657,7 +38617,7 @@
      "kind": "publisher"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 21,
    "note": "Re-checked 2026-10-26: JWA spot pages (issued 25 October) unchanged: Jingu Gaien late Nov-early Dec, Rikugien early-mid Dec, Koishikawa Korakuen early Dec.",
    "pages": [
@@ -38727,7 +38687,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Add the festival dates if the Gaien announces them.",
    "pages": [
@@ -40860,7 +40820,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Lottery closes 26 Nov; results 1 Dec. Hotel plan prices marked planned.",
    "pages": [
@@ -40885,7 +40845,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck late Dec for the 2026/27 gate hours.",
    "pages": [
@@ -40965,7 +40925,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Last two years' announcements came 3-6 December.",
    "pages": [
@@ -41000,7 +40960,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Odaiba details published by 20 Nov 2026; recheck for weather or programme changes.",
    "pages": [
@@ -41025,7 +40985,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Line-by-line times for 2026/27 are in a table image in the release; not transcribed.",
    "pages": [
@@ -41050,7 +41010,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Original Tokyo Metro page now 404s; Toei page blocks scripted access. Read via Wayback copies.",
    "pages": [
@@ -41115,7 +41075,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -41428,7 +41388,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Chion-in's own joya page still carries 2025 sale dates; recheck from 1 Dec.",
    "pages": [
@@ -41446,9 +41406,14 @@
      "url": "https://www.chion-in.or.jp/special/joya",
      "title": "Chion-in: New Year's Eve bell",
      "kind": "official"
+    },
+    {
+     "url": "https://www.chion-in.or.jp/event/event/1508/",
+     "title": "https://www.chion-in.or.jp/event/event/1508/",
+     "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -41478,7 +41443,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -41508,7 +41473,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -41558,7 +41523,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -41608,7 +41573,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Keihan's own 2025 page now 404s; read via Wayback. Hankyu's page 404s; the Tourism Association summary is used. Recheck early December for 2026/27 notices.",
    "pages": [
@@ -41648,7 +41613,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -41678,7 +41643,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -42453,7 +42418,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -51045,16 +51010,21 @@
    "id": "my.mdac",
    "place": "Kuala Lumpur",
    "topic": "entry",
-   "claim": "The Malaysia Digital Arrival Card is free and is submitted on the Immigration Department's site in the three days before arrival.",
+   "claim": "The Malaysia Digital Arrival Card is submitted on the Immigration Department's site; its registration form says the trip must be within 3 days (including the date of submission). The pages no longer state that it is free.",
    "value": null,
    "sources": [
     {
      "url": "https://imigresen-online.imi.gov.my/mdac/main",
      "title": "Immigration Department of Malaysia: MDAC",
      "kind": "official"
+    },
+    {
+     "url": "https://imigresen-online.imi.gov.my/mdac/register",
+     "title": "https://imigresen-online.imi.gov.my/mdac/register",
+     "kind": "official"
     }
    ],
-   "checked": "2026-10-05",
+   "checked": "2026-12-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -61655,7 +61625,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61675,7 +61645,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61700,7 +61670,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61740,7 +61710,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61760,7 +61730,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -61850,7 +61820,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64636,7 +64606,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Recheck for 2027 timetables and itineraries (Consejo) from January.",
    "pages": [
@@ -64656,7 +64626,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "The page shows no publication date.",
    "pages": [
@@ -64681,7 +64651,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "The guide mixes 2027 and older text (history page says it begins Saturday night; metro page carries old dates); dates were read from the page text and PDF cover.",
    "pages": [
@@ -64701,7 +64671,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Guide is the 2026 edition; the route is described as fixed and unalterable.",
    "pages": [
@@ -64721,7 +64691,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64741,7 +64711,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Confirm fares and routes in April; some of this text may predate 2027.",
    "pages": [
@@ -64752,7 +64722,7 @@
    "id": "es.seville-holy-week-april-fair.feria-site-casetas",
    "place": "Spain",
    "topic": "place",
-   "claim": "Visita Sevilla's Feria guide says the Fair moved to its current site in the Los Remedios barrio after 1972, that many casetas are private and the Caseta de Sevilla (Calle Pascual Márquez 225-229) is public with advance booking for tables, that the horse parade is from noon, and that the guide lists the 2027 bullfighting season.",
+   "claim": "Visita Sevilla's Feria guide says the Fair moved to its current site in the Los Remedios barrio after 1972, that many casetas are private and the Caseta de Sevilla (Calle Pascual Márquez 225-229) is public with reservations required for its seating area, and that the horse parade is from noon; it describes the Maestranza bullfighting season in general terms but gives no 2027 list.",
    "value": null,
    "sources": [
     {
@@ -64766,7 +64736,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64796,7 +64766,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Absence claim; no BOJA search done. Re-opened the Junta page in Nov 2026: same four taxes.",
    "pages": [
@@ -64821,7 +64791,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64881,7 +64851,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "tussam.es is behind a Cloudflare challenge; fares are Aena's.",
    "pages": [
@@ -64901,7 +64871,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "Aena's page also contradicts itself on luggage supplements; not used.",
    "pages": [
@@ -64921,7 +64891,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64941,7 +64911,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64961,7 +64931,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -64981,7 +64951,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65001,7 +64971,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65012,7 +64982,7 @@
    "id": "es.seville-holy-week-april-fair.hotel-becquer",
    "place": "Spain",
    "topic": "hotel",
-   "claim": "Hotel Becquer, Calle Reyes Catolicos 4: four stars; its Holy Week page says processions and brotherhoods pass right by the hotel entrance, some central roads close to traffic, it has its own garage with limited spaces to book before arrival, and its guest team can give information on balcony reservations and brotherhood tours.",
+   "claim": "Hotel Becquer, Calle Reyes Catolicos 4: its Holy Week page says some roads will be closed to traffic during Holy Week, mainly in the city centre where the hotel is located, recommends avoiding the car at peak times, says it has its own garage with limited spaces to book before arrival, and says its guest team can give information on balcony reservations and brotherhood tours; the page gives no star rating and does not say processions pass the hotel entrance.",
    "value": null,
    "sources": [
     {
@@ -65021,7 +64991,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65041,7 +65011,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65061,7 +65031,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65081,7 +65051,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65101,7 +65071,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65121,7 +65091,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -65141,7 +65111,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-02",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -69139,7 +69109,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-03",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -69230,7 +69200,7 @@
    "id": "syd.hotel.shangri-la-nye-2026",
    "place": "Sydney",
    "topic": "price",
-   "claim": "On 5 October 2026 Shangri-La Sydney's New Year's Eve offer was listed from USD 1,738 a night on average, and its terms say a minimum length of stay applies.",
+   "claim": "On 5 October 2026 Shangri-La Sydney's New Year's Eve offer was listed from USD 1,738 a night on average.",
    "value": null,
    "sources": [
     {
@@ -69330,7 +69300,7 @@
    "id": "syd.hotel.great-southern-works",
    "place": "Sydney",
    "topic": "hotel",
-   "claim": "The Great Southern Hotel Sydney has noisy works from 10am to 4pm between 31 August 2026 and 31 January 2027, and no on-site parking from 28 September 2026 until about 31 January 2027.",
+   "claim": "The Great Southern Hotel Sydney has noisy works from 10am to 4pm from 31 August 2026 to 1 March 2027, and no on-site parking from 28 September 2026 until approximately 1 March 2027 (its FAQ still says about 31 January 2027).",
    "value": null,
    "sources": [
     {
@@ -69339,7 +69309,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-05",
+   "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "The hotel extended the works from 30 November 2026; corrected publicly on 5 October 2026.",
    "pages": [
@@ -69351,7 +69321,7 @@
    "id": "tw.arrival-card",
    "place": "Taipei",
    "topic": "entry",
-   "claim": "Since 1 October 2025 Taiwan's paper arrival card has been replaced by the online Taiwan Arrival Card (TWAC), which is free and is submitted in the week before arrival.",
+   "claim": "Since 1 October 2025 Taiwan's paper arrival card has been replaced by the online Taiwan Arrival Card (TWAC), which is free and, per the National Immigration Agency (24 December 2025), may be submitted online within three days before arrival (the Taipei office in Seattle's earlier notice said 7 days).",
    "value": null,
    "sources": [
     {
@@ -69365,7 +69335,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-05",
+   "checked": "2026-12-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -71201,7 +71171,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -71246,7 +71216,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -71266,7 +71236,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -73494,7 +73464,7 @@
    "id": "ae.dubai.nye.address-2026",
    "place": "United Arab Emirates",
    "topic": "hotel",
-   "claim": "Address Hotels + Resorts' festive season 2026 page says that in Dubai the Burj Khalifa fireworks bring midnight to life as 2027 begins; it states no Address Downtown New Year's Eve price or minimum stay.",
+   "claim": "Address Hotels + Resorts' festive season 2026 page now says that in Downtown Dubai guests can dine against Burj Khalifa views, with venues offering front-row views of the fireworks, and names Solara at Address Dubai Mall and Alto 54 at Address Sky View for the fireworks; it gives no Address Downtown New Year's Eve price or minimum stay.",
    "value": null,
    "sources": [
     {
@@ -73503,7 +73473,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -73523,7 +73493,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -73543,7 +73513,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -75503,7 +75473,7 @@
    "id": "gb.edinburgh.hogmanay.programme",
    "place": "United Kingdom",
    "topic": "place",
-   "claim": "Edinburgh's Hogmanay 2026/27 runs from 29 December 2026 to New Year's Day: Torchlight Procession (Tue 29 Dec, 6.30pm, from The Meadows, from £22), Night Afore Party with The Fratellis (Wed 30 Dec, 6pm, West Princes Street Gardens, from £42), the Street Party (Thu 31 Dec, 8pm, Princes Street, from £10) and Hogmanay in the Gardens with Underworld (31 Dec, 8pm, West Princes Street Gardens, from £79), plus the free unticketed First Footin' trail on New Year's Day, whose page still carries 2025/26 details.",
+   "claim": "Edinburgh's Hogmanay 2026/27 runs from 29 December 2026 to New Year's Day: Torchlight Procession (Tue 29 Dec, 6.30pm, from The Meadows, from £22), Night Afore Party with The Fratellis (Wed 30 Dec, 6pm, West Princes Street Gardens, from £42), the Street Party (Thu 31 Dec, 8pm, Princes Street, from £33) and Hogmanay in the Gardens with Underworld (31 Dec, 8pm, West Princes Street Gardens, from £79), plus the free unticketed First Footin' trail on New Year's Day, whose page still carries 2025/26 details.",
    "value": null,
    "sources": [
     {
@@ -75537,7 +75507,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck for Street Party stage times and the First Footin' 2027 programme.",
    "pages": [
@@ -75562,7 +75532,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -75615,26 +75585,6 @@
    ]
   },
   {
-   "id": "gb.edinburgh.hogmanay.closures-2025",
-   "place": "United Kingdom",
-   "topic": "place",
-   "claim": "The organisers' residents and businesses page still describes the 2025 edition: closures from 00:01 on 29 December, arena gates in use from 17:00 on 30 December, main closure of Princes Street and side streets from 19:00 on 30 December, most pedestrian restrictions from 18:00 on 31 December until about 04:00 on 1 January; access passes were offered to listed properties (30-134 Princes Street, 2-35 Castle Street, 1-19 Frederick Street, 1-33 Hanover Street, 17 Waverley Bridge, 18-21 Market Street). The 2026 notices had not been posted.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://edwinterfest.com/hogmanay/residents-businesses",
-     "title": "Edinburgh's Hogmanay: residents and businesses (2025 edition)",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-11-20",
-   "recheck_days": 14,
-   "note": "Recheck for the 2026 residents and businesses notice and the road-closure maps.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-hogmanay.html"
-   ]
-  },
-  {
    "id": "gb.edinburgh.hogmanay.trams-2025",
    "place": "United Kingdom",
    "topic": "transport",
@@ -75647,7 +75597,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -75852,7 +75802,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -75967,7 +75917,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -75987,7 +75937,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -86832,7 +86782,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Recheck for the 2026 timetable; update the 'last year' wording in the article when it appears. Re-checked 2026-10-26: the FAQ still describes the last edition (\"NYE 2026\" webcast from 6pm); no 2026 timetable.",
    "pages": [
@@ -86857,7 +86807,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -86877,7 +86827,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "Re-checked 2026-10-26: unchanged (viewing areas open at 3pm).",
    "pages": [
@@ -86897,7 +86847,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -86917,7 +86867,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -86937,7 +86887,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -86957,7 +86907,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -87393,7 +87343,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "2026 information; the 2027 plan had not been published.",
    "pages": [
@@ -87418,7 +87368,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "recheck_days": 14,
    "note": "2026 plan; the Thursday 4 February 2027 date is the editors' arithmetic, not an announcement. norta.com/mardigras still opened the 2026 guide on 28 Oct 2026.",
    "pages": [
@@ -87513,7 +87463,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-29",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "The state FAQ lists the Stadium and Exposition District tax for rooms at 10 or more rooms, while the city table gives 17% for nine or fewer rooms; the two were not reconciled, so the text tells readers to check a small property's bill.",
    "pages": [
@@ -87533,7 +87483,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-29",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -91550,7 +91500,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-04",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -91570,7 +91520,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-04",
+   "checked": "2026-12-02",
    "recheck_days": 30,
    "note": "",
    "pages": [
