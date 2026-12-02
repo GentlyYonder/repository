@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4989,
+ "count": 5011,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -5185,6 +5185,137 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.brussels.tourist-tax",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "The Brussels-Capital Region taxes tourist accommodation at EUR 5 per accommodation unit (bedroom or sleeping space) per overnight stay from 1 January 2026, including municipal surcharges; the rate was EUR 4 before 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://be.brussels/en/taxes-finances/tax-tourist-accommodation-establishments-higher-rates-1-january-2026",
+     "title": "Brussels-Capital Region: tourist accommodation tax rates from 1 January 2026",
+     "kind": "official"
+    },
+    {
+     "url": "https://be.brussels/en/taxes-finances/taxes/taxes-businesses-and-professional-activities/regional-tax-tourist-accommodation-establishments",
+     "title": "Brussels-Capital Region: regional tax on tourist accommodation establishments",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.brussels.tourist-tax-homestays",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "Brussels-Capital Region sets the 2026 tourist accommodation tax at EUR 4 per accommodation unit per overnight stay for homestays and campsites (including municipal surcharges).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://be.brussels/en/taxes-finances/tax-tourist-accommodation-establishments-higher-rates-1-january-2026",
+     "title": "Brussels-Capital Region: tourist accommodation tax rates from 1 January 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.ghent.tourist-tax",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "The City of Ghent taxes tourist accommodation per overnight stay per person aged 18 or over, at EUR 3.93 excl. VAT (EUR 4.40 incl. VAT) for hotels and B&Bs in 2026-2028; the operator pays, per semester.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stad.gent/nl/over-gent-stadsbestuur/stadsbelastingen/belasting-verstrekken-logies",
+     "title": "City of Ghent: Belasting verstrekken logies",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.ghent.tourist-tax-other-categories",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "The City of Ghent's 2026-2028 lodging tax is EUR 1.96 excl. VAT (EUR 2.20 incl.) per person per night for campsites and hostels and EUR 6.61 excl. VAT (EUR 7.40 incl.) for holiday homes whose operator is not registered there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stad.gent/nl/over-gent-stadsbestuur/stadsbelastingen/belasting-verstrekken-logies",
+     "title": "City of Ghent: Belasting verstrekken logies",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.ghent.tourist-tax-2029",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "The City of Ghent has set its lodging tax for 2029-2031 at EUR 4.20 excl. VAT (EUR 4.70 incl. VAT) per person per night for hotels and B&Bs.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stad.gent/nl/over-gent-stadsbestuur/stadsbelastingen/belasting-verstrekken-logies",
+     "title": "City of Ghent: Belasting verstrekken logies",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.bruges.holiday-home-tax",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "The City of Bruges levies on holiday homes (not hotels) an annual flat tax of EUR 1,220 per home plus EUR 3.75 per person aged 18 or over per night for assessment years 2026 and 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.brugge.be/sites/default/files/2025-12/Belastingreglement%20op%20vakantiewoningen%20GR%2026%20november%202025.pdf",
+     "title": "City of Bruges: Belastingreglement op vakantiewoningen (council 26 November 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.bruges.holiday-home-tax-2028",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "The City of Bruges raises the holiday-home supplementary tax to EUR 5 per person aged 18 or over per night for assessment years 2028 to 2031.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.brugge.be/sites/default/files/2025-12/Belastingreglement%20op%20vakantiewoningen%20GR%2026%20november%202025.pdf",
+     "title": "City of Bruges: Belastingreglement op vakantiewoningen (council 26 November 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -24928,6 +25059,60 @@
    "recheck_days": 90,
    "note": "",
    "pass": "Deutschlandticket",
+   "pages": []
+  },
+  {
+   "id": "de.hamburg.tourist-tax",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "Hamburg's Kultur- und Tourismustaxe is a flat amount per guest per night set by the net room price: for stays booked from 1 January 2025 it is EUR 0.60 up to EUR 25, EUR 1.20 up to EUR 50, EUR 2.40 up to EUR 100, EUR 3.60 up to EUR 150 and EUR 4.80 up to EUR 200, with nothing due up to EUR 10.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hamburg.de/resource/blob/207446/90d2c9949332b9e4619e89478d939012/ktt-merkblatt-data.pdf",
+     "title": "City of Hamburg: Merkblatt Kultur- und Tourismustaxe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.hamburg.tourist-tax-extra",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "Hamburg adds EUR 1.20 to the Kultur- und Tourismustaxe for each further 50 euros of net price per guest per night above EUR 200, for stays booked from 1 January 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hamburg.de/resource/blob/207446/90d2c9949332b9e4619e89478d939012/ktt-merkblatt-data.pdf",
+     "title": "City of Hamburg: Merkblatt Kultur- und Tourismustaxe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.dresden.accommodation-tax",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "The City of Dresden's Beherbergungssteuer is 6 percent of the gross overnight price, collected by the accommodation operator from guests at departure and paid to the city.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dresden.de/de/rathaus/dienstleistungen/beherbergungssteuer_d115.php",
+     "title": "City of Dresden: Beherbergungssteuer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -56964,6 +57149,60 @@
    "pages": []
   },
   {
+   "id": "lv.riga.tourist-tax",
+   "place": "Latvia",
+   "topic": "tax",
+   "claim": "Riga City Council's explanatory note says the tourist levy has been EUR 0.89 per guest per night since 1 November 2023 (cut from EUR 1 after the tax office ruled VAT applies to it).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://likumi.lv/ta/id/369811",
+     "title": "Riga City Council: Binding regulations RD-26-54-sn, explanatory note (Latvijas Vēstnesis)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.riga.tourist-tax-2027",
+   "place": "Latvia",
+   "topic": "tax",
+   "claim": "Riga City Council adopted binding regulations on 8 July 2026 that set the tourist levy at EUR 1.78 per night, capped at EUR 17.80 per continuous stay, from 1 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://likumi.lv/ta/id/369811",
+     "title": "Riga City Council: Binding regulations RD-26-54-sn (Latvijas Vēstnesis)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.riga.tourist-tax-business-2027",
+   "place": "Latvia",
+   "topic": "tax",
+   "claim": "Riga's levy applies to business travellers from 1 January 2027, under the same City Council regulations of 8 July 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://likumi.lv/ta/id/369811",
+     "title": "Riga City Council: Binding regulations RD-26-54-sn (Latvijas Vēstnesis)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "lu.driving.limit-alcohol",
    "place": "Luxembourg",
    "topic": "driving",
@@ -57700,6 +57939,42 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.eco-contribution",
+   "place": "Malta",
+   "topic": "tax",
+   "claim": "The Malta Tourism Authority says the environmental (eco) contribution is EUR 1.50 per night per person aged 18 or older from 1 July 2026, up to a maximum of EUR 22.50 per person per visit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mta.com.mt/environmental-contribution/",
+     "title": "Malta Tourism Authority: Environmental Contribution",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.eco-contribution-cap",
+   "place": "Malta",
+   "topic": "tax",
+   "claim": "The Malta Tourism Authority caps the environmental contribution at EUR 22.50 per person per visit, and a visit means an uninterrupted stay in one or more licensed premises in Malta.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mta.com.mt/environmental-contribution/",
+     "title": "Malta Tourism Authority: Environmental Contribution",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -68298,6 +68573,47 @@
    "pages": []
   },
   {
+   "id": "pt.funchal.tourist-tax",
+   "place": "Portugal",
+   "topic": "tax",
+   "claim": "Funchal's municipal tourist tax is EUR 2 per person per night, up to a maximum of seven consecutive nights (EUR 14), in force since 1 October 2024.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cmfdoc.funchal.pt/media/k2/attachments/Taxa_Tur%C3%ADstica_publica%C3%A7%C3%A3o_DR.pdf",
+     "title": "Funchal City Council: Regulamento, Taxa Municipal Turística (Diário da República)",
+     "kind": "official"
+    },
+    {
+     "url": "https://funchal.pt/taxa-municipal-turistica-do-funchal-entra-hoje-em-vigor-cmf-organiza-mais-duas-sessoes-de-esclarecimento-direccionadas-para-o-alojamento-local-local",
+     "title": "Funchal City Council: Taxa Municipal Turística entra em vigor",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pt.funchal.tourist-tax-exemptions",
+   "place": "Portugal",
+   "topic": "tax",
+   "claim": "Funchal's tourist tax exempts guests aged 12 and under and guests with a disability of 60 percent or more.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cmfdoc.funchal.pt/media/k2/attachments/Taxa_Tur%C3%ADstica_publica%C3%A7%C3%A3o_DR.pdf",
+     "title": "Funchal City Council: Regulamento, Taxa Municipal Turística (Diário da República)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ro.nomad.income",
    "place": "Romania",
    "topic": "visa-long",
@@ -70775,6 +71091,24 @@
     }
    ],
    "checked": "2026-12-01",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "si.ljubljana.tourist-tax",
+   "place": "Slovenia",
+   "topic": "tax",
+   "claim": "Ljubljana's tourist tax is EUR 2.50 plus a 25 percent promotion tax, EUR 3.13 per person per night in total, or EUR 1.57 where the 50 percent reduction applies (ages 7 to 18).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitljubljana.com/en/visitors/travel-information/turisticna-taksa-v-ljubljani",
+     "title": "Visit Ljubljana (City of Ljubljana tourism board): Tourist tax in Ljubljana",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
    "recheck_days": 180,
    "note": "",
    "pages": []
@@ -77743,6 +78077,24 @@
    "recheck_days": 90,
    "note": "",
    "site": "Jungfraujoch",
+   "pages": []
+  },
+  {
+   "id": "ch.geneva.tourist-tax",
+   "place": "Switzerland",
+   "topic": "tax",
+   "claim": "The Canton of Geneva charges a tourist tax of CHF 4.25 per person per night whatever the establishment category, and CHF 2.50 at campsites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ge.ch/taxes-touristiques/taxe-sejour",
+     "title": "Canton of Geneva: Les taxes touristiques, taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -105257,6 +105609,60 @@
     {
      "url": "https://www.honolulu.gov/csd/drivers-license-faq/",
      "title": "City and County of Honolulu: Driver's License FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.nashville.hotel-occupancy-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Metro Nashville and Davidson County's local hotel occupancy tax is 7 percent since 1 July 2023, plus a flat nightly fee of USD 2.50.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nashville.gov/departments/finance/news/increase-hotel-occupancy-tax-metropolitan-nashville-davidson-county",
+     "title": "Metropolitan Government of Nashville: Increase of Hotel Occupancy Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.denver.lodgers-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Denver's Lodger's Tax is 10.75 percent of the entire amount charged for the lodging, which includes fees required to obtain the lodging.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.denvergov.org/files/assets/public/v/1/finance/documents/treasury/shorttermrentaltaxationinformation26.pdf",
+     "title": "City and County of Denver: Short-term rental taxation information 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.philadelphia.hotel-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Philadelphia's city Hotel Tax is 8.5 percent of the total amount paid by the guest, collected by the hotel operator, on top of Pennsylvania's own state hotel tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.phila.gov/services/payments-assistance-taxes/business-taxes/hotel-tax/",
+     "title": "City of Philadelphia: Hotel Tax",
      "kind": "official"
     }
    ],
