@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Trip rule check: entry, tourist tax and changes for your dates | Gently Yonder</title>
+<meta name="description" content="Pick a destination and your dates: see the entry rules, taxes on your stay, customs and driving rules for 86 destinations, and any change that starts before or during your trip, each from an official source." />
+<link rel="canonical" href="https://gentlyyonder.com/tools/trip-check.html" />
+<meta name="robots" content="index, follow" />
+<link rel="stylesheet" href="../style-v2.css?v=774e07de" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Trip rule check", "url": "https://gentlyyonder.com/tools/trip-check.html", "applicationCategory": "TravelApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Enter a destination and travel dates to see the entry, tax, customs and driving rules that apply, and the rule changes that start before or during the trip, each from an official source.", "creator": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com"}}</script>
+<!-- BEGIN GA4 (managed by add_ga4.py) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gyCfg = { anonymize_ip: true };
+  try {
+    if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
+    if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
+    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+  } catch (e) {}
+  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+</script>
+<!-- END GA4 -->
+</head>
+<body>
+<!-- BEGIN global-nav (managed by add_global_nav.py) -->
+<a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root="../"><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="../index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="../all-guides.html">Guides</a><a href="../globe.html">Destinations</a><a href="../stay/index.html">Stay</a><a href="../food/index.html">Food &amp; drink</a><a href="../articles/klook-vs-viator-vs-getyourguide.html">Booking</a><a href="../articles/best-travel-esim-2026.html">eSIM</a><a href="../articles/best-travel-insurance-2026.html">Insurance</a><a href="../tools/index.html">Tools</a><a href="../field-notes.html">Field notes</a><a href="../ready-score-pro.html">Pro</a></div><form action="../search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
+<script defer="" src="../js/gy-search.js?v=77c3a4b7"></script>
+<!-- END global-nav -->
+<header class="hero article-hero">
+<p class="label">Tool · updated 3 December 2026</p>
+<h1>Trip rule check</h1>
+<p class="subtitle">811 checked rules for 86 destinations, matched to your dates.</p>
+</header>
+<main id="main">
+<section class="article">
+<p class="article-lede">Tourist taxes are charged by the night you stay, not the day you book, and entry rules apply on the day you land. So a rule that starts between booking and travelling still catches you. Enter where and when you are going; we show what applies, from the official pages we check.</p>
+<form id="tc-form" autocomplete="off">
+<p><label for="tc-place" style="font:600 13px var(--sans,system-ui),sans-serif">Destination (country)</label><br>
+<input id="tc-place" list="tc-places" required placeholder="Japan, Italy, Norway..." style="width:100%;max-width:320px;padding:8px 10px;font:15px var(--sans,system-ui),sans-serif;border:1px solid #c9c2ad;border-radius:4px"><datalist id="tc-places"></datalist></p>
+<p><label for="tc-city" style="font:600 13px var(--sans,system-ui),sans-serif">City (optional, narrows the taxes)</label><br>
+<input id="tc-city" placeholder="Kyoto, Venice, Tromsø..." style="width:100%;max-width:320px;padding:8px 10px;font:15px var(--sans,system-ui),sans-serif;border:1px solid #c9c2ad;border-radius:4px"></p>
+<p><label for="tc-from" style="font:600 13px var(--sans,system-ui),sans-serif">Arrive</label><br><input id="tc-from" type="date" required style="width:100%;max-width:320px;padding:8px 10px;font:15px var(--sans,system-ui),sans-serif;border:1px solid #c9c2ad;border-radius:4px"></p>
+<p><label for="tc-to" style="font:600 13px var(--sans,system-ui),sans-serif">Leave</label><br><input id="tc-to" type="date" required style="width:100%;max-width:320px;padding:8px 10px;font:15px var(--sans,system-ui),sans-serif;border:1px solid #c9c2ad;border-radius:4px"></p>
+<p><button type="submit" class="button">Check my trip</button></p>
+</form>
+<div id="tc-out" aria-live="polite"></div>
+<h2>How this works</h2>
+<p>Each rule is a fact in our <a href="../open-data.html">open fact ledger</a>, copied from the authority's own page and rechecked on a schedule; the date we last checked it sits next to it. Changes come from our <a href="../travel-changes.html">travel changes tracker</a>. We record only the destination and the month you travel, never your dates, to learn which places to check first (see our <a href="../privacy.html">privacy policy</a>).</p>
+</section>
+</main>
+<!-- BEGIN site-footer (managed by add_footer.py) -->
+<footer class="gy-footer">
+<div class="gy-footer-inner">
+<div class="gy-footer-brand"><a class="gy-footer-logo" href="../index.html">Gently Yonder</a><p>An independent travel-preparation publication. We check what we publish against primary sources, and date every guide when it changes.</p></div>
+<nav aria-label="Footer" class="gy-footer-cols"><div class="gy-footer-col"><h2>Guides</h2><a href="../all-guides.html">All guides</a><a href="../stay/index.html">Where to stay</a><a href="../food/index.html">Food &amp; drink</a><a href="../articles/klook-vs-viator-vs-getyourguide.html">Booking tours</a><a href="../articles/best-travel-esim-2026.html">Travel eSIMs</a><a href="../articles/best-travel-insurance-2026.html">Travel insurance</a><a href="../index.html#map">Destinations</a></div><div class="gy-footer-col"><h2>Tools</h2><a href="../tools/index.html">All tools</a><a href="../index.html#ready">Ready Score</a><a href="../checklist-generator.html">Checklist generator</a><a href="../tools/stay-finder.html">Stay finder</a><a href="../tools/ticket-prices.html">Ticket price index</a><a href="../travel-changes.html">Rule changes 2027</a><a href="../tools/esim-finder.html">eSIM finder</a><a href="../gear.html">Gear directory</a></div><div class="gy-footer-col"><h2>About</h2><a href="../promise.html">Our promise</a><a href="../corrections.html">Corrections</a><a href="../about.html">About Gently Yonder</a><a href="../contact.html">Contact</a><a href="../editors.html">Editors</a><a href="../editorial.html">Editorial guidelines</a><a href="../methodology.html">How we verify</a><a href="../open-data.html">Open data</a><a href="../field-notes.html">Field notes</a><a href="../hosts.html">For hosts</a><a href="../partners.html">Partners (earn 25%)</a><a href="../privacy.html">Privacy</a></div></nav>
+</div>
+<div class="gy-footer-legal"><p>Disclosure: some links on this site are affiliate links. If you book or buy through them we may earn a commission, at no extra cost to you; it never decides what we recommend. As an Amazon Associate, Gently Yonder earns from qualifying purchases.</p><p>© 2026 Gently Yonder · <a href="https://x.com/GentlyYonder">@GentlyYonder</a></p></div>
+</footer>
+<!-- END site-footer -->
+<script defer src="../js/gy-reveal.js?v=3bd18905"></script>
+<script>(function(){
+var D=null,$=function(i){return document.getElementById(i)},out=$("tc-out");
+var LBL={"in-force":"In force","scheduled":"Adopted","planned":"Planned","proposed":"Proposed"};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fmt(d){var x=new Date(d+"T00:00:00");return x.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+function src(u,k){return ' <span class="note">(<a href="'+esc(u)+'" rel="noopener">source</a>, checked '+esc(k)+')</span>'}
+fetch("../data/trip-check.json").then(function(r){return r.json()}).then(function(d){D=d;
+ var dl=$("tc-places");Object.keys(d.places).sort().forEach(function(p){if(p==="World")return;var o=document.createElement("option");o.value=p;dl.appendChild(o)});
+ var q=new URLSearchParams(location.search);if(q.get("place")){$("tc-place").value=q.get("place");if(q.get("city"))$("tc-city").value=q.get("city");}
+});
+$("tc-form").addEventListener("submit",function(e){e.preventDefault();run()});
+function run(){
+ if(!D){out.innerHTML="<p>Still loading the ledger, try again in a second.</p>";return}
+ var place=$("tc-place").value.trim(),city=$("tc-city").value.trim().toLowerCase(),a=$("tc-from").value,b=$("tc-to").value;
+ var key=Object.keys(D.places).filter(function(p){return p.toLowerCase()===place.toLowerCase()})[0];
+ if(!key){out.innerHTML="<p>We have no checked rules for that place yet. Pick one from the list.</p>";return}
+ if(!a||!b||b<a){out.innerHTML="<p>Add the day you arrive and the day you leave.</p>";return}
+ var P=D.places[key],today=new Date().toISOString().slice(0,10),yearAgo=new Date(Date.now()-365*864e5).toISOString().slice(0,10);
+ function cityOk(t){return !city||t.toLowerCase().indexOf(city)>=0}
+ var ch=D.changes.filter(function(c){return c.p===key&&(cityOk(c.w+" "+c.c)||c.w===key)});
+ var during=[],before=[],recent=[],after=[];
+ ch.forEach(function(c){if(c.d>b)after.push(c);else if(c.d>=a)during.push(c);else if(c.d>today)before.push(c);else if(c.d>=yearAgo)recent.push(c)});
+ function li(c){return '<li><strong>'+esc(fmt(c.d))+' · '+esc(c.w)+'</strong> · '+esc(LBL[c.st]||c.st)+(c.kd?' · '+esc(c.kd):'')+'<br>'+esc(c.c)+src(c.s,c.k)+'</li>'}
+ var h='<h2>Changes that touch this trip</h2>';
+ if(!during.length&&!before.length&&!recent.length)h+='<p>No change on our tracker starts before you leave or started in the past year for '+esc(key)+(city?' ('+esc(city)+')':'')+'.</p>';
+ if(during.length)h+='<h3>Starts during your stay</h3><ul>'+during.map(li).join("")+'</ul>';
+ if(before.length)h+='<h3>Starts before you arrive</h3><ul>'+before.map(li).join("")+'</ul>';
+ if(recent.length)h+='<h3>Changed in the past year, already applies</h3><ul>'+recent.map(li).join("")+'</ul>';
+ if(after.length)h+='<details><summary>'+after.length+' later change'+(after.length>1?'s':'')+', after you leave</summary><ul>'+after.map(li).join("")+'</ul></details>';
+ Object.keys(D.topics).forEach(function(t){
+  var fs=P.facts.filter(function(f){return f.t===t&&(t!=="tax"||f.i.split(".").length<3||cityOk(f.i+" "+f.c))});
+  if(!fs.length)return;
+  h+='<h2>'+esc(D.topics[t])+'</h2><ul>'+fs.map(function(f){return '<li>'+esc(f.c)+src(f.s,f.k)+'</li>'}).join("")+'</ul>';
+ });
+ if(P.guides.length)h+='<h2>Our guides that use these rules</h2><ul>'+P.guides.map(function(g){return '<li><a href="'+esc(g.u)+'">'+esc(g.h)+'</a></li>'}).join("")+'</ul>';
+ h+='<p class="note">Every rule above links the official page it comes from and the day we last checked it. Rules change: confirm with the authority before you travel. This is preparation guidance, not legal advice.</p>';
+ out.innerHTML=h;out.scrollIntoView({behavior:"smooth",block:"start"});
+ var n=Math.round((new Date(b)-new Date(a))/864e5);
+ if(window.gtag)gtag("event","trip_check",{place:key,trip_month:a.slice(0,7),nights:n,city:city?"yes":"no"});
+}
+})();</script>
+</body>
+</html>
