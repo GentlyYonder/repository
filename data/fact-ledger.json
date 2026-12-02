@@ -3,7 +3,7 @@
  "version": "2026-12-03",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5203,
+ "count": 5210,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -42826,6 +42826,146 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "City of Venice gondola fare (Giunta decision 89 of 20 Apr 2023): EUR 90 for a 30-minute tour 09:00-19:00, EUR 110 for a 35-minute tour 19:00-04:00; longer or shorter tours priced in proportion; maximum 5 people aboard.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.venezia.it/it/content/servizio-gondola",
+     "title": "Comune di Venezia: Tariffe, orari e stazi Servizio Gondola",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.kkday-7956",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "KKday 7956 Venice gondola ride + 20-minute guided walk, 7 Feb 2027, 1 adult: EUR 42.50; sessions 11:00-16:30; free cancellation up to 5 days ahead; instant confirmation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/7956-gondola-ride-experience-in-venice-italy",
+     "title": "KKday: Gondola Ride Experience in Venice | Italy",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.viator-2495P37",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "Viator 2495P37 Classic 30-Minute Gondola Ride, 7 Feb 2027, 1 adult: EUR 39 (11:00, 15:00, 16:30; 14:00 sold out); free cancellation up to 24 hours before; rated 3.2 from 1,152 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Venice/Classic-30-Minute-Gondola-Ride/d522-2495P37",
+     "title": "Viator: Classic 30-Minute Gondola Ride in Venice",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.viator-serenade",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "Viator 2495ABTOUR3P private gondola ride with serenade, 7 Feb 2027: EUR 365 per group up to 3; free cancellation before session on 6 Feb; 4.1 from 214 reviews; minimum 2 people stated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Venice/Private-Tour-Venice-Gondola-Ride-with-Serenade/d522-2495ABTOUR3P",
+     "title": "Viator: Venice Private Gondola Ride with Optional Serenade",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.gyg-221382",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide 221382 Grand Canal Gondola Ride with App Commentary, 7 Feb 2027, 1 adult, shown in USD: random seating $40.23, guide-led $46.58, live guide $48.75, Ca' Rezzonico $53.10, private 30 min $150.92; free cancellation until 6 Feb; 4.2 from 26,804 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/venice-l35/venice-grand-canal-gondola-ride-with-app-commentary-t221382/",
+     "title": "GetYourGuide: Venice: Grand Canal Gondola Ride with App Commentary",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.gyg-59278",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide 59278 Traditional Shared Gondola Ride, 7 Feb 2027, 1 adult, USD: standard seat $42.89 (11:30, 15:00) from Campo S. Zaccaria; La Fenice option $45.60; free cancellation until 6 Feb; 4.1 from 4,066 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/venice-l35/venice-gondola-experience-t59278/",
+     "title": "GetYourGuide: Venice: Traditional Shared Gondola Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.venice.gondola.gyg-169207",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide 169207 Private Gondola Cruise for up to 5, 7 Feb 2027: EUR 140 per group; free cancellation up to 24 hours; about 30 minutes, may run shorter; 3.7 from 5,358 reviews; meeting at Alilaguna ticket office, San Marco Giardinetti.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/venice-l35/private-gondola-ride-up-to-6-people-t169207/",
+     "title": "GetYourGuide: Venice: Private Gondola Cruise for up to 5 Passengers",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
    ]
   },
   {
