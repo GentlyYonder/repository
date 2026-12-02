@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4808,
+ "count": 4877,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -2101,6 +2101,174 @@
    "pages": []
   },
   {
+   "id": "au.railpass.nsw-discovery-pass-price",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Transport for NSW lists adult Economy Discovery Pass prices of 232 Australian dollars (14 days), 275 (1 month), 298 (3 months) and 420 (6 months).",
+   "value": {
+    "text": "AUD 232 / 275 / 298 / 420"
+   },
+   "sources": [
+    {
+     "url": "https://transportnsw.info/regional-travel/regional-offers/discovery-pass",
+     "title": "Discovery Pass | transportnsw.info",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "NSW TrainLink Discovery Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.nsw-discovery-pass-price-child",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Transport for NSW lists child Economy Discovery Pass prices of 121 Australian dollars (14 days), 143 (1 month), 154 (3 months) and 220 (6 months).",
+   "value": {
+    "text": "AUD 121 / 143 / 154 / 220"
+   },
+   "sources": [
+    {
+     "url": "https://transportnsw.info/regional-travel/regional-offers/discovery-pass",
+     "title": "Discovery Pass | transportnsw.info",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "NSW TrainLink Discovery Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.nsw-discovery-pass-coverage",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Transport for NSW says the pass covers booked travel to 365+ destinations on the NSW TrainLink Regional train and coach network, including Melbourne, Brisbane and the Gold Coast, but not Sydney Trains or Intercity unless connecting to a regional service.",
+   "value": {
+    "text": "NSW TrainLink Regional trains and coaches"
+   },
+   "sources": [
+    {
+     "url": "https://transportnsw.info/regional-travel/regional-offers/discovery-pass",
+     "title": "Discovery Pass | transportnsw.info",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "NSW TrainLink Discovery Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.nsw-discovery-pass-rule-reservations",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Transport for NSW says the Discovery Pass is not a ticket and each trip must be booked separately before travel.",
+   "value": {
+    "text": "Book each trip separately"
+   },
+   "sources": [
+    {
+     "url": "https://transportnsw.info/regional-travel/regional-offers/discovery-pass",
+     "title": "Discovery Pass | transportnsw.info",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "NSW TrainLink Discovery Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.nsw-discovery-pass-rule-validity-refunds",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Transport for NSW says the pass must be validated within 6 months of purchase, starts on the first booked trip, and is non-refundable and non-transferable.",
+   "value": {
+    "text": "Validate within 6 months; non-refundable"
+   },
+   "sources": [
+    {
+     "url": "https://transportnsw.info/regional-travel/regional-offers/discovery-pass",
+     "title": "Discovery Pass | transportnsw.info",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "NSW TrainLink Discovery Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.queensland-explorer-pass-coverage",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Queensland Rail Travel says the Explorer Pass gives Economy Seat travel with unlimited stopovers in any direction across its whole long-distance network, including RailBus connections to Hervey Bay and Airlie Beach.",
+   "value": {
+    "text": "Whole Queensland Rail Travel network"
+   },
+   "sources": [
+    {
+     "url": "https://www.queenslandrailtravel.com.au/Planyourtrip/rail-fares/international-visitors/queensland-explorer-pass",
+     "title": "Queensland Explorer Pass | Queensland Rail Travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Queensland Explorer Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.queensland-explorer-pass-rule-repeat-journeys",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Queensland Rail Travel says Explorer Passes must not be used to travel between the same two stations more than twice, and a no-show for a ticketed reservation counts as one journey.",
+   "value": {
+    "text": "Max 2 trips between same two stations"
+   },
+   "sources": [
+    {
+     "url": "https://www.queenslandrailtravel.com.au/Planyourtrip/rail-fares/international-visitors/queensland-explorer-pass",
+     "title": "Queensland Explorer Pass | Queensland Rail Travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Queensland Explorer Pass",
+   "pages": []
+  },
+  {
+   "id": "au.railpass.queensland-coastal-pass-coverage",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Queensland Rail Travel says the Coastal Pass gives unlimited stopovers in one direction only between Brisbane and Cairns (or vice versa), in Economy Seats.",
+   "value": {
+    "text": "Brisbane-Cairns, one direction"
+   },
+   "sources": [
+    {
+     "url": "https://www.queenslandrailtravel.com.au/Planyourtrip/rail-fares/international-visitors/queensland-coastal-pass",
+     "title": "Queensland Coastal Pass | Queensland Rail Travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Queensland Coastal Pass",
+   "pages": []
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -3273,6 +3441,90 @@
    "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "Page marks the figures as of 2025; amounts are indexed yearly, recheck.",
+   "pages": []
+  },
+  {
+   "id": "at.railpass.klimaticket-oe-price",
+   "place": "Austria",
+   "topic": "fare",
+   "claim": "The official KlimaTicket site lists the KlimaTicket Oe at 1,400 euros per year, with 1,050 euros for travellers aged 25 or younger, 65 or older, or disabled, and a 140 euro family surcharge.",
+   "value": {
+    "text": "EUR 1,400 per year; EUR 1,050 youth/senior"
+   },
+   "sources": [
+    {
+     "url": "https://www.klimaticket.at/en",
+     "title": "KlimaTicket Ö",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "KlimaTicket Ö",
+   "pages": []
+  },
+  {
+   "id": "at.railpass.klimaticket-oe-coverage",
+   "place": "Austria",
+   "topic": "fare",
+   "claim": "The official KlimaTicket site says the KlimaTicket Oe covers all public transport throughout Austria but not tourist railways such as the Wachaubahn and Schafbergbahn.",
+   "value": {
+    "text": "All public transport in Austria; not tourist railways"
+   },
+   "sources": [
+    {
+     "url": "https://www.klimaticket.at/en",
+     "title": "KlimaTicket Ö",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "KlimaTicket Ö",
+   "pages": []
+  },
+  {
+   "id": "at.railpass.klimaticket-oe-validity",
+   "place": "Austria",
+   "topic": "fare",
+   "claim": "The official KlimaTicket site says the KlimaTicket Oe is valid for a whole year from a start date chosen by the buyer, and online purchases start at the earliest 15 days after purchase.",
+   "value": {
+    "text": "1 year; online start 15+ days after purchase"
+   },
+   "sources": [
+    {
+     "url": "https://www.klimaticket.at/en",
+     "title": "KlimaTicket Ö",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "KlimaTicket Ö",
+   "pages": []
+  },
+  {
+   "id": "at.railpass.klimaticket-oe-eligibility",
+   "place": "Austria",
+   "topic": "fare",
+   "claim": "The official KlimaTicket site says the ticket is non-transferable and valid only together with an official photo ID or an e-card with photo.",
+   "value": {
+    "text": "Personal; photo ID required"
+   },
+   "sources": [
+    {
+     "url": "https://www.klimaticket.at/en",
+     "title": "KlimaTicket Ö",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "KlimaTicket Ö",
    "pages": []
   },
   {
@@ -23656,6 +23908,69 @@
    "pages": []
   },
   {
+   "id": "de.railpass.deutschlandticket-price",
+   "place": "Germany",
+   "topic": "fare",
+   "claim": "The German federal government states the Deutschlandticket has cost 63 euros per month since January 2026 and rises to 66.80 euros per month on 1 January 2027.",
+   "value": {
+    "text": "EUR 63 per month; EUR 66.80 from 1 Jan 2027"
+   },
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
+     "title": "Deutschlandticket: Fragen und Antworten | Bundesregierung",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Deutschlandticket",
+   "pages": []
+  },
+  {
+   "id": "de.railpass.deutschlandticket-coverage",
+   "place": "Germany",
+   "topic": "fare",
+   "claim": "The German federal government says the Deutschlandticket covers all local and regional public transport across Germany but excludes long-distance trains such as IC, EC and ICE, private operators like FlixTrain and first class.",
+   "value": {
+    "text": "Local/regional transport nationwide; no ICE/IC/EC"
+   },
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
+     "title": "Deutschlandticket: Fragen und Antworten | Bundesregierung",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Deutschlandticket",
+   "pages": []
+  },
+  {
+   "id": "de.railpass.deutschlandticket-rule-digital-monthly-cancel",
+   "place": "Germany",
+   "topic": "fare",
+   "claim": "The German federal government describes the Deutschlandticket as digital, valid nationwide and cancellable monthly.",
+   "value": {
+    "text": "Digital, monthly cancellable"
+   },
+   "sources": [
+    {
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
+     "title": "Deutschlandticket: Fragen und Antworten | Bundesregierung",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Deutschlandticket",
+   "pages": []
+  },
+  {
    "id": "gr.climate-fee-rates",
    "place": "Greece",
    "topic": "tax",
@@ -33232,6 +33547,153 @@
    "pages": []
   },
   {
+   "id": "ie.railpass.trekker-four-day-price",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Iarnród Éireann (Irish Rail) lists the Trekker Four Day ticket at 88 euros for adults.",
+   "value": {
+    "text": "EUR 88"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trekker Four Day",
+   "pages": []
+  },
+  {
+   "id": "ie.railpass.trekker-four-day-validity",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Irish Rail says the Trekker Four Day ticket gives four consecutive days of unlimited travel on its services in the Republic of Ireland from the issue date.",
+   "value": {
+    "text": "4 consecutive days, Republic of Ireland"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trekker Four Day",
+   "pages": []
+  },
+  {
+   "id": "ie.railpass.trekker-four-day-rule-where-to-buy",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Irish Rail says the Trekker Four Day ticket cannot be bought online or from ticket machines, only at selected ticket offices.",
+   "value": {
+    "text": "Selected ticket offices only"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trekker Four Day",
+   "pages": []
+  },
+  {
+   "id": "ie.railpass.irish-explorer-rail-only-price",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Irish Rail lists the Irish Explorer Rail Only ticket at 128 euros for an adult and 64 euros for a child (standard class), for 5 days of travel within 15 consecutive days.",
+   "value": {
+    "text": "Adult EUR 128; child EUR 64"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Irish Explorer Rail Only",
+   "pages": []
+  },
+  {
+   "id": "ie.railpass.irish-explorer-rail-only-rule-marking-dates",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Irish Rail says the Irish Explorer holder must mark off each travel date in ink on the ticket before boarding, and the ticket is sold only at selected ticket offices.",
+   "value": {
+    "text": "Mark each date in ink before boarding"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Irish Explorer Rail Only",
+   "pages": []
+  },
+  {
+   "id": "ie.railpass.leap-visitor-card-price",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Irish Rail lists the Leap Visitor Card at 8 euros for 1 day, 16 euros for 3 days and 32 euros for 7 days.",
+   "value": {
+    "text": "EUR 8 / 16 / 32"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Leap Visitor Card",
+   "pages": []
+  },
+  {
+   "id": "ie.railpass.leap-visitor-card-coverage",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Irish Rail says the Leap Visitor Card covers DART and Commuter Rail in the Short Hop Zone, Dublin Bus, Luas and Go-Ahead services.",
+   "value": {
+    "text": "Dublin: DART, Commuter Rail, Dublin Bus, Luas"
+   },
+   "sources": [
+    {
+     "url": "https://www.irishrail.ie/en-ie/rail-fares-and-tickets/tickets-explained",
+     "title": "Rail Tickets Explained | Irish Rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Leap Visitor Card",
+   "pages": []
+  },
+  {
    "id": "it.rome.tourist-tax",
    "place": "Italy",
    "topic": "tax",
@@ -38936,6 +39398,111 @@
    "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "US-consulate page; sponsorship starts at the Questura in Italy.",
+   "pages": []
+  },
+  {
+   "id": "it.railpass.trenitalia-pass-price",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "Trenitalia says the Trenitalia Pass for foreign residents starts from 139 euros.",
+   "value": {
+    "text": "From EUR 139"
+   },
+   "sources": [
+    {
+     "url": "https://www.trenitalia.com/en/offers/trenitalia-pass.html",
+     "title": "Trenitalia Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trenitalia Pass",
+   "pages": []
+  },
+  {
+   "id": "it.railpass.trenitalia-pass-eligibility",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "Trenitalia says the Trenitalia Pass is dedicated to foreign citizens residing outside Italy.",
+   "value": {
+    "text": "Non-residents of Italy"
+   },
+   "sources": [
+    {
+     "url": "https://www.trenitalia.com/en/offers/trenitalia-pass.html",
+     "title": "Trenitalia Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trenitalia Pass",
+   "pages": []
+  },
+  {
+   "id": "it.railpass.trenitalia-pass-length",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "Trenitalia says the Pass comes as 3 journeys in 7 days, 4 in 7 days, 7 in 15 days or 10 in 30 days, and the first journey must be booked within 11 months of purchase.",
+   "value": {
+    "text": "3/4/7/10 journeys"
+   },
+   "sources": [
+    {
+     "url": "https://www.trenitalia.com/en/offers/trenitalia-pass.html",
+     "title": "Trenitalia Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trenitalia Pass",
+   "pages": []
+  },
+  {
+   "id": "it.railpass.trenitalia-pass-coverage",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "Trenitalia says the Pass is valid on Frecce, Intercity, Intercity Night and Eurocity Italy-Switzerland trains on domestic routes within Italy.",
+   "value": {
+    "text": "Frecce, Intercity, Intercity Night"
+   },
+   "sources": [
+    {
+     "url": "https://www.trenitalia.com/en/offers/trenitalia-pass.html",
+     "title": "Trenitalia Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trenitalia Pass",
+   "pages": []
+  },
+  {
+   "id": "it.railpass.trenitalia-pass-rule-reservations",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "Trenitalia says seat reservations for the trips in the Pass are mandatory and free of charge, and an 80 percent refund is possible before booking the first journey.",
+   "value": {
+    "text": "Reservations mandatory, free"
+   },
+   "sources": [
+    {
+     "url": "https://www.trenitalia.com/en/offers/trenitalia-pass.html",
+     "title": "Trenitalia Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Trenitalia Pass",
    "pages": []
   },
   {
@@ -52327,6 +52894,384 @@
    "pages": []
   },
   {
+   "id": "jp.railpass.jr-west-sanyo-san-in-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West lists the Sanyo-San'in Area Pass (7 days) at 23,000 yen for adults and 11,500 yen for children aged 6 to 11; prices are subject to change.",
+   "value": {
+    "text": "7 days 23,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/sanyo_sanin/",
+     "title": "Sanyo-San'in Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Sanyo-San'in Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-sanyo-san-in-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West describes the Sanyo-San'in Area Pass as covering the area from Osaka and Kansai west to Okayama, Hiroshima, Yamaguchi, Tottori and Shimane, plus Fukuoka.",
+   "value": {
+    "text": "Kansai to Hakata, Sanyo and San'in"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/sanyo_sanin/",
+     "title": "Sanyo-San'in Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Sanyo-San'in Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-sanyo-san-in-pass-eligibility",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West states the pass is only for holders of a foreign passport entering Japan as a Temporary Visitor; Japanese nationals, including those with foreign permanent residence, cannot use it.",
+   "value": {
+    "text": "Foreign passport, Temporary Visitor status"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/sanyo_sanin/",
+     "title": "Sanyo-San'in Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Sanyo-San'in Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-sanyo-san-in-pass-rule-children",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West says one adult or child pass holder can accompany up to two children aged 1 to 5 for free, and babies under 1 travel free.",
+   "value": {
+    "text": "Up to 2 children aged 1-5 free"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/sanyo_sanin/",
+     "title": "Sanyo-San'in Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Sanyo-San'in Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-san-in-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West lists the Kansai-San'in Area Pass (7 days) at 18,000 yen for adults and 9,000 yen for children aged 6 to 11; prices are subject to change.",
+   "value": {
+    "text": "7 days 18,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_sanin/",
+     "title": "Kansai-San'in Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-San'in Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-san-in-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West describes the Kansai-San'in Area Pass as unlimited rides from Kansai to the San'in coast and Okayama; it cannot be used on expressway buses.",
+   "value": {
+    "text": "Kansai to Tottori, Shimane, Hagi and Okayama"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_sanin/",
+     "title": "Kansai-San'in Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-San'in Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-all-area-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West lists the JR-WEST All Area Pass (7 days) at 26,000 yen for adults and 13,000 yen for children aged 6 to 11; prices are subject to change.",
+   "value": {
+    "text": "7 days 26,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/all/",
+     "title": "JR-WEST All Area Pass Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West All Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-all-area-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West says the All Area Pass covers West Japan from Kansai to Hokuriku, Sanyo, San'in and Hakata, including the Sanyo Shinkansen to Hakata.",
+   "value": {
+    "text": "Kansai, Hokuriku, Sanyo, San'in, Hakata"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/all/",
+     "title": "JR-WEST All Area Pass Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West All Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-hokuriku-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West lists the Kansai-Hokuriku Area Pass (7 days) at 19,000 yen for adults and 9,500 yen for children aged 6 to 11.",
+   "value": {
+    "text": "7 days 19,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hokuriku/",
+     "title": "Kansai-Hokuriku Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-Hokuriku Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-kansai-hokuriku-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West describes the Kansai-Hokuriku Area Pass as unlimited rides from Kansai to Toyama, Ishikawa and Fukui, including reserved seats on the Hokuriku Shinkansen between Tsuruga and Joetsu-Myoko.",
+   "value": {
+    "text": "Kansai to Toyama, Ishikawa, Fukui"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hokuriku/",
+     "title": "Kansai-Hokuriku Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Kansai-Hokuriku Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-hokuriku-area-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West lists the Hokuriku Area Pass (4 days) at 7,000 yen for adults and 3,500 yen for children aged 6 to 11.",
+   "value": {
+    "text": "4 days 7,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/hokuriku/",
+     "title": "Hokuriku Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Hokuriku Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-hokuriku-area-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West says the Hokuriku Area Pass gives unlimited rides only in Toyama, Ishikawa and Fukui, with non-reserved seats on the Hokuriku Shinkansen between Tsuruga and Kurobe-Unazukionsen.",
+   "value": {
+    "text": "Toyama, Ishikawa, Fukui only"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/hokuriku/",
+     "title": "Hokuriku Area Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Hokuriku Area Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-hokuriku-arch-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West lists the Hokuriku Arch Pass (7 days) at 35,000 yen for adults and 17,500 yen for children aged 6 to 11.",
+   "value": {
+    "text": "7 days 35,000 yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/other/hokuriku-arch-pass/",
+     "title": "Hokuriku Arch Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Hokuriku Arch Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.jr-west-hokuriku-arch-pass-coverage",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "JR West describes the Hokuriku Arch Pass as unlimited rides from Kansai to Toyama, Ishikawa and Fukui, with reserved seats on the Hokuriku Shinkansen between Tsuruga and Tokyo.",
+   "value": {
+    "text": "Kansai, Hokuriku and Tokyo via Hokuriku Shinkansen"
+   },
+   "sources": [
+    {
+     "url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/other/hokuriku-arch-pass/",
+     "title": "Hokuriku Arch Pass Information | JR-WEST",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "JR West Hokuriku Arch Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.takayama-hokuriku-tourist-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The JR Central group's touristpass.jp site lists the Takayama-Hokuriku Area Tourist Pass at 19,800 yen for adults and 9,900 yen for children aged 6 to 11, valid for 5 consecutive days.",
+   "value": {
+    "text": "5 days 19,800 yen"
+   },
+   "sources": [
+    {
+     "url": "https://touristpass.jp/en/takayama_hokuriku/",
+     "title": "Takayama-Hokuriku Area Tourist Pass | Tourist Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Takayama-Hokuriku Area Tourist Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.takayama-hokuriku-tourist-pass-rule-reserved-seats",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "touristpass.jp says reserved seats on JR limited express trains and the Hokuriku Shinkansen are free up to 6 times, and that all Hida limited express seats are reserved-only from 25 December 2026 to 5 January 2027.",
+   "value": {
+    "text": "6 free reserved seats"
+   },
+   "sources": [
+    {
+     "url": "https://touristpass.jp/en/takayama_hokuriku/",
+     "title": "Takayama-Hokuriku Area Tourist Pass | Tourist Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Takayama-Hokuriku Area Tourist Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.alpine-takayama-matsumoto-tourist-pass-price",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "touristpass.jp lists the Alpine-Takayama-Matsumoto Area Tourist Pass at 24,500 yen for adults and 12,250 yen for children aged 6 to 11, valid for 5 consecutive days.",
+   "value": {
+    "text": "5 days 24,500 yen"
+   },
+   "sources": [
+    {
+     "url": "https://touristpass.jp/en/alpine/",
+     "title": "Alpine-Takayama-Matsumoto Area Tourist Pass | Tourist Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Alpine-Takayama-Matsumoto Area Tourist Pass",
+   "pages": []
+  },
+  {
+   "id": "jp.railpass.alpine-takayama-matsumoto-tourist-pass-rule-reserved-seats",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "touristpass.jp says reserved seats on ordinary JR conventional trains can be used up to 4 times with the Alpine-Takayama-Matsumoto pass, and the Hida and Shinano limited expresses are reserved-only from 25 December 2026 to 5 January 2027.",
+   "value": {
+    "text": "4 reserved seats"
+   },
+   "sources": [
+    {
+     "url": "https://touristpass.jp/en/alpine/",
+     "title": "Alpine-Takayama-Matsumoto Area Tourist Pass | Tourist Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Alpine-Takayama-Matsumoto Area Tourist Pass",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -65305,6 +66250,174 @@
    "pages": []
   },
   {
+   "id": "pt.railpass.portugal-rail-pass-price",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP lists the Portugal Rail Pass for 3 days in a month at 109 euros (1st class) and 73 euros (2nd class) for adults, and 7 days in a month at 179 euros (1st class); prices include VAT.",
+   "value": {
+    "text": "3 days EUR 73 (2nd) / 109 (1st); 7 days EUR 179 (1st)"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/railpass-portugal",
+     "title": "Rail Pass Portugal | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Portugal Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.portugal-rail-pass-eligibility",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP says the Portugal Rail Pass is for people of any age and nationality who do not live in Portugal.",
+   "value": {
+    "text": "Non-residents of Portugal"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/railpass-portugal",
+     "title": "Rail Pass Portugal | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Portugal Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.portugal-rail-pass-length",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP says the Portugal Rail Pass gives unlimited journeys on 3 or 7 days to be made within one month from the date of purchase.",
+   "value": {
+    "text": "3 or 7 days within 1 month"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/railpass-portugal",
+     "title": "Rail Pass Portugal | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Portugal Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.portugal-rail-pass-coverage",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP says the card is valid on all Alfa Pendular, Intercidades, Regional/InterRegional and urban trains.",
+   "value": {
+    "text": "Alfa Pendular, Intercidades, Regional, urban"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/railpass-portugal",
+     "title": "Rail Pass Portugal | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Portugal Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.portugal-rail-pass-rule-refunds",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP says the Portugal Rail Pass cannot be changed or refunded, and a free ticket must be requested at the ticket office before each train.",
+   "value": {
+    "text": "No changes or refunds"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/railpass-portugal",
+     "title": "Rail Pass Portugal | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Portugal Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.cp-tourist-train-pass-price",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP lists the Tourist train pass for Lisbon urban trains at 6.70 euros (1 day) and 14.40 euros (3 days), Porto urban trains at 7.70 and 16.50 euros, and Algarve regional trains for adults at 22.40 euros (2 days) and 33.60 euros (3 days).",
+   "value": {
+    "text": "Lisbon EUR 6.70/14.40; Porto EUR 7.70/16.50; Algarve EUR 22.40/33.60"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/tourist-pass-train",
+     "title": "Tourist train pass | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "CP Tourist Train Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.cp-tourist-train-pass-coverage",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP says the Tourist pass covers Lisbon urban trains (Sintra/Azambuja, Cascais, Sado), Porto urban trains and the Algarve Line regional trains.",
+   "value": {
+    "text": "Lisbon, Porto urban; Algarve regional"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/tourist-pass-train",
+     "title": "Tourist train pass | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "CP Tourist Train Pass",
+   "pages": []
+  },
+  {
+   "id": "pt.railpass.cp-tourist-train-pass-rule-refunds",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "CP says the Tourist Pass cannot be exchanged and is non-refundable, and the Lisbon pass needs a Navegante Occasional card costing 0.50 euros.",
+   "value": {
+    "text": "Non-refundable; card EUR 0.50"
+   },
+   "sources": [
+    {
+     "url": "https://www.cp.pt/info/en/w/tourist-pass-train",
+     "title": "Tourist train pass | CP",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "CP Tourist Train Pass",
+   "pages": []
+  },
+  {
    "id": "ro.nomad.income",
    "place": "Romania",
    "topic": "visa-long",
@@ -71808,6 +72921,90 @@
    "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "Washington consulate page; fees and checklists differ by consulate.",
+   "pages": []
+  },
+  {
+   "id": "es.railpass.spain-rail-pass-eligibility",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "Renfe says the Spain Rail Pass is for people with residence outside Spain, is personal and non-transferable, and holders must carry a passport or residence card.",
+   "value": {
+    "text": "Residents outside Spain"
+   },
+   "sources": [
+    {
+     "url": "https://www.renfe.com/es/en/travel/prepare-your-trip/abonos-ave-y-largadistancia/spain-rail-pass",
+     "title": "Spain Rail Pass | Renfe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Renfe Spain Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "es.railpass.spain-rail-pass-length",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "Renfe says the Spain Rail Pass can be bought for 4, 6, 8 or 10 trips, with up to 6 months from purchase to make the first trip and one month validity after the first trip.",
+   "value": {
+    "text": "4/6/8/10 trips; 1 month after first trip"
+   },
+   "sources": [
+    {
+     "url": "https://www.renfe.com/es/en/travel/prepare-your-trip/abonos-ave-y-largadistancia/spain-rail-pass",
+     "title": "Spain Rail Pass | Renfe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Renfe Spain Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "es.railpass.spain-rail-pass-coverage",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "Renfe says the Spain Rail Pass is usable on its Larga Distancia trains including AVE, and on Media Distancia and Avant regional trains with seat reservation.",
+   "value": {
+    "text": "AVE, Larga Distancia, Media Distancia, Avant"
+   },
+   "sources": [
+    {
+     "url": "https://www.renfe.com/es/en/travel/prepare-your-trip/abonos-ave-y-largadistancia/spain-rail-pass",
+     "title": "Spain Rail Pass | Renfe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Renfe Spain Rail Pass",
+   "pages": []
+  },
+  {
+   "id": "es.railpass.spain-rail-pass-rule-reservations",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "Renfe says each trip must be validated in advance by buying the ticket for that train, and the pass can be cancelled free within 24 hours of purchase, then with a 15 percent charge if unused.",
+   "value": {
+    "text": "Validate each trip; 15% cancellation fee after 24h"
+   },
+   "sources": [
+    {
+     "url": "https://www.renfe.com/es/en/travel/prepare-your-trip/abonos-ave-y-largadistancia/spain-rail-pass",
+     "title": "Spain Rail Pass | Renfe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Renfe Spain Rail Pass",
    "pages": []
   },
   {
@@ -87621,6 +88818,258 @@
    "checked": "2026-12-02",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.spirit-of-scotland-price",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail sells the Spirit of Scotland pass as 4 days of travel in 8 consecutive days for 155 pounds, or 8 days in 15 consecutive days for 196 pounds.",
+   "value": {
+    "text": "4 of 8 days GBP 155; 8 of 15 days GBP 196"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/spirit-of-scotland",
+     "title": "Spirit of Scotland Rail Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Spirit of Scotland Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.spirit-of-scotland-coverage",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says the Spirit of Scotland pass includes travel on trains, buses, coaches, Edinburgh Trams and the Glasgow Subway, plus train journeys to and from Carlisle and Berwick-upon-Tweed.",
+   "value": {
+    "text": "Trains, buses, coaches, Edinburgh Trams, Glasgow Subway"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/spirit-of-scotland",
+     "title": "Spirit of Scotland Rail Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Spirit of Scotland Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.spirit-of-scotland-rule-peak-times",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says the Spirit of Scotland pass is valid for Standard Class only, after 09:15 Monday to Friday and at any time at weekends.",
+   "value": {
+    "text": "After 09:15 Mon-Fri, anytime weekends"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/spirit-of-scotland",
+     "title": "Spirit of Scotland Rail Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Spirit of Scotland Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.spirit-of-scotland-rule-purchase-window",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says travel dates on the pass must fall within three months of purchase for UK residents and within 11 months of purchase for international visitors.",
+   "value": {
+    "text": "Visitors: within 11 months of purchase"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/spirit-of-scotland",
+     "title": "Spirit of Scotland Rail Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Spirit of Scotland Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.spirit-of-scotland-rule-activation-id",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says the M-Pass is non-refundable after activation, must be shown on a phone (printouts are not accepted) and must be accompanied by valid photo ID.",
+   "value": {
+    "text": "Non-refundable once activated; phone plus photo ID"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/spirit-of-scotland",
+     "title": "Spirit of Scotland Rail Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Spirit of Scotland Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.spirit-of-scotland-rule-children",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says travel passes carry a 50 percent child discount for ages 5 to 15 and children under 5 travel free.",
+   "value": {
+    "text": "Ages 5-15 half price; under 5 free"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/spirit-of-scotland",
+     "title": "Spirit of Scotland Rail Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Spirit of Scotland Travel Pass",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.highland-rover-price",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail sells the Highland Rover as four days of unlimited train travel and specified bus and coach travel over eight consecutive days across the Highlands for 99 pounds.",
+   "value": {
+    "text": "4 of 8 days GBP 99"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/highland-rover",
+     "title": "Highland Rover Travel Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Highland Rover",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.highland-rover-rule-time-restriction",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says the Highland Rover is valid in Standard Class on ScotRail services and can be used at any time except weekday trains arriving in Inverness or Aberdeen before 09.00.",
+   "value": {
+    "text": "Not on weekday trains arriving Inverness/Aberdeen before 09.00"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/highland-rover",
+     "title": "Highland Rover Travel Pass | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Highland Rover",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.central-scotland-rover-price",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail sells the Central Scotland Rover as three consecutive days of unlimited travel between Glasgow and Edinburgh and the surrounding area, including the Glasgow Subway, for 57 pounds.",
+   "value": {
+    "text": "3 days GBP 57"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/central-scotland-rover",
+     "title": "Central Scotland Rover | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Central Scotland Rover",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.central-scotland-rover-rule-time-restriction",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says the Central Scotland Rover is valid in Standard Class on ScotRail trains, at any time except weekday trains before 09.15.",
+   "value": {
+    "text": "Not before 09.15 on weekdays"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/central-scotland-rover",
+     "title": "Central Scotland Rover | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Central Scotland Rover",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.scottish-grand-tour-price",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail sells the Scottish Grand Tour pass as four days of travel over eight consecutive days on the West Highland Line, Kyle Line and Highland Main Line for 92 pounds.",
+   "value": {
+    "text": "4 of 8 days GBP 92"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/scottish-grand-tour",
+     "title": "Scottish Grand Tour | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Scottish Grand Tour",
+   "pages": []
+  },
+  {
+   "id": "gb.railpass.scottish-grand-tour-rule-direction",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "ScotRail says the Scottish Grand Tour must be travelled in one direction, clockwise or anticlockwise, and the CalMac ferry to Skye is bought separately.",
+   "value": {
+    "text": "One direction only; ferry extra"
+   },
+   "sources": [
+    {
+     "url": "https://www.scotrail.co.uk/tickets/combined-tickets-travel-passes/scottish-grand-tour",
+     "title": "Scottish Grand Tour | ScotRail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pass": "Scottish Grand Tour",
    "pages": []
   },
   {
