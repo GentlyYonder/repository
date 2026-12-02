@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5045,
+ "count": 5064,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -106404,6 +106404,391 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "us.co.boulder.sundance-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 2027 Sundance Film Festival is in Boulder, Colorado, January 21-31, 2027, its first year there; world premieres run Jan 21-26, awards are announced Jan 29, online screenings run Jan 28-31.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+     "title": "Sundance Institute: 2027 festival January 21-31 in Boulder",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.sundance.org/blogs/what-to-know-about-the-2027-sundance-film-festival/",
+     "title": "Sundance Institute: what to know about the 2027 festival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.sundance-venues",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The festival's venue page lists the film venues with street addresses (e.g. Boulder Theater 2032 14th Street, Macky Auditorium 1595 Pleasant Street, Cinemark Century 1700 29th Street, Chautauqua Auditorium 900 Baseline Rd) and HQ at The Rink, 1722 14th Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://festival.sundance.org/venues/",
+     "title": "Sundance Film Festival: 2027 venues",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.sundance-getting-around",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The festival says its venues are within about a 2-mile radius, that Boulder is easy to get around on foot, by scooter or e-bike or by bus, that regional buses from Denver and the airport connect into the Boulder system, that there are over 30 direct international routes to Denver in January, and that it suggests Denver or nearby areas for lodging; it mentions no shuttles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sundance.org/blogs/what-to-know-about-the-2027-sundance-film-festival/",
+     "title": "Sundance Institute: what to know about the 2027 festival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "City of Boulder: accommodations tax 7.50% (excise tax on hotel/motel rooms) plus state 2.90%, Boulder County 1.335% (up from 1.185% on 1 Jan 2026) and RTD 1.10%, total 12.835% for accommodations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bouldercolorado.gov/tax-rates-types",
+     "title": "City of Boulder: tax rates and types",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.denver.lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "City and County of Denver lodger's tax 10.75%, plus 1% Tourism Improvement District tax for hotels with 50 or more rooms (combined 11.75%); the guide's example hotel pays 15.75% with other applicable taxes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.denvergov.org/content/dam/denvergov/Portals/571/documents/TaxGuide/TaxGuideTopic52_LodgersTax.pdf",
+     "title": "Denver Tax Guide Topic 52: lodger's tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.rtd-fares",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "RTD: 3-hour pass $2.75, day pass $5.50 (local); any trip to or from Denver International Airport needs an airport fare product; Airport Day Pass $10; two fare zones, Local and Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rtd-denver.com/fares",
+     "title": "RTD: fares",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.ab1",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "RTD Route AB1 runs between Denver Airport and Downtown Boulder; the map also shows the Flatiron Flyer at Downtown Boulder Station and US 36 & Flatiron Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cdn.rtd-denver.com/image/upload/v1763503170/AB_a6fova.pdf",
+     "title": "RTD: Route AB1 map and timetable",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.boulderado",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Boulderado: Valet parking $40 per night; no airport transport; Guests receive complimentary access to the in-house gym.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boulderado.com/frequently-asked-questions/",
+     "title": "Hotel Boulderado (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.st-julien",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "St Julien Hotel & Spa: Describes itself as a four-star, four-diamond Boulder hotel with Flatirons views.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stjulien.com/",
+     "title": "St Julien Hotel & Spa (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.bradley",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Bradley Boulder Inn: Twelve guest rooms, complimentary big breakfast, wine and cheese reception, 15-minute walk to CU campus.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thebradleyboulder.com/",
+     "title": "The Bradley Boulder Inn (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.basecamp",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Basecamp Boulder: 2020 Arapahoe Avenue; 0.4 miles from Folsom Field, 0.5 miles from Pearl Street Mall, 1.80 miles from Chautauqua Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.basecamphotels.com/boulder",
+     "title": "Basecamp Boulder (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.chautauqua",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Colorado Chautauqua Cottages: 900 Baseline Road; cottages and lodge spaces with fully equipped kitchens; Auditorium project noted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chautauqua.com/lodging-info/",
+     "title": "Colorado Chautauqua Cottages (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.embassy",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Embassy Suites by Hilton Boulder: 2601 Canyon Boulevard; half-mile from CU; free made-to-order breakfast; evening reception; oversized vehicles have added fees.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/denboes-embassy-suites-boulder/",
+     "title": "Embassy Suites by Hilton Boulder (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.marriott",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Boulder Marriott: 2660 Canyon Boulevard; garage clearance 7 feet; dogs for a $100 non-refundable fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/denbo-boulder-marriott/overview/",
+     "title": "Boulder Marriott (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.residence-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Residence Inn by Marriott Boulder Canyon Boulevard: 2550 Canyon Boulevard; all-suite with in-room kitchens; $100 non-refundable pet fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/vbobl-residence-inn-boulder-canyon-boulevard/overview/",
+     "title": "Residence Inn by Marriott Boulder Canyon Boulevard (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.courtyard",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Boulder: 4710 Pearl East Circle; indoor pool; breakfast hours 6:30-9:30 am Dec 24 2026-Jan 3 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/denbd-courtyard-boulder/overview/",
+     "title": "Courtyard by Marriott Boulder (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.renaissance",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Renaissance Boulder Flatiron Hotel: 500 Flatiron Boulevard, Broomfield; all-suite; between Boulder and Denver; dogs $100 per stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/denir-renaissance-boulder-flatiron-hotel/overview/",
+     "title": "Renaissance Boulder Flatiron Hotel (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.crawford",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Crawford Hotel: Denver Union Station hotel; Michelin Key; rates starting at $250 with waived Destination Amenity Fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thecrawfordhotel.com/",
+     "title": "The Crawford Hotel (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.co.boulder.hotel.brown-palace",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Brown Palace Hotel and Spa: 321 17th Street, Denver; a landmark with spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.brownpalace.com/",
+     "title": "The Brown Palace Hotel and Spa (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
   },
   {
    "id": "vn.vat-accommodation",
