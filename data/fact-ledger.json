@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5064,
+ "count": 5109,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -42343,7 +42343,8 @@
    "recheck_days": null,
    "note": "The fee is by residence, not nationality: a resident is anyone with an address in Himeji City, shown with a My Number card, a driving licence or another official photo ID with name and address, and the city lists the residence card among them, so foreign residents pay ¥1,000 too. Before 1 March 2026 every adult paid ¥1,000 and children ¥300. Group rates (30 or more): ¥2,000 and ¥800.",
    "pages": [
-    "https://gentlyyonder.com/articles/is-the-weak-yen-a-bargain-or-trap.html"
+    "https://gentlyyonder.com/articles/is-the-weak-yen-a-bargain-or-trap.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
    ]
   },
   {
@@ -44098,6 +44099,7 @@
    "note": "EDITOR: 'hotel rates are normally quoted with it included' is general practice, taken from the brief, not a sentence on the NTA page; the prefecture's base definition (payment minus consumption tax) and the hotels' own 'tax-exclusive' notices are consistent with it.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-kanazawa.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-okinawa.html"
    ]
   },
@@ -55189,6 +55191,161 @@
    "note": "",
    "pass": "Alpine-Takayama-Matsumoto Area Tourist Pass",
    "pages": []
+  },
+  {
+   "id": "jp.kobe.bathing-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kobe City's bathing tax is ¥150 a person for an overnight stay and ¥75 a person for a day visit; children under 7 and school trips are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kobe.lg.jp/a35984/kurashi/tax/yu.html",
+     "title": "Kobe City: bathing tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
+  },
+  {
+   "id": "jp.kobe.no-accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Neither Hyogo Prefecture's list of prefectural taxes (updated 13 April 2026) nor Kobe City's list of city taxes names an accommodation tax; the city lists a bathing tax and a tobacco tax (absence of evidence on those pages, not a statement by the city).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://web.pref.hyogo.lg.jp/kk22/kennzeinogaiyou.html",
+     "title": "Hyogo Prefecture: types of prefectural tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.kobe.lg.jp/a53704/kurashi/tax/index.html",
+     "title": "Kobe City: city taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
+  },
+  {
+   "id": "jp.kobe.port-liner-airport",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Port Liner runs from Sannomiya to Kobe Airport in 18 minutes; the adult fare is ¥340.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.knt-liner.co.jp/en/ticket/fee/",
+     "title": "Kobe New Transit: Port Liner fares",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.knt-liner.co.jp/en/",
+     "title": "Kobe New Transit: route map",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
+  },
+  {
+   "id": "jp.kobe.kix-limousine-bus",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Kansai Airport limousine bus to Kobe Sannomiya takes about 1 hour 5 minutes nonstop (1 hour 15 minutes via Rokko Island); the adult one-way fare is ¥2,400.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kate.co.jp/en/timetable/detail/KB",
+     "title": "Kansai Airport Transportation Enterprise: Kobe Sannomiya line",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
+  },
+  {
+   "id": "jp.kobe.bay-shuttle",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Kobe-Kansai Airport Bay Shuttle's adult one-way fare is ¥1,880; the crossing takes 31 minutes (36 on the 12:00 and 16:30 sailings from Kansai); the Kobe pier is 5 to 6 minutes on foot from Kobe Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kobe-access.jp/ticket",
+     "title": "Bay Shuttle: fares",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.kobe-access.jp/time",
+     "title": "Bay Shuttle: timetable",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
+  },
+  {
+   "id": "jp.arima.access-from-shin-kobe",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Arima Onsen is about 30 minutes by train from Shin-Kobe (subway to Tanigami, then the Kobe Electric Railway) or about 45 minutes by the Arima Express bus.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.arima-onsen.com/access/osaka",
+     "title": "Arima Hot Springs Tourism Association: access from Osaka",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
+  },
+  {
+   "id": "jp.kobe.shin-kobe-hotel.rename",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "ANA Crowne Plaza Kobe was renamed SHIN KOBE HOTEL on 1 December 2026 and joined Marriott Bonvoy; the 37-storey hotel has 592 rooms and nine restaurants and bars and is joined to Shin-Kobe Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prtimes.jp/main/html/rd/p/000000066.000071454.html",
+     "title": "Shin Kobe Holding press release, 27 Nov 2026 (Japanese)",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kobe.html"
+   ]
   },
   {
    "id": "jo.petra.reserve-rule-passport",
@@ -76256,6 +76413,146 @@
    "pages": []
   },
   {
+   "id": "es.tenerife-carnival.programme-2027-main-days",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The official 2027 Santa Cruz de Tenerife Carnival programme lists the Gala inaugural on 22 January, the Gala de la Reina on 17 February, the Cabalgata anunciadora on 19 February and the Coso Apoteosis on 23 February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnavaldetenerife.com/wp-content/uploads/2026/06/programa_carnaval_27.pdf",
+     "title": "Carnaval 2027 programme (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.tenerife-carnival.coso-avenida-maritima",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The carnival site describes the Coso Apoteosis as a parade held on the afternoon of Carnival Tuesday on Avenida Marítima in Santa Cruz.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnavaldetenerife.com/historia-del-carnaval/cabalgata-coso/",
+     "title": "Cabalgata y Coso",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.tenerife-carnival.queen-candidates-2027",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The carnival reported 17 candidates for adult Queen in 2027, the most since 2019.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnavaldetenerife.com/el-carnaval-de-santa-cruz-reune-a-17-candidatas-a-reina-adulta-por-primera-vez-desde-2019/",
+     "title": "17 candidatas a Reina Adulta",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.tenerife-carnival.igic-accommodation-7",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "The Parliament of the Canary Islands states that tourist accommodation in the Canaries is subject to the general IGIC rate of 7%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parcan.es/files/pub/bop/11l/2024/382/bo382.pdf",
+     "title": "Parliament of the Canary Islands, bulletin 382, 29 October 2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.tenerife-carnival.no-tourist-tax-proposal",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "We found no accommodation tourist tax in force in Santa Cruz de Tenerife; a Canary-wide tourist stays tax proposal was listed as in committee in October 2024.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parcan.es/files/pub/bop/11l/2024/382/bo382.pdf",
+     "title": "Parliament of the Canary Islands, bulletin 382, 29 October 2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.tenerife-carnival.tram-hours",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Metrotenerife gives tram hours as 6:00 to 24:00 Monday to Friday and a 24-hour service at weekends and public holidays.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://metrotenerife.com/en/routes-and-timetables/",
+     "title": "Metrotenerife: routes and timetables",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.tenerife-carnival.tram-fare",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "A single tram ticket costs 1.35 euros on the Ten+ transit pass or 1.10 euros on the mobile app.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://metrotenerife.com/en/tickets-fares/",
+     "title": "Metrotenerife: tickets and fares",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -92519,6 +92816,281 @@
    "pages": []
   },
   {
+   "id": "uy.lodging.iva-zero",
+   "place": "Uruguay",
+   "topic": "tax",
+   "claim": "Uruguay's Ministry of Tourism lists IVA cero (no VAT) on hotels and lodging for non-resident tourists who show an identity document issued abroad; the stay is invoiced without VAT, and the page gives validity as all year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-turismo/comunicacion/comunicados/beneficios-para-no-residentes",
+     "title": "Ministry of Tourism: benefits for non-residents",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.tourist.vat-9pt-2026-27",
+   "place": "Uruguay",
+   "topic": "tax",
+   "claim": "Decree 271/2026 extends the VAT reduction of Decree 279/2024 (restaurant meals not part of lodging, catering, events, car hire) for non-resident tourists to operations between 15 November 2026 and 30 April 2027 inclusive; Decree 279/2024 excludes meals that form part of lodging.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://impo.com.uy/bases/decretos/271-2026",
+     "title": "IMPO: Decreto 271/026",
+     "kind": "official"
+    },
+    {
+     "url": "https://impo.com.uy/bases/decretos/279-2024",
+     "title": "IMPO: Decreto 279/024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.tourist.goods-refund",
+   "place": "Uruguay",
+   "topic": "tax",
+   "claim": "Decree 378/2012 gives non-resident tourists an 80% refund of the VAT on clothes, leather and knitwear, food, drinks and crafts taken abroad, for invoices over 600 Uruguayan pesos, with Laguna del Sauce airport and the Punta del Este cruise terminal among the exit points.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://impo.com.uy/bases/decretos/378-2012",
+     "title": "IMPO: Decreto 378/012",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.gub.uy/ministerio-turismo/comunicacion/comunicados/beneficios-para-no-residentes",
+     "title": "Ministry of Tourism: benefits for non-residents",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.montevideo.tres-cruces",
+   "place": "Uruguay",
+   "topic": "transport",
+   "claim": "Montevideo's Tres Cruces terminal, the main bus terminal in Uruguay, is open 24 hours, 365 days a year; COT sells bus tickets to Punta del Este.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trescruces.com.uy",
+     "title": "Tres Cruces terminal",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.cot.com.uy",
+     "title": "COT",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.playa-brava",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Hotel Playa Brava says it is on Calle 27 at Calle 24, 80 metres from Avenida Gorlero, with a bus terminal under 500 metres away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelplayabrava.com.uy/",
+     "title": "Hotel Playa Brava",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.enjoy",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Enjoy Punta del Este, at Rambla Williman Parada 4 on Playa Mansa, says it began as the Conrad in 1997 and has 292 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://enjoypuntadeleste.uy/quienes-somos/",
+     "title": "Enjoy Punta del Este: quiénes somos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.bravo",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Bravo Hotel says it is at Parada 2 on Brava and faces the beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bravohotel.com.uy/",
+     "title": "Bravo Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.awa",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "AWA Boutique + Design Hotel has a standard room of 24 m2 with breakfast included and a Wave Spa with a heated pool and saunas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.awahotel.com",
+     "title": "AWA Boutique + Design Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.casa-flor",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Casa Flor says it has a pool, a terrace and a fireplace in its common areas, in La Barra.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://casaflor.com.uy/",
+     "title": "Casa Flor Hotel Boutique",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.fasano",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Hotel Fasano Punta del Este says it is on the banks of the Maldonado River on 490 hectares, with 30 bungalows, 2 villas and 10 apartments in the Locanda Fasano building.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fasano.com.br/en/hotel/fasano-punta-del-este/",
+     "title": "Fasano Punta del Este",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.playa-vik",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Playa Vik says it is set directly on Playa Mansa in José Ignacio, with casitas, suites and an infinity pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://vikretreats.com/vik-jose-ignacio/playa-vik/",
+     "title": "Playa Vik",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.estancia-vik",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Estancia Vik says it is a contemporary estancia outside José Ignacio with twelve suites and polo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://vikretreats.com/vik-jose-ignacio/estancia-vik/",
+     "title": "Estancia Vik",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
+   "id": "uy.pde.hotel.posada-del-faro",
+   "place": "Uruguay",
+   "topic": "hotel",
+   "claim": "Posada del Faro says it is steps from the José Ignacio bay and beach, and serves breakfast from 9 a.m. with no end time.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.posadadelfaro.com",
+     "title": "Posada del Faro",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
+   ]
+  },
+  {
    "id": "us.nyc.hotel-tax",
    "place": "United States",
    "topic": "tax",
@@ -106788,6 +107360,381 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-sundance-film-festival.html"
+   ]
+  },
+  {
+   "id": "us.ca.south-lake-tahoe.tot",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "City of South Lake Tahoe: after Measure P (effective 1 Jan 2017) lodging that collected 10% TOT moved to 12% and lodging that collected 12% moved to 14%; the redevelopment-property group is not listed on the page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cityofslt.us/index.aspx?nid=452",
+     "title": "City of South Lake Tahoe: TOT and TID fee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.ca.south-lake-tahoe.tid-fee",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "South Lake Tahoe Tourism Improvement District fee is US$4.00 per night for hotels and motels, paid by the guest.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cityofslt.us/index.aspx?nid=452",
+     "title": "City of South Lake Tahoe: TOT and TID fee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.nv.douglas-lake-tahoe-township.room-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Douglas County, Nevada, Lake Tahoe Township (Stateline): room tax 14% (4% license, 8% occupancy, 2% rental) plus a US$5 per room per night tourism surcharge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://douglascountynv.gov/government/departments/finance/room_tax_management",
+     "title": "Douglas County: Room Tax Management",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.ca-nv.south-lake-tahoe.tax-example",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Editorial arithmetic: US$300 x 3 nights is US$1,041 at Stateline (14% + US$5/night), US$1,020 in the City at 12% + US$4/night and US$1,038 at 14%; assumes fixed charges are untaxed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://douglascountynv.gov/government/departments/finance/room_tax_management",
+     "title": "Douglas County: Room Tax Management",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.cityofslt.us/index.aspx?nid=452",
+     "title": "City of South Lake Tahoe: TOT and TID fee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.ca.heavenly.season-2026-27",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Heavenly's hours page says it is open for the 2026/27 season, skiing 9am-4pm, weather and conditions permitting; the Heavenly Gondola is in Heavenly Village; the Stagecoach lift (Nevada side) was listed to open 25 November.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+     "title": "Heavenly Mountain Resort: hours of operation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.ca.caltrans.chain-controls",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Caltrans: you must stop and put on chains when signs indicate chains are required; CHP can cite and fine; speed limit when chains are required is 25 or 30 mph; check QuickMap or 800-427-7623.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dot.ca.gov/travel/winter-driving-tips",
+     "title": "Caltrans: winter driving tips",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.nv.ndot.traction-requirements",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "NDOT: snow tires or chains required where posted; on SR 431, SR 207 (Kingsbury Grade) and US 50 Glenbrook to Carson City only 4WD/AWD with snow tires or vehicles with approved chains are allowed when chain requirements are in place. NDOT's table also describes California R-1, R-2, R-3.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dot.nv.gov/safety/safe-winter-driving/traction-and-chain-requirement-descriptions",
+     "title": "NDOT: traction and chains requirement descriptions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.ca.south-lake-tahoe.transit-fare-free",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Tahoe Transportation District offers zero-fare service on all transit routes through May 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tahoetransportation.org/fares/",
+     "title": "Tahoe Transportation District: fares",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.ca.south-lake-tahoe.getting-here",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Visit Lake Tahoe: South Lake Tahoe is an hour-long drive from Reno-Tahoe International Airport (120+ daily nonstop flights), 3.5 hours from the Bay Area; South Tahoe Airporter runs express shuttles from Reno; Avis desk inside Golden Nugget Lake Tahoe.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://visitlaketahoe.com/travel/drive-to-tahoe/",
+     "title": "Visit Lake Tahoe: driving to Lake Tahoe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-south-lake-tahoe.html"
+   ]
+  },
+  {
+   "id": "us.sedona.bed-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Sedona's bed tax rate is 3.5%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sedonaaz.gov/your-government/departments-and-programs/finance-new-home/city-tax-code",
+     "title": "City of Sedona: City Tax Code",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.sedona.lodging-total",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Sedona's FAQ gives combined sales, bed and hotel tax totals of 13.325% (Yavapai County) and 13.90% (Coconino County) for short-term rentals, which it says must remit tax at the same rates as hotels.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sedonaaz.gov/your-government/departments/community-development/vacation-rentals/vacation-rentals-faqs",
+     "title": "City of Sedona: Short-Term Rentals FAQ",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.sedonaaz.gov/your-government/departments/community-development/vacation-rentals/property-owner-information",
+     "title": "City of Sedona: Property Owner Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.sedona.tpt",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Sedona's city sales tax (TPT) rose from 3% to 3.5% on 1 March 2018 and became permanent in November 2021.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sedonaaz.gov/your-government/departments-and-programs/finance-new-home/city-tax-code",
+     "title": "City of Sedona: City Tax Code",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.sedona.shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The City of Sedona's trailhead shuttle routes are free; Sedona Shuttle Connect, an app-based on-demand service, costs $2.00; the Verde Shuttle links Cottonwood with West Sedona, Uptown and northern SR 179.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sedonaaz.gov/your-government/departments-and-programs/city-manager/public-transit",
+     "title": "City of Sedona: Public Transit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.sedona.shuttle-routes",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "A 2025 City notice lists Route 11 (Dry Creek Vista, Mescal) from the West SR 89A Park & Ride, Route 14 (Soldier Pass) from Posse Grounds and Route 15 (Cathedral Rock, Little Horse) from the North SR 179 Park & Ride.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sedonaaz.gov/Home/Components/News/News/6555/473",
+     "title": "City of Sedona: new schedule for Sedona Shuttle Trailhead Routes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.sedona.pocket-fire",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A 30 July 2026 notice reposted by the City listed West Fork Trail #108 and several Oak Creek Canyon picnic sites as still closed after the Pocket Fire reached 100% containment.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sedonaaz.gov/Home/Components/News/News/7933/473",
+     "title": "City of Sedona: Pocket Fire 100% contained, trails reopening, shuttle service resumes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.phx.sedona-shuttles",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Groome Transportation lists adult airport fares for Sedona/Cottonwood of $69 (online) to $74, children 12 and under from $55, and a $2.00 per passenger fuel surcharge from 5 May 2026; Sky Harbor lists six shuttle operators for Sedona.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://groometransportation.com/sedona/",
+     "title": "Groome Transportation: Sedona shuttle",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.skyharbor.com/ground-transportation/taxis-shuttles/intercity-shuttles/",
+     "title": "Phoenix Sky Harbor: intercity shuttles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.flg.air-service",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "In September 2026 Flagstaff Pulliam Airport received an $800,000 federal grant to attract new nonstop service to Denver or Salt Lake City.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.flagstaff.az.gov/m/newsflash/Archive/Item/2334?arcId=4208",
+     "title": "City of Flagstaff: FLG Awarded Federal Grant to Expand Air Service",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
+   ]
+  },
+  {
+   "id": "us.sedona.hilton-bell-rock",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Sedona Resort at Bell Rock, 90 Ridge Trail Drive, says it is less than a mile from Bell Rock and has balconies or patios and gas fireplaces in each room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/sdxsehh-hilton-sedona-resort-at-bell-rock/",
+     "title": "Hilton Sedona Resort at Bell Rock",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sedona.html"
    ]
   },
   {
