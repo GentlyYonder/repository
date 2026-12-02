@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4675,
+ "count": 4759,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -5612,6 +5612,66 @@
    "pages": []
   },
   {
+   "id": "br.nomad.insurance",
+   "place": "Brazil",
+   "topic": "visa-long",
+   "claim": "The Brazilian embassy page lists health insurance valid in Brazil for the VITEM XIV visa.",
+   "value": {
+    "text": "Health insurance valid in Brazil"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/embaixada-abu-dhabi/abu-dhabi-arquivos/english/consular-services/visa/types-of-visa/digital-nomad-visa-vitem-xiv",
+     "title": "Brazilian Embassy in Abu Dhabi: Digital Nomad Visa (VITEM XIV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cv.nomad.fee",
+   "place": "Cabo Verde",
+   "topic": "visa-long",
+   "claim": "The Cabo Verde e-Residencia portal lists a fee for the Digital Nomads visa.",
+   "value": {
+    "text": "5,000 CVE"
+   },
+   "sources": [
+    {
+     "url": "https://e-portaldef.gov.cv/en/nomadas-digitais",
+     "title": "Cabo Verde e-Residencia: Nómadas Digitais",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "The portal showed \"Brevemente...\" (coming soon) beside the apply button on the check date.",
+   "pages": []
+  },
+  {
+   "id": "cv.nomad.eligibility",
+   "place": "Cabo Verde",
+   "topic": "visa-long",
+   "claim": "The Cabo Verde portal describes the Digital Nomads visa and its required documents (Portuguese text).",
+   "value": {
+    "text": "Proof of remote work tie, income, lodging, medical certificate"
+   },
+   "sources": [
+    {
+     "url": "https://e-portaldef.gov.cv/en/nomadas-digitais",
+     "title": "Cabo Verde e-Residencia: Nómadas Digitais",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "The portal lists \"proof of income\" but gives no amount.",
+   "pages": []
+  },
+  {
    "id": "kh.angkor.reserve-rule-photo",
    "place": "Cambodia",
    "topic": "place",
@@ -9387,6 +9447,26 @@
    "pages": []
   },
   {
+   "id": "co.nomad.fee",
+   "place": "Colombia",
+   "topic": "visa-long",
+   "claim": "The Colombian Ministry of Justice LegalApp page states the visa payment by region (Spanish text).",
+   "value": {
+    "text": "US$177 (Europe/Cuba) or US$230 (rest of world)"
+   },
+   "sources": [
+    {
+     "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Visa-n%C3%B3mada-digital.aspx",
+     "title": "Ministerio de Justicia (LegalApp): Visa nómada digital",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cr.iva.tourism",
    "place": "Costa Rica",
    "topic": "tax",
@@ -10426,6 +10506,26 @@
    "pages": []
   },
   {
+   "id": "hr.nomad.insurance",
+   "place": "Croatia",
+   "topic": "visa-long",
+   "claim": "The Croatian Ministry of the Interior requires health insurance covering Croatia for digital nomad temporary stay.",
+   "value": {
+    "text": "Travel or private health insurance valid in Croatia"
+   },
+   "sources": [
+    {
+     "url": "https://mup.gov.hr/aliens-281621/temporary-stay-of-digital-nomads-286853/286853",
+     "title": "Croatian Ministry of the Interior: Temporary stay of digital nomads",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cw.curacao.sales-tax",
    "place": "Curaçao",
    "topic": "tax",
@@ -10586,6 +10686,106 @@
     }
    ],
    "checked": "2026-12-01",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cy.nomad.income",
+   "place": "Cyprus",
+   "topic": "visa-long",
+   "claim": "The Cyprus Migration Department sets a minimum monthly net income for the Digital Nomad residence permit.",
+   "value": {
+    "text": "EUR 3,500 net a month"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+     "title": "Cyprus Migration Department: Digital nomads and family members",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cy.nomad.length",
+   "place": "Cyprus",
+   "topic": "visa-long",
+   "claim": "The Cyprus Migration Department states the validity of the first Digital Nomad temporary residence permit.",
+   "value": {
+    "text": "1 year first, renewals up to 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+     "title": "Cyprus Migration Department: Digital nomads and family members",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cy.nomad.fee",
+   "place": "Cyprus",
+   "topic": "visa-long",
+   "claim": "The Cyprus Migration Department lists the fee for issuing or renewing the temporary residence permit.",
+   "value": {
+    "text": "EUR 70 (plus EUR 70 first registration)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+     "title": "Cyprus Migration Department: Digital nomads and family members",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cy.nomad.eligibility",
+   "place": "Cyprus",
+   "topic": "visa-long",
+   "claim": "The Cyprus Migration Department limits the scheme to non-EU or non-EEA nationals who work remotely.",
+   "value": {
+    "text": "Non-EU/EEA; employer or clients abroad"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+     "title": "Cyprus Migration Department: Digital nomads and family members",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cy.nomad.family",
+   "place": "Cyprus",
+   "topic": "visa-long",
+   "claim": "The Cyprus Migration Department says family members can reside for the same period but cannot work.",
+   "value": {
+    "text": "Spouse/partner and minors; no right to work"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+     "title": "Cyprus Migration Department: Digital nomads and family members",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "",
    "pages": []
@@ -12676,6 +12876,126 @@
    "pages": []
   },
   {
+   "id": "dm.nomad.income",
+   "place": "Dominica",
+   "topic": "visa-long",
+   "claim": "The Work in Nature (WIN) programme page gives an expected-income figure for applicants.",
+   "value": {
+    "text": "US$50,000 over 12 months and/or means to support family"
+   },
+   "sources": [
+    {
+     "url": "https://www.windominica.gov.dm/details/eligibility",
+     "title": "Work in Nature Dominica: Eligibility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "The page words it as income and/or means of support.",
+   "pages": []
+  },
+  {
+   "id": "dm.nomad.length",
+   "place": "Dominica",
+   "topic": "visa-long",
+   "claim": "The WIN programme states how long the WIN Visa is valid.",
+   "value": {
+    "text": "Up to 18 months from arrival"
+   },
+   "sources": [
+    {
+     "url": "https://windominica.gov.dm/component/content/category/8-program-details",
+     "title": "Work in Nature Dominica: Visa Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dm.nomad.fee",
+   "place": "Dominica",
+   "topic": "visa-long",
+   "claim": "The WIN programme lists its application and visa fees.",
+   "value": {
+    "text": "US$100 application + US$800 single / US$1,200 family"
+   },
+   "sources": [
+    {
+     "url": "https://windominica.gov.dm/faq",
+     "title": "Work in Nature Dominica: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dm.nomad.eligibility",
+   "place": "Dominica",
+   "topic": "visa-long",
+   "claim": "The WIN programme requires applicants to be able to work remotely.",
+   "value": {
+    "text": "18+, remote work for non-Dominica clients, good character"
+   },
+   "sources": [
+    {
+     "url": "https://windominica.gov.dm/component/content/category/8-program-details",
+     "title": "Work in Nature Dominica: Visa Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dm.nomad.insurance",
+   "place": "Dominica",
+   "topic": "visa-long",
+   "claim": "The WIN programme lists health insurance among the application documents.",
+   "value": {
+    "text": "Health insurance valid in Dominica required"
+   },
+   "sources": [
+    {
+     "url": "https://windominica.gov.dm/component/content/category/8-program-details",
+     "title": "Work in Nature Dominica: Visa Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dm.nomad.family",
+   "place": "Dominica",
+   "topic": "visa-long",
+   "claim": "The WIN programme lists who can be included in a family application.",
+   "value": {
+    "text": "Spouse/partner, children under 18, dependent relatives"
+   },
+   "sources": [
+    {
+     "url": "https://www.windominica.gov.dm/details/eligibility",
+     "title": "Work in Nature Dominica: Eligibility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ec.galapagos.reserve-fee",
    "place": "Ecuador",
    "topic": "place",
@@ -12718,6 +13038,86 @@
    "pages": []
   },
   {
+   "id": "ec.nomad.income",
+   "place": "Ecuador",
+   "topic": "visa-long",
+   "claim": "The Ecuador tourism ministry site sets the nomad visa income test in unified basic salaries.",
+   "value": {
+    "text": "3 unified basic salaries a month (or 36 a year), foreign source"
+   },
+   "sources": [
+    {
+     "url": "https://ecuador.travel/en/nomad-visa/",
+     "title": "Ecuador Travel (Ministry of Tourism): Nomad Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "The page gives salary units, not a dollar amount.",
+   "pages": []
+  },
+  {
+   "id": "ec.nomad.length",
+   "place": "Ecuador",
+   "topic": "visa-long",
+   "claim": "The Ecuador tourism ministry site says the nomad visa gives legal residency for 2 years.",
+   "value": {
+    "text": "2 years"
+   },
+   "sources": [
+    {
+     "url": "https://ecuador.travel/en/nomad-visa/",
+     "title": "Ecuador Travel (Ministry of Tourism): Nomad Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.nomad.eligibility",
+   "place": "Ecuador",
+   "topic": "visa-long",
+   "claim": "The Ecuador tourism ministry site says nationals of a list of countries may apply.",
+   "value": {
+    "text": "Remote work for foreign employer or client; listed nationalities"
+   },
+   "sources": [
+    {
+     "url": "https://ecuador.travel/en/nomad-visa/",
+     "title": "Ecuador Travel (Ministry of Tourism): Nomad Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.nomad.insurance",
+   "place": "Ecuador",
+   "topic": "visa-long",
+   "claim": "The Ecuador government procedures guide requires health insurance for the whole visa period (Spanish text).",
+   "value": {
+    "text": "Health insurance for the visa period"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+     "title": "gob.ec: Visa Nómada (residencia temporal rentista para trabajo remoto)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ee.nomad.fee",
    "place": "Estonia",
    "topic": "visa-long",
@@ -12735,6 +13135,26 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.nomad.income",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "The Estonian foreign ministry lists a financial-means amount for the teleworking (digital nomad) visa.",
+   "value": {
+    "text": "EUR 132 a day (EUR 3,960 a month) in its means table"
+   },
+   "sources": [
+    {
+     "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+     "title": "Estonian Ministry of Foreign Affairs: Application for a long-stay (D) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Row of the ministry's table of sufficient financial means by purpose of stay.",
    "pages": []
   },
   {
@@ -37999,6 +38419,46 @@
    "pages": []
   },
   {
+   "id": "it.nomad.insurance",
+   "place": "Italy",
+   "topic": "visa-long",
+   "claim": "The Italian consulate in New York sets a minimum medical insurance cover for digital nomad visa applications.",
+   "value": {
+    "text": "At least EUR 30,000 (or $50,000) cover"
+   },
+   "sources": [
+    {
+     "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+     "title": "Consulate General of Italy in New York: Digital Nomad / Remote Worker visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "US-consulate page; other consulates word the checklist differently.",
+   "pages": []
+  },
+  {
+   "id": "it.nomad.family",
+   "place": "Italy",
+   "topic": "visa-long",
+   "claim": "The Italian consulate in New York says family members are sponsored after arrival in Italy, not on the nomad visa itself.",
+   "value": {
+    "text": "Spouse and child under 18, sponsored once in Italy"
+   },
+   "sources": [
+    {
+     "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+     "title": "Consulate General of Italy in New York: Digital Nomad / Remote Worker visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "US-consulate page; sponsorship starts at the Questura in Italy.",
+   "pages": []
+  },
+  {
    "id": "jm.gct.tourism",
    "place": "Jamaica",
    "topic": "tax",
@@ -50744,6 +51204,649 @@
    "pages": []
   },
   {
+   "id": "jp.kinkakuji.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Kinkaku-ji admission is 500 yen for adults (high school age and over) and 300 yen for elementary and junior high school pupils, with no group discount.",
+   "value": {
+    "text": "500 yen adults; 300 yen children"
+   },
+   "sources": [
+    {
+     "url": "https://www.shokoku-ji.jp/kinkakuji/access/",
+     "title": "Kinkaku-ji official site: access and visiting",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Kinkaku-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.kinkakuji.reserve-rule-parking",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Kinkaku-ji car park (250 spaces across three lots) charges 400 yen for a car for the first 60 minutes and 200 yen for each further 30 minutes.",
+   "value": {
+    "text": "Car: 400 yen first 60 min, then 200 per 30 min"
+   },
+   "sources": [
+    {
+     "url": "https://www.shokoku-ji.jp/kinkakuji/access/",
+     "title": "Kinkaku-ji official site: access and visiting",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Kinkaku-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.ginkakuji.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Ginkaku-ji admission is 1,000 yen for adults (high school age and over) and 500 yen for elementary and junior high school pupils, with no group discount.",
+   "value": {
+    "text": "1,000 yen adults; 500 yen children"
+   },
+   "sources": [
+    {
+     "url": "https://www.shokoku-ji.jp/ginkakuji/access/",
+     "title": "Ginkaku-ji official site: access and visiting",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Ginkaku-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.ginkakuji.reserve-rule-parking",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Ginkaku-ji has no car park of its own; visitors are told to use the city-run car park or a coin car park, and the city car park may turn private cars away in busy periods because buses and taxis have priority.",
+   "value": {
+    "text": "No temple car park; city lot may refuse cars when busy"
+   },
+   "sources": [
+    {
+     "url": "https://www.shokoku-ji.jp/ginkakuji/access/",
+     "title": "Ginkaku-ji official site: access and visiting",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Ginkaku-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.ginkakuji.reserve-rule-hours",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Ginkaku-ji hours are 8:30 to 17:00 from 1 March to 30 November and 9:00 to 16:30 from 1 December to the end of February, open all year.",
+   "value": {
+    "text": "8:30-17:00 Mar-Nov; 9:00-16:30 Dec-Feb"
+   },
+   "sources": [
+    {
+     "url": "https://www.shokoku-ji.jp/ginkakuji/access/",
+     "title": "Ginkaku-ji official site: access and visiting",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Ginkaku-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.kiyomizudera.reserve-rule-hours",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Kiyomizu-dera opens at 6:00 and closes at 18:00 (18:30 in July and August), with last entry at 21:00 during the spring, summer and autumn night openings.",
+   "value": {
+    "text": "6:00-18:00 (18:30 Jul-Aug)"
+   },
+   "sources": [
+    {
+     "url": "https://www.kiyomizudera.or.jp/news/open-hour.php",
+     "title": "Kiyomizu-dera official site: opening hours",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Kiyomizu-dera",
+   "pages": []
+  },
+  {
+   "id": "jp.fushimi-inari.reserve-rule-parking",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Fushimi Inari Taisha says its car park is only for people visiting the shrine, that the area around it is very congested, that visitors are asked to use public transport, and that the shrine car park is closed from 30 December to 6 January.",
+   "value": {
+    "text": "Car park shut 30 Dec-6 Jan; public transport asked"
+   },
+   "sources": [
+    {
+     "url": "https://inari.jp/access/",
+     "title": "Fushimi Inari Taisha official site: access",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Fushimi Inari Taisha",
+   "pages": []
+  },
+  {
+   "id": "jp.todaiji.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Todai-ji admission to the Great Buddha Hall is 800 yen for adults (university age and over) and 400 yen for elementary school pupils.",
+   "value": {
+    "text": "800 yen adults; 400 yen elementary"
+   },
+   "sources": [
+    {
+     "url": "https://www.todaiji.or.jp/information/haikan/",
+     "title": "Todai-ji official site: opening hours and fees",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Todai-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.todaiji.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Todai-ji does not take admission reservations or advance applications, including for school and tour groups.",
+   "value": {
+    "text": "No admission reservations"
+   },
+   "sources": [
+    {
+     "url": "https://www.todaiji.or.jp/information/haikan/",
+     "title": "Todai-ji official site: opening hours and fees",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Todai-ji",
+   "pages": []
+  },
+  {
+   "id": "jp.nikko-toshogu.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Nikko Toshogu shrine-only admission for individuals is 1,600 yen for adults and high school pupils and 550 yen for elementary and junior high school pupils.",
+   "value": {
+    "text": "1,600 yen adults/high school; 550 yen children"
+   },
+   "sources": [
+    {
+     "url": "https://www.toshogu.jp/pages/25/",
+     "title": "Nikko Toshogu official site: hours and fees",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Nikko Toshogu",
+   "pages": []
+  },
+  {
+   "id": "jp.nikko-toshogu.reserve-rule-hours",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Nikko Toshogu is open 9:00 to 17:00 from 1 April to 31 October and 9:00 to 16:00 from 1 November to 31 March, with ticket sales ending 30 minutes before closing.",
+   "value": {
+    "text": "9:00-17:00 Apr-Oct; 9:00-16:00 Nov-Mar"
+   },
+   "sources": [
+    {
+     "url": "https://www.toshogu.jp/pages/25/",
+     "title": "Nikko Toshogu official site: hours and fees",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Nikko Toshogu",
+   "pages": []
+  },
+  {
+   "id": "jp.shirakawago.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The public car park for Shirakawa-go (Seseragi Park car park) costs 2,000 yen for a standard car, 500 yen for a motorbike and 10,000 yen for a bus, and is open 8:00 to 17:00 with last entry at 16:30.",
+   "value": {
+    "text": "Car park: 2,000 yen car; 8:00-17:00"
+   },
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/access/",
+     "title": "Shirakawa-go Tourist Association: access and parking",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Shirakawa-go",
+   "pages": []
+  },
+  {
+   "id": "jp.shirakawago.reserve-rule-parking",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Shirakawa-go asks visitors to use the village-run Seseragi Park car park; when it is full, staff guide cars to Midashima Park or Terao temporary car parks.",
+   "value": {
+    "text": "Use Seseragi Park car park; overflow lots when full"
+   },
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/access/",
+     "title": "Shirakawa-go Tourist Association: access and parking",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Shirakawa-go",
+   "pages": []
+  },
+  {
+   "id": "jp.koyasan.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Kongobuji temple on Koyasan charges 1,000 yen for junior high school age and over and 300 yen for elementary pupils, open 8:30 to 17:00 with last entry at 16:30; the Kondo hall is 500 yen.",
+   "value": {
+    "text": "Kongobuji 1,000 yen (JHS+); 8:30-17:00"
+   },
+   "sources": [
+    {
+     "url": "https://www.koyasan.or.jp/kongobuji/charges/",
+     "title": "Koyasan Shingon sect Kongobuji: fees and hours",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Koyasan Kongobuji",
+   "pages": []
+  },
+  {
+   "id": "jp.shuri-castle.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Visitors who want to see inside the Seiden main hall of Shuri Castle must book a dated and timed ticket in advance, with no extra charge for the timed slot.",
+   "value": {
+    "text": "Main hall interior: timed booking required"
+   },
+   "sources": [
+    {
+     "url": "https://oki-park.jp/shurijo/info/14/",
+     "title": "Shuri Castle Park (national park office): admission fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Shuri Castle",
+   "pages": []
+  },
+  {
+   "id": "jp.shuri-castle.reserve-rule-hours",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "From December to March the paid area of Shuri Castle is open 8:30 to 18:00 with last entry at 17:30, and the car park asks visitors to stay within 3 hours.",
+   "value": {
+    "text": "Paid area 8:30-18:00 Dec-Mar (last 17:30)"
+   },
+   "sources": [
+    {
+     "url": "https://oki-park.jp/shurijo/info/15/",
+     "title": "Shuri Castle Park (national park office): opening hours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Shuri Castle",
+   "pages": []
+  },
+  {
+   "id": "jp.iriomote.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Since 1 March 2025, entering five restricted fields on Iriomote (Hinai River/Pinaisara Falls, Nishida River/Sangara Falls, Komidake, the upper Urauchi River, and Tedoyama) needs prior approval from the Taketomi mayor, applied for from 6 months before the visit.",
+   "value": {
+    "text": "Prior approval; apply from 6 months before"
+   },
+   "sources": [
+    {
+     "url": "https://www.town.taketomi.lg.jp/topics/1724675844/",
+     "title": "Taketomi Town: Iriomote restricted fields approval",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Iriomote Island",
+   "pages": []
+  },
+  {
+   "id": "jp.iriomote.reserve-rule-guide",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Approval for the Iriomote restricted fields also requires a daily visitor cap to be met, a processing fee to be paid, and a guide approved by the mayor to accompany you (or, for Komidake, the upper Urauchi River and Tedoyama only, a prior Town-run course).",
+   "value": {
+    "text": "Mayor-approved guide or Town course required"
+   },
+   "sources": [
+    {
+     "url": "https://www.town.taketomi.lg.jp/topics/1724675844/",
+     "title": "Taketomi Town: Iriomote restricted fields approval",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Iriomote Island",
+   "pages": []
+  },
+  {
+   "id": "jp.tateyama-kurobe.reserve-reservation",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Tateyama Kurobe Alpine Route web ticket lets you reserve boarding for Tateyama and Ogizawa stations in advance; it needs a member registration and pays by credit card only.",
+   "value": {
+    "text": "Web ticket reserves Tateyama/Ogizawa boarding"
+   },
+   "sources": [
+    {
+     "url": "https://www.alpen-route.com/access_new/recommend-tickets_new/web.html",
+     "title": "Tateyama Kurobe Alpine Route: ticket types",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Tateyama Kurobe Alpine Route",
+   "pages": []
+  },
+  {
+   "id": "jp.tateyama-kurobe.reserve-rule-day-ticket",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Day-of tickets on the Tateyama Kurobe Alpine Route are sold only on the day of use at the boarding station, cannot be bought in advance, and stay valid for 5 days after purchase.",
+   "value": {
+    "text": "Day tickets: same-day sale, valid 5 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.alpen-route.com/access_new/fare/person/ticket.html",
+     "title": "Tateyama Kurobe Alpine Route: day tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Tateyama Kurobe Alpine Route",
+   "pages": []
+  },
+  {
+   "id": "jp.oze.reserve-rule-pets",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Oze National Park asks visitors not to bring pets, because of the threat to wildlife and the spread of disease.",
+   "value": {
+    "text": "No pets in Oze"
+   },
+   "sources": [
+    {
+     "url": "https://oze-fnd.or.jp/ozb/b-mn/",
+     "title": "Oze Preservation Foundation: rules and manners",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Oze",
+   "pages": []
+  },
+  {
+   "id": "jp.oze.reserve-rule-trash",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Oze has no rubbish bins, so visitors must carry all rubbish home with them.",
+   "value": {
+    "text": "No bins; take all rubbish home"
+   },
+   "sources": [
+    {
+     "url": "https://oze-fnd.or.jp/ozb/b-mn/",
+     "title": "Oze Preservation Foundation: rules and manners",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Oze",
+   "pages": []
+  },
+  {
+   "id": "jp.oze.reserve-rule-boardwalk",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "In Oze visitors must not enter the wetland off the boardwalk or set up a tripod in it, and are asked to keep to the right and give way to those climbing.",
+   "value": {
+    "text": "Stay on boardwalk; no tripods in wetland"
+   },
+   "sources": [
+    {
+     "url": "https://oze-fnd.or.jp/ozb/b-mn/",
+     "title": "Oze Preservation Foundation: rules and manners",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Oze",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.licence-translation-countries",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "Besides an International Driving Permit under the Geneva convention, a foreign licence from Switzerland, Germany, France, Belgium, Monaco or Taiwan may be used in Japan if it carries a Japanese translation made by a designated body.",
+   "value": {
+    "text": "Licences of CH/DE/FR/BE/MC/TW with JP translation"
+   },
+   "sources": [
+    {
+     "url": "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+     "title": "National Police Agency: foreign driving licence holders",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.licence-translation-issuers",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "The Japanese translation of a foreign licence must come from the issuing authority or that country's consulate, from the German automobile club (Germany) or Japan-Taiwan exchange body (Taiwan), or from JAF, Jiplus or the Japan Visiting Drivers Support Association; a foreign sworn translator does not count.",
+   "value": {
+    "text": "Translation: issuer/consulate, JAF, Jiplus or visiting-driver association"
+   },
+   "sources": [
+    {
+     "url": "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+     "title": "National Police Agency: foreign driving licence holders",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.etc-card-insert",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "On NEXCO expressways, if the ETC card is not inserted or has expired, the toll gate bar will not open and the driver has to stop the car.",
+   "value": {
+    "text": "No ETC card inserted: gate bar stays shut"
+   },
+   "sources": [
+    {
+     "url": "https://en.driveplaza.com/expressways/etc.html",
+     "title": "NEXCO East: how to use ETC",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.etc-lane-speed",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "NEXCO tells drivers to enter an ETC lane at less than 20 km/h and to drive through slowly.",
+   "value": {
+    "text": "ETC lane: under 20 km/h"
+   },
+   "sources": [
+    {
+     "url": "https://en.driveplaza.com/expressways/etc.html",
+     "title": "NEXCO East: how to use ETC",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.expressway-speed",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "The maximum speed on Japanese expressways is 100 km/h for ordinary cars and motorbikes, and 90 km/h for large trucks.",
+   "value": {
+    "text": "Expressway limit 100 km/h (cars)"
+   },
+   "sources": [
+    {
+     "url": "https://www.driveplaza.com/safetydrive/base/rule_manner.html",
+     "title": "NEXCO East: traffic rules and manners",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.winter-tyres",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "NEXCO says snow driving normally needs winter tyres or chains on ordinary tyres, and traffic managers can require chains even on winter-tyre cars (all-vehicle chain restriction).",
+   "value": {
+    "text": "Winter tyres or chains; chains can be mandatory"
+   },
+   "sources": [
+    {
+     "url": "https://www.driveplaza.com/safetydrive/happening/winter.html",
+     "title": "NEXCO East: winter road driving",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.penalty-drunk",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "Driving while visibly intoxicated (shuitsu unten) in Japan is punishable by up to 5 years in prison or a fine of up to 1,000,000 yen.",
+   "value": {
+    "text": "Drunk driving: up to 5 yrs or 1m yen"
+   },
+   "sources": [
+    {
+     "url": "https://www.npa.go.jp/bureau/traffic/insyu/info.html",
+     "title": "National Police Agency: drink-driving",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.driving.penalty-passenger",
+   "place": "Japan",
+   "topic": "driving",
+   "claim": "Passengers who ride with a driver they know has been drinking, and people who serve alcohol to a driver, are themselves punishable in Japan: up to 3 years or 500,000 yen if the driver is drunk, and up to 2 years or 300,000 yen if the driver is over the alcohol limit.",
+   "value": {
+    "text": "Passengers and suppliers also punishable"
+   },
+   "sources": [
+    {
+     "url": "https://www.npa.go.jp/bureau/traffic/insyu/info.html",
+     "title": "National Police Agency: drink-driving",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -52955,6 +54058,46 @@
    "pages": []
   },
   {
+   "id": "kr.nomad.insurance",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Korean consulate in Dallas sets minimum medical insurance cover for the F-1-D workation visa.",
+   "value": {
+    "text": "At least KRW 100 million cover incl. repatriation"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/us-dallas-en/brd/m_23691/view.do?seq=10&page=1",
+     "title": "Consulate of the Republic of Korea in Dallas: F-1-D Workation (Digital Nomad) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Dallas consulate page; other posts may differ.",
+   "pages": []
+  },
+  {
+   "id": "kr.nomad.family",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Korean consulate in Dallas says spouse and children of an eligible applicant may be eligible for accompanying visas.",
+   "value": {
+    "text": "Spouse and children may accompany"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/us-dallas-en/brd/m_23691/view.do?seq=10&page=1",
+     "title": "Consulate of the Republic of Korea in Dallas: F-1-D Workation (Digital Nomad) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Dallas consulate page; other posts may differ.",
+   "pages": []
+  },
+  {
    "id": "my.klia-ekspres",
    "place": "Kuala Lumpur",
    "topic": "transport",
@@ -53214,6 +54357,86 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-kuala-lumpur.html"
    ]
+  },
+  {
+   "id": "lv.nomad.income",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's migration office sets remote-work visa income at 2.5 times the average gross monthly wage, quoting a figure.",
+   "value": {
+    "text": "2.5x average gross monthly wage (EUR 4,538 quoted)"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+     "title": "Latvia OCMA (PMLP): Receiving a long-term visa for remote work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Other PMLP pages quote different figures; the page quoted was published 15.06.2026.",
+   "pages": []
+  },
+  {
+   "id": "lv.nomad.length",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's migration office states the length of the remote-work long-term visa.",
+   "value": {
+    "text": "1 year"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+     "title": "Latvia OCMA (PMLP): Receiving a long-term visa for remote work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.nomad.insurance",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's migration office sets a minimum insurer liability for remote-work visa applicants.",
+   "value": {
+    "text": "Cover of at least EUR 42,600 (Latvia and Schengen)"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+     "title": "Latvia OCMA (PMLP): Receiving a long-term visa for remote work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.nomad.eligibility",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's migration office bars remote-work visa holders from Latvian employment and requires an OECD-registered employer or business.",
+   "value": {
+    "text": "OECD-registered employer or business; no Latvian employment"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+     "title": "Latvia OCMA (PMLP): Receiving a long-term visa for remote work",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "my.customs.goods-allowance",
@@ -53534,6 +54757,126 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-the-maldives.html"
    ]
+  },
+  {
+   "id": "mt.nomad.income",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Residency Malta Agency states the Nomad Residence Permit minimum gross yearly income.",
+   "value": {
+    "text": "EUR 42,000 gross a year"
+   },
+   "sources": [
+    {
+     "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+     "title": "Residency Malta Agency: Nomad Residence Permit FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Applications lodged before 1 April 2024 kept the older EUR 32,400 figure, per the same page.",
+   "pages": []
+  },
+  {
+   "id": "mt.nomad.length",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Residency Malta Agency states how long a Nomad Residence Permit is valid.",
+   "value": {
+    "text": "1 year from card issue"
+   },
+   "sources": [
+    {
+     "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+     "title": "Residency Malta Agency: Nomad Residence Permit FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.nomad.fee",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Residency Malta Agency lists the Nomad Residence Permit application fee.",
+   "value": {
+    "text": "EUR 300 per person (+EUR 100 card)"
+   },
+   "sources": [
+    {
+     "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+     "title": "Residency Malta Agency: Nomad Residence Permit FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.nomad.eligibility",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Residency Malta Agency limits the Nomad Residence Permit to third-country nationals.",
+   "value": {
+    "text": "Non-EU/EEA/Swiss nationals; foreign employer or clients"
+   },
+   "sources": [
+    {
+     "url": "https://nomad.residencymalta.gov.mt/nomad-eligibility/",
+     "title": "Residency Malta Agency: Nomad Residence Permit eligibility",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.nomad.insurance",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Residency Malta Agency sets a minimum health insurance cover for Nomad Residence Permit applicants.",
+   "value": {
+    "text": "EUR 100,000 cover for EU incl. Malta and UK"
+   },
+   "sources": [
+    {
+     "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+     "title": "Residency Malta Agency: Nomad Residence Permit FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.nomad.family",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Residency Malta Agency allows family members in a Nomad Residence Permit application.",
+   "value": {
+    "text": "Spouse and children can be included"
+   },
+   "sources": [
+    {
+     "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+     "title": "Residency Malta Agency: Nomad Residence Permit FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "mu.tourist-fee",
@@ -61431,6 +62774,26 @@
    "pages": []
   },
   {
+   "id": "no.nomad.eligibility",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "The Norwegian Directorate of Immigration says remote work in Norway generally needs a residence permit that allows work; no separate nomad route is described on the page.",
+   "value": {
+    "text": "Work permit generally needed, including for remote work"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/important-messages/remote-work-in-norway/",
+     "title": "UDI: Remote work in Norway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "The page describes no digital nomad visa.",
+   "pages": []
+  },
+  {
    "id": "om.customs.tobacco",
    "place": "Oman",
    "topic": "customs",
@@ -61507,6 +62870,106 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.nomad.income",
+   "place": "Panama",
+   "topic": "visa-long",
+   "claim": "PROPANAMA states the foreign-source annual income needed for the Short Stay Visa as Remote Worker (Spanish text).",
+   "value": {
+    "text": "B/.36,000 a year from foreign sources"
+   },
+   "sources": [
+    {
+     "url": "https://propanama.gob.pa/visa-para-nomadas-digitales/",
+     "title": "PROPANAMA: Visa para Nómadas Digitales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.nomad.length",
+   "place": "Panama",
+   "topic": "visa-long",
+   "claim": "PROPANAMA states how long the remote-worker short stay visa is granted (Spanish text).",
+   "value": {
+    "text": "Up to 9 months, extendable by 9"
+   },
+   "sources": [
+    {
+     "url": "https://propanama.gob.pa/visa-para-nomadas-digitales/",
+     "title": "PROPANAMA: Visa para Nómadas Digitales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.nomad.fee",
+   "place": "Panama",
+   "topic": "visa-long",
+   "claim": "PROPANAMA lists the payment to the immigration service for the remote-worker visa (Spanish text).",
+   "value": {
+    "text": "US$250 to Migración"
+   },
+   "sources": [
+    {
+     "url": "https://propanama.gob.pa/visa-para-nomadas-digitales/",
+     "title": "PROPANAMA: Visa para Nómadas Digitales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.nomad.insurance",
+   "place": "Panama",
+   "topic": "visa-long",
+   "claim": "PROPANAMA lists a medical insurance policy covering Panama among the documents (Spanish text).",
+   "value": {
+    "text": "Medical policy covering Panama"
+   },
+   "sources": [
+    {
+     "url": "https://propanama.gob.pa/visa-para-nomadas-digitales/",
+     "title": "PROPANAMA: Visa para Nómadas Digitales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.nomad.eligibility",
+   "place": "Panama",
+   "topic": "visa-long",
+   "claim": "PROPANAMA says applicants need a contract with a foreign transnational company or work as autonomous teleworkers (Spanish text).",
+   "value": {
+    "text": "Foreign company contract or self-employed; effects abroad"
+   },
+   "sources": [
+    {
+     "url": "https://propanama.gob.pa/visa-para-nomadas-digitales/",
+     "title": "PROPANAMA: Visa para Nómadas Digitales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -63059,6 +64522,66 @@
    "recheck_days": 90,
    "note": "",
    "city": "Lisbon",
+   "pages": []
+  },
+  {
+   "id": "ro.nomad.income",
+   "place": "Romania",
+   "topic": "visa-long",
+   "claim": "Romania's eViza portal sets a means-of-subsistence level for the digital nomad long-stay visa.",
+   "value": {
+    "text": "3x average gross monthly salary, each of last 6 months"
+   },
+   "sources": [
+    {
+     "url": "https://eviza.mae.ro/TypeOfVisa",
+     "title": "Romania Ministry of Foreign Affairs (eViza): Types of visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ro.nomad.eligibility",
+   "place": "Romania",
+   "topic": "visa-long",
+   "claim": "Romania's eViza portal says digital nomads must earn income remotely from a company registered outside Romania.",
+   "value": {
+    "text": "Foreign-registered employer or own foreign company; remote ICT work"
+   },
+   "sources": [
+    {
+     "url": "https://eviza.mae.ro/TypeOfVisa",
+     "title": "Romania Ministry of Foreign Affairs (eViza): Types of visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ro.nomad.length",
+   "place": "Romania",
+   "topic": "visa-long",
+   "claim": "Romania's eViza supporting-documents list asks for a contract history for the digital nomad visa.",
+   "value": {
+    "text": "Contract proof \"for at least three years\" (document list)"
+   },
+   "sources": [
+    {
+     "url": "https://eviza.mae.ro/home/SupportingDocuments",
+     "title": "Romania Ministry of Foreign Affairs (eViza): Supporting documents",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Wording is from the supporting-documents table; the page gives no visa validity period.",
    "pages": []
   },
   {
@@ -65672,6 +67195,66 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "Embassy page; tariff figure on it may be outdated.",
+   "pages": []
+  },
+  {
+   "id": "za.nomad.income",
+   "place": "South Africa",
+   "topic": "visa-long",
+   "claim": "The South African consulate in Toronto defines sufficient means for the Nomad Visa as a gross salary figure.",
+   "value": {
+    "text": "Gross salary R650,796 a year (about CAD 50,000)"
+   },
+   "sources": [
+    {
+     "url": "https://dirco.gov.za/toronto/nomad-visa/",
+     "title": "South African Consulate-General in Toronto: Nomad Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Page of the Toronto consulate, for applicants in Canada; other missions may differ.",
+   "pages": []
+  },
+  {
+   "id": "za.nomad.fee",
+   "place": "South Africa",
+   "topic": "visa-long",
+   "claim": "The South African consulate in Toronto lists the Nomad Visa fee.",
+   "value": {
+    "text": "CAD 32"
+   },
+   "sources": [
+    {
+     "url": "https://dirco.gov.za/toronto/nomad-visa/",
+     "title": "South African Consulate-General in Toronto: Nomad Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Page of the Toronto consulate, for applicants in Canada; other missions may differ.",
+   "pages": []
+  },
+  {
+   "id": "za.nomad.eligibility",
+   "place": "South Africa",
+   "topic": "visa-long",
+   "claim": "The South African consulate in Toronto asks for a signed contract with a foreign-based employer.",
+   "value": {
+    "text": "Signed contract with foreign employer; bank statements"
+   },
+   "sources": [
+    {
+     "url": "https://dirco.gov.za/toronto/nomad-visa/",
+     "title": "South African Consulate-General in Toronto: Nomad Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Page of the Toronto consulate, for applicants in Canada; other missions may differ.",
    "pages": []
   },
   {
@@ -69300,6 +70883,66 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "Consulates publish their own checklists; amounts follow IPREM.",
+   "pages": []
+  },
+  {
+   "id": "es.nomad.fee",
+   "place": "Spain",
+   "topic": "visa-long",
+   "claim": "The Spanish consulate in Washington lists the telework visa fee by nationality.",
+   "value": {
+    "text": "US citizens $190 (rates differ by nationality)"
+   },
+   "sources": [
+    {
+     "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+     "title": "Spanish Consulate General in Washington: Telework (Digital nomad) Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Washington consulate page; fees and checklists differ by consulate.",
+   "pages": []
+  },
+  {
+   "id": "es.nomad.insurance",
+   "place": "Spain",
+   "topic": "visa-long",
+   "claim": "The Spanish consulate in Washington requires health insurance from an insurer authorised in Spain.",
+   "value": {
+    "text": "Public or private cover from an insurer authorised in Spain"
+   },
+   "sources": [
+    {
+     "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+     "title": "Spanish Consulate General in Washington: Telework (Digital nomad) Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Washington consulate page; fees and checklists differ by consulate.",
+   "pages": []
+  },
+  {
+   "id": "es.nomad.family",
+   "place": "Spain",
+   "topic": "visa-long",
+   "claim": "The Spanish consulate in Washington says family members may obtain an accompanying family visa.",
+   "value": {
+    "text": "Spouse/partner, dependent children, some dependent relatives"
+   },
+   "sources": [
+    {
+     "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+     "title": "Spanish Consulate General in Washington: Telework (Digital nomad) Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Washington consulate page; fees and checklists differ by consulate.",
    "pages": []
   },
   {
@@ -73089,6 +74732,26 @@
    "pages": []
   },
   {
+   "id": "tw.nomad.family",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "The Taiwan Employment Gold Card site says cardholders can bring family.",
+   "value": {
+    "text": "Family can come with cardholder"
+   },
+   "sources": [
+    {
+     "url": "https://goldcard.nat.gov.tw/en/",
+     "title": "Taiwan Employment Gold Card Office",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "The Gold Card is a general professional card, not a remote-work-specific visa.",
+   "pages": []
+  },
+  {
    "id": "th.vat-rate",
    "place": "Thailand",
    "topic": "tax",
@@ -75034,6 +76697,26 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.nomad.family",
+   "place": "Thailand",
+   "topic": "visa-long",
+   "claim": "The Royal Thai Embassy in Helsinki lists spouse and children of DTV holders as an eligible group.",
+   "value": {
+    "text": "Spouse and children under 20 of DTV holders"
+   },
+   "sources": [
+    {
+     "url": "https://helsinki.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv",
+     "title": "Royal Thai Embassy, Helsinki: Destination Thailand Visa (DTV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Embassy-specific page.",
    "pages": []
   },
   {
@@ -77637,6 +79320,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.nomad.insurance",
+   "place": "United Arab Emirates",
+   "topic": "visa-long",
+   "claim": "The UAE government portal lists health insurance among the virtual work visa requirements.",
+   "value": {
+    "text": "Copy of health insurance"
+   },
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa/residence-visa-for-working-outside-the-uae",
+     "title": "u.ae: Residence visa for working outside the UAE",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
