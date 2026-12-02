@@ -19,7 +19,7 @@ from mcp.server.fastmcp import FastMCP
 
 API = "https://gentlyyonder.com/api/v1/"
 TOPICS = {"customs": "duty-free allowances", "driving": "driving a hire car", "pets": "pet entry rules",
-          "visa-long": "nomad, working holiday and student visas", "str": "short-term rental rules by city"}
+          "visa-long": "nomad, working holiday and student visas", "str": "short-term rental rules by city", "railpass": "rail passes", "reserve": "park and site reservations"}
 mcp = FastMCP("gentlyyonder")
 
 
@@ -48,7 +48,7 @@ def rule_changes(place: str = "") -> str:
 
 @mcp.tool()
 def travel_rules(topic: str, place: str = "") -> str:
-    """Checked rules for one table. topic: customs | driving | pets | visa-long | str. place: a country (for str, a city)."""
+    """Checked rules for one table. topic: customs | driving | pets | visa-long | str | railpass | reserve. place: a country (for str, a city)."""
     if topic not in TOPICS:
         return "Unknown topic. Use one of: " + ", ".join(TOPICS)
     facts = _get(f"topics/{urllib.parse.quote(topic)}.json")["facts"]
