@@ -1,7 +1,7 @@
 """Gently Yonder MCP server: checked travel rules for AI assistants (free, CC BY 4.0 data).
 
 Gives an assistant read-only tools over Gently Yonder's open data: dated travel rule changes (taxes, fees, entry rules),
-rule tables (duty-free allowances, driving, pet entry, digital nomad / working holiday / student visas, short-term rental
+rule tables (tourist taxes and VAT on stays, duty-free allowances, driving, pet entry, digital nomad / working holiday / student visas, short-term rental
 rules by city, park and site reservations, rail passes) and every checked fact for a place. Each answer carries the
 official source and the date it was checked. Data: https://gentlyyonder.com/developers.html
 
@@ -19,7 +19,7 @@ from mcp.server.fastmcp import FastMCP
 
 API = "https://gentlyyonder.com/api/v1/"
 TOPICS = {"customs": "duty-free allowances", "driving": "driving a hire car", "pets": "pet entry rules",
-          "visa-long": "nomad, working holiday and student visas", "str": "short-term rental rules by city", "railpass": "rail passes", "reserve": "park and site reservations"}
+          "visa-long": "nomad, working holiday and student visas", "str": "short-term rental rules by city", "railpass": "rail passes", "reserve": "park and site reservations", "tax": "tourist taxes and VAT on stays"}
 mcp = FastMCP("gentlyyonder")
 
 
@@ -48,15 +48,16 @@ def rule_changes(place: str = "") -> str:
 
 @mcp.tool()
 def travel_rules(topic: str, place: str = "") -> str:
-    """Checked rules for one table. topic: customs | driving | pets | visa-long | str | railpass | reserve. place: a country (for str, a city)."""
+    """Checked rules for one table. topic: customs | driving | pets | visa-long | str | railpass | reserve | tax. place: a country (for str, a city; for tax, a country or city)."""
     if topic not in TOPICS:
         return "Unknown topic. Use one of: " + ", ".join(TOPICS)
     facts = _get(f"topics/{urllib.parse.quote(topic)}.json")["facts"]
     q = place.lower().strip()
 
     def where(f: dict) -> str:
-        if topic == "str":
-            return (f.get("city") or f["id"].split(".")[1].replace("-", " ")).lower()
+        if topic in ("str", "tax"):
+            seg = f["id"].split(".")[1].replace("-", " ") if f["id"].count(".") > 1 else ""
+            return f"{f.get('city') or seg} {f['place']}".lower()
         return f["place"].lower()
 
     rows = [f for f in facts if not q or where(f) == q or q in where(f)]
