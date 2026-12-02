@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4910,
+ "count": 4967,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -257,6 +257,326 @@
     {
      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-estudiante",
      "title": "Argentina.gob.ar: Temporary residence as a student",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.age-au",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says Australian citizens applying under the working holiday agreement must be aged 18 to 30 inclusive.",
+   "value": {
+    "text": "18 to 30 (Australians)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/australia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Australia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.age-fr",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says French citizens applying under the working holiday agreement must be aged 18 to 35 inclusive.",
+   "value": {
+    "text": "18 to 35 (French)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/francia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Francia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.age-nz",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says New Zealand citizens applying under the working holiday agreement must be aged 18 to 35 inclusive.",
+   "value": {
+    "text": "18 to 35 (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/nueva-zelandia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Nueva Zelandia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.age-pt",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says Portuguese citizens applying under the working holiday agreement must be aged 18 to 30 inclusive.",
+   "value": {
+    "text": "18 to 30 (Portuguese)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/portugal",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Portugal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.age-pl",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says Polish citizens applying under the working holiday agreement must be aged 18 to 30 inclusive.",
+   "value": {
+    "text": "18 to 30 (Poles)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/polonia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Polonia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.length",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says a working holiday visa holder may stay in Argentina for 12 months and the stay cannot be extended.",
+   "value": {
+    "text": "12 months, not extendable"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/francia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Francia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.fee-au",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a consular fee of 150 US dollars for Australian working holiday visa applicants.",
+   "value": {
+    "text": "USD 150 (Australians)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/australia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Australia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.fee-fr",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a consular fee of 150 euros for French working holiday visa applicants.",
+   "value": {
+    "text": "EUR 150 (French)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/francia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Francia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.funds-fr",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) requires French working holiday applicants to show 2,500 euros in funds for the start of the stay, shown by bank or card statements.",
+   "value": {
+    "text": "EUR 2,500 (French)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/francia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Francia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.quota-au",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a quota of up to 3,400 working holiday visas a year for Australians.",
+   "value": {
+    "text": "Up to 3,400 a year (Australians)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/programas-de-vacaciones-y-trabajo/extranjeros",
+     "title": "Cancilleria Argentina: Programas de Vacaciones y Trabajo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.quota-fr",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a quota of up to 1,200 working holiday visas a year for French citizens, through 2027.",
+   "value": {
+    "text": "Up to 1,200 a year to 2027 (French)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/programas-de-vacaciones-y-trabajo/extranjeros",
+     "title": "Cancilleria Argentina: Programas de Vacaciones y Trabajo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.quota-nz",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a quota of up to 1,000 working holiday visas a year for New Zealanders.",
+   "value": {
+    "text": "Up to 1,000 a year (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/programas-de-vacaciones-y-trabajo/extranjeros",
+     "title": "Cancilleria Argentina: Programas de Vacaciones y Trabajo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.quota-es",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a quota of up to 500 working holiday visas a year for Spanish citizens.",
+   "value": {
+    "text": "Up to 500 a year (Spanish)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/programas-de-vacaciones-y-trabajo/extranjeros",
+     "title": "Cancilleria Argentina: Programas de Vacaciones y Trabajo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.quota-pl",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a quota of up to 400 working holiday visas a year for Polish citizens.",
+   "value": {
+    "text": "Up to 400 a year (Poles)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/polonia",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Polonia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.quota-pt",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) lists a quota of up to 100 working holiday visas a year for Portuguese citizens.",
+   "value": {
+    "text": "Up to 100 a year (Portuguese)"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/extranjeros/portugal",
+     "title": "Cancilleria Argentina: Programa de Vacaciones y Trabajo Portugal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.whv.eligibility",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's foreign ministry (Cancilleria) says that as of January 2026 Argentina has working holiday agreements with 19 countries, all European or Asia-Pacific.",
+   "value": {
+    "text": "Agreements with 19 countries"
+   },
+   "sources": [
+    {
+     "url": "https://cancilleria.gob.ar/es/servicios/programas-de-vacaciones-y-trabajo/extranjeros",
+     "title": "Cancilleria Argentina: Programas de Vacaciones y Trabajo",
      "kind": "official"
     }
    ],
@@ -3628,6 +3948,46 @@
    "pages": []
   },
   {
+   "id": "at.whv.age",
+   "place": "Austria",
+   "topic": "visa-long",
+   "claim": "Austria's government portal oesterreich.gv.at says people aged 18 to 30 from partner countries may work in Austria on a working holiday under the same conditions.",
+   "value": {
+    "text": "18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://www.oesterreich.gv.at/en/themen/eu_und_international/auslandsoesterreicher/3/Seite.480302.html",
+     "title": "oesterreich.gv.at: Working in the non-EU area",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.whv.eligibility",
+   "place": "Austria",
+   "topic": "visa-long",
+   "claim": "Austria's government portal oesterreich.gv.at lists Working Holiday Programmes with Argentina, Australia, Chile, Hong Kong, Israel, Japan, Canada, New Zealand, South Korea, Taiwan and the USA.",
+   "value": {
+    "text": "11 partner countries and regions"
+   },
+   "sources": [
+    {
+     "url": "https://www.oesterreich.gv.at/en/themen/eu_und_international/auslandsoesterreicher/3/Seite.480302.html",
+     "title": "oesterreich.gv.at: Working in the non-EU area",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bs.departure-tax",
    "place": "The Bahamas",
    "topic": "tax",
@@ -4660,6 +5020,166 @@
     {
      "url": "https://republiquedecoree.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-long-stays-over-90-days/student-visa",
      "title": "Belgian Foreign Affairs (Embassy in Seoul): Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.age-ca",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Consulate General in Montreal) says Canadian working holiday applicants must be aged 18 to 30 inclusive.",
+   "value": {
+    "text": "18 to 30 (Canadians)"
+   },
+   "sources": [
+    {
+     "url": "https://canada.diplomatie.belgium.be/en/working-holiday-program-belgium",
+     "title": "FPS Foreign Affairs: Working Holiday Program in Belgium (Canada)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.fee-ca",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Consulate General in Montreal) lists an administrative fee of 242 euros for Canadian working holiday applicants, plus a separate consular handling fee.",
+   "value": {
+    "text": "EUR 242 admin fee plus consular fee (Canadians)"
+   },
+   "sources": [
+    {
+     "url": "https://canada.diplomatie.belgium.be/en/working-holiday-program-belgium",
+     "title": "FPS Foreign Affairs: Working Holiday Program in Belgium (Canada)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.funds-ca",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Consulate General in Montreal) requires Canadian applicants to show access to at least 2,500 euros.",
+   "value": {
+    "text": "EUR 2,500 minimum (Canadians)"
+   },
+   "sources": [
+    {
+     "url": "https://canada.diplomatie.belgium.be/en/working-holiday-program-belgium",
+     "title": "FPS Foreign Affairs: Working Holiday Program in Belgium (Canada)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.age-tw",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Belgian Office, Taipei) says Taiwanese working holiday applicants must be aged 18 to 30 inclusive.",
+   "value": {
+    "text": "18 to 30 (Taiwanese)"
+   },
+   "sources": [
+    {
+     "url": "https://taipei.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stays-over-90-days/working-holiday-program",
+     "title": "FPS Foreign Affairs: Working holiday program (Taipei)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.length-tw",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Belgian Office, Taipei) says the working holiday visa is valid for 12 months.",
+   "value": {
+    "text": "12 months"
+   },
+   "sources": [
+    {
+     "url": "https://taipei.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stays-over-90-days/working-holiday-program",
+     "title": "FPS Foreign Affairs: Working holiday program (Taipei)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.work-tw",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Belgian Office, Taipei) says work or study is allowed for a maximum of 6 months each, without a work permit.",
+   "value": {
+    "text": "Work up to 6 months, no work permit"
+   },
+   "sources": [
+    {
+     "url": "https://taipei.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stays-over-90-days/working-holiday-program",
+     "title": "FPS Foreign Affairs: Working holiday program (Taipei)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.funds-tw",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Belgian Office, Taipei) requires Taiwanese applicants to have at least 2,500 euros at departure.",
+   "value": {
+    "text": "EUR 2,500 minimum (Taiwanese)"
+   },
+   "sources": [
+    {
+     "url": "https://taipei.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stays-over-90-days/working-holiday-program",
+     "title": "FPS Foreign Affairs: Working holiday program (Taipei)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.whv.quota-tw",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "Belgium's foreign affairs service (Belgian Office, Taipei) says the programme enables up to 200 young Taiwanese a year.",
+   "value": {
+    "text": "Up to 200 a year (Taiwanese)"
+   },
+   "sources": [
+    {
+     "url": "https://taipei.diplomatie.belgium.be/en/travel-belgium/visa-belgium/long-stays-over-90-days/working-holiday-program",
+     "title": "FPS Foreign Affairs: Working holiday program (Taipei)",
      "kind": "official"
     }
    ],
@@ -6175,6 +6695,26 @@
     {
      "url": "https://www.gov.br/mre/pt-br/embaixada-abu-dhabi/abu-dhabi-arquivos/english/consular-services/visa/types-of-visa/digital-nomad-visa-vitem-xiv",
      "title": "Brazilian Embassy in Abu Dhabi: Digital Nomad Visa (VITEM XIV)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "br.whv.eligibility",
+   "place": "Brazil",
+   "topic": "visa-long",
+   "claim": "Brazil's Ministry of Foreign Affairs says its working holiday visa rests on bilateral agreements, currently with New Zealand, France and Germany.",
+   "value": {
+    "text": "New Zealand, France, Germany"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/informacoes-sobre-vistos-para-estrangeiros-viajarem-ao-brasil",
+     "title": "Itamaraty: Visa information for foreigners traveling to Brazil",
      "kind": "official"
     }
    ],
@@ -8991,6 +9531,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cl.whv.age",
+   "place": "Chile",
+   "topic": "visa-long",
+   "claim": "Chile's Ministry of Foreign Affairs consular site says most working holiday agreements cover an age range of 18 to 30.",
+   "value": {
+    "text": "18 to 30 (most agreements)"
+   },
+   "sources": [
+    {
+     "url": "https://www.consulado.gob.cl/work-and-holiday/what-are-the-general-requirements-to-apply-for-a-working-holiday-visa-in",
+     "title": "Chile Consulado: General requirements for a Working Holiday visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -14061,6 +14621,106 @@
     {
      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study",
      "title": "Estonian Police and Border Guard Board: Residence permit for study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.whv.age-au",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "Estonia's Ministry of Foreign Affairs says working visas under the bilateral agreements go to Australians and New Zealanders aged 18 to 30.",
+   "value": {
+    "text": "18 to 30 (Australians, New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+     "title": "Estonian Ministry of Foreign Affairs: Application for a long-stay (D) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.whv.age-ca",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "Estonia's Ministry of Foreign Affairs says youth-exchange visas with work rights go to Canadian citizens aged 18 to 35.",
+   "value": {
+    "text": "18 to 35 (Canadians)"
+   },
+   "sources": [
+    {
+     "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+     "title": "Estonian Ministry of Foreign Affairs: Application for a long-stay (D) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.whv.age-jp",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "Estonia's Ministry of Foreign Affairs says tourist visas with work rights go to Japanese citizens aged 18 to 30.",
+   "value": {
+    "text": "18 to 30 (Japanese)"
+   },
+   "sources": [
+    {
+     "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+     "title": "Estonian Ministry of Foreign Affairs: Application for a long-stay (D) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.whv.length",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "Estonia's Ministry of Foreign Affairs says Australian and New Zealand working visa holders may stay in Estonia for up to a year.",
+   "value": {
+    "text": "Up to 12 months"
+   },
+   "sources": [
+    {
+     "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+     "title": "Estonian Ministry of Foreign Affairs: Application for a long-stay (D) visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.whv.eligibility",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "Estonia's Ministry of Foreign Affairs says it issues tourist visas with the right to work under bilateral agreements to young citizens of Australia, New Zealand, Canada and Japan.",
+   "value": {
+    "text": "Australia, New Zealand, Canada, Japan"
+   },
+   "sources": [
+    {
+     "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+     "title": "Estonian Ministry of Foreign Affairs: Application for a long-stay (D) visa",
      "kind": "official"
     }
    ],
@@ -39806,6 +40466,46 @@
    "pages": []
   },
   {
+   "id": "it.whv.age-jp",
+   "place": "Italy",
+   "topic": "visa-long",
+   "claim": "Italy's embassy in Tokyo says Italian and Japanese citizens aged 18 to 30 can apply for a working holiday visa under the agreement in force from 1 April 2026.",
+   "value": {
+    "text": "18 to 30 (Japanese)"
+   },
+   "sources": [
+    {
+     "url": "https://ambtokyo.esteri.it/it/news/dall_ambasciata/2026/04/entrata-in-vigore-dellaccordo-vacanza-lavoro-tra-italia-e-giappone/",
+     "title": "Ambasciata d'Italia a Tokyo: Accordo Vacanza-Lavoro Italia-Giappone",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.whv.length-jp",
+   "place": "Italy",
+   "topic": "visa-long",
+   "claim": "Italy's embassy in Tokyo says the special visa under the Italy-Japan working holiday agreement allows a stay of up to twelve months.",
+   "value": {
+    "text": "Up to 12 months (Japanese)"
+   },
+   "sources": [
+    {
+     "url": "https://ambtokyo.esteri.it/it/news/dall_ambasciata/2026/04/entrata-in-vigore-dellaccordo-vacanza-lavoro-tra-italia-e-giappone/",
+     "title": "Ambasciata d'Italia a Tokyo: Accordo Vacanza-Lavoro Italia-Giappone",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jm.gct.tourism",
    "place": "Jamaica",
    "topic": "tax",
@@ -56164,6 +56864,106 @@
    "pages": []
   },
   {
+   "id": "lv.whv.age-nz",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's Office of Citizenship and Migration Affairs says New Zealand working holiday applicants must be aged 18 to 30 inclusive.",
+   "value": {
+    "text": "18 to 30 (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/new-zealand-new-citizens-working-holiday-scheme",
+     "title": "Latvia OCMA: New Zealand Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.whv.funds-nz",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's Office of Citizenship and Migration Affairs requires New Zealand applicants to confirm funds of 780 euros for the start of the stay.",
+   "value": {
+    "text": "EUR 780 (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/new-zealand-new-citizens-working-holiday-scheme",
+     "title": "Latvia OCMA: New Zealand Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.whv.fee-nz",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's Office of Citizenship and Migration Affairs sets a state fee of 160 euros for New Zealand working holiday applicants.",
+   "value": {
+    "text": "EUR 160 (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/new-zealand-new-citizens-working-holiday-scheme",
+     "title": "Latvia OCMA: New Zealand Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.whv.quota-nz",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's Office of Citizenship and Migration Affairs sets a quota of 100 New Zealand citizens a year.",
+   "value": {
+    "text": "100 a year (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/new-zealand-new-citizens-working-holiday-scheme",
+     "title": "Latvia OCMA: New Zealand Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.whv.length-nz",
+   "place": "Latvia",
+   "topic": "visa-long",
+   "claim": "Latvia's Office of Citizenship and Migration Affairs says the residence and work permit is issued for up to one year.",
+   "value": {
+    "text": "Up to 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://www.pmlp.gov.lv/en/new-zealand-new-citizens-working-holiday-scheme",
+     "title": "Latvia OCMA: New Zealand Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "lu.driving.limit-alcohol",
    "place": "Luxembourg",
    "topic": "driving",
@@ -56180,6 +56980,166 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.age",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Guichet.lu (the Luxembourg government portal) says the Working Holiday programme is open to people aged 18 to 30, with an upper limit of 35 for citizens of Taiwan, Chile, Canada and South Korea.",
+   "value": {
+    "text": "18 to 30 (35 for TW, CL, CA, KR)"
+   },
+   "sources": [
+    {
+     "url": "https://guichet.public.lu/en/citoyens/immigration/plus-3-mois/ressortissant-tiers/salarie/work-and-travel.html",
+     "title": "Guichet.lu: Working Holiday exchange programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.length-au",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs says Australian working holiday applicants receive a 12-month multiple-entry visa with no extension.",
+   "value": {
+    "text": "12 months, no extension"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.funds",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs requires Australian working holiday applicants to show at least 2,500 euros in funds.",
+   "value": {
+    "text": "EUR 2,500 minimum"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.work-au",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs limits Australian working holiday participants to seasonal work or fixed periods of up to 6 months.",
+   "value": {
+    "text": "Seasonal or up to 6 months"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.quota-au",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs sets a maximum quota of 100 working holiday visas a year for Australians.",
+   "value": {
+    "text": "100 a year (Australians)"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.quota-nz",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs sets a maximum quota of 50 working holiday visas a year for New Zealanders.",
+   "value": {
+    "text": "50 a year (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.quota-tw",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs sets a maximum quota of 40 working holiday visas a year for Taiwanese.",
+   "value": {
+    "text": "40 a year (Taiwanese)"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lu.whv.fee-jp",
+   "place": "Luxembourg",
+   "topic": "visa-long",
+   "claim": "Luxembourg's Ministry of Foreign Affairs says working holiday visas for Japanese applicants are issued free of charge.",
+   "value": {
+    "text": "Free (Japanese)"
+   },
+   "sources": [
+    {
+     "url": "https://mae.gouvernement.lu/en/directions-du-ministere/affaires-consulaires/services-to-citizens/work-travel/arrivee-luxembourg.html",
+     "title": "Luxembourg MFA: Coming to Luxembourg (Working Holiday)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -66059,6 +67019,146 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.age",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's Ministry of Family, Labour and Social Policy says applicants under its Working Holiday agreements must be at least 18 but not yet 31 when applying.",
+   "value": {
+    "text": "18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/family/the-working-holiday-programme",
+     "title": "Ministry of Family, Labour and Social Policy: The Working Holiday Programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.quota-nz",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's embassy in New Zealand says Poland and New Zealand may each issue up to 100 working holiday visas per calendar year.",
+   "value": {
+    "text": "100 a year (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/newzealand/visas-for-participants-of-the-working-holiday-scheme",
+     "title": "Poland in New Zealand: Visas for Working Holiday Scheme participants",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.length-nz",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's embassy in New Zealand says New Zealand working holiday participants may travel to Poland for up to 12 months.",
+   "value": {
+    "text": "Up to 12 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/newzealand/visas-for-participants-of-the-working-holiday-scheme",
+     "title": "Poland in New Zealand: Visas for Working Holiday Scheme participants",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.funds-nz",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's embassy in New Zealand says New Zealand working holiday applicants need funds of at least 20 zloty a day.",
+   "value": {
+    "text": "PLN 20 per day (New Zealanders)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/newzealand/visas-for-participants-of-the-working-holiday-scheme",
+     "title": "Poland in New Zealand: Visas for Working Holiday Scheme participants",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.work-nz",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's embassy in New Zealand says participants may not work for the same employer for more than 3 months.",
+   "value": {
+    "text": "Max 3 months per employer"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/newzealand/visas-for-participants-of-the-working-holiday-scheme",
+     "title": "Poland in New Zealand: Visas for Working Holiday Scheme participants",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.funds-au",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's consulate in Sydney requires Australian Work and Holiday applicants to show at least 776 zloty per month of stay.",
+   "value": {
+    "text": "PLN 776 per month (Australians)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/australia-en/working-holiday-program",
+     "title": "Poland in Australia: Work and Holiday Program",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.whv.work-au",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "Poland's consulate in Sydney says Australian Work and Holiday visa holders may work without a work permit for up to 6 months.",
+   "value": {
+    "text": "Up to 6 months work (Australians)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.pl/web/australia-en/working-holiday-program",
+     "title": "Poland in Australia: Work and Holiday Program",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -89849,6 +90949,46 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.whv.age",
+   "place": "Uruguay",
+   "topic": "visa-long",
+   "claim": "Uruguay's government portal (gub.uy) says foreign working holiday applicants must be 18 to 30, in some cases up to 35.",
+   "value": {
+    "text": "18 to 30 (up to 35 in some cases)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/tramites/vacaciones-trabajo-working-holiday-vacaciones-trabajo-working-holiday-ciudadanos-extranjeros",
+     "title": "gub.uy: Vacaciones y Trabajo (Working Holiday) para ciudadanos extranjeros",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.whv.length-de",
+   "place": "Uruguay",
+   "topic": "visa-long",
+   "claim": "Uruguay's government portal (gub.uy) says the stay declared by a German working holiday applicant may not exceed two years.",
+   "value": {
+    "text": "Up to 2 years (Germans)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/tramites/vacaciones-trabajo-working-holiday-vacaciones-trabajo-working-holiday-ciudadanos-extranjeros",
+     "title": "gub.uy: Vacaciones y Trabajo (Working Holiday) para ciudadanos extranjeros",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
