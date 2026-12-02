@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4977,
+ "count": 4989,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -64547,6 +64547,166 @@
    "pages": []
   },
   {
+   "id": "nz.pets.microchip",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "New Zealand's Ministry for Primary Industries requires every imported cat or dog to be permanently and uniquely identified with a microchip, and ISO 11784 or Annex A of ISO 11785 chips are recommended.",
+   "value": {
+    "text": "Microchip required; ISO chips recommended"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.rabies",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "For pets from Category 3 countries (rabies absent or well-controlled) MPI requires a rabies neutralising antibody titration test on a sample taken not less than 3 and not more than 12 months before shipment, with a result of at least 0.5 IU/mL.",
+   "value": {
+    "text": "Category 3: titre 0.5 IU/mL, sampled 3-12 months before shipment"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Category 1 and 2 countries must be rabies-free; the standard says the animal must be free from clinical signs of rabies in the 2 days before shipment.",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.rule-rabies-primary-vaccine",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "MPI says that for a primary rabies vaccination in the Category 3 pathway, the vaccine must be given not less than 6 months before the date of shipment and when the animal was at least 12 weeks old.",
+   "value": {
+    "text": "Primary rabies vaccine at least 6 months before shipment (Category 3)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.documents",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "MPI says an import permit is required for cats and dogs from Category 2 or 3 countries and for any cat or dog arriving on a vessel, and Category 3 applications must include rabies records, the titration result, a Category 3 Rabies Certification Form and a signed quarantine booking form.",
+   "value": {
+    "text": "Import permit for Category 2 and 3 origins and vessel arrivals"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "The standard came into force on 1 July 2026 and replaced the 2021 version.",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.quarantine",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "MPI says all cats and dogs, except compliant cats or dogs from a Category 1 country and compliant assistance dogs, must spend at least 10 days in a transitional quarantine facility after arrival.",
+   "value": {
+    "text": "At least 10 days quarantine (except compliant Category 1 pets)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Quarantine can run longer if requirements are not met or the animal is unwell.",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.rule-prohibited-breeds",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "The Dog Control Act 1996, as quoted in MPI's standard, prohibits importing Brazilian Fila, Dogo Argentino, Japanese Tosa and Perro de Presa Canario dogs and the American Pit Bull Terrier type.",
+   "value": {
+    "text": "Five dog breeds or types banned"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.rule-pregnancy",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "MPI says a cat or dog must not be more than 42 days pregnant on the date of shipment, or on arrival in New Zealand if travelling by sea.",
+   "value": {
+    "text": "Not more than 42 days pregnant at shipment"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.pets.rule-country-category",
+   "place": "New Zealand",
+   "topic": "pets",
+   "claim": "MPI allows import only from countries it has approved as Category 1, 2 or 3; pets from a country on none of the lists need that country's authority to request approval or must first move to a listed country.",
+   "value": {
+    "text": "Only from MPI-approved Category 1, 2 or 3 countries"
+   },
+   "sources": [
+    {
+     "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+     "title": "Ministry for Primary Industries: Import Health Standard, Cats and Dogs (12 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -66136,6 +66296,86 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.pets.documents",
+   "place": "Panama",
+   "topic": "pets",
+   "claim": "Panama's Ministry of Health and agriculture ministry (MIDA) require a zoosanitary export certificate from the origin country's health authority, legalised by consular process or apostille, issued no more than 30 days before arrival.",
+   "value": {
+    "text": "Export zoosanitary certificate, max 30 days old, apostille"
+   },
+   "sources": [
+    {
+     "url": "https://www.minsa.gob.pa/sites/default/files/general/requisitos_para_la_introduccion_de_animales_menores_.pdf",
+     "title": "Panama Ministry of Health and MIDA: Requisitos para la introduccion de animales menores",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.pets.rabies",
+   "place": "Panama",
+   "topic": "pets",
+   "claim": "Panama requires rabies vaccination for dogs and cats applied from three months of age and at least thirty days before travel.",
+   "value": {
+    "text": "Rabies vaccine from 3 months old, 30 days before travel"
+   },
+   "sources": [
+    {
+     "url": "https://www.minsa.gob.pa/sites/default/files/general/requisitos_para_la_introduccion_de_animales_menores_.pdf",
+     "title": "Panama Ministry of Health and MIDA: Requisitos para la introduccion de animales menores",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.pets.rule-vaccines",
+   "place": "Panama",
+   "topic": "pets",
+   "claim": "Panama lists the vaccines required before shipment: dogs need rabies, distemper, hepatitis, leptospirosis and parvovirus; cats need rabies, feline viral rhinotracheitis, calicivirus and panleukopenia.",
+   "value": {
+    "text": "Dogs 5 vaccines, cats 4 vaccines"
+   },
+   "sources": [
+    {
+     "url": "https://www.minsa.gob.pa/sites/default/files/general/requisitos_para_la_introduccion_de_animales_menores_.pdf",
+     "title": "Panama Ministry of Health and MIDA: Requisitos para la introduccion de animales menores",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.pets.arrival",
+   "place": "Panama",
+   "topic": "pets",
+   "claim": "Panama's Ministry of Health asks owners to notify 3 to 5 business days ahead with a home quarantine request form, and arrivals are checked by the agriculture ministry quarantine office and the Ministry of Health zoonosis office at Tocumen airport.",
+   "value": {
+    "text": "Notify 3-5 business days ahead; checks at Tocumen"
+   },
+   "sources": [
+    {
+     "url": "https://www.minsa.gob.pa/sites/default/files/general/requisitos_para_la_introduccion_de_animales_menores_.pdf",
+     "title": "Panama Ministry of Health and MIDA: Requisitos para la introduccion de animales menores",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Fee amounts differ between the MIDA page and the Ministry of Health sheet, so none are given here.",
    "pages": []
   },
   {
