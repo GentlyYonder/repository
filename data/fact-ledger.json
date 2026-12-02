@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5011,
+ "count": 5045,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -6978,7 +6978,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-montreal.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-montreal.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
    ]
   },
   {
@@ -7003,7 +7004,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-montreal.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-montreal.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
    ]
   },
   {
@@ -7023,7 +7025,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-montreal.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-montreal.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
    ]
   },
   {
@@ -9546,6 +9549,186 @@
    "pages": []
   },
   {
+   "id": "ca.quebec.carnival-2027-dates",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "The 2027 Carnaval de Québec runs from 5 to 14 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnaval.qc.ca/en/",
+     "title": "Carnaval de Québec: home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.carnival-2027-effigy",
+   "place": "Canada",
+   "topic": "price",
+   "claim": "The 2027 Carnival Effigy pass costs $29 plus tax until 17 January 2027 and $39 plus tax from 18 January to 14 February; children aged 12 and under do not need one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnaval.qc.ca/en/ticketing/effigy/",
+     "title": "Carnaval de Québec: the 2027 Effigy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.carnival-2027-music-stages",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "The 2027 Carnival music nights, from 5 February, are on the Loto-Québec stage at Place de l'Assemblée-Nationale, the Érable du Québec stage at Place George-V and Électro glace TD at Parc de la Francophonie.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnaval.qc.ca/en/program-2/music-nights-2027-program/",
+     "title": "Carnaval de Québec: Music Nights 2027 programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.carnival-ice-palace-canoe",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Bonhomme's Ice Palace rises each year in the Loto-Québec Zone near Old Québec; the canoe race can be watched free from Quays 19 and 21 of the Port of Québec.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnaval.qc.ca/en/our-must-sees/",
+     "title": "Carnaval de Québec: our must-sees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.carnival-accommodation-list",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "The Carnival's accommodation page lists eight hotels, including Hilton Québec, Fairmont Le Château Frontenac, Le Concorde Québec, Château Laurier Québec, Hôtel Château Bellevue, Monsieur Jean, Hôtel Manoir Victoria and Le Capitole Hôtel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carnaval.qc.ca/en/plan-your-stay/accommodation/",
+     "title": "Carnaval de Québec: accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.airport-transfers",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "The taxi fare between Jean-Lesage International Airport and the city centre is a flat $41.40; RTC route 76 costs $4.00 a ride and route 80 goes to Saint-Roch.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.quebec-cite.com/en/transportation/getting-around/",
+     "title": "Québec City tourism office: getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.hotel-clarendon",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel Clarendon, 57 rue Sainte-Anne, says it has been open since 1870 and its brasserie Les Mordus serves breakfast, lunch and dinner every day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelclarendon.com/en/",
+     "title": "Hôtel Clarendon",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.hotel-tresor",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Auberge du Trésor, 20 rue Sainte-Anne, faces the Château Frontenac in a building dating from 1640.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aubergedutresor.com/en/",
+     "title": "Auberge du Trésor",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
+   "id": "ca.quebec.hotel-manoir-victoria",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel Manoir Victoria, 44 Côte du Palais, has 156 rooms and suites and an indoor pool with a cold bath and sauna.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.manoir-victoria.com/",
+     "title": "Hôtel Manoir Victoria",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
+   ]
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -10648,6 +10831,126 @@
    "recheck_days": 60,
    "note": "One embassy's checklist (Dec 2025).",
    "pages": []
+  },
+  {
+   "id": "cn.harbin.ice-world-2026-27-announced",
+   "place": "China",
+   "topic": "place",
+   "claim": "The 2026-2027 Harbin Ice and Snow World season was announced on 12 October 2026, expanding the site to 1.25 million square metres with 400,000 cubic metres of ice and snow; no opening date or ticket price was given.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.people.cn/n3/2026/1013/c90000-20507752.html",
+     "title": "World's largest ice and snow theme park to expand to record size this winter",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.ice-world-2025-opening",
+   "place": "China",
+   "topic": "place",
+   "claim": "The 27th Harbin Ice and Snow World opened at 10am on 17 December 2025; the standard adult ticket was 328 yuan from 24 December (298 yuan from 17 to 23 December).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://m.gmw.cn/2025-12/15/content_1304263828.htm",
+     "title": "第二十七届哈尔滨冰雪大世界将于12月17日开园",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.ice-world-2026-close",
+   "place": "China",
+   "topic": "place",
+   "claim": "The Harbin Ice and Snow World closed on Saturday 21 February 2026 earlier than usual because rising temperatures melted its ice and snow landscapes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.people.cn/n3/2026/0222/c90000-20427284.html",
+     "title": "World's largest ice-and-snow park closes as temperature rises",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.ice-world-2026-visits",
+   "place": "China",
+   "topic": "place",
+   "claim": "The 27th Ice and Snow World ran for 65 days with 3.06 million visits and a single-day record of 120,900 on 19 February 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://m.gmw.cn/2026-03/19/content_1304382346.htm",
+     "title": "运营65天吸引306万人次入园游览",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.ice-world-access",
+   "place": "China",
+   "topic": "transport",
+   "claim": "The park's official page lists Harbin Metro Line 2 as the direct route, with transfers from Line 1 at Museum Station and Line 3 at Zhujiang Road Station, bus routes including 29, 42, 43, 47, 80 and 119, and an airport bus line 4; its address is the west side of Sun Island, Songbei district; standard ticket 328 yuan and discount ticket 240 yuan for the 27th edition.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ice.hrbicesnow.com/",
+     "title": "哈尔滨冰雪大世界",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.shangri-la.rooms",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Shangri-La Harbin has 396 rooms and suites, on the Songhua River bank, with direct access to high-speed railway stations and about 30 minutes' drive from Harbin Taiping International Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.shangri-la.com/harbin/shangrila/",
+     "title": "Shangri-La Harbin",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html"
+   ]
   },
   {
    "id": "co.nomad.income",
@@ -15381,6 +15684,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rovaniemi-christmas.html"
    ]
   },
@@ -16483,6 +16787,276 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "fi.tourist-tax.shelved",
+   "place": "Finland",
+   "topic": "tax",
+   "claim": "Finland has no tourist or accommodation tax in force; Yle News reported that Finance Minister Riikka Purra said the tourist tax proposal will not go to parliament in this government term.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://yle.fi/a/74-20252492",
+     "title": "Yle News: Finland shelves plans to introduce tourist tax, Purra says",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora-odds",
+   "place": "Finland",
+   "topic": "place",
+   "claim": "The Finnish Meteorological Institute says the probability of seeing auroras on a dark, cloudless night is roughly 50% in central Lapland (ski resorts Ylläs, Levi, Saariselkä) and 75% at Kilpisjärvi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://space.fmi.fi/?p=238",
+     "title": "Finnish Meteorological Institute: Auroras in Finland",
+     "kind": "official"
+    },
+    {
+     "url": "https://en.ilmatieteenlaitos.fi/auroras-in-finland",
+     "title": "Finnish Meteorological Institute: Auroras in Finland (English site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora-no-guarantee",
+   "place": "Finland",
+   "topic": "place",
+   "claim": "Visit Levi's Aurora Pyramids page says the operator cannot guarantee seeing the northern lights; Visit Rovaniemi says the aurora is visible in Rovaniemi from late August until mid April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.levi.fi/en/services/aurora-pyramids/",
+     "title": "Visit Levi: Aurora Pyramids",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.visitrovaniemi.fi/see-do/activities/northern-lights-tours/",
+     "title": "Visit Rovaniemi: Northern Lights Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.kittila-airport",
+   "place": "Finland",
+   "topic": "transport",
+   "claim": "Kittilä airport is 15 km from Levi centre; the airport bus serves Levi hotels for scheduled flights, Finavia names Tunturilinjat Oy as operator, Matkahuolto gives about 20 minutes; Finavia says outside the peak tourist season services run on request and must be booked in advance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://levi.fi/en/info/general/arrival-at-levi",
+     "title": "Visit Levi: Arrival at Levi",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.finavia.fi/en/airports/kittila/parking-access/public-transport",
+     "title": "Finavia: Kittilä Airport public transport",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.matkahuolto.fi/passengers/saver-ticket/kittila-levi",
+     "title": "Matkahuolto: Kittilä-Levi",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.kolari-rail",
+   "place": "Finland",
+   "topic": "transport",
+   "claim": "The nearest railway station to Levi is Kolari, about 80 km away, with a connecting bus; Rovaniemi is about 170 km from Levi's centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://levi.fi/en/info/general/arrival-at-levi",
+     "title": "Visit Levi: Arrival at Levi",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.levin-iglut",
+   "place": "Finland",
+   "topic": "hotel",
+   "claim": "Levin Iglut Golden Crown has 27 glass igloos on Utsuvaara at 340 m above sea level, 10 km from Levi village, from 23 m² Superior Igloos to 53 m² Suite Igloos, with breakfast at Restaurant Utsu included; the resort reopened on 1 September 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://leviniglut.com/",
+     "title": "Levin Iglut: home page",
+     "kind": "operator"
+    },
+    {
+     "url": "https://leviniglut.com/accommodation/",
+     "title": "Levin Iglut: Accommodation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora-pyramids",
+   "place": "Finland",
+   "topic": "hotel",
+   "claim": "The Aurora Pyramids have 11 glass-roofed pyramids of 28 m² at Tonttula Experience village, a 10-minute drive from Levi centre and 21 km from Kittilä airport, with motorised beds; check-in at Restaurant Tonttula 10:00-16:00 or Hotel Hullu Poro 16:00-23:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hulluporo.fi/en/accommodation/aurora-pyramids/",
+     "title": "Hullu Poro: Aurora Pyramids",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.panorama",
+   "place": "Finland",
+   "topic": "hotel",
+   "claim": "Hotel Levi Panorama, Tunturitie 205, has 170 rooms and is ski-in, ski-out; its Sky Suite has a 31 m² glass-roofed igloo with a 200 cm double bed, and the hotel says pets are not allowed in that room category.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kassiopeia.fi/hotel-levi-panorama/en/accommodation/",
+     "title": "Hotel Levi Panorama: Accommodation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.water-world",
+   "place": "Finland",
+   "topic": "place",
+   "claim": "Visit Levi says Water World Levi has 17 pools of varying sizes, including outdoor pools.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.levi.fi/en/services/levi-hotel-spa/",
+     "title": "Visit Levi: Levi Hotel Spa Resort",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.hullu-poro",
+   "place": "Finland",
+   "topic": "hotel",
+   "claim": "Hotel Hullu Poro has 157 rooms: 130 double rooms with private saunas, bathtubs or steam showers, 16 family rooms and 11 two-storey apartments; guests use the sauna department and jacuzzi free of charge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.levi.fi/en/services/hotel-hullu-poro",
+     "title": "Visit Levi: Hotel Hullu Poro",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.break-sokos",
+   "place": "Finland",
+   "topic": "hotel",
+   "claim": "Break Sokos Hotel Levi is at Tähtitie 5, its guest saunas are heated daily 5-10 PM, and it publishes special booking terms for the high season 1 December to 31 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sokoshotels.fi/en/hotels/kittila/break-sokos-hotel-levi",
+     "title": "Break Sokos Hotel Levi",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.k5",
+   "place": "Finland",
+   "topic": "hotel",
+   "claim": "Hotel K5 Levi has 35 hotel rooms and 16 K5 Villas apartments; Visit Levi says all its rooms have their own sauna and the airport bus leaves in front of the hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://k5levi.fi/en",
+     "title": "Hotel K5 Levi",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.levi.fi/en/services/hotel-k5-levi",
+     "title": "Visit Levi: Hotel K5 Levi",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
   },
   {
    "id": "fr.paris.tourist-tax-2026",
@@ -25114,6 +25688,166 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "de.cologne.carnival-2027-dates",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "Cologne Carnival 2027: Weiberfastnacht Thursday 4 February, Rosenmontag Monday 8 February (parade), Veilchendienstag 9 February and Aschermittwoch 10 February 2027; the 2027 session motto is 'Morje es, wat do drus mähs!'.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.koeln.de/karneval/wann-ist-karneval/",
+     "title": "koeln.de: when is Carnival",
+     "kind": "news"
+    },
+    {
+     "url": "https://www.koelnerkarneval.de/session/motto-2027",
+     "title": "Festkomitee Kölner Karneval: Motto 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
+  },
+  {
+   "id": "de.cologne.rosenmontagszug-2027-route",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "The Festkomitee's Rosenmontagszug route page (map file labelled 2027) lists a route from Severinstraße via Hohe Straße, Schildergasse, Neumarkt, Rudolfplatz, Hohenzollernring, Friesenplatz, Heumarkt, Alter Markt, Trankgasse and Bahnhofsvorplatz to Gregorius-Maurus-Straße; the head of the parade sets off at 10:00. koeln.de gives 8.5 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.koelnerkarneval.de/zuege/rosenmontagszug/zugweg",
+     "title": "Festkomitee Kölner Karneval: Zugweg",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.koeln.de/karneval/rosenmontagszug-koeln",
+     "title": "koeln.de: Rosenmontagszug",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
+  },
+  {
+   "id": "de.cologne.kulturfoerderabgabe-carnival",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "Cologne's Kulturförderabgabe is generally 5% of the amount the guest pays for the accommodation, VAT included; overnight stays for work are taxed from 1 July 2024; platform bookings use the amount paid minus the fee the guest pays; 7% VAT on short-term lodging.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stadt-koeln.de/service/produkte/01051/index.html",
+     "title": "Stadt Köln: Kulturförderabgabe",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.stadt-koeln.de/politik-und-verwaltung/steuern-gebuehren/haeufig-gestellte-fragen-zur-uebernachtungssteuer-kulturfoerderabgabe-fuer-beherbergungen-ab-dem-1-juli-2024",
+     "title": "Stadt Köln: FAQ Übernachtungssteuer",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.stadt-koeln.de/artikel/07519/index.html",
+     "title": "Stadt Köln: Hinweise Kulturförderabgabe",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
+  },
+  {
+   "id": "de.cologne.levy-worked-example-carnival",
+   "place": "Germany",
+   "topic": "price",
+   "claim": "Editorial arithmetic: a room at EUR 220 a night including VAT carries EUR 11 of levy a night (5%); three nights is EUR 660 plus EUR 33 = EUR 693. Illustration only, not a quoted rate.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stadt-koeln.de/politik-und-verwaltung/steuern-gebuehren/haeufig-gestellte-fragen-zur-uebernachtungssteuer-kulturfoerderabgabe-fuer-beherbergungen-ab-dem-1-juli-2024",
+     "title": "Stadt Köln: FAQ (rate and base)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
+  },
+  {
+   "id": "de.cologne.carnival-2026-pattern",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "City press release of 2 Feb 2026 (Weiberfastnacht 12 Feb 2026): glass ban in the Altstadt from 8:00 Weiberfastnacht to 8:00 Karnevalsfreitag, Kwartier Latäng fenced with a main access at Zülpicher Straße/Zülpicher Wall, Stadtbahn line 9 diverted, lines 12 and 15 skip Zülpicher Platz, drones banned in Altstadt and Zülpicher Viertel on Weiberfastnacht and Rosenmontag. 2026 pattern only; 2027 notices not yet published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28175/index.html",
+     "title": "Stadt Köln: letzte Vorbereitungen Straßenkarneval 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
+  },
+  {
+   "id": "de.cologne.airport-s19-2",
+   "place": "Germany",
+   "topic": "transport",
+   "claim": "Deutsche Bahn: the S19 runs from Köln Hbf to Cologne Bonn Airport every 20 minutes, about 14 minutes; a long-distance ticket bought through to the airport covers the S-Bahn leg.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bahn.de/strecke/flughafen-koeln-bonn",
+     "title": "Deutsche Bahn: trains to Köln-Bonn airport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
+  },
+  {
+   "id": "de.cologne.vrs-1b-2026-carnival",
+   "place": "Germany",
+   "topic": "fare",
+   "claim": "VRS single ticket price level 1b (Aachen, Cologne, Bonn) EUR 4.00, valid 90 minutes, as of 1 June 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vrs.de/en/tickets/ticket-assortment/single-ticket",
+     "title": "VRS: single ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
+   ]
   },
   {
    "id": "gr.climate-fee-rates",
