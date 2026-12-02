@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4786,
+ "count": 4808,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -142,6 +142,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.study.eligibility",
+   "place": "Argentina",
+   "topic": "visa-long",
+   "claim": "Argentina's government says temporary residence for students covers secondary, tertiary, university or specialised study as regular students at officially recognised institutions.",
+   "value": {
+    "text": "Regular student at a recognised institution"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-estudiante",
+     "title": "Argentina.gob.ar: Temporary residence as a student",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -4233,6 +4253,66 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.study.fee",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "The Belgian embassy in Seoul states a visa handling fee of 251 euros, with Belgian grant holders exempt.",
+   "value": {
+    "text": "EUR 251 (visa handling fee)"
+   },
+   "sources": [
+    {
+     "url": "https://republiquedecoree.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-long-stays-over-90-days/student-visa",
+     "title": "Belgian Foreign Affairs (Embassy in Seoul): Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Embassy also charges a local visa fee that varies by post.",
+   "pages": []
+  },
+  {
+   "id": "be.study.funds",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "The Belgian embassy in Seoul accepts a blocked university account deposit of at least 1,062 euros per month as proof of means.",
+   "value": {
+    "text": "EUR 1,062/month (blocked account option)"
+   },
+   "sources": [
+    {
+     "url": "https://republiquedecoree.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-long-stays-over-90-days/student-visa",
+     "title": "Belgian Foreign Affairs (Embassy in Seoul): Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Other proofs (sponsor annex 32) are accepted; amount per academic year, recheck.",
+   "pages": []
+  },
+  {
+   "id": "be.study.eligibility",
+   "place": "Belgium",
+   "topic": "visa-long",
+   "claim": "The Belgian embassy in Seoul requires a certificate of registration as a regular and full-time student at an accredited Belgian institution.",
+   "value": {
+    "text": "Registered regular full-time student"
+   },
+   "sources": [
+    {
+     "url": "https://republiquedecoree.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-long-stays-over-90-days/student-visa",
+     "title": "Belgian Foreign Affairs (Embassy in Seoul): Student visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -13354,6 +13434,86 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.study.eligibility",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "The Estonian Police and Border Guard Board says non-EU students need a residence permit for study if their studies last more than one year.",
+   "value": {
+    "text": "Needed if study lasts over 1 year (non-EU)"
+   },
+   "sources": [
+    {
+     "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study",
+     "title": "Estonian Police and Border Guard Board: Residence permit for study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.study.funds",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "The Estonian Police and Border Guard Board requires income of four times the subsistence level, set annually in the State Budget Act.",
+   "value": {
+    "text": "4x annual subsistence level (income)"
+   },
+   "sources": [
+    {
+     "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study",
+     "title": "Estonian Police and Border Guard Board: Residence permit for study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Euro amount of the subsistence level is not given on this page.",
+   "pages": []
+  },
+  {
+   "id": "ee.study.insurance",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "The Estonian Police and Border Guard Board requires a health insurance contract for a study residence permit.",
+   "value": {
+    "text": "Health insurance contract required"
+   },
+   "sources": [
+    {
+     "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study",
+     "title": "Estonian Police and Border Guard Board: Residence permit for study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.study.work",
+   "place": "Estonia",
+   "topic": "visa-long",
+   "claim": "The Estonian Police and Border Guard Board allows work alongside full-time study if it does not interfere with the studies.",
+   "value": {
+    "text": "Work allowed if full-time study continues"
+   },
+   "sources": [
+    {
+     "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study",
+     "title": "Estonian Police and Border Guard Board: Residence permit for study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -30537,6 +30697,66 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.study.fee",
+   "place": "Iceland",
+   "topic": "visa-long",
+   "claim": "The Icelandic Directorate of Immigration lists a fee of 70,000 krona for a residence permit for students.",
+   "value": {
+    "text": "ISK 70,000 (student residence permit)"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/o/directorate-of-immigration/fees",
+     "title": "Directorate of Immigration Iceland: Fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.study.insurance",
+   "place": "Iceland",
+   "topic": "visa-long",
+   "claim": "The Icelandic Directorate of Immigration requires student applicants to hold health insurance valid in Iceland with minimum coverage of 2,000,000 krona.",
+   "value": {
+    "text": "Health insurance, min ISK 2,000,000 cover"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/residence-permit-students/document-requirements",
+     "title": "Directorate of Immigration Iceland: Residence permit for students, documents",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.study.eligibility",
+   "place": "Iceland",
+   "topic": "visa-long",
+   "claim": "The Icelandic Directorate of Immigration grants student residence permits for full-time university study in Iceland, among other routes.",
+   "value": {
+    "text": "Full-time university study (and other listed routes)"
+   },
+   "sources": [
+    {
+     "url": "https://island.is/en/residence-permit-students",
+     "title": "Directorate of Immigration Iceland: Residence permit for students",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -55179,6 +55399,66 @@
    "pages": []
   },
   {
+   "id": "mt.study.fee",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Identita Malta lists a fee of 50 euros for study, researcher and training permit applications.",
+   "value": {
+    "text": "EUR 50 (study permit application)"
+   },
+   "sources": [
+    {
+     "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/study-research-trainees-volunteers-interns/",
+     "title": "Identita Malta: Study, Research, Trainees, Volunteers and Interns",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.study.funds",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Identita Malta requires 60 percent of Malta's annual national minimum wage or poverty line, whichever is higher, pro-rated to the study period.",
+   "value": {
+    "text": "60% of annual min. wage/poverty line, pro-rated"
+   },
+   "sources": [
+    {
+     "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
+     "title": "Identita Malta: FAQ, Study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.study.eligibility",
+   "place": "Malta",
+   "topic": "visa-long",
+   "claim": "Identita Malta requires confirmation that the course is full-time, with at least 15 hours of study per week.",
+   "value": {
+    "text": "Full-time course, 15+ study hours/week"
+   },
+   "sources": [
+    {
+     "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
+     "title": "Identita Malta: FAQ, Study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "mu.tourist-fee",
    "place": "Mauritius",
    "topic": "tax",
@@ -57412,6 +57692,46 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.study.eligibility",
+   "place": "Mexico",
+   "topic": "visa-long",
+   "claim": "Mexico's foreign ministry requires a temporary resident student visa for any student staying in Mexico more than 180 days.",
+   "value": {
+    "text": "Required for study stays over 180 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.mx/sre/acciones-y-programas/visa-de-residente-temporal-estudiante",
+     "title": "SRE Mexico: Visa de residente temporal estudiante",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.study.funds",
+   "place": "Mexico",
+   "topic": "visa-long",
+   "claim": "Mexico's foreign ministry requires proof of financial solvency to cover maintenance and tuition, which parents under 25 or a scholarship letter can satisfy.",
+   "value": {
+    "text": "Proof of means; parents or scholarship letter accepted"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.mx/sre/acciones-y-programas/visa-de-residente-temporal-estudiante",
+     "title": "SRE Mexico: Visa de residente temporal estudiante",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Amount varies by consulate; not stated on this page.",
    "pages": []
   },
   {
@@ -61722,6 +62042,86 @@
    "pages": []
   },
   {
+   "id": "nz.study.fee",
+   "place": "New Zealand",
+   "topic": "visa-long",
+   "claim": "Immigration New Zealand lists the student visa as costing from 850 New Zealand dollars.",
+   "value": {
+    "text": "From NZD 850 (student visa)"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/apply-for-a-visa/visa-factsheet/full-fee-paying-student-visa",
+     "title": "Immigration New Zealand: Student Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Fee varies by application route; recheck.",
+   "pages": []
+  },
+  {
+   "id": "nz.study.length",
+   "place": "New Zealand",
+   "topic": "visa-long",
+   "claim": "Immigration New Zealand states a student visa can be granted for up to four years.",
+   "value": {
+    "text": "Up to 4 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/apply-for-a-visa/visa-factsheet/full-fee-paying-student-visa",
+     "title": "Immigration New Zealand: Student Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.study.funds",
+   "place": "New Zealand",
+   "topic": "visa-long",
+   "claim": "Immigration New Zealand requires tertiary students paying for themselves to show 20,000 New Zealand dollars per year for study of one year or more.",
+   "value": {
+    "text": "NZD 20,000/year (tertiary, 1 year+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/apply-for-a-visa/visa-factsheet/full-fee-paying-student-visa",
+     "title": "Immigration New Zealand: Student Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.study.work",
+   "place": "New Zealand",
+   "topic": "visa-long",
+   "claim": "Immigration New Zealand says eligible full-time students may work part-time up to 25 hours a week and full-time in holidays, depending on visa conditions.",
+   "value": {
+    "text": "Up to 25 h/week in term; full-time in holidays"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/apply-for-a-visa/visa-factsheet/full-fee-paying-student-visa",
+     "title": "Immigration New Zealand: Student Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -63639,6 +64039,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.study.eligibility",
+   "place": "Philippines",
+   "topic": "visa-long",
+   "claim": "The Philippine Bureau of Immigration says student visa applicants must be at least 18 and take a course higher than high school.",
+   "value": {
+    "text": "Age 18+, course above high school"
+   },
+   "sources": [
+    {
+     "url": "https://immigration.gov.ph/student-visa-9f/",
+     "title": "Philippine Bureau of Immigration: Student Visa (9F)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -79800,6 +80220,26 @@
     {
      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa/residence-visa-for-working-outside-the-uae",
      "title": "u.ae: Residence visa for working outside the UAE",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.study.eligibility",
+   "place": "United Arab Emirates",
+   "topic": "visa-long",
+   "claim": "The UAE government portal says a student may stay under a resident parent or the accredited university or college they attend.",
+   "value": {
+    "text": "Sponsored by resident parent or accredited university"
+   },
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae",
+     "title": "u.ae: Residence visa for studying in the UAE",
      "kind": "official"
     }
    ],
