@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5109,
+ "count": 5144,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -17056,6 +17056,426 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-levi-northern-lights.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.viator-keo-5km",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Levi: Husky Sledding Ride in Levi 5 KM (Keo Wilderness), 15 Jan 2027, EUR 150.00 per adult for 2 adults (EUR 300.00), 09:30/11:30/13:30, 5 km self-drive, free cancellation before 09:30 on 14 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Levi/Husky-Sled-5-KM/d50499-436415P8",
+     "title": "Viator: Husky Sledding Ride in Levi 5 KM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.viator-easy-2km",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Levi: Husky Safari from Levi 2 KM or 5 KM (Easy Travel), 15 Jan 2027, EUR 169.00 for 1 adult, 08:30, 2 km option; 5 km sold out; free cancellation before 08:30 on 14 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Levi/Husky-Safari-from-Levi-including-a-Husky-Sled-Ride/d50499-13975P64",
+     "title": "Viator: Husky Safari from Levi 2 KM or 5 KM with Husky Sledge Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.viator-easy-5km",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Levi: Experience 5-km Husky Safari from Levi (Easy Travel), 15 Jan 2027, EUR 195.00 for 1 adult, 12:30, free cancellation before 12:30 on 14 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Levi/Bokun-Free-Product-2/d50499-13975P88",
+     "title": "Viator: Experience 5-km Husky Safari from Levi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.kkday-guide-driven",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "KKday Levi: Guide-driven Husky Safari, 15 Jan 2027, EUR 121.72 per calendar, 14:40 open (09:40 greyed out), 1 hour, free cancellation up to 2 days ahead.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/852030",
+     "title": "KKday: Levi: Guide-driven Husky Safari",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.kkday-selfdrive-guided",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "KKday Levi: Self-Drive Guided Husky Tour, 1-hour programme, 15 Jan 2027, EUR 121.72, 14:40 only, free cancellation up to 2 days ahead.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/851902",
+     "title": "KKday: Levi: Self-Drive Guided Husky Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.gyg-guide-driven",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "GetYourGuide Levi: Guide-driven Husky Safari (Polar Lights Tours), 15 Jan 2027, EUR 120.75 per adult for 2 adults (EUR 241.50), 14:40, 1 hour, at least 2 participants required, free cancellation until 14 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/sirkka-l139331/levi-guide-driven-husky-safari-t940086/",
+     "title": "GetYourGuide: Levi: Guide-driven Husky Safari",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.husky.gyg-5km",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "GetYourGuide Levi: 5 km Husky Sled Ride in Levi, 15 Jan 2027, EUR 150.00 for 1 adult, 09:30 and 13:30, 5 spots left, 2 hours, meeting point Burger King Levi, free cancellation until 14 Jan, 4.8 from 595 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/sirkka-l139331/levi-5-km-husky-sledding-ride-in-levi-t654057/",
+     "title": "GetYourGuide: Levi: 5 km Husky Sled Ride in Levi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-husky-safari.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.season",
+   "place": "Finland",
+   "topic": "place",
+   "claim": "Levi's tourism site says the aurora can be seen an average of 111 times a year, from late August until the end of April, with 8 pm to 1 am usually best.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.levi.fi/en/activities/arctic-wonders/northern-lights/",
+     "title": "Northern Lights in Levi - Levi",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.gyg-arcticgm",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "GetYourGuide Arctic GM Levi tour, 15 Jan 2027, EUR 199 per adult, 7:00 PM, max 8, free cancellation up to 24 hours, refund if no aurora captured on camera, minimum 2 participants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/sirkka-l139331/levi-northern-lights-tour-with-guaranteed-sightings-t693623/",
+     "title": "GetYourGuide: Levi: Northern Lights Tour with Guaranteed Sightings",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.viator-arcticgm",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Arctic GM Levi tour, 15 Jan 2027, EUR 199 per adult, 7:00 PM, free cancellation before 7:00 PM on 14 Jan; adult 13-99, child 0-12.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Levi/Levi-Northern-Lights-Tour-100-Guarantee-and-Photos/d50499-424075P30",
+     "title": "Viator: Levi: Northern Lights Tour - 100% Guarantee & Photos",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.viator-nle",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Levi Northern Lights Experience, 15 Jan 2027, EUR 139 per adult, 8:00 PM, max 8, free cancellation until 8:00 PM on 14 Jan; child 2-14.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Levi/Northern-Lights-Experience/d50499-5542132P1",
+     "title": "Viator: Levi Northern Lights Experience",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.viator-soma",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Northern Lights in Peace and Privacy (Soma Adventures), 15 Jan 2027, EUR 134.10 per traveller (list EUR 149), 9:00 PM, max 8, free cancellation until 9:00 PM on 14 Jan; traveller band 14-99.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Levi/Winter-Northern-Lights-Adventure/d50499-5496360P3",
+     "title": "Viator: Northern Lights in Peace and Privacy",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.kkday-minivan",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "KKday Levi Northern Lights Tour by Minivan, 15 Jan 2027, EUR 98.99 per adult, 20:30, free cancellation up to 2 days ahead; operator will not cancel for weather; adult 14-99, child 4-13.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/851993",
+     "title": "KKday: Levi: Northern Lights Tour by Minivan",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.levi.aurora.gyg-snowmobile",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "GetYourGuide Levi Northern Lights Snowmobile Safari, 15 Jan 2027, EUR 209 for 1 adult (from EUR 159), 8:00 PM, free cancellation up to 24 hours; two share one snowmobile; operator will not cancel for weather.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/-t407158/",
+     "title": "GetYourGuide: Levi: Northern Lights Snowmobile Safari",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-levi-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.viator-sledge",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Reindeer Experience with Sledge Ride (Rovaniemi), 24 Dec 2026, EUR 87 for 1 adult at 08:15; 500m sleigh ride; free cancellation before 08:15 on 23 Dec; reserve now pay nothing until 22 Dec.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Rovaniemi/Traditional-reindeer-farm-visit-with-sledge-ride/d22130-193692P67",
+     "title": "Viator: Reindeer Experience with Sledge Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.viator-ages",
+   "place": "Finland",
+   "topic": "entry",
+   "claim": "Viator Reindeer Experience with Sledge Ride ages: adult 14-99, child 4-13 (33% off shown), infant 0-3 free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Rovaniemi/Traditional-reindeer-farm-visit-with-sledge-ride/d22130-193692P67",
+     "title": "Viator: Reindeer Experience with Sledge Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.gyg-sleigh",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "GetYourGuide Rovaniemi: Reindeer Experience with Sleigh Ride (Arctic Circle Snowmobile Park), 24 Dec 2026, USD 94.46 for 1 adult, 8:15 AM and 1:45 PM; cancel free until Dec 23; 4.2 from 1,622 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-reindeer-experience-with-sleigh-ride-t300556/",
+     "title": "GetYourGuide: Rovaniemi: Reindeer Experience with Sleigh Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.kkday-851362",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "KKday Rovaniemi: Reindeer Experience with Sleigh Ride, 24 Dec 2026, EUR 87.70 adult; sessions 08:15 and 13:45; free cancellation up to 2 days ahead; adult 14-99, child 4-13, infant 0-3; hotel pickup not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/851362",
+     "title": "KKday: Rovaniemi: Reindeer Experience with Sleigh Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.kkday-851510",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "KKday Rovaniemi: Local Reindeer Farm Visit, Feeding & Sleigh Ride: EUR 89.97 on 23 and 25 Dec 2026, no price shown for 24 Dec; sessions 09:45 and 10:00; about 15-minute 500-metre sleigh ride.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/851510",
+     "title": "KKday: Rovaniemi: Local Reindeer Farm Visit, Feeding & Sleigh Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.gyg-aurora",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "GetYourGuide Northern Lights Reindeer Sledge Ride, 24 Dec 2026, USD 118.35 for 1 adult, 7:00 PM, 3 hours, 20-minute reindeer sleigh ride; cancel free until Dec 23.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/lapland-finland-l2652/northern-lights-reindeer-sledge-ride-t685186/",
+     "title": "GetYourGuide: Northern Lights Reindeer Sledge Ride",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
+   ]
+  },
+  {
+   "id": "fi.rovaniemi.reindeer.viator-2km",
+   "place": "Finland",
+   "topic": "price",
+   "claim": "Viator Half-Day Experience in Local reindeer farm in Lapland (2 km sled ride with photographer): no availability on 24 Dec 2026, next date 25 Dec 2026; listing 'from EUR 185'; 4.5 from 96 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Rovaniemi/Local-reindeer-farm-visit-with-2km-sled-ride-professional-photographer/d22130-46120P15",
+     "title": "Viator: Half-Day Experience in Local reindeer farm in Lapland",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
    ]
   },
   {
@@ -67245,6 +67665,106 @@
    "pages": []
   },
   {
+   "id": "no.tromso.snowmobile.gyg-camp-tamok",
+   "place": "Norway",
+   "topic": "price",
+   "claim": "GetYourGuide Tromsø: Snowmobiling at Camp Tamok, 9 Jan 2027, USD 246.38 for 1 adult, 07:30, free cancellation until 8 Jan, traffic insurance maximum personal liability 10,000 NOK reducible to 1,000 NOK with a 300 NOK waiver per driver, drivers 18+.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tromso-l32375/tromso-snowmobile-in-the-wilderness-t196028/",
+     "title": "GetYourGuide: Tromsø: Snowmobiling at Camp Tamok",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tromso-snowmobile-safari.html"
+   ]
+  },
+  {
+   "id": "no.tromso.snowmobile.viator-camp-tamok",
+   "place": "Norway",
+   "topic": "price",
+   "claim": "Viator Adventure Snowmobile Safari (Camp Tamok, Arctic Resorts), 9 Jan 2027, EUR 232.27 for 1 adult, 07:30, free cancellation before 07:30 on 8 Jan, passengers minimum 7, drivers 18+ with licence.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Tromso/Adventure-Snowmobile-Safari/d4362-329249P16",
+     "title": "Viator: Adventure Snowmobile Safari",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tromso-snowmobile-safari.html"
+   ]
+  },
+  {
+   "id": "no.tromso.snowmobile.gyg-camp-troll",
+   "place": "Norway",
+   "topic": "price",
+   "claim": "GetYourGuide Snowmobile Safari in the Lyngen Alps 8:30 AM (Camp Troll), 9 Jan 2027, USD 305.33 for 1 adult, 10 spots left, free cancellation until 8 Jan, about 2.5 h safari, children under 7 and drivers under 18 not suitable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tromso-l32375/from-tromso-snowmobile-safari-in-the-lyngen-alps-t407365/",
+     "title": "GetYourGuide: From Tromsø: Snowmobile Safari in the Lyngen Alps - 8:30 AM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tromso-snowmobile-safari.html"
+   ]
+  },
+  {
+   "id": "no.tromso.snowmobile.gyg-evening",
+   "place": "Norway",
+   "topic": "price",
+   "claim": "GetYourGuide From Tromso: Arctic Wilderness Snowmobile Evening Tour, 9 Jan 2027, USD 263.69 for 1 adult, 17:00, free cancellation until 8 Jan, 1.5 to 2 h on the snowmobile, children under 12 not suitable, valid driving licence required.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tromso-l32375/from-tromso-arctic-wilderness-snowmobile-evening-tour-t543378/",
+     "title": "GetYourGuide: From Tromso: Arctic Wilderness Snowmobile Evening Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tromso-snowmobile-safari.html"
+   ]
+  },
+  {
+   "id": "no.tromso.snowmobile.gyg-night-lyngen",
+   "place": "Norway",
+   "topic": "price",
+   "claim": "GetYourGuide Lyngen Alps: Night Snowmobile Adventure is not bookable for one adult on 9 Jan 2027 because at least 2 participants are required.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/lyngen-alps-l120825/lyngen-alps-night-snowmobile-adventure-t1503513/",
+     "title": "GetYourGuide: Lyngen Alps: Night Snowmobile Adventure",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tromso-snowmobile-safari.html"
+   ]
+  },
+  {
    "id": "om.customs.tobacco",
    "place": "Oman",
    "topic": "customs",
@@ -77697,6 +78217,186 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "se.abisko.skystation.night-visit",
+   "place": "Sweden",
+   "topic": "entry",
+   "claim": "Aurora Sky Station Night Visit runs 19 Oct 2026 to 27 Mar 2027, 20:30 to no later than 01:00, 40 places; no sighting guarantee; no refunds if weather affects the cable car.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://auroraskystation.se/en/winter/night-visit/",
+     "title": "Night Visit - Aurora Sky Station",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.kkday-van",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "KKday Abisko van chase, 15 Jan 2027, EUR 89.25 per adult, 20:00, max 8 per car, hotel pickup in Abisko, free cancellation up to 2 days ahead.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/842284",
+     "title": "KKday: Abisko: Aurora chase by van in small groups",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.gyg-van",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "GetYourGuide Abisko van chase, 15 Jan 2027, USD 96.47 per adult, 20:00, 3 hours, limited to 8, 4 pickup locations, free cancellation until 14 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/abisko-l89540/abisko-aurora-chase-by-van-in-small-groups-t1110826/",
+     "title": "GetYourGuide: Abisko: Aurora chase by van in small groups",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.gyg-guided-chase",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "GetYourGuide Abisko: Guided Aurora Chase with Hotel Transfers (Lights Over Lapland), 15 Jan 2027, USD 96.47, 3.5 hours, up to 100 km round trip, not suitable under 5, free cancellation 24 h.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/abisko-l89540/abisko-aurora-chase-t435933/",
+     "title": "GetYourGuide: Abisko: Guided Aurora Chase with Hotel Transfers",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.viator-ultimate",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "Viator The Ultimate Aurora Photo Adventure (Lights Over Lapland), 15 Jan 2027, EUR 146.05 per adult, 19:10, ~4 h, free cancellation before 19:10 on 14 Jan, adults 16-80 and children 10-15, up to 8 travellers.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Sweden/The-Ultimate-Aurora-Photo-Adventure/d68-15481P5",
+     "title": "Viator: The Ultimate Aurora Photo Adventure",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.kkday-kiruna-abisko",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "KKday From Kiruna: Abisko National Park Northern Lights Tour, 15 Jan 2027, EUR 118.68, free cancellation up to 2 days ahead; snowsuits not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/842393",
+     "title": "KKday: From Kiruna: Abisko National Park Northern Lights Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.gyg-kiruna-abisko",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "GetYourGuide From Kiruna: Abisko National Park Northern Lights Tour (Paradise Lapland by North Pow), 15 Jan 2027, USD 183.24, 19:30, 4.5 h, max 8, 18 Kiruna pickups, not suitable under 12.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/kiruna-l89537/from-kiruna-abisko-national-park-northern-lights-tour-t457388/",
+     "title": "GetYourGuide: From Kiruna: Abisko National Park Northern Lights Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.kkday-kiruna-photos",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "KKday Kiruna: Northern Lights Tour with Photos, 15 Jan 2027, EUR 91.50, 19:00, free cancellation up to 2 days ahead, hotel pickup, snowsuits included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/842444",
+     "title": "KKday: Kiruna: Northern Lights Tour with Photos",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
+  },
+  {
+   "id": "se.abisko.gyg-kiruna-photos",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "GetYourGuide Kiruna: Northern Lights Tour with Photos, 15 Jan 2027, USD 173.54, 19:00, 5 h, max 8, 8 pickup locations, free cancellation until 14 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/kiruna-l89537/kiruna-northern-lights-tour-with-photos-t430819/",
+     "title": "GetYourGuide: Kiruna: Northern Lights Tour with Photos",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
+   ]
   },
   {
    "id": "ch.zurich.city-tax",
