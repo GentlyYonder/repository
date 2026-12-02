@@ -7,7 +7,7 @@
  "facts": [
   {
    "id": "ar.nomad.length",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "visa-long",
    "claim": "Argentina's official service page for the digital nomad transitory residence gives 180 days, extendable for an equal period.",
    "value": {
@@ -27,7 +27,7 @@
   },
   {
    "id": "ar.nomad.eligibility",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "visa-long",
    "claim": "Argentina's official service page limits the digital nomad residence to nationals of countries that do not require a tourist visa.",
    "value": {
@@ -47,7 +47,7 @@
   },
   {
    "id": "ar.nomad.fee",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "visa-long",
    "claim": "The Argentine Embassy in Ireland (Dublin) lists a procedure cost of Euros 200 for the digital nomad visa, with a 180-day stay extendable for a similar period.",
    "value": {
@@ -67,7 +67,7 @@
   },
   {
    "id": "ar.pets.documents",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "pets",
    "claim": "SENASA requires an International Veterinary Certificate (CVI) or an official legalized passport to enter with a dog or cat.",
    "value": {
@@ -87,7 +87,7 @@
   },
   {
    "id": "ar.pets.rabies",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "pets",
    "claim": "For first-time vaccinated animals, SENASA requires the rabies vaccine to be given at least 21 days before entry.",
    "value": {
@@ -107,7 +107,7 @@
   },
   {
    "id": "ar.pets.rule-health-certificate",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "pets",
    "claim": "SENASA requires a health certificate issued within 10 days before the CVI issue date.",
    "value": {
@@ -127,7 +127,7 @@
   },
   {
    "id": "ar.driving.licence",
-   "place": "Arge",
+   "place": "Argentina",
    "topic": "driving",
    "claim": "Argentina's government says licences from parties to the 1949 Geneva or 1968 Vienna conventions authorise driving in Argentina for a maximum of one year from entry.",
    "value": {
@@ -4131,7 +4131,7 @@
   },
   {
    "id": "be.driving.zones",
-   "place": "Be",
+   "place": "Belgium",
    "topic": "driving",
    "claim": "Foreign-plated cars (except Dutch) must be registered, free of charge, for the Brussels low-emission zone, and once more for the Flemish zones (Ghent, Antwerp).",
    "value": {
@@ -4156,7 +4156,7 @@
   },
   {
    "id": "be.brussels.str-registration",
-   "place": "Be",
+   "place": "Belgium",
    "topic": "str",
    "claim": "In the Brussels-Capital Region, renting a room, flat or house for 1 night to 90 consecutive days requires a registration number before starting.",
    "value": {
@@ -4177,7 +4177,7 @@
   },
   {
    "id": "be.brussels.str-penalty",
-   "place": "Be",
+   "place": "Belgium",
    "topic": "str",
    "claim": "In the Brussels-Capital Region, new tourist accommodation must be registered for the regional tax within 31 days of opening, or a EUR 1,000 fine per unit may apply.",
    "value": {
@@ -4198,7 +4198,7 @@
   },
   {
    "id": "be.driving.rule-lez-registration",
-   "place": "Be",
+   "place": "Belgium",
    "topic": "driving",
    "claim": "Authorised vehicles with foreign number plates must register free of charge once for all Flemish low-emission zones (Ghent and Antwerp) and once separately for the Brussels zone; Dutch visitors do not have to register for any Belgian LEZ.",
    "value": {
@@ -4218,7 +4218,7 @@
   },
   {
    "id": "be.driving.limit-alcohol",
-   "place": "Be",
+   "place": "Belgium",
    "topic": "driving",
    "claim": "The EU's Your Europe road-rules page for Belgium (provided by national authorities) lists blood alcohol limits in mg/ml: Standard drivers 0.5 mg/ml; professional 0.2; novice 0.5.",
    "value": {
@@ -87185,7 +87185,7 @@
   },
   {
    "id": "uy.nomad.length",
-   "place": "Ur",
+   "place": "Uruguay",
    "topic": "visa-long",
    "claim": "Uruguay's Ministry of the Interior says the provisional identity card, also applicable to digital nomads, allows work for a maximum of 180 days, renewable for another 180.",
    "value": {
@@ -87205,7 +87205,7 @@
   },
   {
    "id": "uy.nomad.eligibility",
-   "place": "Ur",
+   "place": "Uruguay",
    "topic": "visa-long",
    "claim": "Uruguay XXI (state agency) says the nomad provisional identity document is intended for people who are self-employed or work for companies abroad.",
    "value": {
@@ -87225,7 +87225,7 @@
   },
   {
    "id": "uy.pets.microchip",
-   "place": "Ur",
+   "place": "Uruguay",
    "topic": "pets",
    "claim": "Uruguay's MGAP says dogs must be microchipped under DGSG Resolution No. 273.",
    "value": {
@@ -87245,7 +87245,7 @@
   },
   {
    "id": "uy.pets.rabies",
-   "place": "Ur",
+   "place": "Uruguay",
    "topic": "pets",
    "claim": "MGAP says dogs and cats need a valid rabies vaccine; for a first vaccination it must have been given at least 21 days before entry.",
    "value": {
@@ -87265,7 +87265,7 @@
   },
   {
    "id": "uy.pets.documents",
-   "place": "Ur",
+   "place": "Uruguay",
    "topic": "pets",
    "claim": "At the border crossing the owner presents an International Veterinary Certificate (CVI) issued by the origin country's official authority; MGAP accepts an official passport instead if endorsed by an official veterinarian before departure.",
    "value": {
@@ -87285,7 +87285,7 @@
   },
   {
    "id": "uy.pets.arrival",
-   "place": "Ur",
+   "place": "Uruguay",
    "topic": "pets",
    "claim": "For a pet arriving as cargo, the airline, cargo agent or person responsible must give MGAP 72 hours' notice on a working day and email the health documents before boarding.",
    "value": {
