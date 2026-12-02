@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4967,
+ "count": 4977,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -57224,6 +57224,46 @@
    "pages": []
   },
   {
+   "id": "my.pets.rule-min-age",
+   "place": "Malaysia",
+   "topic": "pets",
+   "claim": "Malaysia's Department of Veterinary Services FAQ (in Malay) states that dogs and cats must be at least 3 months old at the time of import.",
+   "value": {
+    "text": "Minimum age 3 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.dvs.gov.my/index.php/pages/view/804",
+     "title": "Malaysia Department of Veterinary Services: Pet import FAQ (Soalan Lazim Import Haiwan Kesayangan)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.pets.rule-permit-validity",
+   "place": "Malaysia",
+   "topic": "pets",
+   "claim": "The Malaysian DVS FAQ (in Malay) says an import permit is needed for pets, that animals arriving without one are not admitted, and that the permit is valid for 30 days from issue.",
+   "value": {
+    "text": "Import permit valid 30 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.dvs.gov.my/index.php/pages/view/804",
+     "title": "Malaysia Department of Veterinary Services: Pet import FAQ (Soalan Lazim Import Haiwan Kesayangan)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "mv.green-tax",
    "place": "Maldives",
    "topic": "tax",
@@ -60742,6 +60782,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "ma.pets.documents",
+   "place": "Morocco",
+   "topic": "pets",
+   "claim": "Morocco's food safety office ONSSA publishes country-specific health certificates for dogs and cats (for example for the EU, UK, UAE and USA) plus a general certificate for other countries, and refers travellers to the veterinary service for information.",
+   "value": {
+    "text": "Country-specific health certificate required"
+   },
+   "sources": [
+    {
+     "url": "https://www.onssa.gov.ma/controle-a-limportation-et-a-lexportation/controle-a-limportation/importation-des-animaux-vivants/chiens-et-chats/?lang=en",
+     "title": "Morocco ONSSA: Chiens et chats (importation des animaux vivants)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Page lists certificate references only; conditions inside each certificate were not readable.",
    "pages": []
   },
   {
@@ -66059,6 +66119,26 @@
    "pages": []
   },
   {
+   "id": "pa.pets.rule-mida-health-certificate",
+   "place": "Panama",
+   "topic": "pets",
+   "claim": "MIDA's English-language page says importing dogs and cats requires a vaccination certificate (rabies, distemper, parvovirus, leptospirosis, hepatitis) and a veterinary certificate of good health.",
+   "value": {
+    "text": "Vaccination certificate plus good-health certificate"
+   },
+   "sources": [
+    {
+     "url": "https://mida.gob.pa/requisitos-para-la-importacion-de-perros-y-gatos/",
+     "title": "Panama MIDA: Requisitos para la importacion de perros y gatos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pe.customs.goods-allowance",
    "place": "Peru",
    "topic": "customs",
@@ -68294,6 +68374,126 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.pets.microchip",
+   "place": "Serbia",
+   "topic": "pets",
+   "claim": "Serbia's Veterinary Directorate requires dogs, cats and ferrets moved non-commercially to be permanently identified with a microchip.",
+   "value": {
+    "text": "Microchip required"
+   },
+   "sources": [
+    {
+     "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+     "title": "Serbia Veterinary Directorate: Movement of pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.pets.rabies",
+   "place": "Serbia",
+   "topic": "pets",
+   "claim": "Serbia's Veterinary Directorate requires rabies vaccination, and for pets from EU and listed countries 21 days must have passed since a first-ever rabies vaccination.",
+   "value": {
+    "text": "Rabies vaccine; 21 days after first vaccination"
+   },
+   "sources": [
+    {
+     "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+     "title": "Serbia Veterinary Directorate: Movement of pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.pets.documents",
+   "place": "Serbia",
+   "topic": "pets",
+   "claim": "From EU countries and several European states a pet needs a completed passport and no veterinary certificate; from countries in Annex 2 and from non-listed countries a certificate issued by the origin country's competent authority is required.",
+   "value": {
+    "text": "Passport from EU/European states; certificate from other countries"
+   },
+   "sources": [
+    {
+     "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+     "title": "Serbia Veterinary Directorate: Movement of pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.pets.rule-titer",
+   "place": "Serbia",
+   "topic": "pets",
+   "claim": "For pets from countries not listed, Serbia's Veterinary Directorate requires a rabies antibody titre of at least 0.5 IU/ml in an EU-authorised laboratory, at least 30 days after vaccination and three months before export.",
+   "value": {
+    "text": "Non-listed countries: titre 0.5 IU/ml, 3 months before export"
+   },
+   "sources": [
+    {
+     "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+     "title": "Serbia Veterinary Directorate: Movement of pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Annex 2 / list of countries is on the Directorate page; check which list applies to the origin country.",
+   "pages": []
+  },
+  {
+   "id": "rs.pets.rule-young-animals",
+   "place": "Serbia",
+   "topic": "pets",
+   "claim": "Serbia lets pets under 12 weeks, or 12 to 16 weeks, from favourable-rabies countries enter without full vaccination if documents show no contact with wild animals since birth, or if they travel with a rabies-vaccinated mother.",
+   "value": {
+    "text": "Puppies and kittens under 16 weeks: conditional entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+     "title": "Serbia Veterinary Directorate: Movement of pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.pets.rule-commercial-import-licence",
+   "place": "Serbia",
+   "topic": "pets",
+   "claim": "For pets moved commercially (to be passed on or sold), Serbia's Veterinary Directorate requires an import licence applied for by a person or shipper in Serbia, which takes 10 working days.",
+   "value": {
+    "text": "Commercial moves: import licence, 10 working days"
+   },
+   "sources": [
+    {
+     "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+     "title": "Serbia Veterinary Directorate: Movement of pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
