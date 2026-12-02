@@ -3,8 +3,108 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4877,
+ "count": 4910,
  "facts": [
+  {
+   "id": "al.customs.goods-allowance",
+   "place": "Albania",
+   "topic": "customs",
+   "claim": "Albanian Customs exempts traveller goods without commercial purpose from import duty up to EUR 300 per traveller by land, EUR 430 by air or sea, and EUR 150 for travellers under 15.",
+   "value": {
+    "text": "EUR 300 land, EUR 430 air/sea, EUR 150 under 15"
+   },
+   "sources": [
+    {
+     "url": "https://www.dogana.gov.al/c/174/186/kufiri-i-pataksueshem",
+     "title": "General Directorate of Customs of Albania: Duty-free limit for travellers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "al.customs.tobacco",
+   "place": "Albania",
+   "topic": "customs",
+   "claim": "Albanian Customs exempts 200 cigarettes, 100 cigarillos, 50 cigars or 250 g of tobacco for personal use, and gives no tobacco or alcohol exemption to travellers under 17.",
+   "value": {
+    "text": "200 cigarettes, 100 cigarillos, 50 cigars or 250 g"
+   },
+   "sources": [
+    {
+     "url": "https://www.dogana.gov.al/c/174/193/duhan-pije-alkolike-dhe-kafe",
+     "title": "General Directorate of Customs of Albania: Tobacco, alcohol and coffee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "al.customs.alcohol",
+   "place": "Albania",
+   "topic": "customs",
+   "claim": "Albanian Customs exempts 1 litre of spirits above 22% ABV or 2 litres of spirits up to 22%, plus 2 litres of still wine and 10 litres of beer, as a combined 100% allowance.",
+   "value": {
+    "text": "1 L strong spirits or 2 L; 2 L still wine; 10 L beer"
+   },
+   "sources": [
+    {
+     "url": "https://www.dogana.gov.al/c/174/193/duhan-pije-alkolike-dhe-kafe",
+     "title": "General Directorate of Customs of Albania: Tobacco, alcohol and coffee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "al.customs.rule-coffee",
+   "place": "Albania",
+   "topic": "customs",
+   "claim": "Albanian Customs exempts 3 kg of coffee for personal consumption from import duty.",
+   "value": {
+    "text": "3 kg coffee"
+   },
+   "sources": [
+    {
+     "url": "https://www.dogana.gov.al/c/174/193/duhan-pije-alkolike-dhe-kafe",
+     "title": "General Directorate of Customs of Albania: Tobacco, alcohol and coffee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "al.customs.cash-declaration",
+   "place": "Albania",
+   "topic": "customs",
+   "claim": "Albanian Customs requires anyone entering or leaving Albania to declare cash, bearer instruments, precious metals and stones, valuables or antiques from EUR 10,000 or its equivalent.",
+   "value": {
+    "text": "Declare from EUR 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.dogana.gov.al/c/174/195/deklarimi-i-parave",
+     "title": "General Directorate of Customs of Albania: Declaring money",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
   {
    "id": "ar.nomad.length",
    "place": "Argentina",
@@ -13626,6 +13726,206 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.customs.alcohol",
+   "place": "Ecuador",
+   "topic": "customs",
+   "claim": "The Servicio Nacional de Aduana del Ecuador lists up to 3 litres of alcohol among the baggage items that may enter without tax.",
+   "value": {
+    "text": "Up to 3 L alcohol"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+     "title": "Servicio Nacional de Aduana del Ecuador: Travellers by air",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.customs.goods-allowance",
+   "place": "Ecuador",
+   "topic": "customs",
+   "claim": "The Servicio Nacional de Aduana del Ecuador lists items such as one television up to 60 inches and a drone up to USD 1,000 as baggage that may enter without tax.",
+   "value": {
+    "text": "TV to 60 in, drone to USD 1,000, phones"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+     "title": "Servicio Nacional de Aduana del Ecuador: Travellers by air",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.customs.cash-declaration",
+   "place": "Ecuador",
+   "topic": "customs",
+   "claim": "The Servicio Nacional de Aduana del Ecuador requires the customs registration form (FRA) from travellers carrying cash, bearer instruments, metals or stones worth USD 10,000 or more.",
+   "value": {
+    "text": "FRA form from USD 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+     "title": "Servicio Nacional de Aduana del Ecuador: Travellers by air",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.customs.rule-perfume",
+   "place": "Ecuador",
+   "topic": "customs",
+   "claim": "The Servicio Nacional de Aduana del Ecuador allows up to 500 ml of perfume per passenger, or 1,000 ml per family group, without tax.",
+   "value": {
+    "text": "500 ml perfume per person"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+     "title": "Servicio Nacional de Aduana del Ecuador: Travellers by air",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.customs.rule-taxable-limit",
+   "place": "Ecuador",
+   "topic": "customs",
+   "claim": "The Servicio Nacional de Aduana del Ecuador says taxable goods can be cleared in the international arrivals hall only if they are worth USD 2,000 or less.",
+   "value": {
+    "text": "Arrivals-hall clearance up to USD 2,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+     "title": "Servicio Nacional de Aduana del Ecuador: Travellers by air",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.customs.rule-galapagos-biosecurity",
+   "place": "Ecuador",
+   "topic": "customs",
+   "claim": "The Galapagos National Park Directorate says travellers flying to the Galapagos must have their luggage checked at the biosecurity agency (ABG) room in Quito or Guayaquil and again by an ABG inspector on arrival.",
+   "value": {
+    "text": "Luggage checked by ABG before and on arrival"
+   },
+   "sources": [
+    {
+     "url": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
+     "title": "Galapagos National Park Directorate: Arrival information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.customs.medicines",
+   "place": "Egypt",
+   "topic": "customs",
+   "claim": "The Egyptian Customs Authority says medicines are allowed within personal use and backed by medical reports, with larger quantities needing approval from regulators such as the Egyptian Drug Authority.",
+   "value": {
+    "text": "Personal use with medical reports"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+     "title": "Egyptian Customs Authority: Travel and tourism, passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.customs.rule-mobile-phones",
+   "place": "Egypt",
+   "topic": "customs",
+   "claim": "The Egyptian Customs Authority says up to five mobile phones are exempt from regulator approval, but fees are due if total goods exceed the EGP 15,000 exemption limit.",
+   "value": {
+    "text": "Up to 5 phones; EGP 15,000 limit"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+     "title": "Egyptian Customs Authority: Travel and tourism, passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.customs.rule-e-cigarettes",
+   "place": "Egypt",
+   "topic": "customs",
+   "claim": "The Egyptian Customs Authority lists electronic cigarettes as goods requiring approval from a regulator, the General Organization for Export and Import Control.",
+   "value": {
+    "text": "E-cigarettes need regulator approval"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+     "title": "Egyptian Customs Authority: Travel and tourism, passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.customs.rule-duty-free-48h",
+   "place": "Egypt",
+   "topic": "customs",
+   "claim": "The Egyptian Customs Authority lets arriving tourists buy goods in duty-free markets inside customs areas within 48 hours of arrival, up to USD 200.",
+   "value": {
+    "text": "Duty-free within 48 h, up to USD 200"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+     "title": "Egyptian Customs Authority: Travel and tourism, passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -56634,6 +56934,166 @@
    "pages": []
   },
   {
+   "id": "mu.customs.alcohol",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority lets passengers aged 18 or over choose one option duty-free: 1 litre of spirits plus 2 litres of wine, ale or beer, or 2 litres of spirits, or 4 litres of wine, ale or beer (table in force from 1 September 2025).",
+   "value": {
+    "text": "1 L spirits + 2 L wine/beer, or 2 L spirits, or 4 L wine/beer"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers/allowances",
+     "title": "Mauritius Revenue Authority: Allowances - Personal Effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.tobacco",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority allows passengers aged 18 or over to import up to 250 grammes of tobacco, including cigars and cigarettes, duty-free under each of its allowance options (table in force from 1 September 2025).",
+   "value": {
+    "text": "250 g tobacco"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers/allowances",
+     "title": "Mauritius Revenue Authority: Allowances - Personal Effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.goods-allowance",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority sets a duty-free allowance of Rs 15,000 (Mauritian rupees) of other accompanied goods for foreign passport holders on international flights, with no age limit; goods must accompany the passenger.",
+   "value": {
+    "text": "Rs 15,000 for foreign visitors"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers/allowances",
+     "title": "Mauritius Revenue Authority: Allowances - Personal Effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.rule-sporting-firearm",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority lets tourists bring one sporting firearm with not more than 50 cartridges without duty, provided it is re-exported within the prescribed period.",
+   "value": {
+    "text": "One sporting firearm, 50 cartridges, re-export"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers/allowances",
+     "title": "Mauritius Revenue Authority: Allowances - Personal Effects",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.cash-declaration",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority requires anyone moving currency, bearer instruments, precious stones and metals or high-value goods worth more than 500,000 Mauritian rupees (or the foreign equivalent) across the border to declare it to Customs.",
+   "value": {
+    "text": "Declare above Rs 500,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers/physical-cross-border-transportation",
+     "title": "Mauritius Revenue Authority: Physical cross-border transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.food",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority says fresh fruits and vegetables, plants, seeds and similar agricultural items must be declared to Customs or the Ministry of Agro-Industry and Food Security representative, with ministry clearance needed before release.",
+   "value": {
+    "text": "Declare all fresh produce and plant items"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers?view=article&id=150:import-restrictions&catid=13:customs",
+     "title": "Mauritius Revenue Authority: Import Restrictions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.rule-pets",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority says pets need an import permit from the Veterinary Service before travel and are quarantined by a veterinary officer for one month on arrival.",
+   "value": {
+    "text": "Import permit; 1-month quarantine"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers?view=article&id=150:import-restrictions&catid=13:customs",
+     "title": "Mauritius Revenue Authority: Import Restrictions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.customs.rule-drugs",
+   "place": "Mauritius",
+   "topic": "customs",
+   "claim": "The Mauritius Revenue Authority warns that unlawfully importing dangerous drugs such as cannabis is an offence carrying a fine of up to one million rupees and imprisonment under the Dangerous Drugs Act 2000.",
+   "value": {
+    "text": "Dangerous drugs: fine up to Rs 1m plus prison"
+   },
+   "sources": [
+    {
+     "url": "https://www.mra.mu/index.php/customs1/travellers?view=article&id=151:drugs-offences&catid=13:customs",
+     "title": "Mauritius Revenue Authority: Drugs Offences",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "mel.half-price-fares-2026",
    "place": "Melbourne",
    "topic": "fare",
@@ -66549,6 +67009,186 @@
     {
      "url": "https://www.putevi-srbije.rs/index.php/en/road-toll",
      "title": "Roads of Serbia: Road toll",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.tobacco",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia lists 50 cigarettes, 25 cigarillos, 10 cigars or 50 g of tobacco (or a combination) as part of personal luggage, and says snus is prohibited.",
+   "value": {
+    "text": "50 cigarettes, 25 cigarillos, 10 cigars or 50 g; snus banned"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+     "title": "Customs Administration of Serbia: Tourists FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.alcohol",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia lists 1 litre of spirits, or 1 litre of sparkling and liqueur wines, plus 1 litre of other wines as part of personal luggage.",
+   "value": {
+    "text": "1 L spirits plus 1 L other wine"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+     "title": "Customs Administration of Serbia: Useful information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.rule-perfume",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia lists one perfume of up to 50 ml and one toilet water of up to 25 ml as part of personal luggage.",
+   "value": {
+    "text": "1 perfume (50 ml), 1 toilet water (25 ml)"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+     "title": "Customs Administration of Serbia: Useful information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.rule-cash-export",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia says all passengers may take up to EUR 10,000 out of Serbia, and that non-residents may take out more only with a customs entry receipt or a bank or exchange-office receipt.",
+   "value": {
+    "text": "Up to EUR 10,000 out; more needs receipts"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+     "title": "Customs Administration of Serbia: Tourists FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.food",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia says food must be in reasonable personal-use quantities in original packaging, and food of animal origin is limited to a maximum of one kilogram.",
+   "value": {
+    "text": "Animal-origin food max 1 kg"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+     "title": "Customs Administration of Serbia: Tourists FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.medicines",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia allows medicines for up to 15 days of regular therapy without a medical opinion; longer therapy, controlled psychoactive substances or more than one package of 30 doses needs ministry approval.",
+   "value": {
+    "text": "15 days free; more needs ministry approval"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+     "title": "Customs Administration of Serbia: Useful information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.rule-red-channel",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia says goods over the allowance must go through the red channel, and goods worth up to EUR 3,000 can be cleared at the border at a 10% customs rate plus VAT, usually 20%.",
+   "value": {
+    "text": "Up to EUR 3,000 cleared at border: 10% duty + VAT"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+     "title": "Customs Administration of Serbia: Tourists FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.rule-vat-refund",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia says only non-residents can claim a VAT refund, on unused purchased goods worth at least 6,000 RSD including VAT that leave Serbia within three months of purchase.",
+   "value": {
+    "text": "Non-residents: VAT refund from 6,000 RSD"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+     "title": "Customs Administration of Serbia: Useful information for passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.customs.rule-weapons",
+   "place": "Serbia",
+   "topic": "customs",
+   "claim": "The Customs Administration of Serbia says passengers may not carry weapons across the border without a permit from the Ministry of Domestic and Foreign Trade.",
+   "value": {
+    "text": "Weapons need ministry permit"
+   },
+   "sources": [
+    {
+     "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+     "title": "Customs Administration of Serbia: Tourists FAQ",
      "kind": "official"
     }
    ],
@@ -89189,6 +89829,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.customs.rule-allowance-minors",
+   "place": "Uruguay",
+   "topic": "customs",
+   "claim": "Uruguay’s Dirección Nacional de Aduanas says traveller allowances are individual and non-transferable, and passengers under 18 receive 50% of the applicable allowance.",
+   "value": {
+    "text": "Allowances personal; under-18s get 50%"
+   },
+   "sources": [
+    {
+     "url": "https://www.aduanas.gub.uy/innovaportal/v/27659/1/innova.front/franquicia-turista.html",
+     "title": "Direccion Nacional de Aduanas de Uruguay: Franquicia Turista",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
