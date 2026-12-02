@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4637,
+ "count": 4675,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -3252,6 +3252,146 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bs.customs.alcohol",
+   "place": "The Bahamas",
+   "topic": "customs",
+   "claim": "Adult travellers to the Bahamas have a duty-free allowance of one quart of spirits and one quart of wine.",
+   "value": {
+    "text": "1 quart spirits + 1 quart wine (adults)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bahamascustoms.gov.bs/visitor-info/arriving/",
+     "title": "Bahamas Customs Department: Arriving",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bs.customs.tobacco",
+   "place": "The Bahamas",
+   "topic": "customs",
+   "claim": "Adult travellers to the Bahamas may bring tobacco up to one pound, or 200 cigarettes, or 50 cigars, duty-free.",
+   "value": {
+    "text": "200 cigarettes or 50 cigars (adults)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bahamascustoms.gov.bs/visitor-info/arriving/",
+     "title": "Bahamas Customs Department: Arriving",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bs.customs.goods-allowance",
+   "place": "The Bahamas",
+   "topic": "customs",
+   "claim": "Visitors to the Bahamas are entitled to a $100 exemption per trip on dutiable articles in accompanied baggage.",
+   "value": {
+    "text": "$100 per trip"
+   },
+   "sources": [
+    {
+     "url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+     "title": "Bahamas Customs Department: General traveler's questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bs.customs.cash-declaration",
+   "place": "The Bahamas",
+   "topic": "customs",
+   "claim": "Anyone carrying cash or negotiable instruments equivalent to $10,000 or more into the Bahamas must declare it.",
+   "value": {
+    "text": "Declare $10,000+"
+   },
+   "sources": [
+    {
+     "url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+     "title": "Bahamas Customs Department: General traveler's questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bh.customs.alcohol",
+   "place": "Bahrain",
+   "topic": "customs",
+   "claim": "Travellers aged 18 and over entering Bahrain may bring 3 litres of alcoholic beverages and 12 beer cans duty-free, for personal use and not by frequent flyers bringing goods regularly.",
+   "value": {
+    "text": "3 L alcohol + 12 beer cans (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.bh/en/duty-free-purchases",
+     "title": "Bahrain Customs: Duty-Free Allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bh.customs.tobacco",
+   "place": "Bahrain",
+   "topic": "customs",
+   "claim": "Travellers aged 18 and over entering Bahrain may bring 400 cigarettes, or the equivalent of 250 grams of tobacco, or 400 nicotine pouches, plus 50 cigars, duty-free.",
+   "value": {
+    "text": "400 cigarettes or 250 g (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.bh/en/duty-free-purchases",
+     "title": "Bahrain Customs: Duty-Free Allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bh.customs.goods-allowance",
+   "place": "Bahrain",
+   "topic": "customs",
+   "claim": "Bahrain exempts personal effects and gifts carried by travellers whose value does not exceed BD 300, if not of a commercial character.",
+   "value": {
+    "text": "BD 300"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.bh/en/duty-free-purchases",
+     "title": "Bahrain Customs: Duty-Free Allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -8021,6 +8161,68 @@
    "pages": []
   },
   {
+   "id": "ca.banff.reserve-fee",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Banff National Park daily admission is C$12.25 per adult and youth 17 and under are free.",
+   "value": {
+    "text": "C$12.25 adult/day; youth free"
+   },
+   "sources": [
+    {
+     "url": "https://www.parkscanada.gc.ca/en/pn-np/ab/banff/visit/tarifs-fees",
+     "title": "Parks Canada: Banff fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Banff National Park",
+   "pages": []
+  },
+  {
+   "id": "ca.banff.reserve-fee-shuttle",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parks Canada Lake Louise and Moraine Lake shuttle adds a reservation fee of C$3.50 online.",
+   "value": {
+    "text": "C$3.50 booking fee online"
+   },
+   "sources": [
+    {
+     "url": "https://www.parkscanada.gc.ca/en/pn-np/ab/banff/visit/tarifs-fees",
+     "title": "Parks Canada: Banff fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Lake Louise shuttle",
+   "pages": []
+  },
+  {
+   "id": "ca.customs.food",
+   "place": "Canada",
+   "topic": "customs",
+   "claim": "Visitors to Canada must declare all food, plant and animal products on arrival; undeclared items can be seized and a penalty of up to $1,300 applies.",
+   "value": {
+    "text": "Declare all food, plants, animals"
+   },
+   "sources": [
+    {
+     "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html",
+     "title": "Canada Border Services Agency: What visitors can bring into Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -9161,6 +9363,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "co.customs.cash-declaration",
+   "place": "Colombia",
+   "topic": "customs",
+   "claim": "Travellers entering Colombia with cash, currency or negotiable instruments above USD 10,000 or the equivalent must complete DIAN Form 530 on arrival.",
+   "value": {
+    "text": "Declare over USD 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+     "title": "DIAN: Declaración de viajeros (Formulario 530)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -12796,6 +13018,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.customs.food",
+   "place": "European Union",
+   "topic": "customs",
+   "claim": "Arriving in the EU from a non-EU country, travellers may not bring meat or dairy products; limited fruit, vegetables, eggs, honey and fish are allowed, and undeclared meat or dairy is confiscated and may bring a fine.",
+   "value": {
+    "text": "No meat or dairy from non-EU"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
+     "title": "Your Europe: Taking animal products, food or plants with you in the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -19304,6 +19546,27 @@
    "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "Campus France is the French public agency for international study; figure tied to a 2026 decree, confirm with the consulate handling the application.",
+   "pages": []
+  },
+  {
+   "id": "fr.sainte-chapelle.reserve-fee",
+   "place": "France",
+   "topic": "place",
+   "claim": "Sainte-Chapelle admission is EUR 22, free for EU residents under 26.",
+   "value": {
+    "text": "22 EUR; free for EU residents under 26"
+   },
+   "sources": [
+    {
+     "url": "https://www.sainte-chapelle.fr/en",
+     "title": "Sainte-Chapelle official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Sainte-Chapelle",
    "pages": []
   },
   {
@@ -32045,6 +32308,27 @@
    "checked": "2026-12-02",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.cliffs-of-moher.reserve-reservation",
+   "place": "Ireland",
+   "topic": "place",
+   "claim": "Cliffs of Moher advertises up to 45% off peak when booked ahead online.",
+   "value": {
+    "text": "Book-ahead discount up to 45% off peak"
+   },
+   "sources": [
+    {
+     "url": "https://www.cliffsofmoher.ie/your-visit/visiting-the-cliffs/admission-rates-and-opening-hours/",
+     "title": "Cliffs of Moher Experience",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Cliffs of Moher",
    "pages": []
   },
   {
@@ -50418,6 +50702,48 @@
    "pages": []
   },
   {
+   "id": "jp.himeji-castle.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Himeji Castle admission is 2,500 yen for adults 18 and over, and under-18s enter free.",
+   "value": {
+    "text": "2,500 yen adults 18+; under 18 free"
+   },
+   "sources": [
+    {
+     "url": "https://www.himejicastle.jp/en/",
+     "title": "Himeji Castle official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Himeji Castle",
+   "pages": []
+  },
+  {
+   "id": "jp.tokyo-skytree.reserve-fee",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Tokyo Skytree Tembo Deck tickets start at JPY 1,800 for adults, with a 500-yen counter surcharge per ticket.",
+   "value": {
+    "text": "From JPY 1,800 adult; +500 yen at counter"
+   },
+   "sources": [
+    {
+     "url": "https://www.tokyo-skytree.jp/en/ticket/",
+     "title": "Tokyo Skytree: tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Tokyo Skytree",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -50433,6 +50759,27 @@
     }
    ],
    "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Petra",
+   "pages": []
+  },
+  {
+   "id": "jo.petra.reserve-fee",
+   "place": "Jordan",
+   "topic": "place",
+   "claim": "Petra one-day entry costs 50 JD for visitors staying in Jordan and 90 JD for non-accommodated one-day visitors.",
+   "value": {
+    "text": "50 JD (staying in Jordan); 90 JD day visitors"
+   },
+   "sources": [
+    {
+     "url": "https://www.visitpetra.jo/en/Petrafees",
+     "title": "Visit Petra: fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "",
    "site": "Petra",
@@ -50456,6 +50803,46 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "Mission pages, not the Directorate of Veterinary Services; confirm with Kenyan authorities.",
+   "pages": []
+  },
+  {
+   "id": "ke.customs.tobacco",
+   "place": "Kenya",
+   "topic": "customs",
+   "claim": "Kenya's duty-free limit on cigarettes, cigars, cheroots, cigarillos, tobacco and snuff is 250 grams in total.",
+   "value": {
+    "text": "250 g tobacco"
+   },
+   "sources": [
+    {
+     "url": "https://www.kra.go.ke/helping-tax-payers/faqs/passenger-terminal-clearance-in-kenya",
+     "title": "Kenya Revenue Authority: Passenger Terminal Clearance in Kenya",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "KRA's customs handbook ties the allowance to passengers aged 18 and over.",
+   "pages": []
+  },
+  {
+   "id": "ke.customs.cash-declaration",
+   "place": "Kenya",
+   "topic": "customs",
+   "claim": "On arrival in Kenya, currency of USD 10,000 and above or its equivalent must be declared.",
+   "value": {
+    "text": "Declare USD 10,000+"
+   },
+   "sources": [
+    {
+     "url": "https://www.kra.go.ke/helping-tax-payers/faqs/passenger-terminal-clearance-in-kenya",
+     "title": "Kenya Revenue Authority: Passenger Terminal Clearance in Kenya",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -52539,6 +52926,31 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.customs.medicines",
+   "place": "South Korea",
+   "topic": "customs",
+   "claim": "Anyone, including foreign visitors, entering Korea with medicines that contain controlled substances (narcotic or psychoactive drugs) must obtain a permit from the Ministry of Food and Drug Safety first; Korea Customs also lists medicines that may be misused or abused among prohibited goods.",
+   "value": {
+    "text": "Controlled-substance medicines need MFDS permit"
+   },
+   "sources": [
+    {
+     "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669",
+     "title": "Ministry of Food and Drug Safety: Self Treatment Narcotics Bring in Permit",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?mi=8069&cntntsId=2743",
+     "title": "Korea Customs Service: Customs clearance procedure for passenger belongings",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -60998,6 +61410,27 @@
    "pages": []
   },
   {
+   "id": "no.preikestolen.reserve-fee",
+   "place": "Norway",
+   "topic": "place",
+   "claim": "Parking at Preikestolen BaseCamp costs NOK 275 for more than 2 hours, paid after the hike.",
+   "value": {
+    "text": "NOK 275 parking (over 2 h)"
+   },
+   "sources": [
+    {
+     "url": "https://www.preikestolen.no/en/",
+     "title": "Preikestolen Foundation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Preikestolen",
+   "pages": []
+  },
+  {
    "id": "om.customs.tobacco",
    "place": "Oman",
    "topic": "customs",
@@ -62854,6 +63287,66 @@
    ]
   },
   {
+   "id": "sc.customs.alcohol",
+   "place": "Seychelles",
+   "topic": "customs",
+   "claim": "Passengers aged 18 and over entering Seychelles may bring 2 litres of drinks up to 16% alcohol and 2 litres of drinks above 16% alcohol duty-free.",
+   "value": {
+    "text": "2 L + 2 L (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://src.gov.sc/customs-and-excises/",
+     "title": "Seychelles Revenue Commission: Customs and Excises",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.customs.tobacco",
+   "place": "Seychelles",
+   "topic": "customs",
+   "claim": "Passengers aged 18 and over entering Seychelles may bring 250 grams of tobacco product or 200 cigarettes duty-free.",
+   "value": {
+    "text": "200 cigarettes or 250 g (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://src.gov.sc/customs-and-excises/",
+     "title": "Seychelles Revenue Commission: Customs and Excises",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.customs.goods-allowance",
+   "place": "Seychelles",
+   "topic": "customs",
+   "claim": "Passengers aged 18 and over entering Seychelles have SCR 15,000 of other goods duty-free, including one tablet, phone or laptop.",
+   "value": {
+    "text": "SCR 15,000 (18+)"
+   },
+   "sources": [
+    {
+     "url": "https://src.gov.sc/customs-and-excises/",
+     "title": "Seychelles Revenue Commission: Customs and Excises",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "sg.euromonitor-2025",
    "place": "Singapore",
    "topic": "stat",
@@ -64562,6 +65055,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.customs.medicines",
+   "place": "Singapore",
+   "topic": "customs",
+   "claim": "Visitors to Singapore may bring up to a 3-month supply of personal medicine without prior approval if it is prescribed to them, is not prohibited and contains no controlled substance; imports above 3 months are not allowed and nicotine replacement products obtained abroad are banned.",
+   "value": {
+    "text": "3-month supply; carry prescription"
+   },
+   "sources": [
+    {
+     "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/",
+     "title": "Health Sciences Authority: Travelling with medications to Singapore",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -69130,6 +69643,26 @@
    "pages": []
   },
   {
+   "id": "lk.customs.tobacco",
+   "place": "Sri Lanka",
+   "topic": "customs",
+   "claim": "Sri Lanka Customs does not allow cigarettes, cigars, beedies or snuff to be imported as personal baggage, accompanied or unaccompanied.",
+   "value": {
+    "text": "Tobacco not allowed in baggage"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/",
+     "title": "Sri Lanka Customs: Passenger Services Directorate",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "se.stockholm.no-tourist-tax",
    "place": "Sweden",
    "topic": "tax",
@@ -71287,6 +71820,27 @@
    "pages": []
   },
   {
+   "id": "ch.jungfraujoch.reserve-reservation",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "A paid seat reservation (CHF 10) is recommended for the Jungfraujoch trip in good weather.",
+   "value": {
+    "text": "CHF 10 guaranteed seat, recommended"
+   },
+   "sources": [
+    {
+     "url": "https://www.jungfrau.ch/en-gb/jungfraujoch-top-of-europe/",
+     "title": "Jungfrau Railways: Jungfraujoch",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Jungfraujoch",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -72511,6 +73065,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.customs.food",
+   "place": "Taiwan",
+   "topic": "customs",
+   "claim": "Taiwan Customs says almost all meat products from land animals may not be carried into Taiwan; undeclared meat draws a fine of NT$10,000 to NT$1,000,000 and pork products from ASF-affected areas NT$200,000 for a first violation, whatever the nationality.",
+   "value": {
+    "text": "Meat banned; pork fine NT$200,000"
+   },
+   "sources": [
+    {
+     "url": "https://web.customs.gov.tw/en/singlehtml/3457?cntId=cus16_178818_3457",
+     "title": "Taiwan Customs Administration: food products allowed into Taiwan (African swine fever)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -75090,6 +75664,27 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.hagia-sophia.reserve-fee",
+   "place": "Türkiye",
+   "topic": "place",
+   "claim": "Hagia Sophia charges foreign visitors a EUR 25 ticket, and museum passes are not valid.",
+   "value": {
+    "text": "25 EUR; museum passes not valid"
+   },
+   "sources": [
+    {
+     "url": "https://muze.gen.tr/muze-detay/ayasofya",
+     "title": "Turkey Ministry of Culture: Hagia Sophia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Hagia Sophia",
    "pages": []
   },
   {
@@ -98102,6 +98697,195 @@
    "recheck_days": 90,
    "note": "",
    "city": "Miami Beach",
+   "pages": []
+  },
+  {
+   "id": "us.muir-woods.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Muir Woods National Monument requires a parking reservation made online before you drive in.",
+   "value": {
+    "text": "Parking reservation required, booked online ahead"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/muwo/planyourvisit/know-before-you-go.htm",
+     "title": "NPS: Muir Woods know before you go",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Muir Woods",
+   "pages": []
+  },
+  {
+   "id": "us.muir-woods.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Muir Woods entrance costs US$15 per person aged 16 and over, and the parking or shuttle reservation fee is separate.",
+   "value": {
+    "text": "US$15 per person (16+); reservation fee separate"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/muwo/planyourvisit/fees.htm",
+     "title": "NPS: Muir Woods fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Muir Woods",
+   "pages": []
+  },
+  {
+   "id": "us.haleakala.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Haleakala National Park sunrise needs a reservation on recreation.gov, bookable up to 60 days ahead.",
+   "value": {
+    "text": "Sunrise reservation, up to 60 days ahead"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/hale/planyourvisit/sunrise.htm",
+     "title": "NPS: Haleakala sunrise",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Haleakala sunrise",
+   "pages": []
+  },
+  {
+   "id": "us.haleakala.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Haleakala sunrise reservation costs US$1.00 per vehicle entering from 3:00 a.m. to 7:00 a.m.",
+   "value": {
+    "text": "US$1.00 per vehicle, 3-7 a.m."
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/hale/planyourvisit/fees.htm",
+     "title": "NPS: Haleakala fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Haleakala sunrise",
+   "pages": []
+  },
+  {
+   "id": "us.diamond-head.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Diamond Head State Monument requires entry and parking reservations for non-residents.",
+   "value": {
+    "text": "Non-resident entry and parking reservations required"
+   },
+   "sources": [
+    {
+     "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+     "title": "Hawaii DLNR: Diamond Head State Monument",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Diamond Head",
+   "pages": []
+  },
+  {
+   "id": "us.diamond-head.reserve-fee",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Diamond Head charges non-Hawaii residents US$5 each and US$10 per non-commercial vehicle.",
+   "value": {
+    "text": "US$5 per person, US$10 per vehicle (non-residents)"
+   },
+   "sources": [
+    {
+     "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+     "title": "Hawaii DLNR: Diamond Head State Monument",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Diamond Head",
+   "pages": []
+  },
+  {
+   "id": "us.haena.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Haena State Park on Kauai requires entry and parking reservations.",
+   "value": {
+    "text": "Entry and parking reservation required"
+   },
+   "sources": [
+    {
+     "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/",
+     "title": "Hawaii DLNR: Haena State Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Haena State Park",
+   "pages": []
+  },
+  {
+   "id": "us.waianapanapa.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Waianapanapa State Park on Maui requires parking and entry reservations; non-residents pay US$5 each and US$10 per vehicle.",
+   "value": {
+    "text": "Reservation required; US$5 person, US$10 vehicle"
+   },
+   "sources": [
+    {
+     "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/",
+     "title": "Hawaii DLNR: Waianapanapa State Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Waianapanapa",
+   "pages": []
+  },
+  {
+   "id": "us.statue-of-liberty.reserve-reservation",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Statue of Liberty pedestal and crown access must be bought in advance because tickets are limited.",
+   "value": {
+    "text": "Pedestal and crown tickets: advance purchase only"
+   },
+   "sources": [
+    {
+     "url": "https://www.nps.gov/stli/planyourvisit/index.htm",
+     "title": "NPS: Statue of Liberty plan your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "site": "Statue of Liberty crown",
    "pages": []
   },
   {
