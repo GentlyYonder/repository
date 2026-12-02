@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4465,
+ "count": 4637,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -1898,6 +1898,109 @@
    "pages": []
   },
   {
+   "id": "au.western-australia.str-registration",
+   "place": "Australia",
+   "topic": "str",
+   "claim": "In Western Australia, residential premises rented for periods of less than 3 months must be registered on the State Short-Term Rental Accommodation Register.",
+   "value": {
+    "text": "Register if rented under 3 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.wa.gov.au/organisation/department-of-local-government-industry-regulation-and-safety/short-term-rental-accommodation-register-frequently-asked-questions",
+     "title": "WA Government: STRA Register FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Perth",
+   "pages": []
+  },
+  {
+   "id": "au.western-australia.str-cap",
+   "place": "Australia",
+   "topic": "str",
+   "claim": "In Western Australia, a registered short-term rental can take bookings for up to 90 non-consecutive nights in 12 months without local development approval.",
+   "value": {
+    "text": "90 non-consecutive nights without approval"
+   },
+   "sources": [
+    {
+     "url": "https://www.planning.wa.gov.au/planning-reform/short-term-rental-accommodation-planning-reforms",
+     "title": "WA Planning: STRA planning reforms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Perth",
+   "pages": []
+  },
+  {
+   "id": "au.victoria.str-rule-levy-scope",
+   "place": "Australia",
+   "topic": "str",
+   "claim": "In Victoria, the 7.5% short stay levy applies to stays of less than 28 consecutive days; the booking platform pays it if booked through a platform, otherwise the host.",
+   "value": {
+    "text": "Levy on stays under 28 nights"
+   },
+   "sources": [
+    {
+     "url": "https://www.sro.vic.gov.au/owning-property/short-stay-levy/understanding-short-stay-levy",
+     "title": "State Revenue Office Victoria: Understanding the short stay levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Melbourne",
+   "pages": []
+  },
+  {
+   "id": "au.whv.age",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "The Australian Embassy in Japan says Japanese passport holders applying for the Working Holiday (subclass 417) visa must be at least 18 and not yet 31 when they lodge (Japanese applicants).",
+   "value": {
+    "text": "Japan: 18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://japan.embassy.gov.au/tkyo/info_faq.html",
+     "title": "Australian Embassy Japan: Working Holiday visa FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.whv.funds",
+   "place": "Australia",
+   "topic": "visa-long",
+   "claim": "The Australian Embassy in Japan says the Working Holiday (subclass 417) visa usually requires about AUD5,000 for the initial stay plus onward fare (Japanese applicants page).",
+   "value": {
+    "text": "About AUD 5,000 + onward fare"
+   },
+   "sources": [
+    {
+     "url": "https://japan.embassy.gov.au/tkyo/info_faq.html",
+     "title": "Australian Embassy Japan: Working Holiday visa FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -3011,6 +3114,68 @@
    "pages": []
   },
   {
+   "id": "at.salzburg.str-registration",
+   "place": "Austria",
+   "topic": "str",
+   "claim": "In the City of Salzburg, every accommodation provider must notify the city and is entered in the accommodation register with a registration number.",
+   "value": {
+    "text": "Notify city; register number per address"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-salzburg.at/unterkunftsregister",
+     "title": "City of Salzburg: Accommodation register",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Salzburg",
+   "pages": []
+  },
+  {
+   "id": "at.salzburg.str-cap",
+   "place": "Austria",
+   "topic": "str",
+   "claim": "In the City of Salzburg, flats may in principle be used for tourist purposes and listed online only with building authority approval.",
+   "value": {
+    "text": "Tourist use needs building authority approval"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-salzburg.at/wohnungsanbieter",
+     "title": "City of Salzburg: Housing misuse",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Salzburg",
+   "pages": []
+  },
+  {
+   "id": "at.study.funds",
+   "place": "Austria",
+   "topic": "visa-long",
+   "claim": "The Austrian Consulate General Hong Kong lists proof of living costs of EUR 703.58/month under 24 and EUR 1,273.99/month from age 24 (as of 2025).",
+   "value": {
+    "text": "EUR 703.58 (under 24) / EUR 1,273.99 (24+) per month, 2025"
+   },
+   "sources": [
+    {
+     "url": "https://www.bmeia.gv.at/en/austrian-general-consulate-hongkong/travels-to-austria/studying-in-austria",
+     "title": "Austrian Consulate General Hong Kong: Studying in Austria",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Page marks the figures as of 2025; amounts are indexed yearly, recheck.",
+   "pages": []
+  },
+  {
    "id": "bs.departure-tax",
    "place": "The Bahamas",
    "topic": "tax",
@@ -3767,6 +3932,48 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "visit.brussels is the Brussels-Capital Region tourism agency.",
+   "pages": []
+  },
+  {
+   "id": "be.brussels.str-registration",
+   "place": "Be",
+   "topic": "str",
+   "claim": "In the Brussels-Capital Region, renting a room, flat or house for 1 night to 90 consecutive days requires a registration number before starting.",
+   "value": {
+    "text": "Registration number before first booking"
+   },
+   "sources": [
+    {
+     "url": "https://be.brussels/en/entrepreneurship-innovation/doing-business-brussels/licences-authorizations-and-access-profession/registering-tourist-accommodation",
+     "title": "Brussels Economy and Employment: Registering a tourist accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Brussels",
+   "pages": []
+  },
+  {
+   "id": "be.brussels.str-penalty",
+   "place": "Be",
+   "topic": "str",
+   "claim": "In the Brussels-Capital Region, new tourist accommodation must be registered for the regional tax within 31 days of opening, or a EUR 1,000 fine per unit may apply.",
+   "value": {
+    "text": "EUR 1,000 per unit for late tax registration"
+   },
+   "sources": [
+    {
+     "url": "https://be.brussels/en/taxes-finances/taxes/taxes-businesses-and-professional-activities/regional-tax-tourist-accommodation-establishments",
+     "title": "Brussels Taxation: Regional tax on tourist accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Brussels",
    "pages": []
   },
   {
@@ -7731,6 +7938,89 @@
    "pages": []
   },
   {
+   "id": "ca.ottawa.str-registration",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Ottawa, short-term rental hosts need a city host permit for their principal residence, costing $116 for two years.",
+   "value": {
+    "text": "Host permit, $116 for 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://ottawa.ca/en/business/permits-and-licences/short-term-rentals/requirements-short-term-rental-host",
+     "title": "City of Ottawa: Requirements for a short-term rental host",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Ottawa",
+   "pages": []
+  },
+  {
+   "id": "ca.victoria.str-cap",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Victoria, BC, a licensed host who is away may rent the entire unit for no more than 160 nights in a calendar year.",
+   "value": {
+    "text": "160 nights a year when host is away"
+   },
+   "sources": [
+    {
+     "url": "https://www.victoria.ca/building-business/business-licensing/short-term-rentals",
+     "title": "City of Victoria: Short-term rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Victoria",
+   "pages": []
+  },
+  {
+   "id": "ca.victoria.str-registration",
+   "place": "Canada",
+   "topic": "str",
+   "claim": "In Victoria, BC, a short-term rental business licence costs $150.",
+   "value": {
+    "text": "Business licence $150"
+   },
+   "sources": [
+    {
+     "url": "https://www.victoria.ca/building-business/business-licensing/short-term-rentals",
+     "title": "City of Victoria: Short-term rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Victoria",
+   "pages": []
+  },
+  {
+   "id": "ca.whv.fee",
+   "place": "Canada",
+   "topic": "visa-long",
+   "claim": "Canada's immigration department says there are no fees to submit a profile to an International Experience Canada pool, but fees apply when the work permit application is submitted, and Working Holiday participants also pay the open work permit holder fee.",
+   "value": {
+    "text": "No pool fee; permit fees apply later"
+   },
+   "sources": [
+    {
+     "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=858&top=25",
+     "title": "IRCC Help Centre: cost of International Experience Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -9092,6 +9382,86 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Rental firms may ask for more.",
+   "pages": []
+  },
+  {
+   "id": "cr.pets.rabies",
+   "place": "Costa Rica",
+   "topic": "pets",
+   "claim": "SENASA (Ministry of Agriculture) says dogs and cats over three months old must have a rabies vaccination valid on entry; examination by a vet within two weeks before travel and parasite treatment within 15 days.",
+   "value": {
+    "text": "Rabies vaccine if over 3 months old"
+   },
+   "sources": [
+    {
+     "url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
+     "title": "SENASA Costa Rica: health requirements for importing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cr.pets.documents",
+   "place": "Costa Rica",
+   "topic": "pets",
+   "claim": "SENASA requires an Official Health Certificate (international veterinary certificate) issued by the competent authority of the origin country, with vaccine dates, brand, lot number and validity.",
+   "value": {
+    "text": "Official health certificate"
+   },
+   "sources": [
+    {
+     "url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
+     "title": "SENASA Costa Rica: health requirements for importing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cr.pets.arrival",
+   "place": "Costa Rica",
+   "topic": "pets",
+   "claim": "For a pet shipped as cargo, a prior import permit must be obtained through a customs agency; non-compliant pets are refused and returned to the origin country.",
+   "value": {
+    "text": "Cargo pets need prior import permit"
+   },
+   "sources": [
+    {
+     "url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
+     "title": "SENASA Costa Rica: health requirements for importing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cr.pets.microchip",
+   "place": "Costa Rica",
+   "topic": "pets",
+   "claim": "SENASA Resolution SENASA-DCA-R007-2026 makes microchip identification mandatory for dogs and cats entering, transiting or leaving Costa Rica from 24 February 2027; officials scan chips at border inspection posts.",
+   "value": {
+    "text": "Microchip mandatory from 24 Feb 2027"
+   },
+   "sources": [
+    {
+     "url": "https://mag.go.cr/senasa-establece-identificacion-mediante-microchip-para-perros-y-gatos-que-ingresen-transiten-o-salgan-del-pais/",
+     "title": "MAG Costa Rica: SENASA microchip identification for dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "The same page also says 25 February 2027 in one sentence; confirm exact date with SENASA.",
    "pages": []
   },
   {
@@ -11118,6 +11488,26 @@
    "pages": []
   },
   {
+   "id": "cz.study.fee",
+   "place": "Czechia",
+   "topic": "visa-long",
+   "claim": "The Czech Ministry of Foreign Affairs fee schedule on an embassy page lists CZK 2,500 for a type D long-term visa.",
+   "value": {
+    "text": "CZK 2,500 (type D long-term visa)"
+   },
+   "sources": [
+    {
+     "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/visa_fee_schedule/index.html",
+     "title": "Czech Ministry of Foreign Affairs (embassy page): Visa Fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Embassy fee page; some posts charge different amounts or exempt study applicants.",
+   "pages": []
+  },
+  {
    "id": "dk.copenhagen.tourist-tax.none",
    "place": "Denmark",
    "topic": "tax",
@@ -12004,6 +12394,66 @@
    "pages": []
   },
   {
+   "id": "dk.study.fee",
+   "place": "Denmark",
+   "topic": "visa-long",
+   "claim": "The Danish Agency for International Recruitment and Integration lists a processing fee of DKK 3,060 for the student residence permit.",
+   "value": {
+    "text": "DKK 3,060"
+   },
+   "sources": [
+    {
+     "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+     "title": "New to Denmark: Higher educational programmes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.study.funds",
+   "place": "Denmark",
+   "topic": "visa-long",
+   "claim": "New to Denmark states sufficient funds correspond to DKK 7,426 (2026 level) per month of study.",
+   "value": {
+    "text": "DKK 7,426/month (2026), up to 12 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.nyidanmark.dk/pl-PL/Words-and-concepts/SIRI/Self-support---SIRI",
+     "title": "New to Denmark: Financial self-support",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.study.work",
+   "place": "Denmark",
+   "topic": "visa-long",
+   "claim": "New to Denmark states a higher-education student's work permit allows 90 hours per month and full-time in summer months.",
+   "value": {
+    "text": "90 h/month, full-time Jun-Aug"
+   },
+   "sources": [
+    {
+     "url": "https://www.nyidanmark.dk/en-GB/Words%20and%20Concepts%20Front%20Page/SIRI/Warning%20-%20students%20illegal%20work",
+     "title": "New to Denmark: Warning for students working illegally",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ec.galapagos.reserve-fee",
    "place": "Ecuador",
    "topic": "place",
@@ -12287,6 +12737,66 @@
    "recheck_days": 90,
    "note": "",
    "pass": "Interrail / Eurail Global Pass",
+   "pages": []
+  },
+  {
+   "id": "eu.pets.arrival",
+   "place": "European Union",
+   "topic": "pets",
+   "claim": "A pet entering the EU from a non-EU country must pass through a travellers' point of entry designated by each EU country, and the owner must contact the competent authority there for documentary and identity checks.",
+   "value": {
+    "text": "Must use a designated travellers' point of entry"
+   },
+   "sources": [
+    {
+     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+     "title": "European Commission: Bringing a pet into the EU from a non-EU country",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.pets.rule-titer",
+   "place": "European Union",
+   "topic": "pets",
+   "claim": "A rabies antibody titration test (at least 0.5 IU/ml) is required, but the Commission says it is not required for pets from listed territories and third countries.",
+   "value": {
+    "text": "Titer needed unless origin is on the EU list"
+   },
+   "sources": [
+    {
+     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+     "title": "European Commission: Bringing a pet into the EU from a non-EU country",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.pets.documents-validity",
+   "place": "European Union",
+   "topic": "pets",
+   "claim": "The animal health certificate is valid for 10 days from issue until the documentary and identity checks at the travellers' point of entry.",
+   "value": {
+    "text": "Health certificate valid 10 days"
+   },
+   "sources": [
+    {
+     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+     "title": "European Commission: Bringing a pet into the EU from a non-EU country",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -13546,6 +14056,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fi.whv.length",
+   "place": "Finland",
+   "topic": "visa-long",
+   "claim": "Finland's foreign ministry page for Australia says Australian and New Zealand citizens are permitted to reside in Finland for 12 months under the working holiday agreements.",
+   "value": {
+    "text": "12 months (AU, NZ)"
+   },
+   "sources": [
+    {
+     "url": "https://finlandabroad.fi/web/aus/working-holiday",
+     "title": "Finland Abroad (Australia): Working Holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -18757,6 +19287,26 @@
    "pages": []
   },
   {
+   "id": "fr.study.funds",
+   "place": "France",
+   "topic": "visa-long",
+   "claim": "Campus France USA states the French government threshold for student visa resources is 877.50 euros per month.",
+   "value": {
+    "text": "EUR 877.50/month"
+   },
+   "sources": [
+    {
+     "url": "https://www.usa.campusfrance.org/guidance-for-student-visa-applicants",
+     "title": "Campus France USA: Guidance for Student Visa Applicants",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Campus France is the French public agency for international study; figure tied to a 2026 decree, confirm with the consulate handling the application.",
+   "pages": []
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -21960,6 +22510,69 @@
    "pages": []
   },
   {
+   "id": "de.cologne.str-cap",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Cologne, letting housing short-term for up to 90 days a year needs no permit but must be notified before starting.",
+   "value": {
+    "text": "90 days a year, notify first"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-koeln.de/artikel/62031/index.html",
+     "title": "City of Cologne: Housing protection and misuse ban",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Cologne",
+   "pages": []
+  },
+  {
+   "id": "de.cologne.str-registration",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Cologne, short-term letting of housing is notified online and gets a housing identity number (Wohnraum-Identitätsnummer) since 1 July 2022.",
+   "value": {
+    "text": "Housing identity number via online notice"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-koeln.de/artikel/62031/index.html",
+     "title": "City of Cologne: Housing protection and misuse ban",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Cologne",
+   "pages": []
+  },
+  {
+   "id": "de.cologne.str-penalty",
+   "place": "Germany",
+   "topic": "str",
+   "claim": "In Cologne, short-term letting of housing without the notice and identity number is an administrative offence that can be fined.",
+   "value": {
+    "text": "Administrative offence, fine possible"
+   },
+   "sources": [
+    {
+     "url": "https://www.stadt-koeln.de/artikel/62031/index.html",
+     "title": "City of Cologne: Housing protection and misuse ban",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Cologne",
+   "pages": []
+  },
+  {
    "id": "gr.climate-fee-rates",
    "place": "Greece",
    "topic": "tax",
@@ -25112,6 +25725,248 @@
    "pages": []
   },
   {
+   "id": "hk.hong-kong.str-registration",
+   "place": "Hong Kong",
+   "topic": "str",
+   "claim": "In Hong Kong, premises offering sleeping accommodation for a fee for stays of less than 28 consecutive days need a hotel or guesthouse licence before operating.",
+   "value": {
+    "text": "Licence needed for stays under 28 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.had.gov.hk/en/public_services/licensing/hotels.htm",
+     "title": "Home Affairs Department: Hotels and Guesthouses",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Hong Kong",
+   "pages": []
+  },
+  {
+   "id": "hk.hong-kong.str-penalty",
+   "place": "Hong Kong",
+   "topic": "str",
+   "claim": "In Hong Kong, running an unlicensed hotel or guesthouse carries a maximum fine of HK$500,000 and 3 years' imprisonment under the 2020 amendments.",
+   "value": {
+    "text": "Up to HK$500,000 fine and 3 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.hadla.gov.hk/en/licensing_matters/hotels/faq.php",
+     "title": "Office of the Licensing Authority: Hotels and Guesthouses FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Hong Kong",
+   "pages": []
+  },
+  {
+   "id": "hk.study.funds",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "The Immigration Department entry arrangement for study requires the applicant to meet course fees and living costs without working.",
+   "value": {
+    "text": "Must cover fees and living costs without working"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+     "title": "Hong Kong Immigration Department: Study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.study.work",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "The Immigration Department lists part-time on-campus employment for eligible non-local students for not more than 20 hours per week.",
+   "value": {
+    "text": "20 h/week on campus (eligible students)"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+     "title": "Hong Kong Immigration Department: Study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.study.length",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "The Immigration Department states a maximum stay of six years upon entry for full-time post-secondary study.",
+   "value": {
+    "text": "Up to 6 years, in line with programme"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+     "title": "Hong Kong Immigration Department: Study",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.whv.age",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "Hong Kong's Immigration Department says passport holders aged between 18 and 30 of the participating countries may join its Working Holiday Scheme.",
+   "value": {
+    "text": "18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/working_holiday_scheme.html",
+     "title": "ImmD: Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.whv.length",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "Hong Kong's Immigration Department says a Working Holiday visa holder may stay for not more than 12 months, and extensions are not normally considered.",
+   "value": {
+    "text": "Up to 12 months"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/working_holiday_scheme.html",
+     "title": "ImmD: Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.whv.fee",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "Hong Kong's Immigration Department says working holiday visas issued to Irish, Japanese and Korean citizens are free of charge; this page's fee notes name no other nationality.",
+   "value": {
+    "text": "Free for Irish, Japanese, Korean citizens"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/working_holiday_scheme.html",
+     "title": "ImmD: Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.whv.funds",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "Hong Kong's Immigration Department sets the financial proof by nationality, for example not less than HK$15,000 for Canadian citizens and HK$25,000 for French citizens.",
+   "value": {
+    "text": "HK$14,000 to HK$25,000 by nationality"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/working_holiday_scheme.html",
+     "title": "ImmD: Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.whv.eligibility",
+   "place": "Hong Kong",
+   "topic": "visa-long",
+   "claim": "Hong Kong's Immigration Department lists 13 partner countries with annual quotas, applications approved first-come first-served.",
+   "value": {
+    "text": "13 partner countries, annual quotas"
+   },
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/working_holiday_scheme.html",
+     "title": "ImmD: Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.pets.documents",
+   "place": "Hong Kong",
+   "topic": "pets",
+   "claim": "AFCD says the animal health certificate must be issued by a government vet, or by a registered vet and endorsed by one, not more than 7 days before export, and must show the microchip number.",
+   "value": {
+    "text": "Health certificate within 7 days of export"
+   },
+   "sources": [
+    {
+     "url": "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc_Group_IIIa.html",
+     "title": "Hong Kong AFCD: importing dogs and cats (Group IIIA)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.pets.arrival",
+   "place": "Hong Kong",
+   "topic": "pets",
+   "claim": "AFCD says a dog or cat flown to Hong Kong must travel as manifested cargo by the fastest, most direct route.",
+   "value": {
+    "text": "By air as manifested cargo"
+   },
+   "sources": [
+    {
+     "url": "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc_Group_IIIa.html",
+     "title": "Hong Kong AFCD: importing dogs and cats (Group IIIA)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "chains.hilton.third-party-no-points",
    "place": "Hotel chains",
    "topic": "price",
@@ -26372,6 +27227,27 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "hu.budapest.str-penalty",
+   "place": "Hungary",
+   "topic": "str",
+   "claim": "In Hungary, including Budapest, the local notary can ban an accommodation that is not in the register or not registered in NTAK and impose a fine.",
+   "value": {
+    "text": "Notary can ban operation and fine"
+   },
+   "sources": [
+    {
+     "url": "https://info.ntak.hu/szallas",
+     "title": "NTAK: Accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Budapest",
    "pages": []
   },
   {
@@ -28702,6 +29578,46 @@
    "pages": []
   },
   {
+   "id": "is.pets.arrival",
+   "place": "Iceland",
+   "topic": "pets",
+   "claim": "MAST says all pets must arrive at Keflavik Airport; arrival by ferry is not permitted.",
+   "value": {
+    "text": "Only via Keflavik Airport"
+   },
+   "sources": [
+    {
+     "url": "https://www.mast.is/en/import-export/import-of-live-animals",
+     "title": "Icelandic Food and Veterinary Authority (MAST): import of live animals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.pets.rabies",
+   "place": "Iceland",
+   "topic": "pets",
+   "claim": "MAST sets rabies vaccination and an antibody test by country category; importers are advised to do them in good time as certificates can take 2 to 3 weeks to arrive.",
+   "value": {
+    "text": "Rabies rules depend on country category"
+   },
+   "sources": [
+    {
+     "url": "https://www.mast.is/en/import-export/import-of-live-animals",
+     "title": "Icelandic Food and Veterinary Authority (MAST): import of live animals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "in.pets.rabies",
    "place": "India",
    "topic": "pets",
@@ -28803,6 +29719,66 @@
    "recheck_days": 90,
    "note": "",
    "site": "Taj Mahal",
+   "pages": []
+  },
+  {
+   "id": "in.pets.documents",
+   "place": "India",
+   "topic": "pets",
+   "claim": "AQCS India says for pets imported under the baggage rule (up to 2 dogs/cats), an official health certificate from the origin country is needed, the owner's name must match the ticket, and the owner must declare it is a bona fide pet.",
+   "value": {
+    "text": "Official health certificate; max 2 pets under baggage rule"
+   },
+   "sources": [
+    {
+     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage",
+     "title": "India AQCS: import of pet under baggage rule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Baggage-rule route only; other routes need a DGFT licence.",
+   "pages": []
+  },
+  {
+   "id": "in.pets.rule-rabies-window",
+   "place": "India",
+   "topic": "pets",
+   "claim": "AQCS says a dog (three months or older) and a cat must be vaccinated against rabies more than one month, but within 12 months, before embarkation.",
+   "value": {
+    "text": "Rabies: 1 to 12 months before embarkation"
+   },
+   "sources": [
+    {
+     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage",
+     "title": "India AQCS: import of pet under baggage rule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.pets.quarantine",
+   "place": "India",
+   "topic": "pets",
+   "claim": "AQCS says that in case of doubt the animal may be kept under quarantine observation, with final clearance after 30 days (re-import route).",
+   "value": {
+    "text": "Observation possible if in doubt"
+   },
+   "sources": [
+    {
+     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage",
+     "title": "India AQCS: import of pet under baggage rule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Statement is in the re-import section of the page.",
    "pages": []
   },
   {
@@ -29734,6 +30710,86 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.pets.documents",
+   "place": "Indonesia",
+   "topic": "pets",
+   "claim": "The Indonesian Quarantine Agency (Barantin, March 2026) says dogs and cats arriving from abroad need a health certificate from the competent authority of the origin country, a vaccination book and a rabies antibody titer result.",
+   "value": {
+    "text": "Health certificate, vaccine book, rabies titer"
+   },
+   "sources": [
+    {
+     "url": "https://karantinaindonesia.go.id/bali/berita/si-anabul-mau-ikut-mudik-begini-prosedur-karantinanya",
+     "title": "Indonesian Quarantine Agency: procedure for bringing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.pets.rabies",
+   "place": "Indonesia",
+   "topic": "pets",
+   "claim": "Barantin says the animal's rabies titer result must accompany the vaccination book for dogs and cats arriving from abroad.",
+   "value": {
+    "text": "Rabies titer result required"
+   },
+   "sources": [
+    {
+     "url": "https://karantinaindonesia.go.id/bali/berita/si-anabul-mau-ikut-mudik-begini-prosedur-karantinanya",
+     "title": "Indonesian Quarantine Agency: procedure for bringing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.pets.arrival",
+   "place": "Indonesia",
+   "topic": "pets",
+   "claim": "On arrival the owner must report and hand over the dog or cat and its papers to quarantine officers at the entry point (airport, port or land crossing); a prior-notice form must be filed online before leaving the origin country.",
+   "value": {
+    "text": "Report to quarantine on arrival; prior notice before departure"
+   },
+   "sources": [
+    {
+     "url": "https://karantinaindonesia.go.id/bali/berita/si-anabul-mau-ikut-mudik-begini-prosedur-karantinanya",
+     "title": "Indonesian Quarantine Agency: procedure for bringing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.pets.rule-rabies-outbreak",
+   "place": "Indonesia",
+   "topic": "pets",
+   "claim": "Barantin says dogs and cats must not come from a country currently experiencing a rabies outbreak.",
+   "value": {
+    "text": "Not from a rabies-outbreak country"
+   },
+   "sources": [
+    {
+     "url": "https://karantinaindonesia.go.id/bali/berita/si-anabul-mau-ikut-mudik-begini-prosedur-karantinanya",
+     "title": "Indonesian Quarantine Agency: procedure for bringing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -30866,6 +31922,128 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.national.str-registration",
+   "place": "Ireland",
+   "topic": "str",
+   "claim": "In Ireland, hosts letting accommodation for up to 21 nights at a time must register each unit with Failte Ireland and pay a EUR 25 fee per unit.",
+   "value": {
+    "text": "Register each unit, EUR 25 per unit"
+   },
+   "sources": [
+    {
+     "url": "https://www.failteireland.ie/en/short-term-letting-register",
+     "title": "Failte Ireland: Short-term letting register information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Ireland",
+   "pages": []
+  },
+  {
+   "id": "ie.national.str-change",
+   "place": "Ireland",
+   "topic": "str",
+   "claim": "From 2 February 2027 every short-term letting listing in Ireland must carry a registration number.",
+   "value": {
+    "text": "Registration number on listings from 2 Feb 2027"
+   },
+   "sources": [
+    {
+     "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/tourism/short-term-letting/",
+     "title": "Department of Enterprise, Tourism and Employment: Short-term letting",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Ireland",
+   "pages": []
+  },
+  {
+   "id": "ie.whv.age",
+   "place": "Ireland",
+   "topic": "visa-long",
+   "claim": "Ireland's embassy in Canada says its Working Holiday Authorisation is open to Canadian citizens aged 18-35 (Canadians only).",
+   "value": {
+    "text": "Canada: 18-35"
+   },
+   "sources": [
+    {
+     "url": "https://www.ireland.ie/en/canada/ottawa/services/visas/working-holiday-programme/",
+     "title": "Embassy of Ireland, Canada: Working Holiday Programme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.whv.length",
+   "place": "Ireland",
+   "topic": "visa-long",
+   "claim": "Ireland's consulate in Hong Kong says the Working Holiday Authorisation is a multiple entry visa valid for a one-year stay from the date of entry (Hong Kong applicants).",
+   "value": {
+    "text": "HK: 1 year; Canada: 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://api.ireland.ie/en/china/hongkong/services/visas/working-holiday-authorisation/",
+     "title": "Ireland's Consulate in Hong Kong: Working Holiday Authorisation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.whv.funds",
+   "place": "Ireland",
+   "topic": "visa-long",
+   "claim": "Ireland's embassy in Australia says Australian applicants need a minimum of AUD$5,000, or AUD$2,500 with a return ticket to Australia (Australians only).",
+   "value": {
+    "text": "Australia: AUD 5,000, or 2,500 with return ticket"
+   },
+   "sources": [
+    {
+     "url": "https://api.ireland.ie/en/australia/canberra/services/visas/working-holiday-authorisations/",
+     "title": "Embassy of Ireland, Australia: Working Holiday Authorisation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.whv.eligibility",
+   "place": "Ireland",
+   "topic": "visa-long",
+   "claim": "Ireland's embassy in Chile says its working holiday agreement with Chile allows 200 young Chileans a year.",
+   "value": {
+    "text": "Chile: 200 places a year"
+   },
+   "sources": [
+    {
+     "url": "https://api.ireland.ie/en/chile/santiago/services/visas/chile-working-holiday-agreement/",
+     "title": "Embassy of Ireland, Chile: Working Holiday Agreement",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -48992,6 +50170,254 @@
    "pages": []
   },
   {
+   "id": "jp.setagaya.str-rule-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Setagaya ward, Tokyo, short-term home letting under the minpaku law is in principle not allowed from Monday noon to Saturday noon in exclusively residential zones.",
+   "value": {
+    "text": "Mon noon-Sat noon barred in residential zones"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/3247.html",
+     "title": "Setagaya ward: Private lodging business (minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Setagaya",
+   "pages": []
+  },
+  {
+   "id": "jp.setagaya.str-change-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Setagaya ward says it is revising its draft minpaku ordinance so that new openings in exclusively residential zones are in principle not allowed, except owner-resident types.",
+   "value": {
+    "text": "Draft: no new openings in residential zones"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/36499.html",
+     "title": "Setagaya ward: draft minpaku ordinance revision (20 Oct 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Setagaya",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-change-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Toshima ward, Tokyo, says area and period limits on minpaku operation start on 16 December 2026 under a revised ordinance.",
+   "value": {
+    "text": "Area and period limits from 16 Dec 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/214/kurashi/ese/kankyoese/minpaku.html",
+     "title": "Toshima ward: Private lodging business for operators",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.meguro.str-rule-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Meguro ward, Tokyo, short-term home letting under the minpaku law cannot be run from Sunday noon to Friday noon anywhere in the ward.",
+   "value": {
+    "text": "Sun noon-Fri noon barred ward-wide"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.meguro.tokyo.jp/seikatsueisei/kenkoufukushi/eisei/minpaku.html",
+     "title": "Meguro ward: Minpaku ordinance guidance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Meguro",
+   "pages": []
+  },
+  {
+   "id": "jp.meguro.str-rule-neighbour-notice",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Meguro ward, Tokyo, hosts must notify neighbours at least 15 days before filing a minpaku notification.",
+   "value": {
+    "text": "Neighbour notice 15 days before filing"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.meguro.tokyo.jp/seikatsueisei/kenkoufukushi/eisei/jizenshuuchi.html",
+     "title": "Meguro ward: Advance notice to neighbours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Meguro",
+   "pages": []
+  },
+  {
+   "id": "jp.sumida.str-rule-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Sumida ward, Tokyo, from 1 April 2026 minpaku cannot be run from Sunday noon to Friday noon at venues filed or approved after that date, unless a manager is resident.",
+   "value": {
+    "text": "Sun noon-Fri noon barred (new from 1 Apr 2026)"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.sumida.lg.jp/kuseijoho/kouhoukatudou/houdou/wadai/r8/080401_1.html",
+     "title": "Sumida ward: New minpaku ordinance takes effect (1 Apr 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Sumida",
+   "pages": []
+  },
+  {
+   "id": "jp.koto.str-rule-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Koto ward, Tokyo, short-term home letting under the minpaku law cannot be run from Monday noon to Saturday noon anywhere in the ward, except from holiday noon to the next noon.",
+   "value": {
+    "text": "Mon noon-Sat noon barred ward-wide"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.koto.lg.jp/260403/fukushi/ese/kankyo/minpaku_index.html",
+     "title": "Koto ward: Private lodging business procedures",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Koto",
+   "pages": []
+  },
+  {
+   "id": "jp.nagoya.str-rule-weekday",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Nagoya, short-term home letting under the minpaku law is restricted in exclusively residential zones from Monday noon to Friday noon.",
+   "value": {
+    "text": "Mon noon-Fri noon barred in residential zones"
+   },
+   "sources": [
+    {
+     "url": "https://www.city.nagoya.jp/jigyou/eisei/1034658/1011461/1011462.html",
+     "title": "Nagoya City: Private lodging business (minpaku) notification",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Nagoya",
+   "pages": []
+  },
+  {
+   "id": "jp.whv.age",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "Japan's Ministry of Foreign Affairs says working holiday applicants must be 18 to 30 at application, with 18 to 25 for Australia, Canada and South Korea unless the authorities agree to extend it to 30.",
+   "value": {
+    "text": "18-30; AU, CA, KR 18-25 unless extended"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/j_info/visit/w_holiday/index.html",
+     "title": "MOFA: The Working Holiday Programmes in Japan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.whv.eligibility",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "Japan's Ministry of Foreign Affairs lists 34 countries and regions with working holiday programmes with Japan as of 1 December 2026, each with its own annual visa cap.",
+   "value": {
+    "text": "34 countries/regions, caps per country"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.jp/j_info/visit/w_holiday/index.html",
+     "title": "MOFA: The Working Holiday Programmes in Japan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.whv.funds",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "The Embassy of Japan in Malta says Maltese applicants for Japan's working holiday visa need at least 1,750 euro for maintenance during the initial period of stay (Maltese nationals only).",
+   "value": {
+    "text": "Malta: at least EUR 1,750"
+   },
+   "sources": [
+    {
+     "url": "https://www.mt.emb-japan.go.jp/itpr_en/WorkingHolidayVisa.html",
+     "title": "Embassy of Japan in Malta: Working Holiday Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.whv.length",
+   "place": "Japan",
+   "topic": "visa-long",
+   "claim": "The Embassy of Japan in Iceland says Icelandic applicants may stay in Japan on a working holiday visa for up to one year from the date of entry (Icelandic nationals only).",
+   "value": {
+    "text": "Iceland: up to 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://www.is.emb-japan.go.jp/itpr_en/working_h.html",
+     "title": "Embassy of Japan in Iceland: Working Holiday Scheme",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -49010,6 +50436,26 @@
    "recheck_days": 90,
    "note": "",
    "site": "Petra",
+   "pages": []
+  },
+  {
+   "id": "ke.pets.documents",
+   "place": "Kenya",
+   "topic": "pets",
+   "claim": "The Kenya High Commission in Ottawa lists the documents for importing a dog or cat: request letter, rabies vaccination/health record, a vet's fitness-to-travel clearance and a fee.",
+   "value": {
+    "text": "Pet import licence application via Kenyan mission"
+   },
+   "sources": [
+    {
+     "url": "https://kenyahighcommission.ca/services/consular-other-services/importing-a-canine-or-feline-animal-into-kenya/",
+     "title": "Kenya High Commission Ottawa: Importing a Canine or Feline Animal into Kenya",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Mission pages, not the Directorate of Veterinary Services; confirm with Kenyan authorities.",
    "pages": []
   },
   {
@@ -51057,6 +52503,46 @@
    "pages": []
   },
   {
+   "id": "kr.study.funds",
+   "place": "South Korea",
+   "topic": "visa-long",
+   "claim": "The Study in Korea portal lists proof of financial stability of 900,000 KRW per month for six months for the D-2 stay.",
+   "value": {
+    "text": "KRW 900,000/month x 6 months"
+   },
+   "sources": [
+    {
+     "url": "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+     "title": "Study in Korea (Korean government): Residence Eligibility and Stay Duration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.pets.arrival",
+   "place": "South Korea",
+   "topic": "pets",
+   "claim": "APQA says owners must submit the health certificate to the animal quarantine officer at the port of entry.",
+   "value": {
+    "text": "Present certificate to quarantine officer at entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+     "title": "Korea APQA: bringing cats and dogs to the Republic of Korea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.klia-ekspres",
    "place": "Kuala Lumpur",
    "topic": "transport",
@@ -51844,6 +53330,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.pets.documents",
+   "place": "Mauritius",
+   "topic": "pets",
+   "claim": "Mauritius's SPS portal says all live animals, including pets, imported into Mauritius must be accompanied by an import permit issued by the Division of Veterinary Services; no administrative registration is needed for pets.",
+   "value": {
+    "text": "Import permit from Division of Veterinary Services"
+   },
+   "sources": [
+    {
+     "url": "https://sps.govmu.org/lvd-imports/",
+     "title": "Mauritius SPS Portal: Imports (live animals)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -53829,6 +55335,26 @@
     }
    ],
    "checked": "2026-12-01",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.pets.arrival",
+   "place": "Mexico",
+   "topic": "pets",
+   "claim": "SENASICA says to enter Mexico with a dog or cat you request the Zoosanitary Import Certificate (CZI) at its offices at all points of entry (ports, airports and borders).",
+   "value": {
+    "text": "Request CZI at SENASICA office on arrival"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.mx/senasica/documentos/requirements-and-procedures-for-traveling-to-mexico-with-your-pet",
+     "title": "SENASICA Mexico: traveling to Mexico with your pet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -57396,6 +58922,46 @@
    "pages": []
   },
   {
+   "id": "nl.study.fee",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The IND lists a fee of 254 euros for a first application for a study residence permit.",
+   "value": {
+    "text": "EUR 254 (2026)"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/fees-costs-of-an-application",
+     "title": "IND: Fees, costs of an application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.study.funds",
+   "place": "Netherlands",
+   "topic": "visa-long",
+   "claim": "The IND lists a 2026 monthly amount of 1,130.77 euros for higher professional education or university study.",
+   "value": {
+    "text": "EUR 1,130.77/month (hbo or university, 2026)"
+   },
+   "sources": [
+    {
+     "url": "https://ind.nl/en/required-amounts-income-requirements",
+     "title": "IND: Required amounts, income requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "IND adjusts required amounts on 1 January and 1 July; recheck.",
+   "pages": []
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -58077,6 +59643,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.whv.funds",
+   "place": "New Zealand",
+   "topic": "visa-long",
+   "claim": "Immigration New Zealand sets minimum working holiday funds by country: NZ$2,250 for Malaysia and Singapore, $7,000 for Thailand and $4,200 for all other countries, with the United Kingdom at $350 per month of stay.",
+   "value": {
+    "text": "$4,200 (most countries)"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/formshelp/sufficient-funds",
+     "title": "Immigration NZ: Sufficient funds",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -59312,6 +60898,106 @@
    "pages": []
   },
   {
+   "id": "no.study.funds",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI states a living-cost requirement of NOK 15,488 per month, or NOK 170,368 per year, for the study permit.",
+   "value": {
+    "text": "NOK 15,488/month (NOK 170,368/year)"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/",
+     "title": "UDI: Study permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.study.work",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI states that a study permit also allows part-time work of up to 20 hours a week and full-time during holidays.",
+   "value": {
+    "text": "20 h/week in term, full-time in holidays"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/",
+     "title": "UDI: Study permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.study.fee",
+   "place": "Norway",
+   "topic": "visa-long",
+   "claim": "UDI's fee list gives NOK 5,400 for a study permit for applicants over 18.",
+   "value": {
+    "text": "NOK 5,400 (over 18)"
+   },
+   "sources": [
+    {
+     "url": "https://www.udi.no/en/word-definitions/fees/",
+     "title": "UDI: Fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "Fee page carries an old date stamp; recheck.",
+   "pages": []
+  },
+  {
+   "id": "no.pets.documents",
+   "place": "Norway",
+   "topic": "pets",
+   "claim": "Mattilsynet says the animal must be accompanied by an identification document, as a rule an animal health certificate following the EU model.",
+   "value": {
+    "text": "Animal health certificate (EU model)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-third-countries-and-territories-to-norway",
+     "title": "Norwegian Food Safety Authority: from third countries to Norway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.pets.arrival",
+   "place": "Norway",
+   "topic": "pets",
+   "claim": "Mattilsynet says animals from third countries other than a listed group must be brought in only through Oslo Airport or Storskog, and the Authority should be notified at least 48 hours before arrival.",
+   "value": {
+    "text": "Enter via Oslo Airport or Storskog; 48 h notice"
+   },
+   "sources": [
+    {
+     "url": "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-third-countries-and-territories-to-norway",
+     "title": "Norwegian Food Safety Authority: from third countries to Norway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "om.customs.tobacco",
    "place": "Oman",
    "topic": "customs",
@@ -59498,6 +61184,66 @@
    "recheck_days": 90,
    "note": "",
    "site": "Machu Picchu",
+   "pages": []
+  },
+  {
+   "id": "pe.pets.documents",
+   "place": "Peru",
+   "topic": "pets",
+   "claim": "SENASA Peru (April 2025) says a pet entering Peru needs the original export health certificate issued by the official authority of the origin country, presented at the SENASA office at the airport or border post.",
+   "value": {
+    "text": "Original export health certificate"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.pe/institucion/senasa/noticias/1150430-midagri-lo-que-debes-saber-para-salir-o-ingresar-del-pais-con-tus-perros-y-gatos",
+     "title": "SENASA Peru (MIDAGRI): what to know to leave or enter Peru with dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pe.pets.rabies",
+   "place": "Peru",
+   "topic": "pets",
+   "claim": "SENASA says rabies vaccination is mandatory for dogs and cats from 3 months of age, with internal and external deworming in the 30 days before travel.",
+   "value": {
+    "text": "Rabies vaccine from 3 months old"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.pe/institucion/senasa/noticias/1150430-midagri-lo-que-debes-saber-para-salir-o-ingresar-del-pais-con-tus-perros-y-gatos",
+     "title": "SENASA Peru (MIDAGRI): what to know to leave or enter Peru with dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pe.pets.arrival",
+   "place": "Peru",
+   "topic": "pets",
+   "claim": "The owner presents the request and certificate at the SENASA office at Jorge Chavez airport or other international air terminals or land border posts, followed by a clinical inspection of the pet.",
+   "value": {
+    "text": "Present papers at SENASA airport office; clinical inspection"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.pe/institucion/senasa/noticias/1150430-midagri-lo-que-debes-saber-para-salir-o-ingresar-del-pais-con-tus-perros-y-gatos",
+     "title": "SENASA Peru (MIDAGRI): what to know to leave or enter Peru with dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -60196,6 +61942,66 @@
    ]
   },
   {
+   "id": "pl.study.fee",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "study.gov.pl states the stamp duty for a temporary residence permit for study purposes is PLN 340.",
+   "value": {
+    "text": "PLN 340 (stamp duty)"
+   },
+   "sources": [
+    {
+     "url": "https://study.gov.pl/visa-application",
+     "title": "study.gov.pl: Visa and application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.study.length",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "study.gov.pl states a first permit for a student starting the first year is normally granted for 15 months.",
+   "value": {
+    "text": "First permit normally 15 months"
+   },
+   "sources": [
+    {
+     "url": "https://study.gov.pl/visa-application",
+     "title": "study.gov.pl: Visa and application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.study.work",
+   "place": "Poland",
+   "topic": "visa-long",
+   "claim": "study.gov.pl states full-time students on a study visa or residence permit may work without a separate work permit.",
+   "value": {
+    "text": "No separate work permit (full-time students)"
+   },
+   "sources": [
+    {
+     "url": "https://study.gov.pl/work-and-internships",
+     "title": "study.gov.pl: Work and Internships",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pt.porto.tourist-tax",
    "place": "Portugal",
    "topic": "tax",
@@ -60799,6 +62605,27 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "pt.national.str-registration",
+   "place": "Portugal",
+   "topic": "str",
+   "claim": "In Portugal, including Lisbon, local accommodation (alojamento local) must be registered online and unregistered listings may not be advertised.",
+   "value": {
+    "text": "Register on Balcao do Empreendedor before listing"
+   },
+   "sources": [
+    {
+     "url": "https://business.turismodeportugal.pt/pt/Planear_Iniciar/Licenciamento_Registo_da_Atividade/Alojamento_Local/Paginas/default.aspx",
+     "title": "Turismo de Portugal: Alojamento Local",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Lisbon",
    "pages": []
   },
   {
@@ -62679,6 +64506,66 @@
    "pages": []
   },
   {
+   "id": "sg.study.eligibility",
+   "place": "Singapore",
+   "topic": "visa-long",
+   "claim": "ICA states a foreigner must be accepted into an approved full-time course to apply for a Student's Pass.",
+   "value": {
+    "text": "Approved full-time course"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/reside/STP",
+     "title": "ICA: Student's Pass Application/Renewal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.pets.documents",
+   "place": "Singapore",
+   "topic": "pets",
+   "claim": "NParks says a veterinary health certificate must be completed between 2 and 7 days before export, using the template for the applicable Schedule I, II or III veterinary conditions.",
+   "value": {
+    "text": "Health certificate 2 to 7 days before export"
+   },
+   "sources": [
+    {
+     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+     "title": "Singapore NParks AVS: importing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.pets.arrival",
+   "place": "Singapore",
+   "topic": "pets",
+   "claim": "Dogs and cats entering Singapore by air are inspected at Changi Animal & Plant Quarantine Station; those entering by land are inspected at Tuas Checkpoint.",
+   "value": {
+    "text": "Inspection at Changi APQ or Tuas Checkpoint"
+   },
+   "sources": [
+    {
+     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+     "title": "Singapore NParks AVS: importing dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "si.driving.vignette",
    "place": "Slovenia",
    "topic": "driving",
@@ -63252,6 +65139,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "za.pets.documents",
+   "place": "South Africa",
+   "topic": "pets",
+   "claim": "The South African Embassy in Washington (citing the Department of Agriculture) says no animal may be imported or moved in transit without a veterinary import permit, applied for at least four weeks before arrival.",
+   "value": {
+    "text": "Veterinary import permit, apply 4+ weeks ahead"
+   },
+   "sources": [
+    {
+     "url": "https://dirco.gov.za/washingtondc/importing-pets-to-south-africa/",
+     "title": "South African Embassy Washington: Importing Pets to South Africa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Embassy page; tariff figure on it may be outdated.",
    "pages": []
   },
   {
@@ -67829,6 +69736,166 @@
    "pages": []
   },
   {
+   "id": "se.study.funds",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "The Swedish Migration Agency sets the maintenance requirement at SEK 10,656 per month for 2026 applications.",
+   "value": {
+    "text": "SEK 10,656/month (2026)"
+   },
+   "sources": [
+    {
+     "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+     "title": "Swedish Migration Agency: Apply for a residence permit for studies at higher education",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.study.length",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "The Swedish Migration Agency states a student residence permit can be granted for a maximum of one or two years.",
+   "value": {
+    "text": "Max 1 or 2 years per permit"
+   },
+   "sources": [
+    {
+     "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+     "title": "Swedish Migration Agency: Apply for a residence permit for studies at higher education",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.study.insurance",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "The Swedish Migration Agency lists comprehensive health insurance as a requirement for the higher-education residence permit.",
+   "value": {
+    "text": "Comprehensive health insurance required"
+   },
+   "sources": [
+    {
+     "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+     "title": "Swedish Migration Agency: Apply for a residence permit for studies at higher education",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.whv.age",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "Sweden's Migration Agency says working holiday applicants must be between 18 and 30 years of age.",
+   "value": {
+    "text": "18 to 30"
+   },
+   "sources": [
+    {
+     "url": "https://migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden/working-holiday-visa-for-young-people.html",
+     "title": "Migrationsverket: Working holiday visa for young people",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.whv.length",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "Sweden's Migration Agency says people aged 18 to 30 from countries with a youth exchange agreement can holiday in Sweden for up to one year.",
+   "value": {
+    "text": "Up to 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden/working-holiday-visa-for-young-people.html",
+     "title": "Migrationsverket: Working holiday visa for young people",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.whv.eligibility",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "Sweden's Migration Agency says the working holiday permit is open to citizens of Australia, Canada, Hong Kong, Japan, New Zealand or South Korea.",
+   "value": {
+    "text": "AU, CA, HK, JP, NZ, KR"
+   },
+   "sources": [
+    {
+     "url": "https://migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden/working-holiday-visa-for-young-people.html",
+     "title": "Migrationsverket: Working holiday visa for young people",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.whv.funds",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "Sweden's Migration Agency says working holiday applicants must have at least SEK 15,000 to support themselves when they first arrive.",
+   "value": {
+    "text": "SEK 15,000"
+   },
+   "sources": [
+    {
+     "url": "https://migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden/working-holiday-visa-for-young-people.html",
+     "title": "Migrationsverket: Working holiday visa for young people",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.whv.fee",
+   "place": "Sweden",
+   "topic": "visa-long",
+   "claim": "Sweden's Migration Agency states the application fee for the working holiday visa as SEK 1,500.",
+   "value": {
+    "text": "SEK 1,500"
+   },
+   "sources": [
+    {
+     "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden/working-holiday-visa-for-young-people/flikar/apply.html",
+     "title": "Migrationsverket: Working holiday visa, apply",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ch.zurich.city-tax",
    "place": "Switzerland",
    "topic": "tax",
@@ -69180,6 +71247,46 @@
    "pages": []
   },
   {
+   "id": "ch.pets.documents",
+   "place": "Switzerland",
+   "topic": "pets",
+   "claim": "The Swiss FSVO says animals from third countries that do not already meet the rules, or travel for the first time, need the official veterinary certificate issued by the exporting country's authorities.",
+   "value": {
+    "text": "Veterinary certificate for third-country pets"
+   },
+   "sources": [
+    {
+     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets",
+     "title": "Swiss FSVO: Travelling with dogs, cats and ferrets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.pets.arrival",
+   "place": "Switzerland",
+   "topic": "pets",
+   "claim": "The FSVO says animals can enter Switzerland by plane directly via Basel, Geneva or Zurich airports (accompanied), or unaccompanied via Geneva or Zurich; direct entry by plane from rabies-risk countries also needs an FSVO import authorisation.",
+   "value": {
+    "text": "Arrive via Basel, Geneva or Zurich airports"
+   },
+   "sources": [
+    {
+     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets",
+     "title": "Swiss FSVO: Travelling with dogs, cats and ferrets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -70245,6 +72352,166 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "Type D covers foreign students; a work permit is needed first.",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.funds-ca",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says Canadian working holiday applicants need proof of funds of at least C$2,500.",
+   "value": {
+    "text": "Canada: C$2,500"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-387-729ca-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for CA nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.age-ca",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says Canadian working holiday applicants must be between 18 and 35 at application.",
+   "value": {
+    "text": "Canada: 18 to 35"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-387-729ca-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for CA nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.funds-de",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says German working holiday applicants need proof of funds of at least 2,000 euros.",
+   "value": {
+    "text": "Germany: EUR 2,000"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-390-4cbaf-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for DE nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.funds-fr",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says French working holiday applicants need proof of funds of at least 2,100 euros.",
+   "value": {
+    "text": "France: EUR 2,100"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-340-12229-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for FR nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.length-au",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says each entry on the Australian working holiday visa allows a maximum stay of 180 days, with an extension of up to 180 days possible.",
+   "value": {
+    "text": "Australia: 180 days per entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-385-82089-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for AU nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.fee-au",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs gives the multiple-entry visa fee for Australian working holiday applicants as the equivalent of US$100.",
+   "value": {
+    "text": "Australia: US$100"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-385-82089-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for AU nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.whv.funds-be",
+   "place": "Taiwan",
+   "topic": "visa-long",
+   "claim": "Taiwan's Bureau of Consular Affairs says Belgian working holiday applicants need proof of funds of at least 2,500 euros.",
+   "value": {
+    "text": "Belgium: EUR 2,500"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-153-386-9ec0e-1.html",
+     "title": "BOCA Taiwan: working holiday guidelines for BE nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.pets.arrival",
+   "place": "Taiwan",
+   "topic": "pets",
+   "claim": "APHIA says a dog or cat arriving without an import permit shall be re-exported or destroyed, and the permit should be applied for at least 20 days before shipment.",
+   "value": {
+    "text": "No permit on arrival: re-export or destruction"
+   },
+   "sources": [
+    {
+     "url": "https://www.aphia.gov.tw/office/khaphia/en/ws.php?id=738",
+     "title": "Taiwan APHIA: importation of dogs or cats FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -72056,6 +74323,146 @@
    "pages": []
   },
   {
+   "id": "th.pets.documents",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "The Royal Thai Consulate-General in Chicago says an import permit is applied for by email to the Thai Animal Quarantine Station, no later than 7 business days before departure, with Form R1/1, passport copy, flight itinerary, English vaccination record and a microchip implantation certificate (guidance written for pets travelling from the US, Canada or Mexico).",
+   "value": {
+    "text": "Permit by email 7+ business days before departure"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "Page is addressed to origin US/Canada/Mexico; other origins: ask the Thai embassy.",
+   "pages": []
+  },
+  {
+   "id": "th.pets.microchip",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "For pets coming from the US, Canada or Mexico, the Thai consulate lists a microchip implantation certificate among the documents for the import permit application.",
+   "value": {
+    "text": "Microchip certificate with permit application"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.pets.rabies",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "The Thai consulate states that a dog or cat must be vaccinated at least 21 days before departure; rabies is on both the dog and the cat list (dogs also distemper, hepatitis, parvo, leptospirosis; cats also feline panleukopenia).",
+   "value": {
+    "text": "Rabies vaccine 21+ days before departure"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.pets.quarantine",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "The Thai consulate says pets showing no sign of illness are not quarantined, but a quarantine officer can still detain an animal at a quarantine station.",
+   "value": {
+    "text": "No routine quarantine; officer may detain"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.pets.arrival",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "On arrival in Thailand the owner contacts the Animal Quarantine Station for veterinary inspection; a pet arriving by air cargo is handled at the cargo terminal station, not the passenger-side station.",
+   "value": {
+    "text": "Contact quarantine station on arrival; cargo has its own station"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.pets.rule-airports",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "The Thai consulate lists Animal Quarantine Station permit contacts for three airports: Suvarnabhumi, Phuket and Chiang Mai.",
+   "value": {
+    "text": "Permit contacts: Suvarnabhumi, Phuket, Chiang Mai"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.pets.rule-min-age",
+   "place": "Thailand",
+   "topic": "pets",
+   "claim": "The Thai consulate states pets must be at least 4 months old to be imported into Thailand.",
+   "value": {
+    "text": "Minimum age 4 months"
+   },
+   "sources": [
+    {
+     "url": "https://cgchicago.thaiembassy.org/en/page/bringing-pets-to-thailand-2",
+     "title": "Royal Thai Consulate-General Chicago: Bringing Pets to Thailand",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "tr.accommodation-tax-rate",
    "place": "Türkiye",
    "topic": "tax",
@@ -72602,6 +75009,86 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.pets.microchip",
+   "place": "Türkiye",
+   "topic": "pets",
+   "claim": "A Ministry of Agriculture and Forestry border-control notice (May 2025) says cats and dogs must be identified by a legible tattoo or an electronic microchip; a microchip must meet ISO 11784.",
+   "value": {
+    "text": "Microchip (or legible tattoo), ISO 11784"
+   },
+   "sources": [
+    {
+     "url": "https://vskn.tarimorman.gov.tr/trabzon/Duyuru/14/Turkiye-%E2%80%98ye-Kedi-Kopek-Girisi-Icin-Gerekli-Sartlar",
+     "title": "Turkish Ministry of Agriculture and Forestry (Trabzon border control): conditions for cats and dogs entering Turkiye",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.pets.rabies",
+   "place": "Türkiye",
+   "topic": "pets",
+   "claim": "The Ministry notice says dogs and cats must be vaccinated against rabies and a rabies antibody titration test result of at least 0.5 IU/ml, from an EU-approved laboratory, must be presented at entry.",
+   "value": {
+    "text": "Rabies vaccine + titer 0.5 IU/ml or more"
+   },
+   "sources": [
+    {
+     "url": "https://vskn.tarimorman.gov.tr/trabzon/Duyuru/14/Turkiye-%E2%80%98ye-Kedi-Kopek-Girisi-Icin-Gerekli-Sartlar",
+     "title": "Turkish Ministry of Agriculture and Forestry (Trabzon border control): conditions for cats and dogs entering Turkiye",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.pets.rule-titer-wait",
+   "place": "Türkiye",
+   "topic": "pets",
+   "claim": "The notice says entry is possible at the earliest 3 months after the blood sample for the rabies titration test is taken (first-time test).",
+   "value": {
+    "text": "Entry 3+ months after titer blood sample"
+   },
+   "sources": [
+    {
+     "url": "https://vskn.tarimorman.gov.tr/trabzon/Duyuru/14/Turkiye-%E2%80%98ye-Kedi-Kopek-Girisi-Icin-Gerekli-Sartlar",
+     "title": "Turkish Ministry of Agriculture and Forestry (Trabzon border control): conditions for cats and dogs entering Turkiye",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.pets.rule-animal-limit",
+   "place": "Türkiye",
+   "topic": "pets",
+   "claim": "The notice says no more than 2 animals can be brought per passenger (for example 2 cats, or 1 cat and 1 dog).",
+   "value": {
+    "text": "Max 2 animals per passenger"
+   },
+   "sources": [
+    {
+     "url": "https://vskn.tarimorman.gov.tr/trabzon/Duyuru/14/Turkiye-%E2%80%98ye-Kedi-Kopek-Girisi-Icin-Gerekli-Sartlar",
+     "title": "Turkish Ministry of Agriculture and Forestry (Trabzon border control): conditions for cats and dogs entering Turkiye",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -74519,6 +77006,46 @@
    "pages": []
   },
   {
+   "id": "ae.pets.rabies",
+   "place": "United Arab Emirates",
+   "topic": "pets",
+   "claim": "MOCCAE says that for pets from a high-risk country, a rabies antibody titration test certificate (not less than 0.5 IU/ml) from an accredited laboratory is required.",
+   "value": {
+    "text": "Titer 0.5 IU/ml for high-risk origins"
+   },
+   "sources": [
+    {
+     "url": "https://www.moccae.gov.ae/en/services/import-permit-pets",
+     "title": "UAE MOCCAE: import permit for pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.pets.arrival",
+   "place": "United Arab Emirates",
+   "topic": "pets",
+   "claim": "MOCCAE lists quarantine centres at several UAE airports including Dubai Airport Cargo Village and Zayed International Airport, and says an import permit issued through its website is needed before importing (valid 90 days).",
+   "value": {
+    "text": "Import permit via MOCCAE; quarantine centres at airports"
+   },
+   "sources": [
+    {
+     "url": "https://www.moccae.gov.ae/en/services/import-permit-pets",
+     "title": "UAE MOCCAE: import permit for pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "gb.vat.hotel-rooms",
    "place": "United Kingdom",
    "topic": "tax",
@@ -74542,7 +77069,9 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
@@ -74565,6 +77094,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
@@ -74622,7 +77152,9 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-london.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-york.html"
    ]
   },
@@ -81035,6 +83567,800 @@
    "pages": []
   },
   {
+   "id": "uk.wales.str-registration",
+   "place": "United Kingdom",
+   "topic": "str",
+   "claim": "In Wales, anyone taking bookings for overnight stays must register their visitor accommodation with the Welsh Revenue Authority by 31 March 2027.",
+   "value": {
+    "text": "Register with WRA by 31 Mar 2027"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.wales/register-visitor-accommodation-wales",
+     "title": "GOV.WALES: Register your visitor accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Wales",
+   "pages": []
+  },
+  {
+   "id": "uk.wales.str-change",
+   "place": "United Kingdom",
+   "topic": "str",
+   "claim": "The Welsh Government plans a licensing scheme for visitor accommodation in Wales, starting with self-catering accommodation.",
+   "value": {
+    "text": "Licensing planned, self-catering first"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.wales/licensing-visitor-accommodation-wales",
+     "title": "GOV.WALES: Licensing of visitor accommodation in Wales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Wales",
+   "pages": []
+  },
+  {
+   "id": "uk.scotland.str-registration",
+   "place": "United Kingdom",
+   "topic": "str",
+   "claim": "In Scotland, every short-term let needs a licence from the local council, however many nights it is let for.",
+   "value": {
+    "text": "Council licence needed for any short-term let"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.scot/publications/short-term-lets/",
+     "title": "Scottish Government: Short-term lets regulation information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Scotland",
+   "pages": []
+  },
+  {
+   "id": "uk.scotland.str-rule-control-areas",
+   "place": "United Kingdom",
+   "topic": "str",
+   "claim": "In Scotland, councils may designate short-term let control areas; Edinburgh was the first, on 5 September 2022.",
+   "value": {
+    "text": "Councils can designate control areas"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.scot/publications/short-term-lets/",
+     "title": "Scottish Government: Short-term lets regulation information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Scotland",
+   "pages": []
+  },
+  {
+   "id": "gb.liverpool.accommodation-bid",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Liverpool's Accommodation BID charge is £2 per night per room or unit; the revised occupancy-based levy took effect on 1 June 2025 and applies to hotel or serviced accommodation with a rateable value of £45,000 or more; the BID company describes it as a fee added to the final bill for guests in the BID area and says it is not a tourist tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://liverpool.gov.uk/business/business-rates/bid-levy",
+     "title": "Liverpool City Council: BID levy",
+     "kind": "official"
+    },
+    {
+     "url": "https://liverpool.gov.uk/council/consultation-and-engagement/consultation-results/results-of-the-accommodation-bid-alteration-ballot-on-the-introduction-of-a-visitor-charge-in-liverpool",
+     "title": "Liverpool City Council: results of the Accommodation BID alteration ballot",
+     "kind": "official"
+    },
+    {
+     "url": "https://liverpoolbidcompany.com/liverpool-abid-charge/",
+     "title": "Liverpool BID Company: Liverpool ABID Charge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.airport-bus",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Liverpool John Lennon Airport lists Arriva's 500 bus to the city centre every 15 minutes from 4am to midnight, to Liverpool ONE Bus Station and Great Charlotte Street (for Lime Street station), and the 86A via Liverpool South Parkway to Liverpool ONE Bus Station approximately every 10 minutes in the daytime Monday to Friday; the airport points to Merseytravel for fares and timetables.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-bus",
+     "title": "Liverpool John Lennon Airport: getting to and from the airport by bus",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.airport-rail",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Liverpool South Parkway is the closest rail station to Liverpool John Lennon Airport, about three miles away, with the 80A and 86A buses between the two; Avanti West Coast services have called at South Parkway since 14 December 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail",
+     "title": "Liverpool John Lennon Airport: getting to and from the airport by rail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.manchester-airport-train",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "TransPennine Express runs from Manchester Airport to Liverpool Lime Street in as little as 1 hour 6 minutes, with direct trains available.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tpexpress.co.uk/travelling-with-us/routes/trains-from-manchester-airport-to-liverpool-lime-street",
+     "title": "TransPennine Express: Manchester Airport to Liverpool Lime Street",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.london-train",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Avanti West Coast reaches Liverpool Lime Street from London Euston in just over two hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.avantiwestcoast.co.uk/travel-information/train-times/london-euston/liverpool-lime-street",
+     "title": "Avanti West Coast: London Euston to Liverpool Lime Street",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.hard-days-night",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hard Days Night Hotel Liverpool, Central Buildings, North John Street L2 6RR: describes itself as the world's only Beatles-themed hotel, steps from the Cavern Club; Classic Room 12-24 m², Deluxe Room 38-47 m².",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.millenniumhotels.com/en/liverpool/hard-days-night-hotel-liverpool/",
+     "title": "Hard Days Night Hotel Liverpool (Millennium Hotels)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.shankly",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Shankly Hotel, Liverpool: Bastion Bar & Restaurant with Bill Shankly memorabilia; the site promotes events.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.shanklyhotel.com/",
+     "title": "The Shankly Hotel, Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.z-liverpool",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Z Hotel Liverpool: near the Albert Dock, with Moorfields 3 minutes, James Street 5 minutes and Lime Street Station 10 minutes; compact rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thezhotels.com/hotels/liverpool",
+     "title": "The Z Hotel Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.maldron",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Maldron Hotel Liverpool City Centre: room types Executive King, Deluxe Double, Deluxe Double & Single and Accessible Double; operating (bookable).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.maldronhotels.com/liverpool/",
+     "title": "Maldron Hotels: Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.leonardo",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Leonardo Hotel Liverpool, 31 Keel Wharf L3 4FN: close to the River Mersey and Royal Albert Dock; 24-hour front desk, bar, restaurant, room service.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.leonardo-hotels.com/liverpool/leonardo-hotel-liverpool",
+     "title": "Leonardo Hotel Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.yha-albert-dock",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "YHA Liverpool Albert Dock, L1 8EE: beds in shared rooms and private rooms, 24-hour reception, café bar; Tate Liverpool, the International Slavery Museum and the Museum of Liverpool about 10 minutes' walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.yha.org.uk/hostel/yha-liverpool-albert-dock",
+     "title": "YHA Liverpool Albert Dock",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.radisson-blu",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Radisson Blu Hotel, Liverpool, 107 Old Hall Street: River Mersey Ferry Terminal right next door and two train stations within 1.4 km; the page carried a routine air-conditioning maintenance notice on 2 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-liverpool",
+     "title": "Radisson Blu Hotel, Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.indigo",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hotel Indigo Liverpool: design draws on the area's cotton trading heritage; Cotton Lounge bar, rainfall showers, one on-site restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/hotelindigo/hotels/gb/en/liverpool/lplil/hoteldetail",
+     "title": "Hotel Indigo Liverpool (IHG)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.travelodge-exchange",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Travelodge Liverpool Central Exchange Street, 38 Exchange Street East L2 3PS: within walking distance of the Cavern Quarter and Albert Dock; Standard rooms and a Standard Room Family with a king bed and up to two pull-out beds.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.travelodge.co.uk/hotels/573/Liverpool-Central-Exchange-Street-hotel",
+     "title": "Travelodge Liverpool Central Exchange Street",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.malmaison",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Malmaison Liverpool, Princes Dock: 1 mile from Liverpool Lime Street, 0.5 miles from the Cavern Club and the Museum of Liverpool; Chez Mal Brasserie & Bar; cashless.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.malmaison.com/locations/liverpool/",
+     "title": "Malmaison Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.titanic",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Titanic Hotel Liverpool: four-star hotel on Stanley Dock in the historic port; Classic, Superior Dockside and Superior Corner rooms; Maya Blue Wellness.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.titanichotelliverpool.com/",
+     "title": "Titanic Hotel Liverpool",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.liverpool.hotel.hope-street",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hope Street Hotel, 40 Hope Street L1 9DA: rooms and suites, award-winning spa, restaurants The London Carriage Works and 1931 Restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hopestreethotel.co.uk/",
+     "title": "Hope Street Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.city-visitor-charge",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Manchester's City Visitor Charge is a supplementary £1 (plus VAT, where applicable) per room or unit per night, added to accommodation costs, in place since April 2023 and applying to most paid accommodation establishments within the Manchester Accommodation BID zone.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://manchesterabid.com/",
+     "title": "Manchester Accommodation BID",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.visitmanchester.com/visitor-information/manchester-accommodation-business-improvement-district",
+     "title": "Visit Manchester: Manchester Accommodation BID",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.airport-train",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Manchester Airport says trains to Manchester Piccadilly take around 20 minutes, run every 10 minutes, seven days a week, with TransPennine Express and Northern, and the last train to Piccadilly leaves at 01:34; TransPennine Express lists the journey at as little as 13 minutes, with trains from 04:39 to 02:51, and says Advance tickets can save up to 50%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/",
+     "title": "Manchester Airport: travel by train",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.tpexpress.co.uk/travelling-with-us/routes/trains-from-manchester-airport-to-manchester-piccadilly",
+     "title": "TransPennine Express: Manchester Airport to Manchester Piccadilly",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.metrolink-airport-zone",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Manchester Airport is in Metrolink fare zone 4 and the city centre is in zone 1, so a journey between them needs a zones 1+2+3+4 ticket, which costs £4.60 as a single.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tfgm.com/tickets-and-passes/fare-zones/tram",
+     "title": "TfGM: Metrolink fare zones",
+     "kind": "operator"
+    },
+    {
+     "url": "https://tfgm.com/tickets-and-passes/tram-peak-single-ticket-adult",
+     "title": "TfGM: Metrolink single ticket (adult)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.metrolink-fares",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "Metrolink adult single fares are £1.40 for one zone and £2.80 for zones 1+2; tickets cannot be bought on the tram; bus and tram contactless travel is capped at £9.50 a day or £41 a week; travelling without tapping in risks a £60 charge or a £120 penalty fare.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tfgm.com/tickets-and-passes/tram-peak-single-ticket-adult",
+     "title": "TfGM: Metrolink single ticket (adult)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://tfgm.com/ways-to-pay/contactless-on-tram",
+     "title": "TfGM: contactless on bus and tram",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.motel-one-piccadilly",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Motel One Manchester-Piccadilly is at 34 London Road, M1 2PF, and its page describes it as right by the train station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.motel-one.com/en/hotels/manchester/hotel-manchester-piccadilly/",
+     "title": "Motel One Manchester-Piccadilly",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.motel-one-st-peters-square",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Motel One Manchester-St. Peter's Square is at 1 Dickinson Street, M1 4LF, close to the Central Library and Art Gallery.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.motel-one.com/en/hotels/manchester/hotel-manchester-st-peters-square/",
+     "title": "Motel One Manchester-St. Peter's Square",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.staycity-piccadilly",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Staycity Aparthotels Manchester Piccadilly says it is right beside Piccadilly Station, with the tram to Salford Quays and a free city centre bus loop nearby.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.staycity.com/manchester/piccadilly",
+     "title": "Staycity Aparthotels Manchester Piccadilly",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.dakota",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Dakota Manchester is at 29 Ducie Street, a five-minute walk from Manchester Piccadilly Station, with The Grill, The Bar and The Terrace.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dakotahotels.co.uk/manchester/",
+     "title": "Dakota Manchester",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.roomzzz",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Roomzzz Manchester City is at 36 Princess Street with 59 apartments, each with a kitchen including a dishwasher; Chinatown is around the corner and Piccadilly Station about 10 to 11 minutes' walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.roomzzz.com/manchester-city/",
+     "title": "Roomzzz Manchester City",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.kimpton-clocktower",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Kimpton Clocktower is on Oxford Street, M60 7HA, in a Victorian building steps from the Palace Theatre, with one on-site restaurant and a fitness centre; rooms range from City Single rooms to suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/hotels/gb/en/clocktower-hotel-manchester-uk/manos/hoteldetail",
+     "title": "Kimpton Clocktower Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.edwardian",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Edwardian Manchester, a Radisson Collection hotel, is in the Free Trade Hall on Peter Street, with Superior and Premium rooms, an Alfresco Suite and penthouse suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-edwardian-manchester",
+     "title": "The Edwardian Manchester",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.stock-exchange",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Stock Exchange Hotel, Manchester, Autograph Collection is at 4 Norfolk Street, M2 1DW, in a former stock exchange building; Marriott lists on-site valet parking at £40 a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/hotels/travel/manse/",
+     "title": "Stock Exchange Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.castlefield",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Castlefield Hotel is on Liverpool Road, M3 4JR, beside the canal basin, with a health club (hotel website not opened: certificate error).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.booking.com/hotel/gb/castlefieldhotel.html",
+     "title": "Castlefield Hotel (Booking.com page; own site unreachable)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.moxy",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Moxy Manchester City Centre is at 8 Atkinson Street, M3 3HH, in a former hat factory that kept part of its brick facade, with no free breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/hotels/travel/manox/",
+     "title": "Moxy Manchester City Centre",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.lowry",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Lowry Hotel is at 50 Dearmans Place, Salford M3 5LH, describes itself as an AA-accredited 5-Star hotel, with check-in from 2:00 PM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.millenniumhotels.com/en/manchester/the-lowry-hotel/",
+     "title": "The Lowry Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.manchester.hotel.holiday-inn-mediacityuk",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Holiday Inn Manchester - MediaCityUK, Salford M50 2EQ, lists one on-site restaurant, a fitness centre, kids eat free and on-site parking at £11 a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/holidayinn/hotels/gb/en/manchester/mchmc/hoteldetail",
+     "title": "Holiday Inn Manchester - MediaCityUK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-manchester.html"
+   ]
+  },
+  {
+   "id": "gb.study.insurance",
+   "place": "United Kingdom",
+   "topic": "visa-long",
+   "claim": "GOV.UK states the Immigration Health Surcharge for students is 776 pounds per year.",
+   "value": {
+    "text": "GBP 776 per year (IHS, students)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+     "title": "GOV.UK: Pay for UK healthcare as part of your immigration application",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "uy.nomad.length",
    "place": "Ur",
    "topic": "visa-long",
@@ -81071,6 +84397,86 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.pets.microchip",
+   "place": "Ur",
+   "topic": "pets",
+   "claim": "Uruguay's MGAP says dogs must be microchipped under DGSG Resolution No. 273.",
+   "value": {
+    "text": "Dogs must be microchipped"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/publicaciones/informacion-para-personas-viajan-mascotas/informacion-para-personas-0",
+     "title": "Uruguay MGAP: entry of dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.pets.rabies",
+   "place": "Ur",
+   "topic": "pets",
+   "claim": "MGAP says dogs and cats need a valid rabies vaccine; for a first vaccination it must have been given at least 21 days before entry.",
+   "value": {
+    "text": "Valid rabies vaccine; first dose 21+ days before entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/publicaciones/informacion-para-personas-viajan-mascotas/informacion-para-personas-0",
+     "title": "Uruguay MGAP: entry of dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.pets.documents",
+   "place": "Ur",
+   "topic": "pets",
+   "claim": "At the border crossing the owner presents an International Veterinary Certificate (CVI) issued by the origin country's official authority; MGAP accepts an official passport instead if endorsed by an official veterinarian before departure.",
+   "value": {
+    "text": "CVI (or officially endorsed passport)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/publicaciones/informacion-para-personas-viajan-mascotas/informacion-para-personas-0",
+     "title": "Uruguay MGAP: entry of dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.pets.arrival",
+   "place": "Ur",
+   "topic": "pets",
+   "claim": "For a pet arriving as cargo, the airline, cargo agent or person responsible must give MGAP 72 hours' notice on a working day and email the health documents before boarding.",
+   "value": {
+    "text": "Cargo: 72 hours notice to MGAP"
+   },
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/publicaciones/informacion-para-personas-viajan-mascotas/informacion-para-personas-0",
+     "title": "Uruguay MGAP: entry of dogs and cats",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -94591,6 +97997,111 @@
    "checked": "2026-12-01",
    "recheck_days": 60,
    "note": "2023 edition of the regulation on govinfo.gov; recheck for later amendments.",
+   "pages": []
+  },
+  {
+   "id": "us.nyc.str-penalty",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In New York City, conducting short-term rentals without a registration is fined at the lesser of $5,000 per transaction or triple the host's revenue.",
+   "value": {
+    "text": "Lesser of $5,000 per booking or 3x revenue"
+   },
+   "sources": [
+    {
+     "url": "https://www.nyc.gov/site/specialenforcement/faq/faq-for-registered-hosts.page",
+     "title": "NYC Office of Special Enforcement: FAQ for registered hosts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "New York City",
+   "pages": []
+  },
+  {
+   "id": "us.san-diego.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In San Diego, a licence is required for short-term residential occupancy of a dwelling unit, or part of it, for less than one month.",
+   "value": {
+    "text": "Licence for stays under one month"
+   },
+   "sources": [
+    {
+     "url": "https://www.sandiego.gov/treasurer/short-term-residential-occupancy",
+     "title": "City of San Diego Treasurer: Short-Term Residential Occupancy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "San Diego",
+   "pages": []
+  },
+  {
+   "id": "us.san-diego.str-cap",
+   "place": "United States",
+   "topic": "str",
+   "claim": "As of 20 November 2026, San Diego listed 788 whole-home Tier 3 licences remaining and none in Tier 4 (Mission Beach).",
+   "value": {
+    "text": "Tier 3: 788 left; Tier 4: 0 (20 Nov 2026)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sandiego.gov/treasurer/short-term-residential-occupancy",
+     "title": "City of San Diego Treasurer: Short-Term Residential Occupancy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "San Diego",
+   "pages": []
+  },
+  {
+   "id": "us.miami-beach.str-registration",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Miami Beach, a short-term rental in a qualified zone needs a Vacation/Short-Term Rental Business Tax Receipt.",
+   "value": {
+    "text": "Business Tax Receipt in qualified zones"
+   },
+   "sources": [
+    {
+     "url": "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/",
+     "title": "City of Miami Beach: Vacation/Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Miami Beach",
+   "pages": []
+  },
+  {
+   "id": "us.miami-beach.str-cap",
+   "place": "United States",
+   "topic": "str",
+   "claim": "In Miami Beach, rentals of less than six months and one day are prohibited in all single-family homes and many multi-family buildings in certain zoning districts.",
+   "value": {
+    "text": "Under 6 months + 1 day barred in many zones"
+   },
+   "sources": [
+    {
+     "url": "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/",
+     "title": "City of Miami Beach: Vacation/Short-Term Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Miami Beach",
    "pages": []
   },
   {
