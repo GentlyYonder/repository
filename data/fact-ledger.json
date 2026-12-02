@@ -3,7 +3,7 @@
  "version": "2026-12-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 4759,
+ "count": 4786,
  "facts": [
   {
    "id": "ar.nomad.length",
@@ -122,6 +122,26 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.driving.licence",
+   "place": "Arge",
+   "topic": "driving",
+   "claim": "Argentina's government says licences from parties to the 1949 Geneva or 1968 Vienna conventions authorise driving in Argentina for a maximum of one year from entry.",
+   "value": {
+    "text": "Convention licence: up to 1 year from entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/transporte/mundial-sub-20-argentina-2023/information-international-drivers-licenses",
+     "title": "Argentina Ministry of Transport: International driver's licenses",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -1997,6 +2017,66 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.driving.tolls-qld",
+   "place": "Australia",
+   "topic": "driving",
+   "claim": "Queensland's government says visitors and casual toll road users may pay a toll up to 3 days after using a toll road, and hire car drivers should check the rental company's tolling arrangements.",
+   "value": {
+    "text": "Pay within 3 days; ask rental company"
+   },
+   "sources": [
+    {
+     "url": "https://www.qld.gov.au/transport/safety/tolls",
+     "title": "Queensland Government: Paying tolls",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.driving.tolls-vic",
+   "place": "Australia",
+   "topic": "driving",
+   "claim": "Linkt's Visitor's Pass covers up to 30 days on any toll road in Melbourne and needs a credit or debit card and the licence plate number.",
+   "value": {
+    "text": "Melbourne Visitor's Pass up to 30 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.linkt.com.au/accounts-and-passes/passes/visitors-pass/melbourne",
+     "title": "Linkt: Visitor's Pass (Melbourne)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.driving.tolls-nsw",
+   "place": "Australia",
+   "topic": "driving",
+   "claim": "In New South Wales a driver without a toll account or pass can open an account or buy a pass up to 72 hours after travelling on a toll road; if not paid, a Toll Payment Demand is issued.",
+   "value": {
+    "text": "Open account or pass within 72 hours"
+   },
+   "sources": [
+    {
+     "url": "https://www.service.nsw.gov.au/guide/toll-roads-and-toll-notices",
+     "title": "Service NSW: Guide to toll roads and toll notices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -4117,6 +4197,46 @@
    "pages": []
   },
   {
+   "id": "be.driving.rule-lez-registration",
+   "place": "Be",
+   "topic": "driving",
+   "claim": "Authorised vehicles with foreign number plates must register free of charge once for all Flemish low-emission zones (Ghent and Antwerp) and once separately for the Brussels zone; Dutch visitors do not have to register for any Belgian LEZ.",
+   "value": {
+    "text": "Foreign plates: register once Flanders, once Brussels"
+   },
+   "sources": [
+    {
+     "url": "https://stad.gent/en/mobility-ghent/low-emission-zone-ghent/5-lez-tips-people-visiting-ghent-antwerp-and-brussels",
+     "title": "City of Ghent: LEZ tips for visitors to Ghent, Antwerp and Brussels",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.driving.limit-alcohol",
+   "place": "Be",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Belgium (provided by national authorities) lists blood alcohol limits in mg/ml: Standard drivers 0.5 mg/ml; professional 0.2; novice 0.5.",
+   "value": {
+    "text": "Standard drivers 0.5 mg/ml; professional 0.2; novice 0.5"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/belgium/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Belgium",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bm.hotel-occupancy-tax",
    "place": "Bermuda",
    "topic": "tax",
@@ -5628,6 +5748,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bg.driving.limit-alcohol",
+   "place": "Bulgaria",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Bulgaria (provided by national authorities) lists blood alcohol limits in mg/ml: 0.5 mg/ml for all drivers.",
+   "value": {
+    "text": "0.5 mg/ml for all drivers"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/bulgaria/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Bulgaria",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -8283,6 +8423,26 @@
    "pages": []
   },
   {
+   "id": "ca.driving.tolls-407",
+   "place": "Canada",
+   "topic": "driving",
+   "claim": "On Ontario's Highway 407 ETR, rental-vehicle trips are recorded by cameras reading the plate and billed to the rental company, which then bills the renter, possibly with its own fees.",
+   "value": {
+    "text": "407 ETR: billed via rental company"
+   },
+   "sources": [
+    {
+     "url": "https://www.407etr.com/en/rental-car",
+     "title": "Highway 407 ETR: Rental vehicles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -10791,6 +10951,26 @@
    "pages": []
   },
   {
+   "id": "cy.driving.limit-alcohol",
+   "place": "Cyprus",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Cyprus (provided by national authorities) lists blood alcohol limits in mg/ml: Standard drivers 0.5 mg/ml; novice and professional 0.2.",
+   "value": {
+    "text": "Standard drivers 0.5 mg/ml; novice and professional 0.2"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/cyprus/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Cyprus",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cz.prague.accommodation-fee",
    "place": "Czechia",
    "topic": "tax",
@@ -13158,6 +13338,26 @@
    "pages": []
   },
   {
+   "id": "ee.driving.limit-alcohol",
+   "place": "Estonia",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Estonia (provided by national authorities) lists blood alcohol limits in mg/ml: 0.2 mg/ml for all drivers.",
+   "value": {
+    "text": "0.2 mg/ml for all drivers"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/estonia/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Estonia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "eu.customs.alcohol",
    "place": "European Union",
    "topic": "customs",
@@ -14738,6 +14938,46 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fi.driving.limit-alcohol",
+   "place": "Finland",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Finland (provided by national authorities) lists blood alcohol limits in mg/ml: 0.5 mg/ml for all drivers.",
+   "value": {
+    "text": "0.5 mg/ml for all drivers"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/finland/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Finland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fi.driving.rule-headlights",
+   "place": "Finland",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Finland (provided by national authorities) says daytime running lights are mandatory even during daylight hours.",
+   "value": {
+    "text": "Dipped lights on in daytime"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/finland/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Finland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -32749,6 +32989,26 @@
    "recheck_days": 90,
    "note": "",
    "site": "Cliffs of Moher",
+   "pages": []
+  },
+  {
+   "id": "ie.driving.tolls-m50",
+   "place": "Ireland",
+   "topic": "driving",
+   "claim": "The M50 near Dublin between Junction 6 and Junction 7 has barrier-free tolling with no cash payment at the tolling point; unregistered users pay by 8pm the day after the journey, quoting the registration number.",
+   "value": {
+    "text": "M50 toll: pay by 8pm next day, no cash"
+   },
+   "sources": [
+    {
+     "url": "https://www.tii.ie/roads-tolling/tolling-information/toll-locations-and-charges/m50-barrier-free-tolling/",
+     "title": "Transport Infrastructure Ireland: M50 Barrier Free Tolling",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -54439,6 +54699,26 @@
    "pages": []
   },
   {
+   "id": "lu.driving.limit-alcohol",
+   "place": "Luxembourg",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Luxembourg (provided by national authorities) lists blood alcohol limits in mg/ml: Standard drivers 0.5 mg/ml; professional and novice 0.2.",
+   "value": {
+    "text": "Standard drivers 0.5 mg/ml; professional and novice 0.2"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/luxembourg/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Luxembourg",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.customs.goods-allowance",
    "place": "Malaysia",
    "topic": "customs",
@@ -54875,6 +55155,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.driving.limit-alcohol",
+   "place": "Malta",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Malta (provided by national authorities) lists blood alcohol limits in mg/ml: Standard drivers 0.5 mg/ml; professional 0.",
+   "value": {
+    "text": "Standard drivers 0.5 mg/ml; professional 0"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/malta/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Malta",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -62874,6 +63174,26 @@
    "pages": []
   },
   {
+   "id": "om.driving.licence",
+   "place": "Oman",
+   "topic": "driving",
+   "claim": "Royal Oman Police say a visitor can drive a car in Oman while holding a visit visa valid for 3 months; anyone intending to reside must get an Omani driving licence.",
+   "value": {
+    "text": "Visit visa (3 months): may drive"
+   },
+   "sources": [
+    {
+     "url": "https://www.rop.gov.om/english/faqs.aspx",
+     "title": "Royal Oman Police: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pa.nomad.income",
    "place": "Panama",
    "topic": "visa-long",
@@ -63898,6 +64218,26 @@
    "pages": []
   },
   {
+   "id": "pl.driving.rule-headlights",
+   "place": "Poland",
+   "topic": "driving",
+   "claim": "Polish Police say vehicles must have headlights on in city streets regardless of the time of day or year, and seat belts front and rear are obligatory everywhere.",
+   "value": {
+    "text": "Headlights on in towns day and night"
+   },
+   "sources": [
+    {
+     "url": "https://info.policja.pl/ine/for-foreigners/police-tips-and-hints/road-safety",
+     "title": "Polish Police: Road safety for foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pt.porto.tourist-tax",
    "place": "Portugal",
    "topic": "tax",
@@ -64525,6 +64865,26 @@
    "pages": []
   },
   {
+   "id": "pt.driving.limit-alcohol",
+   "place": "Portugal",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Portugal (provided by national authorities) lists blood alcohol limits in mg/ml: Standard drivers 0.5 mg/ml; professional and novice 0.2.",
+   "value": {
+    "text": "Standard drivers 0.5 mg/ml; professional and novice 0.2"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/portugal/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Portugal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ro.nomad.income",
    "place": "Romania",
    "topic": "visa-long",
@@ -64585,6 +64945,26 @@
    "pages": []
   },
   {
+   "id": "ro.driving.limit-alcohol",
+   "place": "Romania",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Romania (provided by national authorities) lists blood alcohol limits in mg/ml: 0.0 mg/ml for all drivers.",
+   "value": {
+    "text": "0.0 mg/ml for all drivers"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/romania/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Romania",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "sa.customs.tobacco",
    "place": "Saudi Arabia",
    "topic": "customs",
@@ -64622,6 +65002,26 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Some older ZATCA pages still cite SAR 60,000; this page is the newer figure.",
+   "pages": []
+  },
+  {
+   "id": "rs.driving.tolls",
+   "place": "Serbia",
+   "topic": "driving",
+   "claim": "Serbian motorway tolls are distance-based, set by price per kilometre, vehicle category and distance travelled; manual toll payment accepts cash and cards including VISA and MASTERCARD.",
+   "value": {
+    "text": "Distance-based tolls; cash or card"
+   },
+   "sources": [
+    {
+     "url": "https://www.putevi-srbije.rs/index.php/en/road-toll",
+     "title": "Roads of Serbia: Road toll",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
@@ -66593,6 +66993,51 @@
     {
      "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/",
      "title": "Health Sciences Authority: Travelling with medications to Singapore",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sk.driving.vignette",
+   "place": "Slovakia",
+   "topic": "driving",
+   "claim": "Slovakia uses an electronic vignette (eznamka.sk); a 10-day vignette costs 10.80 EUR and a 1-day vignette 8.10 EUR, valid from the day the customer specifies.",
+   "value": {
+    "text": "e-vignette 10-day 10.80 EUR; 1-day 8.10 EUR"
+   },
+   "sources": [
+    {
+     "url": "https://ndsas.sk/en/charging/electronic-vignette",
+     "title": "National Motorway Company: Electronic vignette",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.eznamka.sk/en/evignettes/types-and-prices",
+     "title": "eznamka.sk: Types and prices of electronic vignettes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sk.driving.limit-alcohol",
+   "place": "Slovakia",
+   "topic": "driving",
+   "claim": "The EU's Your Europe road-rules page for Slovakia (provided by national authorities) lists blood alcohol limits in mg/ml: 0.0 mg/ml for all drivers.",
+   "value": {
+    "text": "0.0 mg/ml for all drivers"
+   },
+   "sources": [
+    {
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/slovakia/index_en.htm",
+     "title": "Your Europe: Road rules and safety - Slovakia",
      "kind": "official"
     }
    ],
@@ -72068,6 +72513,26 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.driving.zones-congestion",
+   "place": "Sweden",
+   "topic": "driving",
+   "claim": "Sweden's congestion taxes in Stockholm and Gothenburg apply to vehicles registered in and outside Sweden; for foreign-registered vehicles the Swedish Transport Agency uses a notification partner to identify owners, invoice them and take payment via EPASS24.",
+   "value": {
+    "text": "Congestion tax applies to foreign cars; invoiced via EPASS24"
+   },
+   "sources": [
+    {
+     "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/",
+     "title": "Swedish Transport Agency: Congestion taxes in Stockholm and Gothenburg",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
    "note": "",
    "pages": []
   },
@@ -86659,6 +87124,66 @@
    "pages": []
   },
   {
+   "id": "gb.driving.zones-ulez",
+   "place": "United Kingdom",
+   "topic": "driving",
+   "claim": "London's Ultra Low Emission Zone runs 24 hours a day, every day except Christmas Day; non-UK registered vehicles must meet the ULEZ emissions standards or pay the £12.50 daily charge.",
+   "value": {
+    "text": "ULEZ £12.50/day if non-compliant, 24/7"
+   },
+   "sources": [
+    {
+     "url": "https://tfl.gov.uk/modes/driving/ultra-low-emission-zone",
+     "title": "Transport for London: Ultra Low Emission Zone",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.driving.zones-congestion",
+   "place": "United Kingdom",
+   "topic": "driving",
+   "claim": "London's Congestion Charge is £18 a day if paid on the day or in advance, payable for driving in the zone 7:00-18:00 Monday-Friday and 12:00-18:00 at weekends and bank holidays.",
+   "value": {
+    "text": "Congestion Charge £18/day, 7:00-18:00 Mon-Fri"
+   },
+   "sources": [
+    {
+     "url": "https://tfl.gov.uk/modes/driving/congestion-charge",
+     "title": "Transport for London: Congestion Charge",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.driving.tolls-dartford",
+   "place": "United Kingdom",
+   "topic": "driving",
+   "claim": "The Dartford Crossing charge (Dart Charge) must be paid by midnight the day after crossing, and usually applies between 6am and 10pm including weekends and bank holidays.",
+   "value": {
+    "text": "Pay by midnight next day; charged 6am-10pm"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/pay-dartford-crossing-charge",
+     "title": "GOV.UK: Pay the Dartford Crossing charge (Dart Charge)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "uy.nomad.length",
    "place": "Ur",
    "topic": "visa-long",
@@ -100589,6 +101114,26 @@
    "recheck_days": 90,
    "note": "",
    "site": "Statue of Liberty crown",
+   "pages": []
+  },
+  {
+   "id": "us.driving.licence-hi",
+   "place": "United States",
+   "topic": "driving",
+   "claim": "In Hawaii, drivers from countries that ratified the 1949 Geneva Convention may use their foreign licence with a valid passport for up to one year after entry; the City and County of Honolulu strongly recommends an International Driving Permit.",
+   "value": {
+    "text": "Foreign licence + passport, up to 1 year"
+   },
+   "sources": [
+    {
+     "url": "https://www.honolulu.gov/csd/drivers-license-faq/",
+     "title": "City and County of Honolulu: Driver's License FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-02",
+   "recheck_days": 180,
+   "note": "",
    "pages": []
   },
   {
