@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder travel fact ledger",
- "version": "2026-12-02",
+ "version": "2026-12-03",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5144,
+ "count": 5203,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -11394,7 +11394,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-dubrovnik.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-dubrovnik.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
    ]
   },
   {
@@ -11419,7 +11420,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-dubrovnik.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-dubrovnik.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
    ]
   },
   {
@@ -12110,6 +12112,401 @@
    "recheck_days": 60,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "hr.split.tourist-tax-2026",
+   "place": "Croatia",
+   "topic": "tax",
+   "claim": "For 2026 the tourist tax in the City of Split is EUR 2.65 per person per night from 1 April to 30 September and EUR 1.86 from 1 October to 31 March at hotels and other catering accommodation (campsites EUR 1.99 and EUR 1.33), set by the Split-Dalmatia County Assembly on 23 December 2024; the Split tourist board's guidance for providers gives the same rates.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dalmacija.hr/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=1746&articleid=47563&documentid=16111",
+     "title": "Split-Dalmatia County Assembly: decision on the amount of the tourist tax for 2026 (23 December 2024)",
+     "kind": "official"
+    },
+    {
+     "url": "https://visitsplit.com/clients/1/multimedia/65uwz6329ay8v3d.pdf",
+     "title": "Split Tourist Board: guidance for accommodation providers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.airport-bus-37",
+   "place": "Croatia",
+   "topic": "transport",
+   "claim": "Promet Split's line 37 runs Split - Airport - Trogir; its published timetable (valid from 8 September 2025) shows departures about every 20 minutes on workdays and every 30 minutes on weekends and holidays. Visit Split lists line 37 as a local airport bus.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.promet-split.hr/en/bus-line-37",
+     "title": "Promet Split: line 37 Split - Airport - Trogir",
+     "kind": "operator"
+    },
+    {
+     "url": "https://visitsplit.com/en/5759/public-bus-transport",
+     "title": "Visit Split: public bus transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.promet-fare-kastela",
+   "place": "Croatia",
+   "topic": "fare",
+   "claim": "Promet Split's single-ticket list valid from 1 June 2026 prices a Split-Kastela single ticket at EUR 2.00 (value ticket, ticket office, online) and EUR 4.00 from the driver, valid 90 minutes; the list does not name the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/Cjenik%20pojedina%C4%8Dnih%20karata%20s%20vremenima%20valjanosti%20i%20popisom%20JLS-ova%20na%20podru%C4%8Dju%20kojih%20se%20ostvaruje%20pravo%20prijevoza%20-%20vrijedi%20od%2001.06.2026..pdf",
+     "title": "Promet Split: single-ticket price list from 1 June 2026",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.airport-shuttle",
+   "place": "Croatia",
+   "topic": "transport",
+   "claim": "Visit Split lists an airport shuttle bus leaving from the main bus station, Obala kneza Domagoja 8, with its timetable on the operator's site (ak-split.hr); no fare or journey time was readable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://visitsplit.com/en/394/arrival-by-plane",
+     "title": "Visit Split: arrival by plane",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.ferry-port",
+   "place": "Croatia",
+   "topic": "transport",
+   "claim": "The Port of Split Authority gives its address as Gat sv. Duje 1, 21000 Split; Jadrolinija's ticket offices are in the passenger terminal at Gat sv. Duje.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://portsplit.hr/en",
+     "title": "Port of Split Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.jadrolinija-supetar",
+   "place": "Croatia",
+   "topic": "transport",
+   "claim": "Jadrolinija says the trip on its Split - Supetar ferry (line 631) to Brac takes 50 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jadrolinija.hr/en/travel/split_-_supetar_brac",
+     "title": "Jadrolinija: Split - Supetar, line 631",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.jadrolinija-catamaran-2026",
+   "place": "Croatia",
+   "topic": "transport",
+   "claim": "Jadrolinija's seasonal fast catamaran Split - Bol - Hvar - Vis ran daily from June to September 2026 (19 June to 13 September), with Split to Vis in 1 hour 55 minutes; 2027 dates not yet published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jadrolinija.hr/hr/putovanje/split_-_bol_-_hvar_-_vis_2",
+     "title": "Jadrolinija: Split - Bol - Hvar - Vis",
+     "kind": "operator"
+    },
+    {
+     "url": "https://glashrvatske.hrt.hr/en/domestic/jadrolinija-introduces-high-speed-ferry-line-split-bol-hvar-vis-12552284",
+     "title": "HRT: Jadrolinija high-speed ferry line",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.vestibul",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Vestibul Palace, Iza Vestibula 4: in the heart of Diocletian's Palace; Standard 23.2 m2, Superior 25.5 m2, Junior suite 37 m2, Luxury suite 52 m2; Villa Dobric and The Residence are separate properties.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://vestibulpalace.com",
+     "title": "Official website: https://vestibulpalace.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.judita",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Judita Palace Heritage Hotel, Narodni trg 4: 19 unique rooms across the main building and the villa; western entrance to Diocletian's Palace a few steps away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://juditapalace.com/en",
+     "title": "Official website: https://juditapalace.com/en",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.cornaro",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Cornaro Hotel, Sinjska 6: five-star urban hotel, Michelin Guide featured; rooftop bar and dining open April through October; rooftop jacuzzi reserved for registered hotel guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cornarohotel.com",
+     "title": "Official website: https://www.cornarohotel.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.antique",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Heritage Hotel Antique Split, Poljana Grgura Ninskog 1: in the heart of Diocletian's Palace; five room types; king-sized beds, twin layouts available.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://antique-split.com",
+     "title": "Official website: https://antique-split.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.marmont",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Marmont Heritage Hotel, Zadarska 13 (operator DLHV): Classic 21 m2, Superior 22 m2, Deluxe 24 m2; beach and ferry port each 500 m (10 min); hot tub terrace; page also says 24m2 each.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dlhv.hr/hotels/marmont-heritage-hotel/",
+     "title": "Official website: https://dlhv.hr/hotels/marmont-heritage-hotel/",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.adriana",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Adriana, Obala hrvatskog narodnog preporoda 8 (Riva): a few minutes' walk to bus and railway stations and ferry harbour; ground-floor restaurant and cafe bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotel-adriana.com",
+     "title": "Official website: https://hotel-adriana.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.agava",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Agava Split, Babina 16: old-town location steps from Diocletian's Palace and the Riva; seasonal outdoor pool; Lux annex.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelagavasplit.com",
+     "title": "Official website: https://hotelagavasplit.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.park",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Park Split, Bacvice: beside Bacvice beach, restaurant since 1921, fitness and wellness centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelparksplit.com",
+     "title": "Official website: https://hotelparksplit.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.luxe",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Luxe, Kralja Zvonimira 6: 30 rooms; palace about 5 minutes' walk, Bacvice 700 m, ferry port/bus/train about 10 minutes; Classic 22 m2; fenced parking EUR 20 a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelluxesplit.com",
+     "title": "Official website: https://hotelluxesplit.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.olivier",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Olivier, Setaliste Pape Ivana Pavla II 36: 22 rooms, indoor pool with waterfall, spa with three saunas, on-site parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://olivier.hr",
+     "title": "Official website: https://olivier.hr",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.radisson",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Radisson Blu Resort & Spa, Put Trstenika 19: 252 rooms and suites; Mistral beach club; Spalato spa; construction on neighbouring property visible and audible by day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-split-spa",
+     "title": "Official website: https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-split-spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
+  },
+  {
+   "id": "hr.split.hotel.sustipan",
+   "place": "Croatia",
+   "topic": "hotel",
+   "claim": "Hotel Sustipan, Sustjepanski put 23: below the slopes of Marjan; swimming area 30 m away; 1.3 km from the city centre by the hotel's count.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelsustipan.com",
+     "title": "Official website: https://hotelsustipan.com",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-split.html"
+   ]
   },
   {
    "id": "cw.curacao.sales-tax",
@@ -26291,7 +26688,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-athens.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-athens.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
    ]
   },
   {
@@ -26316,7 +26714,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-athens.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-athens.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
    ]
   },
   {
@@ -27605,6 +28004,306 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "gr.crete.ktel-heraklion-timetables",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "KTEL Heraklion's timetable page (December 2026) lists winter departures from Heraklion Central Bus Station A to Rethymno and Chania (8 January to 25 April 2027) and an Express Heraklion to Chania from 14 November 2026 to 31 March 2027; no summer 2027 timetable was posted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktelherlas.gr/en/timetables",
+     "title": "KTEL Heraklion: Routes Timetables",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.ktel-airport-route",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The Municipality of Heraklion lists a Heraklion-Lasithi KTEL route from Heraklion via the airport to Agios Nikolaos and on to Ierapetra and to Sitia.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.heraklion.gr/en/visitor/local-trans",
+     "title": "Municipality of Heraklion: local transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.minos-drive-times",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "Minos Beach Art Hotel's site gives its distance as about 50 minutes by car from Heraklion Airport and 180 minutes from Chania Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.minosbeach.com",
+     "title": "Minos Beach Art Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.casa-delfino",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Casa Delfino has 24 rooms and suites at 9 Theofanous Street in Chania's old town, a spa and a roof terrace, and says it is open all year round.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.casadelfino.com",
+     "title": "Casa Delfino",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.porto-veneziano",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Porto Veneziano is on Akti Enoseos, described by its site as a 10 minute walk from the Old Town, with Economy to Superior Suite rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portoveneziano.gr",
+     "title": "Porto Veneziano Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.ideon",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Ideon Hotel (Chania) is at Patriarchou Ioannikiou 54, about 100 m from Nea Chora beach and 400 m from the Venetian harbour, with rooms of 15 to 20 m2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ideonhotel.gr",
+     "title": "Ideon Hotel Chania",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.avli",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Avli has ten suites in a 16th-century Venetian villa at Xanthoudidou 22, Rethymno.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.avli.gr",
+     "title": "Avli",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.fortezza",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Fortezza Hotel in Rethymno is about 100 m from the old port and 300 m from the town beach, with a pool and a breakfast buffet.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fortezza.gr",
+     "title": "Fortezza Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.lato",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Lato Boutique Hotel has 54 rooms at 15 Epimenidou Street, Heraklion, across the Venetian port, and says it provides services 24/7 all year round.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lato.gr",
+     "title": "Lato Boutique Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.atrion",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Atrion Hotel is at 9 Chronaki Street, Heraklion, close to the Historical Museum and the old Venetian harbour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atrion.gr",
+     "title": "Atrion Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.minos-beach",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Minos Beach Art Hotel says it welcomes guests again from 16 April 2027; it has bungalows and villas, two private sandy beaches, about 2 km of coastline and a sculpture garden of over 55 installations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.minosbeach.com",
+     "title": "Minos Beach Art Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.elounda-bay-palace",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Elounda Bay Palace has Splendid, Gold and Platinum Club tiers from 28 m2 rooms to a 250 m2 penthouse and advertises family seaside holidays for summer 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eloundabay.gr",
+     "title": "Elounda Bay Palace",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.elounda-mare",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Elounda Mare has seaview rooms and suites, bungalows and villas with private pools, a Six Senses spa and golf; indoor sizes from about 30 to 150 m2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eloundamare.com",
+     "title": "Elounda Mare",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.plakias-bay",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Plakias Bay Hotel has 28 rooms at the end of the beach, about 600 m from Plakias centre, the beach 50 m away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://plakiasbay.com",
+     "title": "Plakias Bay Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
+  },
+  {
+   "id": "gr.crete.hotel.pal-beach",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Pal Beach is directly in front of Pachia Ammos beach in Paleochora and has an all-day cafe at the beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palbeach.gr",
+     "title": "Pal Beach",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-crete.html"
+   ]
   },
   {
    "id": "hk.arrivals-2025",
@@ -41843,6 +42542,291 @@
    "recheck_days": 60,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "it.taormina.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Taormina's imposta di soggiorno from 1 September 2023, per night by category for hotels: €5 at five stars and five-star luxury, €4 at four stars, €3 at three, €2.50 at two and €1.50 at one; the tariff table exempts from the 11th night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.taormina.me.it/altri-contenuti/immagini/prospetto%20tariffe%20imposta%20di%20soggiorno%20aggiornato%20al%209%20agosto%20-2023.pdf",
+     "title": "Comune di Taormina: Tabella Categorie Tariffe ed Esenzioni",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.palermo.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Palermo's tourist tax from 1 July 2025 (council resolution 34): hotels €3 at one star, €3.50 at two, €4 at three, €4.50 at four, €5 at five stars and five-star luxury; €4 for extra-hotel structures and short lets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://idsportale.comune.palermo.it/en/web/ids",
+     "title": "Comune di Palermo: portale dell'imposta di soggiorno",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.syracuse.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Syracuse's tourist tax from 1 June 2024 is 4% of the cost of the night, including breakfast and net of VAT, capped at €5 per person per night, for up to 7 consecutive nights; under-14s and over-80s are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.siracusa.it/novita/imposta-di-soggiorno-modifiche-al-regolamento",
+     "title": "Comune di Siracusa: Imposta di Soggiorno, modifiche al regolamento",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.cefalu.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Per a local press report of the mayor's January 2024 determination, Cefalù's tourist tax for hotels is €2 up to three stars, €2.50 at four stars or higher, €4 at five stars and €5 at five-star luxury, for up to five nights; not confirmed on the comune's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.himeralive.it/cefalu-nuove-tariffe-per-limposta-di-soggiorno/",
+     "title": "Himera Live: Cefalù, nuove tariffe per l'imposta di soggiorno",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.noto.tourist-tax-rules",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Noto's council text limits the tourist tax to 6 consecutive nights and exempts under-14s and over-75s; the amounts are set by a separate council measure that was not readable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/4659/allegati/regolamenti/imposta-di-soggiorno/57.pdf",
+     "title": "Città di Noto: deliberazione consiglio comunale n. 57 del 24/11/2022",
+     "kind": "official"
+    },
+    {
+     "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/4659/allegati/regolamenti/imposta-di-soggiorno/regolamento-imposta-di-soggiorno-modificato-con-delib-57_22.pdf",
+     "title": "Città di Noto: regolamento imposta di soggiorno",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.sicily.interbus-catania-airport",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "Interbus lists direct services from Catania airport to Taormina and to Syracuse, each with daily departures every 30 minutes, and a Taormina-Calatabiano-Riposto link every 120 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.interbus.it/",
+     "title": "Interbus",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.taormina.hotel-timeo",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Grand Hotel Timeo (Belmond), Taormina, says on its page that it is closed and will reopen on 25 March 2027; it lists 67 rooms, 2 Signature Suites and 21 rooms in Villa Timeo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.belmond.com/hotels/europe/italy/taormina/belmond-grand-hotel-timeo/",
+     "title": "Belmond Grand Hotel Timeo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.taormina.hotel-villa-belvedere",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Villa Belvedere, Via Bagnoli Croci 79, Taormina, is a four-star boutique hotel; its page gives a 2027 season of 17 March to 21 November and pool and restaurant from May to October.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.villabelvedere.it/",
+     "title": "Hotel Villa Belvedere",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.siracusa.hotel-algila",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Algilà Ortigia Charme Hotel, Via Vittorio Veneto 93, Ortigia, is described on its site as a four-star superior in the historic centre, with 60 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.algila.it/",
+     "title": "Algilà Ortigia Charme Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.siracusa.hotel-grand-ortigia",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Grand Hotel Ortigia, Viale Mazzini 12, calls itself a five-star hotel and lists a private beach in July and August reached by a paid sea shuttle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.grandhotelortigia.it/",
+     "title": "Grand Hotel Ortigia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.siracusa.hotel-gutkowski",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Gutkowski, Ortigia seafront, is a three-star with 26 rooms in two late-19th-century buildings, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.guthotel.it/",
+     "title": "Hotel Gutkowski",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.palermo.hotel-politeama",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Politeama, Piazza Ruggero Settimo 15, Palermo, calls itself a four-star in the city centre with fully renovated rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelpoliteama.com/",
+     "title": "Hotel Politeama",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.palermo.hotel-massimo-plaza",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Massimo Plaza Hotel, Via Maqueda 437, Palermo, is a four-star hotel in front of the Teatro Massimo with breakfast in the room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.massimoplazahotel.com/",
+     "title": "Massimo Plaza Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
+  },
+  {
+   "id": "it.cefalu.hotel-kalura",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Kalura, Via V. Cavallaro 13, Cefalù, has a private cove in Caldura bay reached by a path cut into the rock.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelkalura.com/",
+     "title": "Hotel Kalura",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sicily.html"
+   ]
   },
   {
    "id": "jm.gct.tourism",
@@ -70025,6 +71009,146 @@
    "pages": []
   },
   {
+   "id": "pt.algarve.albufeira.tourist-tax",
+   "place": "Portugal",
+   "topic": "tax",
+   "claim": "Albufeira's municipal tourist tax is EUR 2 per guest per night in April to October inclusive, for guests aged 13 or over, up to 7 consecutive nights per stay (Regulamento n.º 488/2024).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cm-albufeira.pt/regulamento/regulamento-da-taxa-turistica-do-municipio-de-albufeira",
+     "title": "Regulamento da Taxa Turística do Município de Albufeira (Câmara Municipal de Albufeira)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
+   "id": "pt.algarve.lagoa.tourist-tax",
+   "place": "Portugal",
+   "topic": "tax",
+   "claim": "Lagoa's municipal tourist tax is EUR 2 per guest per night from 1 April to 31 October and EUR 1 from 1 November to 31 March, for guests aged 13 or over, up to 7 consecutive nights per stay (Regulamento n.º 425/2024).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/regulamento/425-2024-860274634",
+     "title": "Regulamento n.º 425/2024, Taxa Municipal Turística de Lagoa (Diário da República)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
+   "id": "pt.algarve.loule.tourist-tax",
+   "place": "Portugal",
+   "topic": "tax",
+   "claim": "Loulé's municipal tourist tax is EUR 2 per person per night, EUR 1 from 1 November to 31 March, up to 5 consecutive nights per stay, with guests under 16 exempt (Regulamento n.º 786/2024).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://files.diariodarepublica.pt/2s/2024/07/140000000/0052600535.pdf",
+     "title": "Regulamento n.º 786/2024, Taxa Municipal Turística do Concelho de Loulé (Diário da República)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
+   "id": "pt.algarve.portimao.tourist-tax",
+   "place": "Portugal",
+   "topic": "tax",
+   "claim": "Portimão's tourist tax is EUR 2 per guest per night from 1 April to 31 October and EUR 1 from 1 November to 31 March, for guests aged 13 or over, up to 7 consecutive nights per stay (Aviso n.º 5384/2024/2).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cm-portimao.pt/files/292/Regulamentos/5086/Regulamento---Taxa-Turistica-de-Portimao.pdf",
+     "title": "Regulamento da Taxa Turística de Portimão (Câmara Municipal de Portimão)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
+   "id": "pt.algarve.faro-airport-transport",
+   "place": "Portugal",
+   "topic": "transport",
+   "claim": "Faro airport's own page lists Próximo lines 14 and 16 between the airport and Faro city, the Aerobus Get On (Vamus) to Albufeira, Portimão and Lagos, Rede Expressos and FlixBus coaches, and taxi, train and AMAL shuttle options.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aeroportofaro.pt/pt/fao/acesso-e-estacionamento/chegar-e-sair-do-aeroporto/transportes-publicos",
+     "title": "Transportes públicos, Aeroporto de Faro (ANA)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
+   "id": "pt.algarve.hotel-nh-lagos",
+   "place": "Portugal",
+   "topic": "hotel",
+   "claim": "NH Lagos Algarve Resort (formerly Tivoli Lagos Algarve Resort) has 296 rooms across nine blocks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nh-hotels.com/en/hotel/nh-lagos-algarve-resort",
+     "title": "NH Lagos Algarve Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
+   "id": "pt.algarve.hotel-tivoli-carvoeiro",
+   "place": "Portugal",
+   "topic": "hotel",
+   "claim": "Tivoli Carvoeiro Algarve Resort is a 5-star hotel on the cliffs of Vale Covo with 248 rooms and suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivolihotels.com/en/tivoli-carvoeiro",
+     "title": "Tivoli Carvoeiro Algarve Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-the-algarve.html"
+   ]
+  },
+  {
    "id": "ro.nomad.income",
    "place": "Romania",
    "topic": "visa-long",
@@ -77070,6 +78194,86 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
+   ]
+  },
+  {
+   "id": "es.mallorca.ecotax-rates",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "The Balearic sustainable tourism tax is charged per person per night: €4 at five-star, five-star gran lujo and four-star superior hotels, €3 at four-star and three-star superior hotels, €2 at one to three-star hotels and holiday homes, €1 at hostals, pensions and campsites (consolidated law last modified 17 May 2025; no 2027 schedule found).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+     "title": "Ley 2/2016 del impuesto sobre estancias turísticas en las Illes Balears (texto consolidado, BOE)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-mallorca.html"
+   ]
+  },
+  {
+   "id": "es.mallorca.ecotax-low-season-rules",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Balearic tourism tax: 75% discount in the low season (1 November to 30 April), under-16s exempt, and a 50% discount from the ninth night in the same establishment.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+     "title": "Ley 2/2016 del impuesto sobre estancias turísticas en las Illes Balears (texto consolidado, BOE)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-mallorca.html"
+   ]
+  },
+  {
+   "id": "es.mallorca.ecotax-example",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Our arithmetic: a couple, seven nights, plain four-star hotel at €3 = 2 × 7 × €3 = €42; four-star superior at €4 = €56; ten nights in a four-star superior = €72.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+     "title": "Ley 2/2016 del impuesto sobre estancias turísticas en las Illes Balears (texto consolidado, BOE)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-mallorca.html"
+   ]
+  },
+  {
+   "id": "es.mallorca.tren-soller-fares",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "The Tren de Sóller site lists Palma to Sóller at €23, Palma to Sóller and back at €30, and the Sóller to Port de Sóller tram at €10, sold on board (no year stated on the page).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://trendesoller.com/eng",
+     "title": "Tren de Sóller",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-mallorca.html"
    ]
   },
   {
