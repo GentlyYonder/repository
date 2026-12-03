@@ -5863,3 +5863,19 @@ a.product-link { color: #fff !important; }
 .pfc-head a.pfc-btn-ghost { color: #fff !important; }
 .rsp-hero .eyebrow { color: var(--ts-gold) !important; }                     /* on the navy Pro hero */
 .gy-arch-head :is(p, a, li) { font-style: normal !important; }
+
+/* 25d. Audit fixes (2026-12-03, phone pass) */
+/* a solid header: nothing shows through it while scrolling */
+.gy-topnav, body:has(:is(.article-hero, .gy-arch-head)) .gy-topnav { background: #fff !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+/* the highlighter as an inset shadow, not a gradient (some phones painted the clear part black) */
+:is(.article-hero, .gy-arch-head) .meta-date { background: none !important; box-shadow: inset 0 -.45em 0 var(--ts-hl); padding: 0 2px; }
+/* hub and tool pages: the intro is the whole point, never cut it off (the clamp is only for guides with a verdict) */
+body:not(:has(.gy-verdict)) .article-hero .subtitle { display: block !important; -webkit-line-clamp: unset !important; overflow: visible !important; }
+/* no 01/02 on the tools list: it is not a sequence */
+.gy-tool-card::before, .gy-task::before { content: none !important; }
+/* the partner bar at the foot of a phone screen: one slim line, about 7% of the screen instead of 25% */
+@media (max-width: 700px) {
+  .gy-aff-bar { padding: 6px 10px calc(6px + env(safe-area-inset-bottom, 0px)) 12px; gap: 8px; }
+  .gy-aff-bar a { padding: 8px 18px; font-size: .92rem; box-shadow: none; overflow: hidden; text-overflow: ellipsis; }
+  .gy-aff-bar-tag { font-size: .72rem; }
+}

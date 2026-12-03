@@ -86,6 +86,8 @@
 
   function show() {
     if (shown) return;
+    // phones: never stack this over the partner bar at the foot of the screen (audit 2026-12-03)
+    if (window.innerWidth < 700 && document.querySelector('.gy-aff-bar:not([hidden])')) return;
     shown = true;
     injectStyles();
     var root = ROOT;
