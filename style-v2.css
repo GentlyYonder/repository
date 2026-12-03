@@ -5695,3 +5695,145 @@ body:has(:is(.article-hero, .gy-arch-head)) section.article :is(aside.gy-cta, as
 .gy-laurel-small, .gy-laurel-big { max-width: none; }
 .gy-laurel-small { font: italic 400 .95rem/1.3 var(--serif); letter-spacing: 0; }
 .gy-laurel-big { font: 600 .98rem/1.3 var(--sans); }
+
+/* 25. Trip sheet: the modern site (operator, 2026-12-03, chosen from three candidates) ═══════════════════════════
+   White page, navy ink, sans headings (Libre Franklin) over serif reading text (Newsreader). One signature: a
+   highlighter mark on what we checked (dates, prices in the verdict). The verdict is a navy card, the one dark block
+   on a page. Real photography beside the title on wide screens. 12px corners on cards; no frames, no ornaments. */
+:root { --ts-bg: #FFFFFF; --ts-ink: #172033; --ts-mute: #5B6576; --ts-line: #E5E7EB; --ts-soft: #F5F6F8;
+        --ts-hl: #FFF1A8; --ts-gold: #F5D976; --ts-r: 12px; }
+html, body, body:has(:is(.article-hero, .gy-arch-head)) {
+  background: var(--ts-bg) !important; background-image: none !important; color: var(--ts-ink);
+  --paper: var(--ts-bg); --ink-brown: var(--ts-ink); --rule: var(--ts-line);
+}
+.gy-topnav, body:has(:is(.article-hero, .gy-arch-head)) .gy-topnav {
+  background: rgba(255,255,255,.92) !important; backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--ts-line);
+}
+.gy-topnav-brand { font-family: var(--sans) !important; font-weight: 800 !important; letter-spacing: -.03em !important; }
+.gy-topnav-links a { color: var(--ts-ink); }
+
+/* headings: sans, tight; reading text stays serif */
+:is(h1, h2, h3, h4) { font-family: var(--sans); letter-spacing: -.022em; }
+section.article > h2, .article h2 { font-weight: 700; font-size: clamp(1.45rem, 2.6vw, 1.9rem); line-height: 1.18; color: var(--ts-ink); }
+section.article h3, .article h3 { font-weight: 700; font-size: 1.18rem; }
+body:has(:is(.article-hero, .gy-arch-head)) section.article > h2:not(#faq):not(.gy-no-chapter)::before { content: none !important; display: none !important; }
+section.article > h2 { padding-top: 10px; margin-top: 2.2em; }
+
+/* the title area: white, sans headline, the checked date highlighted */
+:is(.article-hero, .gy-arch-head) {
+  background: var(--ts-bg) !important; color: var(--ts-ink) !important; box-shadow: none !important;
+  border-bottom: 1px solid var(--ts-line) !important; padding-top: 30px !important; padding-bottom: 26px !important;
+}
+:is(.article-hero, .gy-arch-head) h1 {
+  color: var(--ts-ink) !important; font-family: var(--sans) !important; font-weight: 700 !important; letter-spacing: -.03em !important;
+  line-height: 1.06 !important; font-size: clamp(1.95rem, 4.4vw, 3.1rem) !important; max-width: 21ch; text-shadow: none !important;
+}
+:is(.article-hero, .gy-arch-head) .label { font: 600 .92rem var(--sans) !important; font-style: normal !important; color: var(--ts-mute) !important; }
+:is(.article-hero, .gy-arch-head) .label a { color: inherit; }
+:is(.article-hero, .gy-arch-head) .subtitle { color: var(--ts-mute) !important; font-style: normal !important; font-size: 1.12rem !important; line-height: 1.5 !important; }
+:is(.article-hero, .gy-arch-head) :is(.article-byline, .article-meta, .article-byline a) { color: var(--ts-mute) !important; }
+:is(.article-hero, .gy-arch-head) .article-byline a { color: var(--ts-ink) !important; text-decoration-color: var(--ts-line); }
+:is(.article-hero, .gy-arch-head) .meta-date { color: var(--ts-ink); background: linear-gradient(transparent 56%, var(--ts-hl) 56%); padding: 0 2px; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-byline-photo { box-shadow: none !important; }
+.gy-cover { display: none; margin: 0; }
+@media (min-width: 1100px) {
+  header.article-hero:has(.gy-cover) {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); column-gap: 48px; align-content: start;
+    padding-right: max(24px, calc((100% - 1180px) / 2)) !important;
+  }
+  header.article-hero:has(.gy-cover) > :not(.gy-cover) { grid-column: 1; }
+  header.article-hero .gy-cover { display: block; grid-column: 2; grid-row: 1 / span 6; align-self: start; }
+  header.article-hero .gy-cover img { display: block; width: 100%; height: auto !important; max-height: 300px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--ts-r); }
+  header.article-hero:has(.gy-cover) h1 { font-size: 2.25rem !important; max-width: 24ch; margin: 6px 0 10px !important; }
+  header.article-hero:has(.gy-cover) { padding-top: 18px !important; padding-bottom: 18px !important; }
+  body:has(header.article-hero) .gy-verdict { margin-top: 0 !important; }
+  body:has(header.article-hero) main#main { padding-top: 22px !important; }
+  body:has(header.article-hero:has(.gy-cover)) main#main > section.article { margin-top: 0 !important; }
+  body:has(header.article-hero:has(.gy-cover)) .gy-verdict { padding: 20px 24px 18px !important; }
+  header.article-hero:has(.gy-cover) .label { display: none; }               /* the breadcrumb above already names the section */
+  header.article-hero:has(.gy-cover) .article-byline { display: inline-flex; margin: 4px 1.2em 0 0 !important; vertical-align: middle; }
+  header.article-hero:has(.gy-cover) .article-meta { display: inline-flex; margin: 4px 0 0 !important; vertical-align: middle; }
+  header.article-hero:has(.gy-cover) .subtitle { margin-bottom: 4px !important; }
+  body:has(header.article-hero) .gy-verdict-text { font-size: 1.02rem !important; }
+  header.article-hero:has(.gy-cover) .subtitle { font-size: 1.02rem !important; }
+}
+
+/* the verdict: the one dark card on the page */
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict {
+  background: var(--ts-ink) !important; color: #EEF1F6; border: 0 !important; border-radius: var(--ts-r) !important;
+  box-shadow: none !important; background-image: none !important; padding: 24px 26px 22px !important;
+}
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict::before { display: none !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict-label { font: 700 1rem var(--sans) !important; font-style: normal !important; color: var(--ts-gold) !important; letter-spacing: 0 !important; }
+body:has(:is(.article-hero, .gy-arch-head)) :is(.gy-verdict-text, .gy-verdict-now, .gy-verdict-now *) { color: #E9EDF3 !important; font-family: var(--sans) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict-text { font-size: 1.08rem !important; line-height: 1.6 !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict-text a { color: #fff !important; text-decoration-color: var(--ts-gold) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict-now { border-left-color: rgba(245,217,118,.6) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-verdict-btn2 { color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.75); background: transparent; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict-promise, body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict-promise a { color: #C9D0DB !important; }
+
+/* cards, picks and partner blocks: white, a hairline, 12px corners */
+body:has(:is(.article-hero, .gy-arch-head)) .gy-quick-picks li,
+body:has(:is(.article-hero, .gy-arch-head)) section.article :is(aside.gy-cta, aside.gy-widget, aside.gy-trip, aside.gy-esim-plans) {
+  background: #fff !important; border: 1px solid var(--ts-line) !important; border-radius: var(--ts-r) !important; box-shadow: none !important;
+}
+.gy-quick-picks-h, .article .gy-quick-picks-h { font: 700 1.05rem var(--sans) !important; font-style: normal !important; color: var(--ts-ink) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-qp-meta { color: var(--ts-mute) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-qp-why { font-style: normal !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-qp-watch b { color: #8A2C26 !important; }
+.gy-pcard { border-radius: var(--ts-r) !important; }
+
+/* tables: clean sheets; numbers line up */
+.article table { font-variant-numeric: tabular-nums; }
+.article .table-scroll > table, .article .gy-scroll > table, .article table.prep-table {
+  border: 1px solid var(--ts-line) !important; border-radius: var(--ts-r) !important; overflow: hidden; background: #fff !important; box-shadow: none !important;
+}
+.article table :is(thead th, thead td) { background: var(--ts-soft) !important; color: var(--ts-ink) !important; font: 600 .86rem/1.35 var(--sans) !important; letter-spacing: 0 !important; }
+.article table :is(td, th) { border-color: var(--ts-line) !important; }
+.article table tbody tr:nth-child(even) > * { background: transparent; }
+
+/* very wide tables (6+ columns, gy-stack-wide) read as records at every width */
+.article table.gy-stack-wide > thead { display: none; }
+.article table.gy-stack-wide, .article table.gy-stack-wide > tbody { display: block; width: auto; min-width: 0 !important; border: 0 !important; background: none !important; }
+.article table.gy-stack-wide > tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.article table.gy-stack-wide > tbody > tr { display: block; border: 1px solid var(--ts-line); border-radius: var(--ts-r); padding: 14px 16px; background: #fff; }
+.article table.gy-stack-wide > tbody > tr[hidden], .article table.gy-stack > tbody > tr[hidden] { display: none !important; }
+.article table.gy-stack-wide > tbody > tr > :is(td, th) {
+  display: flow-root; padding: 4px 0 4px 38% !important; border: 0 !important;
+  background: none !important; text-align: left !important; font-size: .95rem;
+}
+.article table.gy-stack-wide > tbody > tr > :is(td, th)::before {
+  content: attr(data-label); float: left; width: 35%; margin-left: -38%; padding-top: .15em; font: 600 .8rem/1.4 var(--sans); color: var(--ts-mute);
+}
+.article table.gy-stack-wide > tbody > tr > :is(td, th):first-child { display: block; font: 700 1.1rem/1.3 var(--sans); padding: 0 0 8px !important; }
+.article table.gy-stack-wide > tbody > tr > :is(td, th):first-child::before { content: none; }
+.article .gy-scroll:has(> table.gy-stack-wide), .article .table-scroll:has(> table.gy-stack-wide) { display: block; overflow: visible; }
+@media (max-width: 600px) {
+  .article table.gy-stack > tbody > tr { border-top: 0; border: 1px solid var(--ts-line); border-radius: var(--ts-r); padding: 12px 14px; margin-bottom: 12px; background: #fff; }
+  .article table.gy-stack > tbody > tr > :is(td, th):first-child { font-family: var(--sans); font-weight: 700; }
+  .article .table-scroll > table.gy-stack { border: 0 !important; overflow: visible; }
+}
+
+/* the homepage cover keeps its navy, as the sheet's dark block; sections on white */
+.gy-masthead-title { font-family: var(--sans) !important; font-weight: 800 !important; letter-spacing: -.04em !important; }
+.gy-masthead { border-radius: 0; }
+
+/* phone records (gy-stack): same left-gutter label, so links and notes inside a cell keep flowing */
+@media (max-width: 600px) {
+  .article table.gy-stack > tbody > tr > :is(td, th) { display: flow-root !important; padding: 3px 0 3px 36% !important; }
+  .article table.gy-stack > tbody > tr > :is(td, th)::before { float: left; width: 33%; margin-left: -36%; }
+  .article table.gy-stack > tbody > tr > :is(td, th):first-child, .article table.gy-stack > tbody > tr > :is(td, th):not([data-label]) { padding: 0 0 6px !important; }
+}
+/* long words (German compounds, hotel names, URLs) break inside a cell instead of pushing the table wider */
+.article table :is(td, th) { overflow-wrap: anywhere; hyphens: auto; }
+.article table thead :is(th, td) { overflow-wrap: normal; hyphens: manual; }
+/* narrow tables that stay tables on phones: no column thinner than a short word */
+@media (max-width: 600px) { .article :is(.table-scroll, .gy-scroll) > table:not(.gy-stack) :is(td, th) { min-width: 5em; } }
+@media (min-width: 601px) { .gy-pi td.gy-pi-same { visibility: hidden; } }  /* repeated product name, needed only by phone records */
+/* homepage in the trip-sheet voice: sans headings and labels, plain (not italic) lede */
+:is(.gy-hp-h, .gy-sec-h, .gy-home-h, main h2, main h3) { font-family: var(--sans) !important; letter-spacing: -.025em; }
+.gy-masthead-eyebrow, .gy-laurel-small { font: 600 .9rem var(--sans) !important; font-style: normal !important; }
+.gy-masthead-lede { font-style: normal !important; }
+.gy-masthead-places a { font-family: var(--sans) !important; font-size: .98rem; }
+body h2, body h3, .gy-pcard-title, .gy-sbtn-title { font-family: var(--sans) !important; letter-spacing: -.022em; }
+.gy-pcard-title { font-weight: 700; }
