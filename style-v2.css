@@ -5879,3 +5879,17 @@ body:not(:has(.gy-verdict)) .article-hero .subtitle { display: block !important;
   .gy-aff-bar a { padding: 8px 18px; font-size: .92rem; box-shadow: none; overflow: hidden; text-overflow: ellipsis; }
   .gy-aff-bar-tag { font-size: .72rem; }
 }
+/* no fixed decorative layers: on iPhones a fixed full-screen pseudo-element behind the page can show as an empty dark
+   band under the header while the address bar resizes (audit 2026-12-03, all pages). The white page needs none. */
+body::before, body::after { content: none !important; display: none !important; }
+.gy-route { display: none !important; }
+html { background: #fff !important; }
+/* Free vs Pro on a phone: one feature per card, Free and Pro side by side under it (audit: squeezed 3-column table) */
+@media (max-width: 600px) {
+  table.gy-pro-compare thead { display: none; }
+  table.gy-pro-compare, table.gy-pro-compare tbody { display: block; }
+  table.gy-pro-compare tr { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid #E5E7EB; }
+  table.gy-pro-compare td { display: block; padding: 0 !important; }
+  table.gy-pro-compare td:first-child { grid-column: 1 / -1; font-weight: 700; font-family: var(--sans); }
+  table.gy-pro-compare td[data-label]::before { content: attr(data-label); display: block; font: 600 .78rem var(--sans); color: #5B6576; }
+}

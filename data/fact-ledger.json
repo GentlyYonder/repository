@@ -3,7 +3,7 @@
  "version": "2026-12-03",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5210,
+ "count": 5251,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -3194,6 +3194,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-melbourne-grand-prix.html"
    ]
+  },
+  {
+   "id": "au.entry.eta-601-fee-stay",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Home Affairs lists the Electronic Travel Authority (subclass 601) as allowing stays of up to 3 months at a time, with a service charge of AUD20 to use the Australian ETA app and no other charge payable for an ETA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+     "title": "Department of Home Affairs: Electronic Travel Authority (subclass 601)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.entry.evisitor-651-stay",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Home Affairs lists the eVisitor (subclass 651) as allowing stays of up to 3 months at a time.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+     "title": "Department of Home Affairs: eVisitor (subclass 651)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "at.vienna.ortstaxe",
@@ -7362,6 +7398,42 @@
    "pages": []
   },
   {
+   "id": "br.entry.physical-visa-fee",
+   "place": "Brazil",
+   "topic": "entry",
+   "claim": "The Brazilian Ministry of Foreign Affairs page for citizens of Australia, Canada and the United States gives US$80.90 for the e-Visa and US$185.00 for a physical visa (page updated 10 April 2025).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/consulado-ciudad-del-este/servicios-consulares-para-extranjeros/visto-eletronico-australia-canada-e-estados-unidos",
+     "title": "Brazil Ministry of Foreign Affairs: e-Visa for Australia, Canada and the United States",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "br.driving.foreign-licence-180-days",
+   "place": "Brazil",
+   "topic": "driving",
+   "claim": "Brazil's Senatran says a driver licensed abroad may drive in Brazil for 180 days when covered by international conventions or agreements, carrying a valid foreign licence or an International Driving Permit with the licence if issued by a party to the 1968 Vienna Convention; after 180 days they must go to the state DETRAN for fitness exams to obtain a CNH.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/carteira-internacional",
+     "title": "Senatran: International driving licence",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bg.driving.limit-alcohol",
    "place": "Bulgaria",
    "topic": "driving",
@@ -10234,6 +10306,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html"
    ]
+  },
+  {
+   "id": "ca.entry.eta-stay",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "Canada says that with a valid eTA you can travel to Canada as often as you want for short stays, normally for up to six months at a time.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+     "title": "Government of Canada: Find out about the eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "ca.entry.eta-new-passport",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "Canada says an eTA is electronically linked to the traveller's passport; if you get a new passport, you need to get a new eTA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+     "title": "Government of Canada: Find out about the eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
   },
   {
    "id": "cl.customs.alcohol",
@@ -16368,6 +16476,96 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.entry.etias-fee",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The European Commission says the ETIAS fee has been set at EUR 20 instead of the previous EUR 7. ETIAS is a travel authorisation for visa-free non-EU travellers visiting 30 European countries for a short stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+     "title": "European Commission, Migration and Home Affairs: ETIAS",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.entry.etias-status",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The European Commission page on ETIAS says it is currently not in operation and no applications for travel authorisations are collected at this point; the EU will announce the start date several months before launch. A separate Commission news item says the start is expected at the end of 2026. Checked 2026-12-03.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+     "title": "European Commission, Migration and Home Affairs: ETIAS",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.entry.etias-validity",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The Swiss State Secretariat for Migration, describing the EU system, says an ETIAS travel authorisation is linked to the passport named in the application and is valid for up to three years or until that travel document expires; it does not guarantee entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sem.admin.ch/en/faq-entry",
+     "title": "Swiss State Secretariat for Migration: Entry FAQ (ETIAS)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.entry.ees-operational",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The Entry/Exit System (EES) registers non-EU nationals travelling for a short stay in 29 European countries and replaces the stamping of passports. The European Commission says the system became fully operational on 10 April 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing_en",
+     "title": "European Commission, Migration and Home Affairs: Border crossing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.entry.schengen-90-180",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "For visa-exempt visitors to the Schengen Area, the European Commission says you must count back 180 days from each day of your stay and ensure the total number does not exceed 90, that is a maximum of 90 days within any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en",
+     "title": "European Commission, Migration and Home Affairs: Short-stay calculator",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -34236,6 +34434,42 @@
    "pages": []
   },
   {
+   "id": "is.entry.schengen-90-180",
+   "place": "Iceland",
+   "topic": "entry",
+   "claim": "Iceland's Directorate of Immigration says a person exempt from a visa requirement has legal stay if they have not stayed in the Schengen area for more than 90 days within the past 180 days; Iceland therefore applies the Schengen 90/180-day rule to visa-exempt visitors.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://island.is/en/short-term-residence-permit",
+     "title": "Directorate of Immigration (island.is): Short-term residence permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.entry.uk-nationals",
+   "place": "Iceland",
+   "topic": "entry",
+   "claim": "Iceland's Directorate of Immigration says UK nationals do not require a visa for a short stay visit to Iceland or other Schengen countries, and may stay in the Schengen area for up to 90 days in total during any period of 180 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://island.is/en/uk-nationals",
+     "title": "Directorate of Immigration (island.is): Residence right of UK nationals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "in.pets.rabies",
    "place": "India",
    "topic": "pets",
@@ -35407,6 +35641,42 @@
     }
    ],
    "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.entry.visa-on-arrival-b1",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's B1 visa on arrival is a single-entry visa for specific countries, with a first stay permit of up to 30 days from arrival, extendable once for another 30 days; it costs IDR 500,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+     "title": "Directorate General of Immigration: B1 visa on arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.entry.evoa-process",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's electronic Visa on Arrival (e-VoA) is applied for and paid on evisa.imigrasi.go.id with a debit or credit card, and the system sends the e-VoA within 1x24 hours; applicants need a return or onward ticket.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+     "title": "Directorate General of Immigration: B1 visa on arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -57054,6 +57324,29 @@
    ]
   },
   {
+   "id": "jp.national.str-penalty-unlicensed",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Running a lodging business in Japan without a Hotels and Inns Act licence carries up to six months' imprisonment or a fine of up to 1,000,000 yen (Hotels and Inns Act, Article 10, item 1); breaching an inspection or an emergency order carries a fine of up to 500,000 yen, as the Ministry of Health, Labour and Welfare's guidance sets out.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/content/001670563.pdf",
+     "title": "Ministry of Health, Labour and Welfare: Hotels and Inns Act guidance on unlicensed operation (Japanese, PDF)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/kankyo/eisei/ryokan/mimpaku.html",
+     "title": "Tokyo Metropolitan Government: so-called minpaku (Japanese)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -62528,6 +62821,42 @@
    "pages": []
   },
   {
+   "id": "mx.entry.fmm-180-days",
+   "place": "Mexico",
+   "topic": "entry",
+   "claim": "Mexico's National Migration Institute says the Forma Migratoria Multiple (FMM) has a maximum validity of 180 calendar days and can be used for a single entry, and that an applicant whose nationality requires a visa must present a valid visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.inm.gob.mx/fmme/publico/solicitud.html",
+     "title": "Instituto Nacional de Migracion: Forma Migratoria Multiple",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.entry.fmm-fee-2026",
+   "place": "Mexico",
+   "topic": "entry",
+   "claim": "A Government of Mexico guide says the 2026 fee for the right of entry as a visitor without permission to carry out paid activities (tourism, business or other) is MXN 983.00 for entry by air, sea or land, updated each 1 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/1070838/GU_A_HP_SEMANA_SANTA_2026.pdf",
+     "title": "Government of Mexico: Hacia Semana Santa 2026 guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
    "id": "mc.gp.2027.dates",
    "place": "Monaco",
    "topic": "place",
@@ -63535,6 +63864,24 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "Page lists certificate references only; conditions inside each certificate were not readable.",
+   "pages": []
+  },
+  {
+   "id": "ma.entry.visa-exempt-list",
+   "place": "Morocco",
+   "topic": "entry",
+   "claim": "Morocco's Ministry of Foreign Affairs publishes a list of countries whose citizens are exempted from entry visa; it includes the United States of America, United Kingdom, Canada, Australia, Japan, Germany, France, Italy, Spain and the Netherlands. The list shows a stay limit only for some entries (for example Malaysia 90 days, Maldives 30 days) and none for these countries.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://consulat.ma/en/list-countries-whose-citizens-are-exempted-entry-visa-morocco",
+     "title": "Morocco MFA consular services: Countries exempted from entry visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
   },
   {
@@ -67435,6 +67782,83 @@
     }
    ],
    "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.entry.nzeta-validity-stay",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "Immigration New Zealand says an NZeTA is valid for 2 years for travellers and lets you visit for up to 3 months at a time, or up to 6 months at a time if you are from the United Kingdom, travelling to New Zealand multiple times while it is valid.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta",
+     "title": "Immigration New Zealand: NZeTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.entry.nzeta-six-month-cap",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "Immigration New Zealand says that on an NZeTA you can only be in New Zealand for up to 6 months within any 12-month period, counted back from your intended departure date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta",
+     "title": "Immigration New Zealand: NZeTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.entry.nzeta-australians",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "Immigration New Zealand says travellers on an Australian passport do not need a visa or NZeTA before they travel, while an Australian permanent resident must have an NZeTA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta",
+     "title": "Immigration New Zealand: NZeTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.entry.ivl-nzd100",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "Immigration New Zealand says many tourists and some students and workers must pay an International Visitor Conservation and Tourism Levy (IVL) of NZD $100, charged for most visitor visas and NZeTAs depending on passport, reason for coming and visa; it describes the IVL as non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/fees-processing-times-and-refunds/paying-the-international-visitor-levy/",
+     "title": "Immigration New Zealand: Paying the International Visitor Levy",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.immigration.govt.nz/about-us/news-centre/fees-and-levies/",
+     "title": "Immigration New Zealand: Fees and levies",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -74448,6 +74872,42 @@
    "pages": []
   },
   {
+   "id": "za.entry.visa-exempt-90-days",
+   "place": "South Africa",
+   "topic": "entry",
+   "claim": "South Africa's Department of Home Affairs visa exemption list issued on 09 December 2025 shows 90 days with visa fee No for Australia, Canada, Japan, the United Kingdom and the United States; the list is marked subject to change without notice.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+     "title": "South Africa Department of Home Affairs: Countries exempt from South African Visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "za.entry.visa-exempt-list-notice",
+   "place": "South Africa",
+   "topic": "entry",
+   "claim": "The South Africa Department of Home Affairs exemption list is headed as passport holders exempt from visas for South Africa, subject to change without notice.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+     "title": "South Africa Department of Home Affairs: Countries exempt from South African Visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "es.barcelona.tourist-tax-2026",
    "place": "Spain",
    "topic": "tax",
@@ -78800,6 +79260,60 @@
    "pages": []
   },
   {
+   "id": "lk.entry.eta-free-30-days",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "From 25.05.2026 Sri Lanka's ETA tourist visa is free of charge for 30 days for nationals of 40 listed countries, including Australia, Canada, Japan, the United Kingdom and the United States, and the EU members France, Germany, Italy, Spain, Austria, Belgium, Czech Republic, Denmark, Finland, Poland, Sweden and the Netherlands; the Department says they should apply for the ETA before arriving.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eta.gov.lk/",
+     "title": "Sri Lanka Department of Immigration and Emigration: ETA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lk.entry.eta-double-entry-extension",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Under Sri Lanka's free ETA scheme a double entry facility is permitted within the 30 days from first arrival, and holders who need to stay more than 30 days can apply for an extension by paying the appropriate visa fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eta.gov.lk/",
+     "title": "Sri Lanka Department of Immigration and Emigration: ETA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lk.entry.eta-fee-change-2026-05-25",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Sri Lanka's Department of Immigration says ETA fees paid by applicants before 25.05.2026 are non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eta.gov.lk/",
+     "title": "Sri Lanka Department of Immigration and Emigration: ETA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "se.stockholm.no-tourist-tax",
    "place": "Sweden",
    "topic": "tax",
@@ -81192,6 +81706,42 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.entry.schengen-90-180",
+   "place": "Switzerland",
+   "topic": "entry",
+   "claim": "The Swiss State Secretariat for Migration says travellers are generally only permitted to stay in Switzerland for a maximum of 90 days in any 180-day period, and that all stays within the Schengen area may not exceed 90 days within any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sem.admin.ch/en/faq-entry",
+     "title": "Swiss State Secretariat for Migration: Entry FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.entry.etias",
+   "place": "Switzerland",
+   "topic": "entry",
+   "claim": "The Swiss State Secretariat for Migration says nationals of 59 countries who are visa-exempt for a short stay will have to apply for an ETIAS travel authorisation before travelling to the Schengen Area; it will cost 20 euros and will generally be valid for 3 years. At present travellers do not need to take any action; the EU will announce the date several months before ETIAS comes into force.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sem.admin.ch/en/faq-entry",
+     "title": "Swiss State Secretariat for Migration: Entry FAQ (ETIAS)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -85083,6 +85633,78 @@
    "pages": []
   },
   {
+   "id": "tr.entry.visa-exempt-90",
+   "place": "Türkiye",
+   "topic": "entry",
+   "claim": "Türkiye's Ministry of Foreign Affairs lists ordinary passport holders of the United States, Canada, Australia, Japan and the United Kingdom (tourist travel) as exempt from a visa for up to 90 days in any 180-day period (the Japan entry says up to 90 days); official passport holders of the US, Canada, Australia and the UK are required to have a visa, and some UK nationalities such as British National (Overseas) are subject to visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "title": "Republic of Türkiye MFA: Visa information for foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.entry.eu-exempt",
+   "place": "Türkiye",
+   "topic": "entry",
+   "claim": "Türkiye's Ministry of Foreign Affairs lists ordinary passport holders of Germany, France, Italy and Spain as exempt from a visa for up to 90 days (Spain: up to 90 days in any 180-day period); the page gives each EU member state separately.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "title": "Republic of Türkiye MFA: Visa information for foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.entry.evisa-purpose",
+   "place": "Türkiye",
+   "topic": "entry",
+   "claim": "Türkiye's Ministry of Foreign Affairs says the e-Visa (evisa.gov.tr) is only valid when the purpose of travel is tourism or commerce; for other purposes such as work and study, visas are given by Turkish Embassies or Consulates.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "title": "Republic of Türkiye MFA: Visa information for foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.entry.passport-validity",
+   "place": "Türkiye",
+   "topic": "entry",
+   "claim": "Türkiye's Ministry of Foreign Affairs says foreigners wishing to enter should carry a passport with an expiration date at least 60 days beyond the duration of stay of their visa, e-Visa, visa exemption or residence permit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "title": "Republic of Türkiye MFA: Visa information for foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "tc.accommodation-tax",
    "place": "Turks and Caicos Islands",
    "topic": "tax",
@@ -87072,6 +87694,42 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.entry.visa-on-arrival",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "The UAE government portal says citizens of several countries can get a visa on arrival and that passports must be valid for at least 6 months from the date of entry into the UAE; it adds that the lists of countries eligible for visa on arrival may vary from time to time.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+     "title": "UAE Government portal: Check if you need a visa to enter the UAE",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.entry.tourist-visa-5yr",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "The UAE multiple entry 5-year tourist visa, issued for all nationalities on self-sponsorship, lets the holder remain in the country for 90 days on each visit, extendable for a further 90 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa",
+     "title": "UAE Government portal: Tourist visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -94700,6 +95358,24 @@
    "recheck_days": 90,
    "note": "",
    "pass": "Scottish Grand Tour",
+   "pages": []
+  },
+  {
+   "id": "gb.entry.eta-stay",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "GOV.UK says an electronic travel authorisation (ETA) lets you travel to the UK, Jersey, Guernsey or the Isle of Man for up to 6 months, costs £20, and does not guarantee entry; visitors from Europe, the USA, Australia and Canada usually need an ETA rather than a visa, and British or Irish passport holders do not need one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+     "title": "GOV.UK: Get an electronic travel authorisation (ETA)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -109805,6 +110481,42 @@
    ]
   },
   {
+   "id": "us.customs.currency-10000",
+   "place": "United States",
+   "topic": "customs",
+   "claim": "CBP says international travellers entering the United States must declare on their Customs Declaration Form (CBP Form 6059B) if carrying currency or monetary instruments in a combined amount over $10,000, and must file a FinCEN Form 105; departing travellers must also file before departure.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cbp.gov/travel/international-visitors/applying-admission-united-states",
+     "title": "CBP: Admission into the United States",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "us.customs.nonresident-gifts-100",
+   "place": "United States",
+   "topic": "customs",
+   "claim": "CBP's guide for international visitors says a non-resident is allowed up to $100 worth of merchandise, free of duty and internal revenue tax, as gifts for other people, and that family members may not group their gift exemptions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cbp.gov/sites/default/files/documents/WelcomeToTheUS.pdf",
+     "title": "CBP: Welcome to the United States, a guide for international visitors",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
    "id": "vn.vat-accommodation",
    "place": "Vietnam",
    "topic": "tax",
@@ -111339,6 +112051,42 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "UK-specific advice; other governments (e.g. US) say differently; recheck.",
+   "pages": []
+  },
+  {
+   "id": "vn.entry.evisa-validity",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "The Vietnam Immigration Department says a Vietnam e-visa is valid for a maximum of 90 days, single or multiple entry, and the fee is not refunded if the application is refused.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://evisa.immigration.gov.vn/trang-chu-ttdt",
+     "title": "Vietnam Immigration Department: Vietnam e-visa portal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "vn.entry.evisa-fee",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "The Vietnam Immigration Department e-visa portal lists the fee as USD 25 for a single-entry electronic visa and USD 50 for a multiple-entry electronic visa, with applications processed in 3 working days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://evisa.xuatnhapcanh.gov.vn/en_US/khai-thi-thuc-dien-tu/cap-thi-thuc-dien-tu",
+     "title": "Vietnam Immigration Department: Foreigner apply for e-visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
   },
   {
