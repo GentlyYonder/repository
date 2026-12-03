@@ -78,7 +78,7 @@
         html += '<ul class="gf-hotels">' + r.hotels.slice(0, 3).map(function (h) {
           return '<li><strong>' + esc(h.name) + '</strong>, ' + esc(TIER_WORD[h.tier])
             + (h.best ? '. Best for: ' + esc(h.best) : '') + (h.watch ? '. <em>Watch out:</em> ' + esc(h.watch) : '') + '.'
-            + (h.rates ? ' <a class="gf-rates" href="' + esc(h.rates) + '" rel="nofollow sponsored noopener" target="_blank">View current prices →</a>' : '')
+            + (h.rates ? ' <a class="gf-rates" href="' + esc(h.rates) + '" rel="nofollow sponsored noopener" target="_blank">View current prices</a>' : '')
             + '</li>';
         }).join('') + '</ul>';
       }

@@ -383,8 +383,8 @@ window.gySaveTrip = function (box, dep) {
     }
     var end = Date.parse(barBox.getAttribute('data-ends')), t = barBox.querySelector('.gy-promo-title strong');
     if (barBox.classList.contains('is-ended') || now >= end) { barEl.hidden = true; return; }
-    barEl.querySelector('a').textContent = (t ? t.textContent : 'Offer') + ' \u00b7 '
-      + (barBox.getAttribute('data-left-prefix') || '') + left(end - now, false) + ' \u2192';
+    barEl.querySelector('a').textContent = (t ? t.textContent : 'Offer') + ': '
+      + (barBox.getAttribute('data-left-prefix') || '') + left(end - now, false);
     barEl.hidden = boxInView;
   }
   if (tick()) var timer = setInterval(function () { if (!tick()) clearInterval(timer); }, 1000);
@@ -475,7 +475,7 @@ window.gySaveTrip = function (box, dep) {
     if (link.getAttribute('data-src') !== src) {
       link.setAttribute('data-src', src);
       link.href = cur.href;
-      link.textContent = 'See ' + BRANDS[new URL(cur.href).hostname] + ' plans \u2192';
+      link.textContent = 'See ' + BRANDS[new URL(cur.href).hostname] + ' plans';
     }
     var past = verdict ? verdict.getBoundingClientRect().bottom < 0 : scrollY > 600;
     var atFoot = footer && footer.getBoundingClientRect().top < innerHeight;
