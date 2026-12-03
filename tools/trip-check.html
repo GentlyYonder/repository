@@ -48,6 +48,7 @@
 <p><button type="submit" class="button">Check my trip</button></p>
 </form>
 <div id="tc-out" aria-live="polite"></div>
+<div id="tc-kit" data-kit-form="" hidden></div>
 <h2>How this works</h2>
 <p>Each rule is a fact in our <a href="../open-data.html">open fact ledger</a>, copied from the authority's own page and rechecked on a schedule; the date we last checked it sits next to it. Changes come from our <a href="../travel-changes.html">travel changes tracker</a>. We record only the destination and the month you travel, never your dates, to learn which places to check first (see our <a href="../privacy.html">privacy policy</a>).</p>
 </section>
@@ -98,6 +99,12 @@ function run(){
  });
  if(P.guides.length)h+='<h2>Our guides that use these rules</h2><ul>'+P.guides.map(function(g){return '<li><a href="'+esc(g.u)+'">'+esc(g.h)+'</a></li>'}).join("")+'</ul>';
  h+='<p class="note">Every rule above links the official page it comes from and the day we last checked it. Rules change: confirm with the authority before you travel. This is preparation guidance, not legal advice.</p>';
+ var kf=document.getElementById("tc-kit"),kid=kf&&kf.getAttribute("data-kit-form");
+ if(kid){h+='<form class="tc-alert" method="post" target="_blank" action="https://app.kit.com/forms/'+esc(kid)+'/subscriptions">'
+  +'<h2>Get an email if a rule for this trip changes</h2><p>We recheck these rules at their official sources. If one changes before you leave, we email you. Nothing else, and one click to stop.</p>'
+  +'<input type="hidden" name="fields[destination]" value="'+esc(key)+'"><input type="hidden" name="fields[trip_month]" value="'+esc(a.slice(0,7))+'">'
+  +'<p><label for="tc-email" style="font:600 13px var(--sans,system-ui)">Email</label><br><input id="tc-email" name="email_address" type="email" required autocomplete="email" style="width:100%;max-width:320px;padding:8px 10px;border:1px solid #c9c2ad;border-radius:4px"></p>'
+  +'<p><button type="submit" class="button">Email me rule changes for '+esc(key)+'</button></p></form>';}
  out.innerHTML=h;out.scrollIntoView({behavior:"smooth",block:"start"});
  var n=Math.round((new Date(b)-new Date(a))/864e5);
  if(window.gtag)gtag("event","trip_check",{place:key,trip_month:a.slice(0,7),nights:n,city:city?"yes":"no"});
