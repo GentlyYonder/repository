@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Croatia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Croa
+ tia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:655a930334cfa392@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Split: 2026 rates in Split: EUR 2.65 per person per night April-Sep
+ tember\, EUR 1.86 October-March\; the 2027 decision was not yet found in D
+ ecember 2026.
+DESCRIPTION:For 2026 the tourist tax in the City of Split is EUR 2.65 per p
+ erson per night from 1 April to 30 September and EUR 1.86 from 1 October t
+ o 31 March at hotels and other catering accommodation (campsites EUR 1.99 
+ and EUR 1.33)\, set by the Split-Dalmatia County Assembly on 23 December 2
+ 024\; the Split tourist board's guidance for providers gives the same rate
+ s.\n\nOfficial source: https://www.dalmacija.hr/DesktopModules/EasyDNNNews
+ /DocumentDownload.ashx?portalid=0&moduleid=1746&articleid=47563&documentid
+ =16111\nLast checked: 2026-12-03\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b488a9d89d815222@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Split: Jadrolinija's seasonal Split-Bol-Hvar-Vis fast catamaran ran
+  19 June to 13 September 2026\; 2027 dates not yet published.
+DESCRIPTION:Jadrolinija's seasonal fast catamaran Split - Bol - Hvar - Vis 
+ ran daily from June to September 2026 (19 June to 13 September)\, with Spl
+ it to Vis in 1 hour 55 minutes\; 2027 dates not yet published.\n\nOfficial
+  source: https://www.jadrolinija.hr/hr/putovanje/split_-_bol_-_hvar_-_vis_
+ 2\nLast checked: 2026-12-03\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vietnam: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Viet
+ nam that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ad88e663e3dc88b9@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Vietnam: The reduced 8% VAT rate on most goods and services runs un
+ til 31 December 2026 (normal rate 10%)
+DESCRIPTION:Vietnam's VAT is normally 10%\; under Resolution 204/2025/QH15 
+ it is reduced to 8% for goods and services otherwise taxed at 10%\, from 1
+  July 2025 to 31 December 2026\, excluding telecommunications\, finance\, 
+ banking\, securities\, insurance\, real estate\, metal products\, mining p
+ roducts other than coal and excise goods\; accommodation is not named amon
+ g the exclusions in these reports\, but the decree's appendices were not r
+ eadable.\n\nOfficial source: https://en.vietnamplus.vn/2-vat-reduction-ext
+ ends-to-end-of-2026-post321798.vnp\nLast checked: 2026-10-17\nConfirm with
+  the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

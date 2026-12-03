@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austria: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Aust
+ ria that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c88b7385a61b2eb5@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Vienna: Ortstaxe rises to 5% of the stay price
+DESCRIPTION:Vienna's Ortstaxe is 5% of the charge for the stay (excluding V
+ AT and breakfast) from 1 July 2026 to 30 June 2027\; until 30 June 2026 it
+  was 3.2% after a flat 11% deduction.\n\nOfficial source: https://www.wien
+ .gv.at/amtswege/ortstaxe\nLast checked: 2026-10-14\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:365977499e9a07e3@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Vienna: Ortstaxe rises from 5% to 8% of the stay price
+DESCRIPTION:From 1 July 2027 Vienna's Ortstaxe is 8% of the charge for the 
+ stay\, excluding VAT and breakfast.\n\nOfficial source: https://www.wien.g
+ v.at/amtswege/ortstaxe\nLast checked: 2026-10-14\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

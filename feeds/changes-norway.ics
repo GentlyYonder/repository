@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norway: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Norw
+ ay that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:896c5e22d5b1b74d@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tromsø: A 3% overnight visitor fee\, once the ministry approves it
+DESCRIPTION:Tromsø's council (kommunestyret) decided on 24 June 2026 to in
+ troduce the overnight fee\, planned from 1 January 2027\; the plan must be
+  approved by the ministry before the fee can take effect (no approval foun
+ d as of 28 Oct 2026)\; the draft local regulation is on public consultatio
+ n with responses due 30 October 2026\; the consultation does not cover the
+  rate\, which the city says is set in the law at 3%.\n\nOfficial source: h
+ ttps://www.tromso.kommune.no/hoeringer\nLast checked: 2026-10-28\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

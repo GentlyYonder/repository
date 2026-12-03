@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:France: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Fran
+ ce that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:da415b89b5fdce5b@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Paris: Taxe de séjour up to €15.93 a night at palaces
+DESCRIPTION:From 1 January 2026 Paris's taxe de séjour\, all shares includ
+ ed\, is per person per night: €15.93 at palaces\, €11.70 at five-star\
+ , €8.45 at four-star\, €5.53 at three-star\, €3.25 at two-star and 
+ €2.60 at one-star hotels\, B&Bs and hostels\; unclassified lodging pays 
+ 5% of the per-person price\, capped at €15.93\; minors are exempt.\n\nOf
+ ficial source: https://files.parisjetaime.com/pro/taxe-de-sejour-paris-202
+ 6.pdf\nLast checked: 2026-10-08\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e48fbfee6ccf18e1@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Paris: Airport ticket €14 a journey by metro 14\, Orlyval or RER 
+ B
+DESCRIPTION:The Paris Région <> Aéroports ticket is €14 a journey (€7
+  reduced) from 1 January 2026\, via metro 14/Orlyval to Orly and RER B to 
+ CDG.\n\nOfficial source: https://www.iledefrance-mobilites.fr/es/titres-et
+ -tarifs/detail/ticket-paris-region-aeroports\nLast checked: 2026-11-19\nCo
+ nfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2aa4309c94e6652@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Louvre: Reservation needed for all visitors\, 19 Dec 2026 to 4 Jan 
+ 2027
+DESCRIPTION:The Louvre requires a reservation for all visitors from 19 Dece
+ mber 2026 to 4 January 2027\, except listed cardholders.\n\nOfficial sourc
+ e: https://www.louvre.fr/en/visit/hours-admission\nLast checked: 2026-12-0
+ 1\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6694d58d94d45001@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Saint-Tropez: New taxe de séjour rates: €7.05 a night at a palac
+ e\, €5.18 at five stars
+DESCRIPTION:From 1 January 2027 Saint-Tropez's net taxe de séjour per pers
+ on per night is 7.05 EUR for a palace\, 5.18 EUR for five stars\, 3.74 EUR
+  for four stars\, 2.45 EUR for three stars\; minors are exempt.\n\nOfficia
+ l source: https://sainttropez.taxesejour.fr/portail/document/55223751/down
+ load\nLast checked: 2026-11-29\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd5f4924c04bd4ab@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Marseille: Marseille's tourist tax rises on 1 January 2027\, for ex
+ ample from EUR 3.24 to 3.74 per person per night in a four-star hotel.
+DESCRIPTION:From 1 January 2027\, under council deliberation 26/195/AGE of 
+ 26 June 2026\, Marseille's net taxe de séjour per person per night is: pa
+ lace EUR 7.06\, five-star 5.18\, four-star 3.74\, three-star 2.45\, two-st
+ ar 1.44\, one-star 1.15 (additional 10% and 34% taxes included).\n\nOffici
+ al source: https://taxedesejour.marseille.fr\nLast checked: 2026-11-30\nCo
+ nfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

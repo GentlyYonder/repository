@@ -3,7 +3,7 @@
  "version": "2026-12-03",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5326,
+ "count": 5391,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -582,6 +582,60 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.customs.allowance-air-sea",
+   "place": "Argentina",
+   "topic": "customs",
+   "claim": "ARCA sets the duty-free allowance for goods bought abroad at USD 500 in baggage plus USD 500 in the arrival free shop for travellers arriving by air or sea; by land or river it is USD 300 in baggage with no arrival free shop allowance (USD 500 at Puerto Iguazu). The allowance is monthly and not cumulative, and is 50% for children under 16.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arca.gob.ar/viajeros/ayuda/franquicia.asp",
+     "title": "ARCA: Cuál es la franquicia de ingreso",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.customs.excess-duty",
+   "place": "Argentina",
+   "topic": "customs",
+   "claim": "For goods above the allowance, ARCA charges a duty equal to 50% of the excess value; its example is a USD 600 item by air, USD 500 allowance, USD 100 excess, USD 50 payable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arca.gob.ar/viajeros/ayuda/franquicia.asp",
+     "title": "ARCA: Cuál es la franquicia de ingreso",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ar.customs.cash-declaration",
+   "place": "Argentina",
+   "topic": "customs",
+   "claim": "Argentina allows entering or taking out sums below USD 10,000 or the equivalent in another currency; a larger amount needs a special declaration to Customs on form OM 2249A.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arca.gob.ar/viajeros/ayuda/ingreso-egreso-de-valores.asp",
+     "title": "ARCA: Que importes pueden ingresarse y/o retirarse del pais",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -3314,6 +3368,66 @@
    "pages": []
   },
   {
+   "id": "au.bluemountains.tour.viator-8129P1",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "Viator 8129P1 Blue Mountains day trip incl. Scenic World, 19 Dec 2026, EUR 130.61 per adult, 7:00 AM; free cancellation before 7:00 on 18 Dec; Featherdale and 3 Scenic World rides included; lunch not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Sydney/Blue-Mountains-Day-Trip-from-Sydney-Including-Scenic-World/d357-8129P1",
+     "title": "Viator: Blue Mountains Day Trip from Sydney Including Scenic World",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-blue-mountains-day-tour.html"
+   ]
+  },
+  {
+   "id": "au.bluemountains.tour.gyg-t525671",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "GetYourGuide t525671 Featherdale & Scenic World, 19 Dec 2026, EUR 134.91 (struck 158.71), 7:30 AM; max 24 guests; free cancellation 24h; lunch not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/sydney-l200/from-sydney-blue-moutains-and-featherdale-day-tour-t525671/",
+     "title": "GetYourGuide: Blue Mountains Tour with Featherdale & Scenic World",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-blue-mountains-day-tour.html"
+   ]
+  },
+  {
+   "id": "au.bluemountains.tour.gyg-t1249771",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "GetYourGuide t1249771 Zig Zag + Scenic World + harbour ferry, 19 Dec 2026, EUR 176.49, 7:00 AM; lunch and beverages included; free cancellation 24h.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/sydney-l200/blue-mountains-zig-zag-tour-inc-three-sisters-scenic-world-t1249771/",
+     "title": "GetYourGuide: Blue Mountains Steam Train Tour + 3 Sisters & Scenic World",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-blue-mountains-day-tour.html"
+   ]
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -4611,6 +4725,86 @@
    "recheck_days": 60,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "at.hallstatt.tour.gyg-316897",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "GetYourGuide 316897, 19 Dec 2026: USD 96.46 no Skywalk, 146.31 with Skywalk, 178.83 with Skywalk and hotel pickup; free cancellation until 18 Dec; 13 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-hallstatt-day-trip-with-boat-ride-option-t316897/",
+     "title": "GetYourGuide: Vienna: Hallstatt Day Trip with Skywalk Option",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hallstatt-day-tour.html"
+   ]
+  },
+  {
+   "id": "at.hallstatt.tour.gyg-1362350",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "GetYourGuide 1362350 premium day, 19 Dec 2026: USD 96.92 meeting point (struck 118.13), 172.32 with hotel pickup; 12 hours; Wi-Fi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/gmunden-l142086/hallstatt-ort-castle-premium-day-trip-from-vienna-t1362350/",
+     "title": "GetYourGuide: Hallstatt & Ort Castle Premium Day Trip from Vienna",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hallstatt-day-tour.html"
+   ]
+  },
+  {
+   "id": "at.hallstatt.tour.gyg-914635",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "GetYourGuide 914635 (7 Travel), 19 Dec 2026: USD 96.46; Skywalk lift about EUR 29 at own expense; children under 3 not suitable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/vienna-l7/from-vienna-hallstatt-mountains-alpine-lakes-day-trip-t914635/",
+     "title": "GetYourGuide: From Vienna: Hallstatt, Mountains & Alpine Lakes Day Trip",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hallstatt-day-tour.html"
+   ]
+  },
+  {
+   "id": "at.hallstatt.tour.gyg-51222",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "GetYourGuide 51222 Salzburg half day, 19 Dec 2026: USD 92.12, 8:15 AM, 5.5 hours, 2.5 hours free in Hallstatt, no salt mine time.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/salzburg-l4/halbtages-tour-nach-hallstatt-ab-salzburg-t51222/",
+     "title": "GetYourGuide: From Salzburg: Half-Day Tour to Hallstatt",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hallstatt-day-tour.html"
+   ]
   },
   {
    "id": "bs.departure-tax",
@@ -16445,6 +16639,180 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "eg.entry.evisa-eligible-nationalities",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egyptian Ministry of Interior e-Visa portal says nationals of the countries it lists may be issued an e-Visa; the list includes the United States of America, Canada, Australia, Japan, the United Kingdom, Germany, France, Italy, Spain and the Netherlands.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+     "title": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.entry.evisa-fees",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egypt e-Visa portal lists the tourism e-Visa fee as 30$ for a single entry and 65$ for multiple entries.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+     "title": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.entry.evisa-requirements",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egypt e-Visa portal lists entry requirements on arrival including a passport valid for at least 6 months from the arrival date and an e-Visa printout, and says the e-Visa application should be created at least 7 days before departure.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+     "title": "Egypt e-Visa Portal (Ministry of Interior): FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.gem.non-transferable",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "Grand Egyptian Museum tickets are non-transferable and usable only by the person named on the booking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.gem.eg/",
+     "title": "Grand Egyptian Museum tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-giza-pyramids-tour.html"
+   ]
+  },
+  {
+   "id": "eg.gem.date-time",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "Grand Egyptian Museum tickets are valid only for the date and time specified.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.gem.eg/",
+     "title": "Grand Egyptian Museum tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-giza-pyramids-tour.html"
+   ]
+  },
+  {
+   "id": "eg.gem.other-platforms",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The museum says it is not responsible for tickets purchased through other platforms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.gem.eg/",
+     "title": "Grand Egyptian Museum tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-giza-pyramids-tour.html"
+   ]
+  },
+  {
+   "id": "eg.giza.gyg-pyramids-only-price",
+   "place": "Egypt",
+   "topic": "price",
+   "claim": "GetYourGuide listed Pyramids Only, Shared With Ticket at $53.35 for one adult on 19 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/cairo-l92/cairogiza-guided-pyramids-sphinx-and-egyptian-museum-tour-t429987/",
+     "title": "GetYourGuide: Cairo/Giza Pyramids, Sphinx and Egyptian Museum tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-giza-pyramids-tour.html"
+   ]
+  },
+  {
+   "id": "eg.giza.gyg-gem-tour-price",
+   "place": "Egypt",
+   "topic": "price",
+   "claim": "GetYourGuide listed the shared Grand Egyptian Museum, Pyramids and Sphinx tour with lunch and entrance tickets at $148.20 for one adult on 19 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
+     "title": "GetYourGuide: Grand Egyptian Museum, Pyramids, Sphinx Tour and Lunch",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-giza-pyramids-tour.html"
+   ]
+  },
+  {
+   "id": "eg.giza.gyg-half-day-price",
+   "place": "Egypt",
+   "topic": "price",
+   "claim": "GetYourGuide listed the shared half-day Pyramids and Sphinx tour with entry fees at $83.60 for one adult on 19 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/cairo-l92/from-cairo-half-day-tour-to-pyramids-of-giza-and-the-sphinx-t281882/",
+     "title": "GetYourGuide: From Cairo half-day tour to the Pyramids and Sphinx",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-giza-pyramids-tour.html"
+   ]
   },
   {
    "id": "ee.nomad.fee",
@@ -35366,6 +35734,24 @@
    "pages": []
   },
   {
+   "id": "in.entry.etourist-validity-stay",
+   "place": "India",
+   "topic": "entry",
+   "claim": "The Indian government e-Visa site lists the e-Tourist Visa as available for one month (30 days), one year (365 days) or five years from the grant of the ETA, with multiple entries, and says stay in a calendar year must not exceed 180 days on the 1-year and 5-year tourist visas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "title": "Government of India: e-Visa (Tourist Visa On Arrival page)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -36412,6 +36798,102 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "id.entry.evoa-validity-90",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "An Indonesian Visitor Visa (e-VOA) is valid for 90 days as stated on the visa, while the permitted stay is 30 days; entering after the 90 days needs a new visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/front/info/evoa",
+     "title": "Indonesia eVisa portal: General Information and FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.entry.evoa-eligible-passports",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "The Indonesian eVisa portal lists passports eligible to apply for the Visitor Visa, including those of Australia, Canada, Japan, the United Kingdom, the United States and many EU states such as France, Germany and Italy; travel documents other than passports are not eligible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/front/info/evoa",
+     "title": "Indonesia eVisa portal: General Information and FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.bali.ubud-tour.kkday-135151",
+   "place": "Indonesia",
+   "topic": "price",
+   "claim": "KKday 135151 private Ubud highlights tour, 19 Dec 2026: EUR 37.15 pp for 2, EUR 27.42 pp for 4; 9 hours; free cancellation up to 2 days; instant confirmation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/135151",
+     "title": "KKday: Ubud Highlights Private Day Tour with Hotel Pickup in Bali",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ubud-day-tour.html"
+   ]
+  },
+  {
+   "id": "id.bali.ubud-tour.kkday-29207",
+   "place": "Indonesia",
+   "topic": "price",
+   "claim": "KKday 29207 shared Ubud day tour, 19 Dec 2026: EUR 21.22 pp; 10 hours; free cancellation up to 2 days; entrance fees and hotel pickup included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/29207",
+     "title": "KKday: Ubud Day Tour: Tegenungan Waterfall, Sacred Monkey Forest, Ubud Market, Tegalalang Rice Terrace & Pura Tirta Empul",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ubud-day-tour.html"
+   ]
+  },
+  {
+   "id": "id.bali.ubud-tour.viator-59225P46",
+   "place": "Indonesia",
+   "topic": "price",
+   "claim": "Viator 59225P46 Private 1-Day Ubud Highlights Tour: from EUR 25.10 pp (2 travellers, undated); 5.0 from 5,639 reviews; free cancellation up to 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Ubud/Ubud-Monkey-Forest-Temple-Waterfall-Rice-Terrace-and-Coffee-Tour/d5467-59225P46",
+     "title": "Viator: Private 1-Day Ubud Highlights Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ubud-day-tour.html"
+   ]
   },
   {
    "id": "ie.vat.hotel-accommodation",
@@ -44130,6 +44612,126 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-venice-gondola-ride.html"
+   ]
+  },
+  {
+   "id": "it.pompeii.personal-tickets-cap",
+   "place": "Italy",
+   "topic": "entry",
+   "claim": "Pompeii tickets are personal and there is a daily limit of 20,000 entries.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+     "title": "Timetables and tickets - Pompeii Sites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-pompeii-tour.html"
+   ]
+  },
+  {
+   "id": "it.pompeii.name-mismatch",
+   "place": "Italy",
+   "topic": "entry",
+   "claim": "A ticket whose name does not match the visitor means no entry and no refund; tickets are personal and non-transferable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+     "title": "Regulations for visitors - Pompeii Sites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-pompeii-tour.html"
+   ]
+  },
+  {
+   "id": "it.pompeii.group-ticket",
+   "place": "Italy",
+   "topic": "entry",
+   "claim": "Groups organised by accredited tour operators enter on a single group ticket in the operator's name.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/regulations-for-visitors/",
+     "title": "Regulations for visitors - Pompeii Sites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-pompeii-tour.html"
+   ]
+  },
+  {
+   "id": "it.pompeii.summer-slots",
+   "place": "Italy",
+   "topic": "entry",
+   "claim": "16 March to 14 October: max 15,000 admissions 9.00-13.00 and 5,000 from 13.00 to 17.30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+     "title": "Timetables and tickets - Pompeii Sites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-pompeii-tour.html"
+   ]
+  },
+  {
+   "id": "it.pompeii.viator-18971p2",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "Viator 18971P2, 29 May 2027: EUR 63.75 regular group, EUR 76.50 small group per adult; free cancellation 24h; entry fee included; live guide needs 6 people else audio guide; min 2 per booking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Naples/Daily-Pompeii-Group-Tour-with-Archaeological-Guide/d508-18971P2",
+     "title": "Viator: Naples: Pompeii Guided Premium Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-pompeii-tour.html"
+   ]
+  },
+  {
+   "id": "it.pompeii.tiqets-p1106684",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "Tiqets p1106684, 29 May 2027: EUR 75 on calendar; skip-the-line entry, transport, audio guide; free cancellation 24h; groups up to 8/22/35, max 40.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/pompei-attractions-c71657/tickets-for-pompeii-skip-the-line-entry-guided-tour-from-naples-p1106684",
+     "title": "Tiqets: Pompeii Skip The Line Entry Ticket + Guided Tour from Naples",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-pompeii-tour.html"
    ]
   },
   {
@@ -64887,6 +65489,46 @@
    "pages": []
   },
   {
+   "id": "ma.marrakech.agafay.gyg-486696",
+   "place": "Morocco",
+   "topic": "price",
+   "claim": "GetYourGuide Agafay quad, camel and dinner, 19 Dec 2026, USD 20.42 per adult; free cancellation until 18 Dec; 40-min quad, 15-min camel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-agafay-desert-quad-camel-rides-with-dinner-show-t486696/",
+     "title": "GetYourGuide: Marrakech: Agafay Desert Quad & Camel Rides with Dinner Show",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-desert-tour.html"
+   ]
+  },
+  {
+   "id": "ma.marrakech.merzouga.gyg-482521",
+   "place": "Morocco",
+   "topic": "price",
+   "claim": "GetYourGuide 3-day Merzouga tour, 19 Dec 2026, EUR 123.89 shared option; lunches and drinks not included; free cancellation 24h.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-to-merzouga-3-day-desert-adventure-t482521/",
+     "title": "GetYourGuide: From Marrakech: 3-Day Merzouga and Sahara Desert Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-desert-tour.html"
+   ]
+  },
+  {
    "id": "nl.amsterdam.tourist-tax",
    "place": "Netherlands",
    "topic": "tax",
@@ -68889,6 +69531,86 @@
    "pages": []
   },
   {
+   "id": "nz.milford.tour.viator-331433",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "Viator 331433P2 Later Coach and Cruise, 19 Dec 2026, 8:15, EUR 152.94 per adult; free cancellation before 8:15 on 18 Dec; lunch included; not wheelchair accessible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Queenstown/Premium-Milford-Sound-Coach-and-Cruise-tour-from-Queenstown-Te-Anau/d407-331433P2",
+     "title": "Viator: Milford Sound Coach and Cruise tour from Queenstown",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-milford-sound-tour.html"
+   ]
+  },
+  {
+   "id": "nz.milford.tour.gyg-realnz",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "GetYourGuide t163593 RealNZ coach and cruise, 19 Dec 2026, EUR 160 per adult; free cancellation up to 24 hours; 12 hours; glass-roof coach; meets at 88 Beach Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/queenstown-l498/milford-sound-coach-nature-cruise-day-trip-from-queenstown-t163593/",
+     "title": "GetYourGuide: From Queenstown: Milford Sound Cruise and Coach Day Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-milford-sound-tour.html"
+   ]
+  },
+  {
+   "id": "nz.milford.tour.gyg-188556",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "GetYourGuide t188556 Pure Milford later departure, 19 Dec 2026, USD 162.32 per adult at 8:15; free cancel until 18 Dec; 9 pickup locations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/queenstown-l498/queenstown-milford-sound-early-bird-coach-cruise-day-trip-t188556/",
+     "title": "GetYourGuide: Queenstown: Milford Sound Coach & Cruise Full-Day Trip",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-milford-sound-tour.html"
+   ]
+  },
+  {
+   "id": "nz.milford.tour.kkday-159711",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "KKday 159711, 19 Dec 2026, EUR 205.34 per adult, 07:00; free cancellation up to 3 days; instant confirmation; hotel transfer; rated 3.0 from 2 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/159711",
+     "title": "KKday: Milford Sound Day Tour from Queenstown | Coach & Cruise",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-milford-sound-tour.html"
+   ]
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -70830,6 +71552,24 @@
    "pages": []
   },
   {
+   "id": "pe.entry.tourist-visa-183-days",
+   "place": "Peru",
+   "topic": "entry",
+   "claim": "Peru's foreign ministry page for tourist visas says the maximum stay with a tourist visa is up to 183 calendar days without possibility of extension, and that the migration authority sets the authorised stay when stamping the passport. It does not list which passports need a visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gob.pe/36240-solicitar-visa-de-turista-para-ingresar-al-peru",
+     "title": "Ministerio de Relaciones Exteriores: Solicitar visa de turista para ingresar al Peru",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ph.customs.goods-allowance",
    "place": "Philippines",
    "topic": "customs",
@@ -71026,6 +71766,60 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.entry.etravel-register",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "The Philippines eTravel FAQ says travellers may register within 72 hours (3 days) before arrival into or departure from the Philippines and should present proof of registration before boarding.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippine Travel Information System: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.entry.etravel-free",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "The Philippines eTravel registration is free of charge and collects no online payment; the site warns of fake websites that ask for payment.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippine Travel Information System: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.entry.visa-free-30",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "The Bureau of Immigration describes non-visa-required tourists as admitted initially for 30 days, with an initial extension of 29 days available (the page does not list passports).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immigration.gov.ph/visas/visa-waiver",
+     "title": "Bureau of Immigration Philippines: Temporary Visitor (9A) Visa Waiver",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -73201,6 +73995,96 @@
    "pages": []
   },
   {
+   "id": "rs.entry.visa-free-us",
+   "place": "Serbia",
+   "topic": "entry",
+   "claim": "Serbia's Ministry of Foreign Affairs states that holders of ordinary United States passports need no visa for visits of up to 90 days in a 6 months period starting from the date of the first entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave",
+     "title": "Serbian Ministry of Foreign Affairs: Visa regime for entering Serbia, United States",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.entry.visa-free-uk",
+   "place": "Serbia",
+   "topic": "entry",
+   "claim": "Serbia's Ministry of Foreign Affairs states that holders of ordinary United Kingdom passports need no visa for visits of up to 90 days in a 6 months period starting from the date of the first entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ujedinjeno-kraljevstvo",
+     "title": "Serbian Ministry of Foreign Affairs: Visa regime for entering Serbia, United Kingdom",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.entry.visa-free-canada",
+   "place": "Serbia",
+   "topic": "entry",
+   "claim": "Serbia's Ministry of Foreign Affairs states that holders of ordinary Canada passports need no visa for visits of up to 90 days in a 6 months period starting from the date of the first entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kanada",
+     "title": "Serbian Ministry of Foreign Affairs: Visa regime for entering Serbia, Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.entry.visa-free-australia",
+   "place": "Serbia",
+   "topic": "entry",
+   "claim": "Serbia's Ministry of Foreign Affairs states that holders of ordinary Australia passports need no visa for visits of up to 90 days in a 6 months period starting from the date of the first entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/australija",
+     "title": "Serbian Ministry of Foreign Affairs: Visa regime for entering Serbia, Australia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.entry.visa-free-japan",
+   "place": "Serbia",
+   "topic": "entry",
+   "claim": "Serbia's Ministry of Foreign Affairs states that holders of ordinary Japan passports need no visa for visits of up to 90 days in a 6 months period starting from the date of the first entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/japan",
+     "title": "Serbian Ministry of Foreign Affairs: Visa regime for entering Serbia, Japan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "sc.levy.rates",
    "place": "Seychelles",
    "topic": "tax",
@@ -75228,6 +76112,24 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.driving.foreign-licence-visitors",
+   "place": "Singapore",
+   "topic": "driving",
+   "claim": "The Singapore Police Force says a foreigner residing in Singapore for less than 12 months must hold a foreign driving licence and an International Driving Permit issued by an authorised body in the home country, or an official English translation of the licence if no IDP is available; foreigners from an ASEAN member state do not need an IDP.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.police.gov.sg/knowledge-hub/traffic/traffic-matters/singapore-driving-licence",
+     "title": "Singapore Police Force: Singapore Driving Licence",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -84093,6 +84995,60 @@
    "pages": []
   },
   {
+   "id": "tw.entry.visa-exempt-90",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Taiwan's Bureau of Consular Affairs lists nationals of Australia, Canada, Japan, the United Kingdom, the United States and most EU states as visa-exempt for up to 90 days; Canadian and UK passport holders can extend to 180 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+     "title": "Bureau of Consular Affairs: Visa-Exempt Entry",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.entry.passport-validity",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Visa-exempt entry to Taiwan requires a passport with remaining validity of at least six months as of the date of entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+     "title": "Bureau of Consular Affairs: Visa-Exempt Entry",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.entry.arrival-card",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Taiwan's Bureau of Consular Affairs says to complete an online arrival card on the National Immigration Agency website (twac.immigration.gov.tw) within seven days before arriving.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+     "title": "Bureau of Consular Affairs: Visa-Exempt Entry",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "th.vat-rate",
    "place": "Thailand",
    "topic": "tax",
@@ -86061,6 +87017,198 @@
    "pages": []
   },
   {
+   "id": "th.entry.tdac",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "From 1 May 2025 all non-Thai nationals entering Thailand by air, land or sea must complete the Thailand Digital Arrival Card online, within 3 days before arrival; it is not a visa and applies to visa-exempt travellers too. The official site is tdac.immigration.go.th.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://london.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-required-from-1",
+     "title": "Royal Thai Embassy London: Thailand Digital Arrival Card (TDAC) required from 1 May 2025",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.entry.visa-exempt-30",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Since 15 September 2026, holders of passports from 60 countries and territories, including Australia, Canada, EU members such as France, Germany and Italy, Japan, the United Kingdom and the United States, are visa-exempt for tourism for a stay of up to 30 days (Royal Gazette list as reported by TAT).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/",
+     "title": "Tourism Authority of Thailand: new 30-day and 15-day visa exemption rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.entry.60-day-ended",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Thailand's 60-day visa exemption scheme was revoked and the revised measures took effect on 15 September 2026, after Royal Gazette publication on 31 August 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547",
+     "title": "Thailand PRD: Revision of Thailand's Visa Exemption and Visa on Arrival Schemes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.entry.land-border-twice",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Under the 30-day visa exemption, travellers entering through land-border checkpoints may generally do so no more than twice per calendar year; the limit does not apply to nationals of Malaysia, Brunei Darussalam, Indonesia and Singapore.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/",
+     "title": "Tourism Authority of Thailand: new 30-day and 15-day visa exemption rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.floatingmarket.gyg-383872",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide 383872 (Bigcountry), 19 Dec 2026, one adult: USD 35.27 hotel pickup, USD 29.39 River City meeting point; 12 pax; free cancellation until 18 Dec; lunch not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/bangkok-l169/bangkok-damnoen-saduak-market-and-maeklong-railway-market-t383872/",
+     "title": "GetYourGuide: Bangkok: Maeklong & Floating Market Small Group Experience",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-floating-market-tour.html"
+   ]
+  },
+  {
+   "id": "th.floatingmarket.viator-8374p24",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "Viator 8374P24, 19 Dec 2026, one adult: EUR 33.33 hotel pickup, 27.78 meeting point, 52.78 premium 9 pax, 23.61 bus 25 pax; free cancellation 24h.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Bangkok/Train-Market-and-Damnoensaduak-Floating-Market-with-small-group/d343-8374P24",
+     "title": "Viator: Half-Day Floating Market and Railway Market Tour from Bangkok",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-floating-market-tour.html"
+   ]
+  },
+  {
+   "id": "th.phiphi.kkday-137397",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "KKday 137397, 19 Dec 2026, EUR 39.21 per adult; free cancellation up to 2 days; instant confirmation; national park fee, lunch, hotel transfer included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/137397-phuket-maya-bay-khai-island-speedboat-tour-thailand",
+     "title": "KKday: Island Day Tour by Speedboat: Maya Bay, Phi Phi Leh, Phi Phi Don & Khai Island in Phuket",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phi-phi-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phiphi.gyg-397750",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide Sea Angel Cruises speedboat, 19 Dec 2026, EUR 43 (struck EUR 54); free cancellation up to 24 hours; national park fees included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/phuket-speedboat-day-tour-phi-phi-maya-bay-highlights-t397750/",
+     "title": "GetYourGuide: Phuket: Phi Phi, Maya Bay & Khai Speedboat with Park Fees",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phi-phi-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phiphi.maya-swim",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Both read listings say swimming at Maya Bay is not permitted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/137397-phuket-maya-bay-khai-island-speedboat-tour-thailand",
+     "title": "KKday: Phuket Island Day Tour: Maya Bay, Phi Phi & Khai Islands",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phi-phi-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phiphi.viator-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Viator 44720P13 lists the national park fee as not included: THB 400 per adult, 200 per child, paid to the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Phuket/Phi-Phi-Islands-and-Maya-Bay-and-Khai-Island-by-Speedboat-from-Phuket/d349-44720P13",
+     "title": "Viator: Phi Phi and Khai Islands Snorkeling Tour with Lunch by Speedboat",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phi-phi-island-tour.html"
+   ]
+  },
+  {
    "id": "tr.accommodation-tax-rate",
    "place": "Türkiye",
    "topic": "tax",
@@ -86782,6 +87930,104 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "tr.driving.foreign-licence-six-months",
+   "place": "Türkiye",
+   "topic": "driving",
+   "claim": "The Turkish Ministry of Foreign Affairs traffic guide says foreigners may drive in Turkey with a driving licence issued abroad for at most six months from the date they enter, and after six months the foreign licence must be exchanged for a Turkish one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/yurtdisinda-yasayan-vatandaslarimizin_-ulkemize-izine-geldiklerinde-yararlanabilecekleri-trafik-kural-ve-bilgileri-.tr.mfa",
+     "title": "Turkish Ministry of Foreign Affairs: traffic rules and information (Turkish)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.cappadocia.balloon.gyg-26992",
+   "place": "Türkiye",
+   "topic": "price",
+   "claim": "GetYourGuide t26992 Discovery Balloons, from USD 88 (struck 159), free cancellation up to 2 days, 5.0 from 6,326 reviews, pickup/drop-off, flight video, not under 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/cappadocia-l1400/cappadocia-goreme-hot-air-balloon-flight-at-sunrise-t26992/",
+     "title": "GetYourGuide: Cappadocia: Göreme Sunrise Balloon Flight Discovery Balloons",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cappadocia-balloon-ride.html"
+   ]
+  },
+  {
+   "id": "tr.cappadocia.balloon.viator-320966",
+   "place": "Türkiye",
+   "topic": "price",
+   "claim": "Viator 320966P1 Discovery Balloons, from EUR 65, cancel up to 24 hours, 5.0 from 3,411 reviews, pickup from any hotel in Cappadocia, under 6 not allowed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Goreme/Cappadocia-Balloon-Flight/d23271-320966P1",
+     "title": "Viator: Cappadocia Sunrise Hot Air Balloon Flight / Discovery Balloons",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cappadocia-balloon-ride.html"
+   ]
+  },
+  {
+   "id": "tr.cappadocia.balloon.kkday-162688",
+   "place": "Türkiye",
+   "topic": "price",
+   "claim": "KKday 162688, shown sold out with no price; free cancellation up to 4 days; flight one hour; balloon holds 16 to 24; under 5 not allowed; passport number needed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/162688",
+     "title": "KKday: Cappadocia Sunrise Hot Air Balloon Tour with Breakfast",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cappadocia-balloon-ride.html"
+   ]
+  },
+  {
+   "id": "tr.cappadocia.balloon.tiqets-1120394",
+   "place": "Türkiye",
+   "topic": "price",
+   "claim": "Tiqets p1120394, nonrefundable, 50-75 minute flight, hotel transfer excludes Mustafapaşa, Ayvalı, Nar, Nevşehir; no price read.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/goreme-attractions-c120668/tickets-for-cappadocia-sunrise-hot-air-balloon-flight-p1120394/",
+     "title": "Tiqets: Cappadocia: Sunrise Hot Air Balloon Flight",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cappadocia-balloon-ride.html"
+   ]
   },
   {
    "id": "tc.accommodation-tax",

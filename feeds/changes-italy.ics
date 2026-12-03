@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Italy: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Ital
+ y that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ad14302d80875679@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Milan: Tourist tax up to €12 a night at five-star hotels
+DESCRIPTION:Milan's imposta di soggiorno is charged per person per night by
+  category from 1 April 2026: €12 at five-star hotels\, €10 at four-sta
+ r hotels and four-star tourist residences\, €7 at three-star hotels and 
+ residences\, €4 at two-star\, €3 at one-star hotels\, €7 at holiday 
+ houses (case per ferie)\, €3 at youth hostels and campsites\, and €9.5
+ 0 at B&Bs\, guest rooms\, holiday homes and short-term lets.\n\nOfficial s
+ ource: https://www.comune.milano.it/documents/20118/1016509/Tariffe%2B2026
+ %2Bdecorrenza%2B1%C2%B0aprile%2B2026.pdf/d101078f-26b0-4446-d16b-787845b76
+ bca\nLast checked: 2026-10-19\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7371db70198becd2@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Turin: Turin's city tax rates in force from 1 April 2026: €3.00 t
+ o €5.00 a person for hotels by star category\, up to 7 consecutive night
+ s.
+DESCRIPTION:From 1 April 2026 Turin's city tax per person is €3.00 in 1- 
+ and 2-star hotels\, €3.50 in 3-star\, €4.50 in 4-star and €5.00 in 5
+ -star hotels\, €1.00 in hostels and €3.80 in B&Bs\, holiday apartments
+  and short-term rentals\; children under 13 are exempt.\n\nOfficial source
+ : https://www.comune.torino.it/servizi/imposta-soggiorno-per-gestori\nLast
+  checked: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23c64a2c4f871062@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Venice: Day-tripper access fee on 72 days from 26 March to 15 Augus
+ t 2027\, up to €10
+DESCRIPTION:The City of Venice's council (giunta) approved the 2027 access-
+ fee (contributo di accesso) calendar on 15 October 2026: 72 days from Good
+  Friday 26 March to 15 August 2027\, 8.30am-4.30pm\, maximum fee EUR 10\, 
+ with none in January or February\; exclusions/exemptions\, booking and pay
+ ment rules still to be set.\n\nOfficial source: https://cda.ve.it/en/\nLas
+ t checked: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

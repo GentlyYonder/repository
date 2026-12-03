@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Canada: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Cana
+ da that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:26e9ab25eefafc0c@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Quebec City: The Quebec Winter Carnival's Effigy pass rises from $2
+ 9 to $39 plus tax on 18 January 2027.
+DESCRIPTION:The 2027 Carnival Effigy pass costs $29 plus tax until 17 Janua
+ ry 2027 and $39 plus tax from 18 January to 14 February\; children aged 12
+  and under do not need one.\n\nOfficial source: https://carnaval.qc.ca/en/
+ ticketing/effigy/\nLast checked: 2026-12-02\nConfirm with the source befor
+ e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

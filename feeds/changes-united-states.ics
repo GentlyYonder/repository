@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United States: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Unit
+ ed States that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:3ea0099d2cd2d6d1@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Hawaii: Transient accommodations tax rises from 10.25% to 11%
+DESCRIPTION:Hawaii's state transient accommodations tax (TAT) is 11% from 1
+  January 2026 to 31 December 2030 under Act 96 (2025)\, up from 10.25%.\n\
+ nOfficial source: https://files.hawaii.gov/tax/news/announce/ann26-01.pdf\
+ nLast checked: 2026-10-19\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48a9d440cca59718@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Boulder: Boulder accommodations total 12.835% (7.50% city\, 2.90% s
+ tate\, 1.335% county\, 1.10% RTD)\; county rate rose from 1.185% on 1 Jan 
+ 2026.
+DESCRIPTION:City of Boulder: accommodations tax 7.50% (excise tax on hotel/
+ motel rooms) plus state 2.90%\, Boulder County 1.335% (up from 1.185% on 1
+  Jan 2026) and RTD 1.10%\, total 12.835% for accommodations.\n\nOfficial s
+ ource: https://bouldercolorado.gov/tax-rates-types\nLast checked: 2026-12-
+ 02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:486d44ef10072cc6@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Chicago: A 1.5% Tourism Improvement District charge at hotels of 10
+ 0+ rooms in central ZIP codes
+DESCRIPTION:From 1 May 2026 a 1.5% Chicago Tourism Improvement District tra
+ nsaction charge applies to hotels of 100 rooms or more in ZIP codes 60601\
+ , 60602\, 60603\, 60604\, 60605\, 60606\, 60607\, 60609\, 60610\, 60611\, 
+ 60612\, 60615\, 60616\, 60653\, 60654 and 60661\; it is levied on the hote
+ l\, which may pass it on if disclosed in advance and shown separately as t
+ he 'CTID Transaction Charge'\; the City will not impose its 4.5% tax on th
+ e charge\, and a passed-on charge may be subject to additional state or lo
+ cal taxes.\n\nOfficial source: https://cdn.choosechicago.com/uploads/2026/
+ 04/City_of_Chicago_Department_of_Finance_TID_Informational_Points-April-20
+ 26.pdf\nLast checked: 2026-10-21\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:145d74656aae4c81@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tulsa: Tulsa proposes lifting its hotel tax from 5% to 9.9% from 20
+ 27\, if voters agree
+DESCRIPTION:Tulsa\, Oklahoma: a council ordinance would raise the city hote
+ l tax from 5% to 9.9%\, with an effective date of 1 January 2027\, subject
+  to voter approval.\n\nOfficial source: https://www.cityoftulsa.org/apps/C
+ ouncilDocuments?item=50159\nLast checked: 2026-11-30\nConfirm with the sou
+ rce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30cf4f6dd854d7fc@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Boulder: The Sundance Film Festival is held in Boulder\, Colorado\,
+  January 21-31\, 2027\, its first year in Boulder.
+DESCRIPTION:The 2027 Sundance Film Festival is in Boulder\, Colorado\, Janu
+ ary 21-31\, 2027\, its first year there\; world premieres run Jan 21-26\, 
+ awards are announced Jan 29\, online screenings run Jan 28-31.\n\nOfficial
+  source: https://www.sundance.org/blogs/2027-sundance-film-festival-to-tak
+ e-place-january-21-31-in-boulder-colorado/\nLast checked: 2026-12-02\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

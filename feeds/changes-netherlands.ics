@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Netherlands: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Neth
+ erlands that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:52b27f5b9323dcdf@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Netherlands: VAT on hotel stays rises from 9% to 21%
+DESCRIPTION:From 1 January 2026 the Dutch VAT rate on short-stay accommodat
+ ion in hotels\, guesthouses and holiday businesses is 21% (previously 9%).
+ \n\nOfficial source: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw
+ /content/btw-logies\nLast checked: 2026-10-13\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3270732cdcc2884@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Amsterdam: Tourist tax rises from 12.5% to 16% of the overnight pri
+ ce in 2027
+DESCRIPTION:Amsterdam's city council passed the 2027 budget on 12 November 
+ 2026\, raising the tourist tax from 12.5% to a uniform 16% of the overnigh
+ t price in 2027 (the executive agreed the ordinance amendment on 23 Septem
+ ber 2026).\n\nOfficial source: https://www.amsterdam.nl/bestuur-organisati
+ e/college/besluiten-college-burgemeester/nieuws-23-september-2026/\nLast c
+ hecked: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6c6c7d58759f9b1@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Netherlands: Dutch air tax becomes three distance bands from 2027\,
+  EUR 31.04 to EUR 59.43
+DESCRIPTION:From 1 January 2027 the Dutch air passenger tax (vliegbelasting
+ ) is planned to change from one flat rate (EUR 30.25 in 2026) to three dis
+ tance bands: EUR 31.04 under 2\,000 km\, EUR 49.87 for 2\,000-5\,500 km an
+ d EUR 59.43 over 5\,500 km\, per passenger per flight. The Tweede Kamer ap
+ proved the Tax Plan 2027 on 13 November\; the Eerste Kamer still has to ap
+ prove it.\n\nOfficial source: https://www.rijksoverheid.nl/themas/belastin
+ gen-uitkeringen-en-toeslagen/belastingplan/plannen-kabinet-voor-belasting-
+ op-brandstof-vliegbelasting-en-reiskostenvergoeding\nLast checked: 2026-11
+ -30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c019e37289ed8ce@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Rotterdam: Rotterdam budget proposes visitor tax rising from 6.5% t
+ o 8% in 2027
+DESCRIPTION:Rotterdam's 2027 budget asks overnight visitors for an extra EU
+ R 1.50 per night\, which the budget says would in practice become a rise o
+ f the logiesbelasting (visitor tax) rate from 6.5% to 8%\, after further e
+ laboration. The budget page states no start date.\n\nOfficial source: http
+ s://www.watdoetdegemeente.rotterdam.nl/begroting-2027/paragrafen/lokale-he
+ ffingen/\nLast checked: 2026-11-30\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

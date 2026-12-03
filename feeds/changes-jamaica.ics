@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jamaica: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Jama
+ ica that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a7ef628088c6e503@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Jamaica: GCT on tourism activities rises from 10% to 15%
+DESCRIPTION:GCT on specified tourism activities rises from 10% to 15% effec
+ tive 1 April 2027\; sector rate 10% per JIS 2012 tax package report.\n\nOf
+ ficial source: https://jis.gov.jm/govt-projects-29-4b-from-new-revenue-mea
+ sures-in-fiscal-year-2026-27/\nLast checked: 2026-11-29\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seychelles: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Seyc
+ helles that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dd2fae23a39c292b@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Seychelles: Levy of SCR 75-100 a night at medium and large establis
+ hments\; small ones no longer charge it
+DESCRIPTION:From 1 January 2026 the Seychelles levy is SCR 75 per person pe
+ r night for medium establishments (24-50 rooms) and SCR 100 for large (51+
+ )\, yachts and island resorts\; small establishments no longer charge it.\
+ n\nOfficial source: https://src.gov.sc/amendments-made-to-environment-prot
+ ection-act-2016-related-to-tourism-environmental-sustainability-levy/\nLas
+ t checked: 2026-11-29\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

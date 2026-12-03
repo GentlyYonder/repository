@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Japa
+ n that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0c9c3fbee66c356f@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Kyoto: Accommodation tax up to ¥10\,000 a person a night on the de
+ arest rooms
+DESCRIPTION:From 1 March 2026 Kyoto's accommodation tax is 200/400/1\,000/4
+ \,000/10\,000 yen per person per night for fees under 6\,000 / 6\,000-19\,
+ 999 / 20\,000-49\,999 / 50\,000-99\,999 / 100\,000+ yen.\n\nOfficial sourc
+ e: https://kyoto.travel/en/news/tax-change/\nLast checked: 2026-11-28\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ace5ab23f40bc86a@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Kutchan (Niseko): Accommodation tax rises from 2% to 3% of the room
+  price
+DESCRIPTION:Since 1 April 2026 Kutchan charges 3% of the room price in tota
+ l: Hokkaido's tiered tax plus the town's tax for the rest\, collected by t
+ he town\; it was 2% until 31 March 2026.\n\nOfficial source: https://www.t
+ own.kutchan.hokkaido.jp/town_administration/AccommodationTax/3108/\nLast c
+ hecked: 2026-10-06\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:846602d5c4e8b334@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Japan: Departure tax rises from ¥1\,000 to ¥3\,000\, collected in
+  the ticket price
+DESCRIPTION:Japan's International Tourist Tax\, the departure tax\, is ¥3\
+ ,000 per person from 1 July 2026\, collected in the price of your ticket.\
+ n\nOfficial source: https://www.japan.travel/en/ca/news/japans-internation
+ al-tourist-tax-is-increasing/\nLast checked: 2026-10-04\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:515b080e75151e37@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Hokkaido: JR Hokkaido passport-reader ticket machines at Sapporo an
+ d New Chitose Airport stations for rail pass purchase and exchange.
+DESCRIPTION:From 20 October 2026 JR Hokkaido adds passport-reader ticket ma
+ chines at Sapporo and New Chitose Airport stations to buy or exchange rail
+  passes without a counter queue.\n\nOfficial source: https://www.jrhokkaid
+ o.co.jp/global/english/ticket/railpass/index.html\nLast checked: 2026-12-0
+ 1\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ba77b722ec41e14@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Niseko: Accommodation tax becomes 3% of the room price
+DESCRIPTION:Niseko Town's accommodation tax\, in force since 1 November 202
+ 4\, is a tiered fixed amount from ¥100 to ¥2\,000 per person per night b
+ y room price\; for stays from 1 November 2026 it becomes 3% of the room pr
+ ice in total\, the town collecting Hokkaido's share within it (ministerial
+  consent 27 March 2026).\n\nOfficial source: https://www.town.niseko.lg.jp
+ /information/11706\nLast checked: 2026-12-02\nConfirm with the source befo
+ re you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b317a3d40f7e7c7a@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Kansai Airport: Haruka one-way to Kyoto is ¥2\,700 on tickets sold
+  from 1 November
+DESCRIPTION:JR West one-way Haruka ticket Kansai Airport to Kyoto is 2\,700
+  yen for adults on tickets sold from 1 November 2026.\n\nOfficial source: 
+ https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruk
+ a/\nLast checked: 2026-11-28\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8523bc188ac40706@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Japan: Tax-free shopping becomes a refund: pay the full price\, cla
+ im the tax back at departure customs
+DESCRIPTION:From 1 November 2026 Japan's tax-free shopping works as a refun
+ d: visitors pay the tax-inclusive price in the shop and the consumption ta
+ x is returned only after they leave Japan.\n\nOfficial source: https://www
+ .mlit.go.jp/kankocho/tax-free/page01_000001_00028.html\nLast checked: 2026
+ -11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e89e4ddbbf1c59b8@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Okinawa: New prefectural accommodation tax: 2% of the room-only pri
+ ce\, capped at ¥2\,000
+DESCRIPTION:Okinawa Prefecture's accommodation tax starts for stays from 1 
+ February 2027 (the night of 31 January to 1 February excepted)\, including
+  rooms booked earlier\; the rate is 2% of the room-only price per person p
+ er night\, with the tax capped at ¥2\,000\; it is not in force in 2026.\n
+ \nOfficial source: https://www.pref.okinawa.jp/kurashikankyo/zeikin/100366
+ 0/1036559/1036550.html\nLast checked: 2026-10-20\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18ff19fe6295454d@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Okinawa: Six Okinawa towns add a 1.2% accommodation tax to the pref
+ ecture's 0.8% (2027)
+DESCRIPTION:Six Okinawa municipalities (Motobu\, Onna\, Chatan\, Miyakojima
+ \, Ishigaki\, Nago) plan their own accommodation tax on top of the prefect
+ ure's\, scheduled from February 2027. Where both apply\, the prefecture ta
+ kes 0.8% (up to 800 yen) and the municipality 1.2% (up to 1\,200 yen)\, 2%
+  in total\; the prefectural tax alone is 2% (up to 2\,000 yen).\n\nOfficia
+ l source: https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559
+ /1036550.html\nLast checked: 2026-11-30\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10c3f5b433e0d494@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Shirahama: Shirahama accommodation tax starts 1 March 2027\, 200 to
+  1\,000 yen a night
+DESCRIPTION:Shirahama (Wakayama) starts an accommodation tax on 1 March 202
+ 7\, per person per night: under 10\,000 yen 200 yen\; 10\,000 to under 20\
+ ,000 yen 300 yen\; 20\,000 to under 50\,000 yen 500 yen\; 50\,000 yen and 
+ over 1\,000 yen. Under-12s\, school-trip participants and people evacuated
+  by disaster are exempt.\n\nOfficial source: https://www.town.shirahama.wa
+ kayama.jp/soshiki/zeimu/kazei/gyomu/syukuhakuzei/3959.html\nLast checked: 
+ 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d075c0bb49a4d55e@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Wakkanai: Wakkanai adds a 200 yen a night tax on top of Hokkaido's
+DESCRIPTION:Wakkanai City (northern Hokkaido) introduces an accommodation t
+ ax of 200 yen per guest per night from 1 March 2027\, charged on top of th
+ e separate Hokkaido accommodation tax.\n\nOfficial source: https://www.cit
+ y.wakkanai.hokkaido.jp/kurashi/zeikin/shukuhakuzei/gaiyo.html\nLast checke
+ d: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b35d4cc05df3082@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tokyo: Accommodation tax becomes 3% of the room charge on stays of 
+ ¥13\,000 or more a person
+DESCRIPTION:From 1 April 2027 Tokyo's accommodation tax becomes 3% of the r
+ oom charge on stays of ¥13\,000 or more per person per night\, with cheap
+ er stays exempt and licensed private lodging (minpaku) included.\n\nOffici
+ al source: https://www.tax.metro.tokyo.lg.jp/kazei/leisure/shuk/shuk_minao
+ shi\nLast checked: 2026-10-05\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c0d8aa39dff9449@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Fujikawaguchiko: A lodging tax of ¥200 a person a night
+DESCRIPTION:Fujikawaguchiko town's lodging tax is planned from 1 April 2027
+  at ¥200 per person per night\; none is charged in 2026.\n\nOfficial sour
+ ce: https://www.town.fujikawaguchiko.lg.jp/ka/list.php?ka_id=11\nLast chec
+ ked: 2026-11-28\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6af6c7044f63158c@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kagoshima: Kagoshima starts a 200 yen a night accommodation tax
+DESCRIPTION:Kagoshima City plans to start an accommodation tax of 200 yen p
+ er person per night from 1 April 2027. School-trip pupils and their chaper
+ ones are exempt with a certificate given to the accommodation.\n\nOfficial
+  source: https://www.city.kagoshima.lg.jp/kan-senryaku/syukuhakuzei04.html
+ \nLast checked: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4f7a80d311f1b34@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tomakomai: Tomakomai starts a 3% accommodation tax on 1 April 2027
+DESCRIPTION:Tomakomai City (Hokkaido) taxes stays from 1 April 2027 at 3% o
+ f the room-only price per person per night\; the Hokkaido tax is included 
+ inside that 3%. School-trip pupils and foreign diplomats on duty are exemp
+ t.\n\nOfficial source: https://www.city.tomakomai.hokkaido.jp/kurashi/zeik
+ in/shiminzei/syukuhakuzei/syukuhakuzeiseido.html\nLast checked: 2026-11-30
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c9c67af500aa852@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Oita: Oita prefecture accommodation tax starts 1 June 2027\, 100 to
+  2\,000 yen
+DESCRIPTION:Oita Prefecture's accommodation tax takes effect on 1 June 2027
+ \, per person per night: under 5\,000 yen (before consumption tax) 100 yen
+ \; 5\,000 to under 20\,000 yen 200 yen\; 20\,000 to under 100\,000 yen 500
+  yen\; 100\,000 yen and over 2\,000 yen. School-trip stays are not taxed.\
+ n\nOfficial source: https://www.pref.oita.jp/site/shukuhakuzei/system.html
+ \nLast checked: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9484346a1f07ed2a@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Kitahiroshima: Kitahiroshima plans a 3% accommodation tax from 1 Oc
+ t 2027
+DESCRIPTION:Kitahiroshima City (Hokkaido) plans to tax stays from 1 October
+  2027 at 3% of the room-only price per person per night\, minus the Hokkai
+ do accommodation tax\, which is deducted from the city share.\n\nOfficial 
+ source: https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00158839
+ .html\nLast checked: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce594fc117dc79d@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Hakone: ¥350 a person a night\, passed by the council\, awaiting m
+ inisterial consent
+DESCRIPTION:Hakone's town council passed an accommodation tax of ¥350 per 
+ person per night (primary-school children and school trips exempt) on 2 Oc
+ tober 2026\; the town aims to start it in April 2028\, subject to the cons
+ ent of the Minister for Internal Affairs.\n\nOfficial source: https://www.
+ town.hakone.kanagawa.jp/www/contents/1787536208536/index.html\nLast checke
+ d: 2026-10-28\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:400d1876a0952029@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Urayasu (Tokyo Disney Resort): A draft ¥200 a night tax (city plus
+  Chiba Prefecture)\, aimed for September 2028
+DESCRIPTION:Urayasu levies no accommodation tax today\; its June 2026 draft
+  (comments closed 24 July 2026) would charge 50 yen city plus 150 yen Chib
+ a Prefecture\, 200 yen per person per night\, no minimum rate\, school tri
+ ps exempt\, council bill planned for December 2026 and introduction aimed 
+ for September 2028\; Chiba Prefecture's scheme and a Chiba City add-on are
+  still proposals (seven municipalities studying their own\, per the prefec
+ ture's June 2026 notice).\n\nOfficial source: https://www.city.urayasu.lg.
+ jp/shisei/kocho/public/boshu/1048578.html\nLast checked: 2026-10-30\nConfi
+ rm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

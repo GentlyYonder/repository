@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United Kingdom: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Unit
+ ed Kingdom that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ff9ad37d41f62243@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:Edinburgh: Scotland's first visitor levy: 5% on the first five nigh
+ ts
+DESCRIPTION:Edinburgh Visitor Levy: 5% of the cost of paid overnight accomm
+ odation (accommodation-only portion\, net of VAT)\, charged on the first 5
+  consecutive nights only\, for stays from 24 July 2026\, at the same rate 
+ every day of the year\; applies to hotels\, B&Bs\, guest houses\, hostels\
+ , aparthotels\, self-catering and short-term lets\, caravan/camp sites\; n
+ ot charged on extras like parking\, meals\, drinks or transport\; the coun
+ cil called it Scotland's first visitor levy.\n\nOfficial source: https://w
+ ww.edinburgh.gov.uk/business/visitor-levy-edinburgh\nLast checked: 2026-10
+ -14\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02a42188cab7ef1a@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Wales: Wales visitor levy starts: £1.30 a person a night\, 75p for
+  hostels and tents
+DESCRIPTION:Wales introduces a national visitor levy for stays from 1 April
+  2027: 75p per person per night for shared hostel\, bunkhouse\, bothy or d
+ ormitory rooms and tent pitches\, and £1.30 per person per night for all 
+ other accommodation. The 75p rate does not apply to children under 18.\n\n
+ Official source: https://www.gov.wales/visitor-levy-wales\nLast checked: 2
+ 026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

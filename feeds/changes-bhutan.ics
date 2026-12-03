@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bhutan: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Bhut
+ an that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:71c0026b7d81a8ec@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20291231
+DTEND;VALUE=DATE:20300101
+SUMMARY:Bhutan: Bhutan keeps the 50% SDF waiver (USD 100 a night) until 31 
+ Dec 2029
+DESCRIPTION:Bhutan's Royal Government extended the 50% waiver on the USD 20
+ 0 Sustainable Development Fee (SDF) until 31 December 2029\, so visitors f
+ rom countries other than India keep paying USD 100 per person per night.\n
+ \nOfficial source: https://bhutan.travel/announcements\nLast checked: 2026
+ -11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

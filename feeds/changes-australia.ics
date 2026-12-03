@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Australia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Aust
+ ralia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2e80c9d177a38939@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Victoria\, Australia: Half-price public transport across Victoria e
+ nds on 1 January 2027
+DESCRIPTION:Public transport across Victoria is half price for everyone fro
+ m 1 June 2026 until 1 January 2027: the full-fare daily cap falls from $11
+ .40 to $5.70. The discount covers trains\, trams and buses but excludes Sk
+ yBus.\n\nOfficial source: https://www.vic.gov.au/half-price-travel\nLast c
+ hecked: 2026-11-20\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sri Lanka: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Sri 
+ Lanka that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6fb52be8696ed783@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Sri Lanka: Free 30-day tourist ETA for nationals of 40 countries
+DESCRIPTION:From 25 May 2026 nationals of 40 countries get the tourist ETA 
+ free for 30 days\, double entry\; ETA still required before arrival.\n\nOf
+ ficial source: https://eta.gov.lk/slvisa/\nLast checked: 2026-11-29\nConfi
+ rm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0857c439ae8615@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Sri Lanka: The 2027 Budget proposes abolishing the Tourism Developm
+ ent Levy
+DESCRIPTION:The 2027 Budget (12 Nov 2026) proposes to abolish the Tourism D
+ evelopment Levy from April 2027\; not yet law.\n\nOfficial source: https:/
+ /www.sundaytimes.lk/261115/business-times/tdl-shocker-gets-tourism-industr
+ y-jittery-663636.html\nLast checked: 2026-11-29\nConfirm with the source b
+ efore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

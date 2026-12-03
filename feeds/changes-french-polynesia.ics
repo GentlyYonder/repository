@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:French Polynesia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Fren
+ ch Polynesia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:61ec033b33d34312@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:French Polynesia: Tourist-tax reform: each commune sets its own sch
+ edule within territorial ceilings
+DESCRIPTION:French Polynesia's tourist-tax reform applies from 1 January 20
+ 27\, each commune setting a schedule by 31 October 2026 within ceilings in
+  territorial law 2025-38.\n\nOfficial source: https://www.service-public.p
+ f/dicp/2026/05/13/communes-reforme-de-la-taxe-de-sejour/\nLast checked: 20
+ 26-11-29\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

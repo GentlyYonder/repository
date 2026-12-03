@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Short-term rental rule changes (Gently Yonder)
+X-WR-CALDESC:Registration\, night caps\, taxes and fines for holiday lets t
+ hat change\, from official pages.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:646c8834b5ce4478@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20230701
+DTEND;VALUE=DATE:20230702
+SUMMARY:New Orleans: Residential STR permits ended\; non-commercial permit 
+ needed
+DESCRIPTION:New Orleans ended residential short-term rental licenses after 
+ 1 July 2023\; hosts outside commercial zones need a non-commercial permit.
+ \n\nOfficial source: https://nola.gov/next/short-term-rental-administratio
+ n/announcements/changes-to-str-laws/\nLast checked: 2026-12-01\nConfirm wi
+ th the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d2023c4269176df@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20240923
+DTEND;VALUE=DATE:20240924
+SUMMARY:Byron Bay: 60-day non-hosted short-term rental cap
+DESCRIPTION:Byron Shire's 60-day cap on non-hosted short-term rental took e
+ ffect on 23 September 2024.\n\nOfficial source: https://www.planning.nsw.g
+ ov.au/policy-and-legislation/housing/short-term-rental-accommodation/byron
+ -shire\nLast checked: 2026-12-01\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0152a919530c92d@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Nashville: New online short-term rental permit process
+DESCRIPTION:Nashville's new online short-term rental permit application pro
+ cess became effective on 11 March 2026.\n\nOfficial source: https://www.na
+ shville.gov/departments/codes/short-term-rentals/apply-short-term-rental-p
+ roperty-permit\nLast checked: 2026-12-01\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e803eb38442937e2@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Hokkaido: Restricted-area lists changed for several Hokkaido munici
+ palities from 1 April 2026.
+DESCRIPTION:Hokkaido announced that restricted-area notices change for seve
+ ral municipalities from 1 April 2026.\n\nOfficial source: https://www.pref
+ .hokkaido.lg.jp/kz/kkd/minpaku/notification.html\nLast checked: 2026-12-01
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb01e7d08e33dd4@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Osaka City: Osaka City stopped accepting new special-zone minpaku a
+ pplications and room-addition changes on 29 May 2026\; already certified f
+ acilities continue.
+DESCRIPTION:Osaka City ended new applications for special-zone minpaku (tok
+ ku minpaku) on 29 May 2026\; facilities certified by that date may keep op
+ erating.\n\nOfficial source: https://www.city.osaka.lg.jp/keizaisenryaku/p
+ age/0000664114.html\nLast checked: 2026-12-01\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a76e9d9a599fa13@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Shibuya Ward: Shibuya revised its minpaku ordinance and rules\; a s
+ eparate handbook covers notifications from 1 July 2026.
+DESCRIPTION:Shibuya Ward revised its private lodging ordinance and rules an
+ d issues a separate handbook for notifications filed from 1 July 2026.\n\n
+ Official source: https://www.city.shibuya.tokyo.jp/kenko/eisei/kankyo/minp
+ aku.html\nLast checked: 2026-12-01\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f82cc0989e774d59@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Austin: Platform rules for short-term rental listings in force
+DESCRIPTION:Austin's regulations for online platforms that host short-term 
+ rentals took effect on 1 July 2026.\n\nOfficial source: https://www.austin
+ texas.gov/str\nLast checked: 2026-12-01\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:045a86261b98887d@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Zurich: Short-term let flats no longer count toward housing share
+DESCRIPTION:Zurich's rule that short-term let flats no longer count toward 
+ the required housing share took effect on 1 September 2026.\n\nOfficial so
+ urce: https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/09/r
+ egelung-fuer-kurzzeitig-vermietete-wohnungen-tritt-in-kraft.html\nLast che
+ cked: 2026-12-01\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7e6a3af7457869@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Taito Ward: Weekday operation restricted for private lodging notifi
+ ed from 1 October 2026\; earlier notifications are exempt.
+DESCRIPTION:Taito Ward restricts weekday operation\, for host-present and h
+ ost-absent homes\, for new notifications from 1 October 2026\; existing no
+ tifications up to 30 September 2026 are exempt.\n\nOfficial source: https:
+ //www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_00
+ 3.html\nLast checked: 2026-12-01\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:519804b1acbe3fcd@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Setagaya: Draft bars new minpaku in residential zones
+DESCRIPTION:Setagaya ward says it is revising its draft minpaku ordinance s
+ o that new openings in exclusively residential zones are in principle not 
+ allowed\, except owner-resident types.\n\nOfficial source: https://www.cit
+ y.setagaya.lg.jp/02245/36499.html\nLast checked: 2026-12-02\nConfirm with 
+ the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d3868ed89c27776@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Dublin: Irish short-term letting register opens\; hosts have two mo
+ nths
+DESCRIPTION:Ireland's National Short-Term Letting Register opens on 2 Decem
+ ber 2026\, after the Short-Term Letting and Tourism Act 2026 is enacted on
+  1 December.\n\nOfficial source: https://enterprise.gov.ie/en/news-and-eve
+ nts/department-news/2026/november/20261127.html\nLast checked: 2026-12-01\
+ nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a62b3e57410f74b@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Toshima: Area and period limits on minpaku begin
+DESCRIPTION:Toshima ward\, Tokyo\, says area and period limits on minpaku o
+ peration start on 16 December 2026 under a revised ordinance.\n\nOfficial 
+ source: https://www.city.toshima.lg.jp/214/kurashi/ese/kankyoese/minpaku.h
+ tml\nLast checked: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e364b6341c3291e@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Taito Ward: New private lodging notifications will be barred year-r
+ ound in designated residential and school-district zones.
+DESCRIPTION:Taito Ward will bar new private lodging in exclusively resident
+ ial zones and school districts from 1 January 2027 (zero-day rule)\; the w
+ ard cites a July 2026 national technical advice.\n\nOfficial source: https
+ ://www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_0
+ 03.html\nLast checked: 2026-12-01\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee9b88d94d21be0c@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Vienna: Vienna registration duty for all short-term rental hosts
+DESCRIPTION:Stadt Wien plans a mandatory register for all short-term rental
+  hosts from January 2027\, with the law due in the Vienna parliament in No
+ vember 2026.\n\nOfficial source: https://www.wien.gv.at/kontakt/wohnungen-
+ kurzzeitvermietung-registrierungspflicht\nLast checked: 2026-12-01\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70defb65090b17ed@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Ireland: All listings must show a registration number
+DESCRIPTION:From 2 February 2027 every short-term letting listing in Irelan
+ d must carry a registration number.\n\nOfficial source: https://enterprise
+ .gov.ie/en/what-we-do/trade-investment/tourism/short-term-letting/\nLast c
+ hecked: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e518b501b4b45e5@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:Barcelona: Tourist flat licences expire\; none to be renewed
+DESCRIPTION:Barcelona City Council plans not to renew the 10\,000 tourist f
+ lat licences that expire in 2028\, leaving no tourist flats in November 20
+ 28.\n\nOfficial source: https://ajuntament.barcelona.cat/turisme/en/applic
+ ation-decree-law-32023-tourist-use-flats-huts\nLast checked: 2026-12-01\nC
+ onfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

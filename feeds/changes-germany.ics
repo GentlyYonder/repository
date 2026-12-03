@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Germany: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Germ
+ any that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dd604f155612e59b@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Cologne: Business stays taxed by the Kulturförderabgabe since 1 Ju
+ ly 2024.
+DESCRIPTION:Cologne's Kulturförderabgabe is generally 5% of the amount the
+  guest pays for the accommodation\, VAT included\; overnight stays for wor
+ k are taxed from 1 July 2024\; platform bookings use the amount paid minus
+  the fee the guest pays\; 7% VAT on short-term lodging.\n\nOfficial source
+ : https://www.stadt-koeln.de/service/produkte/01051/index.html\nLast check
+ ed: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

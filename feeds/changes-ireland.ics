@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ireland: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Irel
+ and that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1d19ebf3098f5d79@gentlyyonder.com
+DTSTAMP:20261203T123617Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Ireland: Restaurant and hotel meals move to the 9% VAT rate
+DESCRIPTION:From 1 July 2026 restaurant and catering services\, including m
+ eals served in hotels\, guesthouses and B&Bs\, are taxed at the 9% second 
+ reduced rate\; alcohol\, bottled water and soft drinks stay at the 23% sta
+ ndard rate\; a single room-and-breakfast price must be apportioned between
+  the two rates.\n\nOfficial source: https://www.revenue.ie/en/tax-professi
+ onals/tdm/value-added-tax/part03-taxable-transactions-goods-ica-services/S
+ ervices/services-guest-and-holiday-accommodation.pdf\nLast checked: 2026-1
+ 0-14\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
