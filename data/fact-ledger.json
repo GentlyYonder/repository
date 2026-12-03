@@ -3,7 +3,7 @@
  "version": "2026-12-03",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5251,
+ "count": 5326,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -629,7 +629,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -669,7 +669,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -689,7 +689,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -709,7 +709,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -729,7 +729,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -789,7 +789,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -809,7 +809,7 @@
     }
    ],
    "checked": "2026-11-29",
-   "recheck_days": null,
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-aruba.html"
@@ -831,7 +831,7 @@
     }
    ],
    "checked": "2026-12-01",
-   "recheck_days": 60,
+   "recheck_days": 30,
    "note": "Programme is a visitor stay, not a visa.",
    "pages": []
   },
@@ -851,8 +851,90 @@
     }
    ],
    "checked": "2026-12-01",
-   "recheck_days": 60,
+   "recheck_days": 30,
    "note": "US page only; other national sites differ.",
+   "pages": []
+  },
+  {
+   "id": "aw.entry.ed-card",
+   "place": "Aruba",
+   "topic": "entry",
+   "claim": "Aruba requires every traveller, including infants and children, to complete and get approval for the Embarkation-Disembarkation (ED) Card to enter; the Aruba Tourism Authority says it can be filled in as early as 7 days before travel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://airportaruba.com/immigration-ed-card",
+     "title": "Aruba Airport Authority: Immigration ED Card",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.aruba.com/uk/plan-your-visit-today/getting-to-aruba/online-ed-card",
+     "title": "Aruba Tourism Authority: Online ED Card",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "aw.customs.goods-allowance",
+   "place": "Aruba",
+   "topic": "customs",
+   "claim": "Aruba Customs: goods brought by a traveller on arrival from abroad up to an invoice value of AWG 900 may be exempt from import duties if for personal use and not for sale; products above that value are taxable on the full amount.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gobierno.aw/en/information-about-exemption-from-import-duties-and-excise-duties-upon-arrival-from-abroad",
+     "title": "Government of Aruba: exemption from import duties and excise duties upon arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "aw.customs.alcohol-tobacco",
+   "place": "Aruba",
+   "topic": "customs",
+   "claim": "Aruba Customs: each person aged 16 or older may bring 1 litre of spirits, or 2.25 litres of wine, or 3 litres of beer, and 200 cigarettes, or 25 cigars, or 50 cigarillos, or 250 grams of tobacco.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gobierno.aw/en/information-about-exemption-from-import-duties-and-excise-duties-upon-arrival-from-abroad",
+     "title": "Government of Aruba: exemption from import duties and excise duties upon arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "aw.driving.licence-rental",
+   "place": "Aruba",
+   "topic": "driving",
+   "claim": "The Aruba Tourism Authority says renting a car usually requires an international driving permit or any valid licence held for two full years, and that a permit is not required if the licence is in English or Dutch.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aruba.com/us/plan-your-visit/getting-around-aruba/car-rental",
+     "title": "Aruba Tourism Authority: Car Rentals",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.aruba.com/us/blog/guide-to-renting-a-car-in-aruba",
+     "title": "Aruba Tourism Authority: Guide to renting a car in Aruba",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 30,
+   "note": "",
    "pages": []
   },
   {
@@ -4691,6 +4773,47 @@
    "pages": []
   },
   {
+   "id": "bs.entry.visa-exempt",
+   "place": "The Bahamas",
+   "topic": "entry",
+   "claim": "The Bahamas Department of Immigration lists nationals of the United States, the United Kingdom and Canada as visa-exempt for stays up to eight months, and nationals of Australia, Japan and all EU member states as visa-exempt for stays up to three months.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immigration.gov.bs/entry-requirements/before-your-arrival/",
+     "title": "Bahamas Immigration: Before Your Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bs.entry.passport-card",
+   "place": "The Bahamas",
+   "topic": "entry",
+   "claim": "The Bahamas Department of Immigration requires a passport valid for at least six months (passport cards are not accepted), a return or onward ticket, proof of funds or a local sponsor, and a completed Disembarkation/Embarkation Card; maximum stay is eight months depending on nationality, with many countries three months.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.bs/?p=4007",
+     "title": "Bahamas Immigration: Entry Requirements",
+     "kind": "official"
+    },
+    {
+     "url": "https://immigration.gov.bs/what-documents-do-i-need-to-enter-the-bahamas",
+     "title": "Bahamas Immigration: What documents do I need to enter The Bahamas?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bh.customs.alcohol",
    "place": "Bahrain",
    "topic": "customs",
@@ -5405,6 +5528,83 @@
    "pages": []
   },
   {
+   "id": "bb.entry.online-form",
+   "place": "Barbados",
+   "topic": "entry",
+   "claim": "The Barbados Immigration Department says travellers must complete the online Immigration and Customs Form, available 72 hours before arrival, and save or print the receipts to show on arrival; a passport valid for at least six months and a return ticket are listed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immigration.gov.bb/pages/visitor.aspx",
+     "title": "Barbados Immigration Department: Visitors to Barbados",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bb.driving.permit-abolished",
+   "place": "Barbados",
+   "topic": "driving",
+   "claim": "The Barbados Revenue Authority says the Visitor Driving Permit was abolished from 15 October 2025; non-resident visitors must instead hold a valid driving licence and show it to the rental agency at booking or pick-up.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bra.gov.bb/News/Policy-Notes/Car-Rental-Levy-and-Discontinuatio",
+     "title": "Barbados Revenue Authority: Car Rental Levy and Discontinuation of Visitor Driving Permits",
+     "kind": "official"
+    },
+    {
+     "url": "https://bra.gov.bb/attachment?file=Attachments%2FCar+Rental+Levy+%2815+October+2025%29.pdf&id=2665&name=Car+Rental+Levy+and+Discontinuation+of+Visitor+Driving+Permits",
+     "title": "Barbados Revenue Authority: Policy Note OGC 09/2025 (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bb.driving.rental-levy",
+   "place": "Barbados",
+   "topic": "driving",
+   "claim": "From 15 October 2025 a Car Rental Levy of BBD $5.00 per day, capped at BBD $35.00 per rental (7 days), applies to all vehicle rentals in Barbados, including those by non-resident visitors.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bra.gov.bb/attachment?file=Attachments%2FCar+Rental+Levy+%2815+October+2025%29.pdf&id=2665&name=Car+Rental+Levy+and+Discontinuation+of+Visitor+Driving+Permits",
+     "title": "Barbados Revenue Authority: Policy Note OGC 09/2025 (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bb.customs.spirits-wine",
+   "place": "Barbados",
+   "topic": "customs",
+   "claim": "Barbados Tourism Marketing says visitors may obtain duty free 1 litre of potable spirits or wine; articles above this are subject to duty and tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://visitbarbados.org/plan-your-trip/important-information",
+     "title": "Barbados Tourism Marketing: Important Information (Customs)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "be.driving.zones",
    "place": "Belgium",
    "topic": "driving",
@@ -6101,6 +6301,101 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bermuda.html"
    ]
+  },
+  {
+   "id": "bm.entry.arrival-card",
+   "place": "Bermuda",
+   "topic": "entry",
+   "claim": "The Bermuda Tourism Authority says all air travellers must complete the Bermuda Arrival Card, which it describes as free and taking about two minutes, and that all visitors need a return or onward ticket. It says Covid-19 restrictions and travel authorisations have not been needed since November 2022.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gotobermuda.com/article/passports-immigration-customs",
+     "title": "Bermuda Tourism Authority: Passports, Immigration & Customs",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.gotobermuda.com/bermuda-arrival-card",
+     "title": "Bermuda Tourism Authority: Bermuda Arrival Card",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bm.entry.visa-mrv",
+   "place": "Bermuda",
+   "topic": "entry",
+   "claim": "The Government of Bermuda requires travellers whose country is listed in its visa Order (effective 11 August 2023) to present a multi re-entry visa for the UK, US or Canada to enter as tourists; the visa and passport must be valid for 45 days after the end of the visit. The page does not list the countries.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.bm/bermuda-entry-visas",
+     "title": "Government of Bermuda: Bermuda entry visas",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bm.customs.alcohol-tobacco",
+   "place": "Bermuda",
+   "topic": "customs",
+   "claim": "Passengers arriving in Bermuda by air or sea have a duty free allowance on accompanied personal goods of 200 cigarettes, 50 cigars, 0.5 kg of tobacco, one litre of wine and one litre of spirits.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.bm/duty-free-allowances",
+     "title": "Government of Bermuda: Duty free allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bm.customs.visitor-goods",
+   "place": "Bermuda",
+   "topic": "customs",
+   "claim": "A visitor to Bermuda has a duty free allowance of up to BDA $50 on other accompanied personal goods that will remain in Bermuda.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.bm/duty-free-allowances",
+     "title": "Government of Bermuda: Duty free allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bm.customs.cash-declaration",
+   "place": "Bermuda",
+   "topic": "customs",
+   "claim": "Accompanied personal cash or negotiable instruments above BDA $10,000 imported into or exported from Bermuda must be declared on a Customs Traveller Declaration; no declaration is required for BDA $10,000 or less.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.bm/declaring-goods-customs",
+     "title": "Government of Bermuda: Declaring goods to Customs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "bt.sdf.waiver-extension-2029",
@@ -10344,6 +10639,42 @@
    "pages": []
   },
   {
+   "id": "ca.entry.us-citizens-exempt",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "The Government of Canada says U.S. citizens are exempt from the eTA requirement and must carry proper identification such as a valid U.S. passport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+     "title": "Government of Canada: Find out about the eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "ca.entry.eta-countries-air",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "The Government of Canada's visa-or-eTA checker lists Australia, Japan, and the United Kingdom (British citizen, British national overseas, British overseas citizen re-admissible to the UK, and British subject with a right of abode), plus France, Germany, Austria, Belgium, Italy, Spain and Sweden among others, as countries whose citizens need an eTA, and says those travellers need an eTA and a valid passport to board a flight to Canada.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
+     "title": "Government of Canada: Check if you need a visa or eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -11568,6 +11899,78 @@
    ]
   },
   {
+   "id": "cn.customs.cash-declaration",
+   "place": "China",
+   "topic": "customs",
+   "claim": "Shanghai's government guide to customs clearance for inbound passengers lists 20,000 yuan in cash or above, or foreign currency cash equivalent to $5,000 or above, among the items to declare.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.shanghai.gov.cn/en-CustomsImmigration/20231212/9a3c7f512d464e0798be3fc76c8dd6f2.html",
+     "title": "Shanghai Municipal Government: Customs clearance guide for inbound passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.customs.alcohol-tobacco-declare",
+   "place": "China",
+   "topic": "customs",
+   "claim": "Shanghai's government customs guide for inbound passengers lists over 1,500ml of alcoholic beverages above 12 percent ABV and over 400 sticks of cigarettes among the items that must be declared.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.shanghai.gov.cn/en-CustomsImmigration/20231212/9a3c7f512d464e0798be3fc76c8dd6f2.html",
+     "title": "Shanghai Municipal Government: Customs clearance guide for inbound passengers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.customs.nonresident-goods",
+   "place": "China",
+   "topic": "customs",
+   "claim": "Shanghai's government FAQ says non-resident travellers bringing items for personal use valued at up to 2,000 yuan (inclusive) get tax-free passage; resident travellers get up to 5,000 yuan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.shanghai.gov.cn/en-FAQs-LivinginShanghai/20231214/bf71137c7df04bc2b087b1dbaa26436f.html",
+     "title": "Shanghai Municipal Government: duty-free value for personal items entering China",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.driving.temporary-permit",
+   "place": "China",
+   "topic": "driving",
+   "claim": "Beijing's government says holders of foreign motor vehicle driving licences on a short-term entry may apply for a provisional driving permit valid for three months.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.beijing.gov.cn/mostrequested/drivinglicense/list/202012/t20201210_2161614.html",
+     "title": "Beijing Municipal Government: Provisional Motor Vehicle Driving Permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "co.nomad.income",
    "place": "Colombia",
    "topic": "visa-long",
@@ -11965,6 +12368,42 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "The same page also says 25 February 2027 in one sentence; confirm exact date with SENASA.",
+   "pages": []
+  },
+  {
+   "id": "cr.entry.requirements",
+   "place": "Costa Rica",
+   "topic": "entry",
+   "claim": "The Costa Rica Tourism Board lists for entry a valid electronically readable passport, a visa if required, proof of economic means of at least US$100.00 per month or partial month of stay, and a return ticket or onward travel plan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitcostarica.com/planning-your-trip/entry-requirements",
+     "title": "Costa Rica Tourism Board: Entry Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cr.entry.max-stay-groups",
+   "place": "Costa Rica",
+   "topic": "entry",
+   "claim": "The Costa Rica Tourism Board says the immigration agent sets the stay on entry: up to 180 calendar days non-extendable for countries in the first group, up to 30 days for the second group, and up to 30 days extendable for the third and fourth groups. The page does not list which countries are in each group.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitcostarica.com/planning-your-trip/entry-requirements",
+     "title": "Costa Rica Tourism Board: Entry Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -13285,6 +13724,60 @@
    ],
    "checked": "2026-12-01",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cw.entry.di-card-timing",
+   "place": "Curaçao",
+   "topic": "entry",
+   "claim": "The official Digital Immigration Card site says all international visitors must complete the DI card within 7 days prior to departure; it is mandatory for all foreign travellers to clear immigration in Curaçao, and residents are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dicardcuracao.com/",
+     "title": "Curaçao Digital Immigration Card portal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cw.entry.admission-conditions",
+   "place": "Curaçao",
+   "topic": "entry",
+   "claim": "Curaçao immigration says a visitor must hold a valid passport and, on entry, show the purpose and duration of the stay and the financial resources for it; travellers who need a visa must obtain it before travelling, and a visa alone does not give the right of entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immigrationcur.org/en/dep/border-control/",
+     "title": "Curaçao Immigration: Border control",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cw.customs.cash-declaration",
+   "place": "Curaçao",
+   "topic": "customs",
+   "claim": "Douane Curaçao: everyone entering or leaving Curaçao must declare to Customs money, securities, precious metals, jewellery or other items worth NAF 20,000 or more that they carry, including people travelling together who together carry that value.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://douane.cw/particulier/melden-van-geldtransporten/",
+     "title": "Douane Curaçao: Melden van geldtransporten",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -15494,6 +15987,24 @@
    "pages": []
   },
   {
+   "id": "dk.driving.licence-script",
+   "place": "Denmark",
+   "topic": "driving",
+   "claim": "Borger.dk says that if a foreign licence is not written in Latin letters, the driver must carry either an international driving permit or a translation into Danish, English or French.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.borger.dk/transport-trafik-rejser/Biler-og-koerekort/koerekort/udenlandsk-koerekort-i-danmark",
+     "title": "Borger.dk: Udenlandsk kørekort i Danmark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "dm.nomad.income",
    "place": "Dominica",
    "topic": "visa-long",
@@ -16767,6 +17278,101 @@
    "checked": "2026-12-01",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "fj.entry.visa-exempt",
+   "place": "Fiji",
+   "topic": "entry",
+   "claim": "Fiji's Ministry of Immigration lists the United States and Canada among countries whose citizens need no visa; the Fiji High Commission's list (as of 20 September 2023) also names Australia, Germany, Japan and the United Kingdom.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://immigration.gov.fj/visa-exempted-countries",
+     "title": "Fiji Ministry of Immigration: Visa exempted countries",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.foreignaffairs.gov.fj/?p=37132",
+     "title": "Fiji Ministry of Foreign Affairs: Visa-exempt countries",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "fj.entry.permit-4-months",
+   "place": "Fiji",
+   "topic": "entry",
+   "claim": "Nationals of Fiji's visa-exempt countries are granted a visitor permit valid for up to 4 months on arrival; extension is possible for a maximum of 2 more months; passports must be valid at least 6 months from date of entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.foreignaffairs.gov.fj/?p=37132",
+     "title": "Fiji Ministry of Foreign Affairs: Visa-exempt countries",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fj.customs.tobacco",
+   "place": "Fiji",
+   "topic": "customs",
+   "claim": "For travellers aged 18 or over, Fiji Revenue and Customs Service allows duty-free up to 200 cigarettes, or 200g cigars/tobacco, or a combination not exceeding 200g.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://frcs.org.fj/our-services/customs/travellers/visiting-fiji/arriving-in-fiji/",
+     "title": "FRCS: Arriving in Fiji",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "fj.customs.goods-allowance",
+   "place": "Fiji",
+   "topic": "customs",
+   "claim": "FRCS lets travellers bring other goods duty-free for personal use if the value does not exceed FJ$2,000 and they are accompanied.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://frcs.org.fj/our-services/customs/travellers/visiting-fiji/arriving-in-fiji/",
+     "title": "FRCS: Arriving in Fiji",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "fj.customs.cash-declaration",
+   "place": "Fiji",
+   "topic": "customs",
+   "claim": "FRCS says travellers carrying FJ$10,000 or more, or the equivalent in foreign currency or negotiable instruments, must declare it and complete a Border Currency Reporting Form where applicable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://frcs.org.fj/our-services/customs/travellers/visiting-fiji/arriving-in-fiji/",
+     "title": "FRCS: Arriving in Fiji",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
   },
   {
@@ -23717,6 +24323,96 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bora-bora.html"
    ]
+  },
+  {
+   "id": "pf.entry.eu-no-visa",
+   "place": "French Polynesia",
+   "topic": "entry",
+   "claim": "The State services in French Polynesia say EU nationals may enter and stay without a prior visa and are exempt from a residence permit; beyond 3 months they need health insurance and sufficient means.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://polynesie-francaise.pref.gouv.fr/Outils/FAQ/Etrangers",
+     "title": "Haut-commissariat de la Polynesie francaise: FAQ Etrangers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pf.entry.non-eu-visa-rule",
+   "place": "French Polynesia",
+   "topic": "entry",
+   "claim": "The Haut-commissariat says any foreign national who is not an EU citizen must show a valid visa at the border if their nationality is subject to that obligation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.polynesie-francaise.pref.gouv.fr/Demarches-administratives/Etrangers/Demarches-en-Anglais-English/Conditions-for-the-entry-of-foreigners-in-French-Polynesia/Document-checklist-for-long-stays-in-French-Polynesia-more-than-3-months",
+     "title": "Haut-commissariat de la Polynesie francaise: Conditions for the entry of foreigners",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "pf.customs.alcohol",
+   "place": "French Polynesia",
+   "topic": "customs",
+   "claim": "French Polynesia customs allows travellers aged 18 or over duty-free champagne, wines and sparkling wines up to 4 litres, or beer and vermouth up to 2 litres, or other spirits up to 2 litres.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.service-public.pf/douane/particuliers/je-voyage/les-franchises/",
+     "title": "Douane de Polynesie francaise: Les franchises",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pf.customs.tobacco",
+   "place": "French Polynesia",
+   "topic": "customs",
+   "claim": "French Polynesia customs allows travellers aged 18 or over duty-free up to 200 cigarettes, or 100 cigarillos, or 50 cigars, or 250 grams of smoking tobacco.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.service-public.pf/douane/particuliers/je-voyage/les-franchises/",
+     "title": "Douane de Polynesie francaise: Les franchises",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pf.customs.value",
+   "place": "French Polynesia",
+   "topic": "customs",
+   "claim": "French Polynesia customs gives travellers aged 18 or over a duty-free allowance of 50,000 XPF on other goods; above 200,000 XPF (excluding allowances) a customs declaration must be filed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.service-public.pf/douane/particuliers/je-voyage/les-franchises/",
+     "title": "Douane de Polynesie francaise: Les franchises",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "de.berlin.city-tax.rate",
@@ -30718,6 +31414,42 @@
     }
    ],
    "checked": "2026-12-02",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.entry.visa-free-90",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "Hong Kong's Immigration Department lists a visa-free stay of 90 days for passport holders of the U.S.A. (except diplomatic passports), Canada, Australia, Japan, Germany and France.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+     "title": "Hong Kong Immigration Department: visit visa and entry permit requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hk.entry.visa-free-uk-180",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "Hong Kong's Immigration Department lists a visa-free stay of 180 days for British citizens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+     "title": "Hong Kong Immigration Department: visit visa and entry permit requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -43619,6 +44351,60 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-jamaica.html"
    ]
+  },
+  {
+   "id": "jm.entry.c5",
+   "place": "Jamaica",
+   "topic": "entry",
+   "claim": "Jamaica Customs Agency: since 1 September 2023 all arriving passengers must complete and submit the Electronic Passenger Declaration (C5) at enterjamaica.gov.jm; the service is free to visitors and residents.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://jca.gov.jm/individual/passenger/",
+     "title": "Jamaica Customs Agency: Passenger Declaration (C5)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.customs.alcohol-tobacco",
+   "place": "Jamaica",
+   "topic": "customs",
+   "claim": "Jamaica Customs Agency: passengers aged 18 and over may bring without duty 2 litres of alcoholic beverages, 200 cigarettes, 50 cigars or 230 grams of processed tobacco, 170 ml of perfume and 340 ml of eau de toilette, if properly declared.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://jca.gov.jm/faq/what-are-my-duty-free-allowances-and-exemptions",
+     "title": "Jamaica Customs Agency: What are my duty-free allowances and exemptions?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.customs.goods-allowance",
+   "place": "Jamaica",
+   "topic": "customs",
+   "claim": "Jamaica Customs Agency: passengers aged 18 and over may bring personal and household effects, including gifts, of a total value not exceeding USD $1,000 free of duty.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://jca.gov.jm/faq/what-are-my-duty-free-allowances-and-exemptions",
+     "title": "Jamaica Customs Agency: What are my duty-free allowances and exemptions?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "jp.departure-tax",
@@ -59598,6 +60384,60 @@
    "pages": []
   },
   {
+   "id": "kr.entry.keta-exemption-2027",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's Ministry of Justice has extended the temporary K-ETA exemption by one year, from 1 January 2027 to 31 December 2027 (KST), for the countries and regions currently exempt; exempt travellers may still apply for K-ETA voluntarily and the application fee is then charged.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+     "title": "Republic of Korea Ministry of Foreign Affairs (Canada embassy): K-ETA temporary exemption extended",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.entry.keta-fee",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The K-ETA application fee is 10,000 KRW.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761233",
+     "title": "Republic of Korea Ministry of Foreign Affairs (Denmark embassy): K-ETA notice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.entry.keta-validity",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "An approved K-ETA is valid for 3 years from the approval date for multiple entries, or until the passport expires if that is sooner.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761233",
+     "title": "Republic of Korea Ministry of Foreign Affairs (Denmark embassy): K-ETA notice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.klia-ekspres",
    "place": "Kuala Lumpur",
    "topic": "transport",
@@ -60633,6 +61473,78 @@
    ]
   },
   {
+   "id": "mv.entry.visa-on-arrival",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Maldives Immigration says a tourist visa is granted on arrival and foreigners travelling as tourists do not need pre-approval for it; the page names no passport exceptions except that Israeli passports are not accepted for entry from 15 April 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+     "title": "Maldives Immigration: Tourist Visa On Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.entry.traveller-declaration",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Every arriving traveller, children included, must submit a free electronic Traveller Declaration on the IMUGA portal within 96 hours before arrival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+     "title": "Maldives Immigration: Tourist Visa On Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.entry.passport-funds",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Maldives Immigration requires a machine-readable passport or travel document with at least 1 month's validity, a complete itinerary with confirmed return tickets, a prepaid confirmed booking at a registered facility and sufficient funds; it adds that a complete itinerary does not guarantee entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+     "title": "Maldives Immigration: Tourist Visa On Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.customs.alcohol-ban",
+   "place": "Maldives",
+   "topic": "customs",
+   "claim": "Velana Airport's operator says importing liquor and alcoholic products without prior approval is prohibited in the Maldives and that such items bought en route will be confiscated on arrival; alcohol is available at tourist resorts and hotels.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://velana.macl.aero/guide/arrival",
+     "title": "Maldives Airports Company: Arriving at Velana International Airport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "mt.nomad.income",
    "place": "Malta",
    "topic": "visa-long",
@@ -61255,6 +62167,60 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.entry.eu-exempt",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "The Mauritius Passport and Immigration Office lists holders of passports issued by governments of European Union countries among those not requiring a visa; it states that the final decision to admit rests with the Immigration Officer at entry, who decides how long a person can stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://passport.govmu.org/passport/?page_id=605",
+     "title": "Mauritius Passport and Immigration Office: Visa Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.entry.tourist-visa-length",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "Mauritius's tourist visa allows a maximum of six months in a calendar year, case by case; visas and extensions of stay are issued free of charge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://passport.govmu.org/passport/?page_id=605",
+     "title": "Mauritius Passport and Immigration Office: Visa Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.entry.conditions",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "Every person entering Mauritius must hold a passport valid beyond the intended stay, a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://passport.govmu.org/passport/?page_id=587",
+     "title": "Mauritius Passport and Immigration Office: Travel Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -63200,6 +64166,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-monaco-grand-prix.html"
    ]
+  },
+  {
+   "id": "mc.entry.passport-schengen",
+   "place": "Monaco",
+   "topic": "entry",
+   "claim": "Monaco's government says foreign nationals staying under three months need a passport; non-EEA nationals need a valid passport and a Schengen visa, though for stays of less than 90 days some nationalities are exempt from the Schengen visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ambassade-en-france.gouv.mc/en/information-and-services/visiting-monaco",
+     "title": "Government of Monaco: Visiting Monaco",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "mc.entry.eea-id",
+   "place": "Monaco",
+   "topic": "entry",
+   "claim": "Monaco's government says EEA nationals only need to carry a passport or a valid identity card.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ambassade-en-france.gouv.mc/en/information-and-services/visiting-monaco",
+     "title": "Government of Monaco: Visiting Monaco",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
   },
   {
    "id": "me.budva.tourist-tax",
@@ -67864,6 +68866,29 @@
    "pages": []
   },
   {
+   "id": "nz.entry.nzeta-cost",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "Immigration New Zealand's NZeTA page shows the cost as 'From NZD $17'; a 10 January 2024 INZ announcement gave NZD $23 on the INZ website or NZD $17 using the mobile app.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+     "title": "Immigration New Zealand: NZeTA",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.immigration.govt.nz/about-us/news-centre/requesting-a-new-zealand-electronic-travel-authority/",
+     "title": "Immigration New Zealand: Requesting an NZeTA (10 January 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -72417,6 +73442,60 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.entry.eta-required",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "The Seychelles Immigration and Civil Status office says all visitors must hold a valid Electronic Travel Authorisation (ETA) before leaving their country of origin, obtained through the Seychelles e-Border app or seychelles.govtas.com.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ics.gov.sc/permits/visitors-permit",
+     "title": "Seychelles Immigration: Visitors Permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.entry.visitor-permit",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "A visa is not required for most visitors; a Visitor's Permit is issued on arrival, initially for up to three months, free of charge for the first three months, and extendable in three-month periods to a maximum of twelve months (SCR 5,000 per extension).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ics.gov.sc/permits/visitors-permit",
+     "title": "Seychelles Immigration: Visitors Permit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.entry.funds",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "Seychelles Immigration says visitors need a return or onward ticket, confirmed accommodation and sufficient funds, with a minimum of US$150 or equivalent per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ics.gov.sc/visa-and-travel/visiting-seychelles",
+     "title": "Seychelles Immigration: Visiting Seychelles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -85905,6 +86984,78 @@
    ]
   },
   {
+   "id": "tc.entry.visa-exempt",
+   "place": "Turks and Caicos Islands",
+   "topic": "entry",
+   "claim": "TCI Border Force lists as visa-exempt the nationals of the United States, the United Kingdom, Canada, Australia, Japan and every EU member state; citizens of countries not listed must obtain a visa unless they are lawful residents of, or hold a valid visa for, the UK, US or Canada.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://borderforce.gov.tc/entry-requirements",
+     "title": "TCI Border Force: Travel Entry Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tc.customs.alcohol-tobacco",
+   "place": "Turks and Caicos Islands",
+   "topic": "customs",
+   "claim": "TCI Border Force: visitors aged 18 or older may bring up to 1 litre of spirits or 2 litres of wine, and up to 200 cigarettes, or 100 cigarillos, or 50 cigars, or 125 grams of smoking tobacco, duty free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://borderforce.gov.tc/cash-allowances",
+     "title": "TCI Border Force: Cash and Allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tc.customs.goods-allowance",
+   "place": "Turks and Caicos Islands",
+   "topic": "customs",
+   "claim": "TCI Border Force: goods for personal or household use up to a value of USD 1000.00 per person are within the duty-free allowance; goods above it must be declared with proof of purchase.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://borderforce.gov.tc/cash-allowances",
+     "title": "TCI Border Force: Cash and Allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tc.customs.cash-declaration",
+   "place": "Turks and Caicos Islands",
+   "topic": "customs",
+   "claim": "TCI Border Force: you must declare if carrying more than US$10,000 (or equivalent in other currencies) into or out of the islands; undeclared cash can be seized.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://borderforce.gov.tc/cash-allowances",
+     "title": "TCI Border Force: Cash and Allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ae.dubai.tourism-dirham",
    "place": "United Arab Emirates",
    "topic": "tax",
@@ -95832,6 +96983,78 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
    ]
+  },
+  {
+   "id": "uy.entry.no-visa-list",
+   "place": "Uruguay",
+   "topic": "entry",
+   "claim": "Uruguay's Ministry of the Interior visa table lists Australia, Canada, Germany, Japan, the United States and Gran Bretana as needing no visa on an ordinary passport; countries not on its list need a prior consular visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision",
+     "title": "Ministerio del Interior de Uruguay: Regimen de visas de admision",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.entry.no-health-insurance",
+   "place": "Uruguay",
+   "topic": "entry",
+   "claim": "Uruguay's Ministry of Public Health says that since 16 June 2023 foreigners entering by air, sea or land do not need health coverage or medical insurance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gub.uy/antes-venir",
+     "title": "Ministerio de Salud Publica de Uruguay: Requisitos para el ingreso",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.driving.tourist-documents",
+   "place": "Uruguay",
+   "topic": "driving",
+   "claim": "Circular DAV 133/2024 of Uruguay's Congreso de Intendentes says tourists must carry valid documents, physical or digital, including personal identification, driving licence and insurance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gub.uy/congreso-intendentes/comunicacion/noticias/documentacion-exigible-vehiculos-conductores-extranjeros",
+     "title": "Congreso de Intendentes: Documentacion exigible a vehiculos y conductores extranjeros",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "uy.driving.revalidation",
+   "place": "Uruguay",
+   "topic": "driving",
+   "claim": "Maldonado's departmental government says only amateur categories (A, G1 and G2) of a foreign driving licence are revalidated for a Uruguayan one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gub.uy/tramites/licencia-conducir-revalidas-conducir-extranjeras-maldonado",
+     "title": "Intendencia de Maldonado: Reválidas de Conducir Extranjeras",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "us.nyc.hotel-tax",
@@ -110517,6 +111740,42 @@
    "pages": []
   },
   {
+   "id": "us.entry.esta-validity-90-days",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "CBP says an approved ESTA is generally valid for two years, or until the passport expires, whichever comes first, and allows multiple visits of up to 90 days each; all persons travelling under the Visa Waiver Program need an approved travel authorization.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cbp.gov/travel/international-visitors/esta/frequently-asked-questions-about-visa-waiver-program-vwp-and-electronic-system-travel",
+     "title": "CBP: ESTA and Visa Waiver Program FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "us.entry.esta-fee-components",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "CBP's ESTA FAQ gives the application processing fee as $10.62 and says an additional $30 authorization fee applies if the application is approved (the two together are the $40.62 total).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cbp.gov/travel/international-visitors/esta/frequently-asked-questions-about-visa-waiver-program-vwp-and-electronic-system-travel",
+     "title": "CBP: ESTA and Visa Waiver Program FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
    "id": "vn.vat-accommodation",
    "place": "Vietnam",
    "topic": "tax",
@@ -112087,6 +113346,29 @@
    "checked": "2026-12-03",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "vn.entry.visa-exempt-45",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Viet Nam's Ministry of Foreign Affairs says citizens of Germany, France, Italy, Spain, the United Kingdom, Russia, Japan, Korea, Denmark, Sweden, Norway and Finland are visa-exempt for 45 days from the date of entry (Resolution 44/NQ-CP); the policy runs from 15 March 2025 until 14 March 2028.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+     "title": "Viet Nam Ministry of Foreign Affairs: visa exemption list",
+     "kind": "official"
+    },
+    {
+     "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+     "title": "Viet Nam Ministry of Foreign Affairs: visa exemption list",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -113844,6 +115126,119 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-zanzibar.html"
    ]
+  },
+  {
+   "id": "tz.zanzibar.entry.inbound-insurance",
+   "place": "Zanzibar",
+   "topic": "entry",
+   "claim": "The Zanzibar Insurance Corporation says mandatory inbound travel insurance is compulsory for all visitors entering the country even with other cover, at USD 44 per adult, USD 22 per child and USD 22 for travellers from SADC and EAC member states.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zic.co.tz/inbound",
+     "title": "Zanzibar Insurance Corporation: Inbound Travel Insurance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.zanzibar.entry.evisa-fee",
+   "place": "Zanzibar",
+   "topic": "entry",
+   "claim": "Tanzania's ordinary (single-entry) visa for tourism costs USD 50 and the multiple-entry visa USD 100, per the High Commission of Tanzania; the ordinary visa's validity does not exceed 90 days for a single entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.my.tzembassy.go.tz/services/visa-fee",
+     "title": "Tanzania High Commission: Visa Fee",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.my.tzembassy.go.tz/services/type-of-visa",
+     "title": "Tanzania High Commission: Type of Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.zanzibar.entry.us-multiple",
+   "place": "Zanzibar",
+   "topic": "entry",
+   "claim": "Tanzania's High Commission says holders of US passports travelling for tourism or holiday must apply for the Multiple Entry Visa even for a single entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.my.tzembassy.go.tz/services/type-of-visa",
+     "title": "Tanzania High Commission: Type of Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.zanzibar.entry.apply-official",
+   "place": "Zanzibar",
+   "topic": "entry",
+   "claim": "Tanzania's High Commission says visa applications must be made through the official Tanzania Immigration website, www.immigration.go.tz, only; passports need at least six months' validity and one unused page, and applications are processed within ten days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.my.tzembassy.go.tz/services/visa-entry-requirements",
+     "title": "Tanzania High Commission: Visa Entry Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.zanzibar.customs.tra-allowance",
+   "place": "Zanzibar",
+   "topic": "customs",
+   "claim": "The Tanzania Revenue Authority's passengers' baggage rules, for travellers aged 18 or over, allow spirits or wine of not more than two litres and cigarettes, cigars and tobacco not exceeding 250 grammes in all.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tra.go.tz/page/returning-resident",
+     "title": "Tanzania Revenue Authority: Returning resident and passengers' baggage",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.zanzibar.driving.zra-licence",
+   "place": "Zanzibar",
+   "topic": "driving",
+   "claim": "The Zanzibar Revenue Authority says a Zanzibar driving licence can be issued on presentation of a valid foreign or international driving permit that matches the vehicle class, issued while the applicant was not a permanent resident of Zanzibar, from a country party to the 1949 or 1968 Road Traffic Convention.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zanrevenue.org/tax/driving-license",
+     "title": "Zanzibar Revenue Authority: Driving Licence Registration and Renewal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   }
  ]
 }
