@@ -5714,7 +5714,8 @@ html, body, body:has(:is(.article-hero, .gy-arch-head)) {
 
 /* headings: sans, tight; reading text stays serif */
 :is(h1, h2, h3, h4) { font-family: var(--sans); letter-spacing: -.022em; }
-section.article > h2, .article h2 { font-weight: 700; font-size: clamp(1.45rem, 2.6vw, 1.9rem); line-height: 1.18; color: var(--ts-ink); }
+section.article > h2 { font-weight: 700; font-size: clamp(1.45rem, 2.6vw, 1.9rem); line-height: 1.18; color: var(--ts-ink); }
+.article h2 { font-weight: 700; }
 section.article h3, .article h3 { font-weight: 700; font-size: 1.18rem; }
 body:has(:is(.article-hero, .gy-arch-head)) section.article > h2:not(#faq):not(.gy-no-chapter)::before { content: none !important; display: none !important; }
 section.article > h2 { padding-top: 10px; margin-top: 2.2em; }
@@ -5837,3 +5838,28 @@ body:has(:is(.article-hero, .gy-arch-head)) .gy-qp-watch b { color: #8A2C26 !imp
 .gy-masthead-places a { font-family: var(--sans) !important; font-size: .98rem; }
 body h2, body h3, .gy-pcard-title, .gy-sbtn-title { font-family: var(--sans) !important; letter-spacing: -.022em; }
 .gy-pcard-title { font-weight: 700; }
+
+/* 25c. Readable everywhere (operator, 2026-12-03: "これは読めない"). ops/layout_check.py now fails text under WCAG
+   4.5:1 (3:1 large). The trip sheet put dark-cover colours (cream, pale gold) on white; these put them back in reach. */
+:root { --gold: #8a6a3a; --brass: #8a6a3a; --dawn-amber: #9a4f2c; }          /* gold as text on white: 4.9:1 and up */
+.photo-credit, .photo-credit a, figcaption .photo-credit { color: var(--ts-mute) !important; }
+/* hub and calendar headers are white now: their text is ink and grey, not cream and foil */
+.gy-arch-head, .gy-arch-head :is(p, li, span, dd, dt, small) { color: var(--ts-mute) !important; }
+.gy-arch-head :is(h1, h2, h3, strong, b) { color: var(--ts-ink) !important; text-shadow: none !important; }
+.gy-arch-head a, .gy-arch-head .gy-cal-jump a { color: var(--ts-ink) !important; text-decoration-color: #C9CED6 !important; }
+.gy-arch-head :is(.label, .gy-hub-tool, em, i) { font-style: normal !important; }
+/* dark blocks keep light text */
+.newsletter-cta :is(h2, h3, h4) { color: #fff !important; }
+.newsletter-cta :is(p, li, span, label, small) { color: #D5DBE5 !important; }
+.newsletter-cta a.newsletter-btn, .newsletter-btn { background: var(--ts-gold) !important; color: var(--ts-ink) !important; border-color: var(--ts-gold) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict :is(p, li, span, strong, small, em):not(.gy-verdict-label) { color: #E9EDF3 !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a:not(.gy-verdict-btn):not(.gy-verdict-btn2):not(.button) { color: #fff !important; }
+a.product-link { color: #fff !important; }
+.article table thead a { color: var(--ts-ink) !important; }
+.gy-inline { color: var(--cta) !important; }                                  /* partner link in a sentence: blue (CLAUDE.md) */
+.gy-inline:hover { color: var(--cta-hover) !important; }
+:is(.eyebrow, .gy-searchpage-eyebrow, .dr-eyebrow) { color: var(--gold-ink) !important; }
+.rs-upgrade a { color: var(--gold-ink) !important; }
+.pfc-head a.pfc-btn-ghost { color: #fff !important; }
+.rsp-hero .eyebrow { color: var(--ts-gold) !important; }                     /* on the navy Pro hero */
+.gy-arch-head :is(p, a, li) { font-style: normal !important; }
