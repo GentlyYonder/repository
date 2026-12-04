@@ -8,4 +8,24 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Chin
  a that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d8f354f46d9a8a1f@gentlyyonder.com
+DTSTAMP:20261204T133707Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:China: Visa-free entry for 49 countries' passport holders extended 
+ to 31 December 2028
+DESCRIPTION:China's Ministry of Foreign Affairs announced on 1 December 202
+ 6 that the unilateral visa-free policy for 49 countries is extended to 24:
+ 00 on 31 December 2028\; ordinary passport holders of listed countries\, i
+ ncluding Australia\, Canada\, Japan\, the United Kingdom\, Brazil\, Switze
+ rland\, Norway and Saudi Arabia\, may enter for business\, tourism\, famil
+ y visit\, exchange or transit for no more than 30 days\; the United States
+  is not on the list. Those who do not meet the conditions need a visa.\n\n
+ Official source: https://toronto.china-consulate.gov.cn/eng/zytzxx/202612/
+ t20261202_12071291.htm\nLast checked: 2026-12-04\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

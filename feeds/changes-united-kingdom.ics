@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ff9ad37d41f62243@gentlyyonder.com
-DTSTAMP:20261204T133424Z
+DTSTAMP:20261204T133707Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:Edinburgh: Scotland's first visitor levy: 5% on the first five nigh
@@ -28,8 +28,51 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e33f1742a3ac90df@gentlyyonder.com
+DTSTAMP:20261204T133707Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Glasgow: Visitor levy of 5% of the accommodation cost
+DESCRIPTION:Glasgow's visitor levy is 5% of accommodation cost on any stay\
+ , from January 2027\, per VisitScotland\, which lists it as one of five co
+ uncil areas with a levy.\n\nOfficial source: https://www.visitscotland.com
+ /planning/travel-information/visitor-levy\nLast checked: 2026-12-04\nConfi
+ rm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7c2b5a8c05419d@gentlyyonder.com
+DTSTAMP:20261204T133707Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Aberdeen: Visitor levy of 7% of the accommodation cost
+DESCRIPTION:Aberdeen's visitor levy is 7% of accommodation cost on any stay
+ \, from April 2027\, per VisitScotland.\n\nOfficial source: https://www.vi
+ sitscotland.com/planning/travel-information/visitor-levy\nLast checked: 20
+ 26-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1196fb602ea70ef1@gentlyyonder.com
+DTSTAMP:20261204T133707Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:United Kingdom: New Air Passenger Duty rates on flights departing t
+ he UK
+DESCRIPTION:GOV.UK lists Air Passenger Duty rates for flights starting in t
+ he UK from 1 April 2027: domestic reduced rate £8.26\, standard £16.52\;
+  Band A (0 to 2\,000 miles) reduced rate £15.49\, standard £33.04\; the 
+ rates from 1 April 2026 were £8 and £16 domestic.\n\nOfficial source: ht
+ tps://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty\nLas
+ t checked: 2026-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02a42188cab7ef1a@gentlyyonder.com
-DTSTAMP:20261204T133424Z
+DTSTAMP:20261204T133707Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Wales: Wales visitor levy starts: £1.30 a person a night\, 75p for
@@ -40,6 +83,32 @@ DESCRIPTION:Wales introduces a national visitor levy for stays from 1 April
  other accommodation. The 75p rate does not apply to children under 18.\n\n
  Official source: https://www.gov.wales/visitor-levy-wales\nLast checked: 2
  026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a601c6f406544bb5@gentlyyonder.com
+DTSTAMP:20261204T133707Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Stirling: Visitor levy of 3% on the first 7 nights
+DESCRIPTION:Stirling's visitor levy is 3% of accommodation cost on the firs
+ t 7 nights only\, from June 2027\, per VisitScotland.\n\nOfficial source: 
+ https://www.visitscotland.com/planning/travel-information/visitor-levy\nLa
+ st checked: 2026-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2376db9878ca33b4@gentlyyonder.com
+DTSTAMP:20261204T133707Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:West Dunbartonshire: Visitor levy of 5% of the accommodation cost
+DESCRIPTION:West Dunbartonshire's visitor levy is 5% of accommodation cost 
+ for any stay\, from July 2027\, per VisitScotland.\n\nOfficial source: htt
+ ps://www.visitscotland.com/planning/travel-information/visitor-levy\nLast 
+ checked: 2026-12-04\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
