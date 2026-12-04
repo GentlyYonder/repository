@@ -3,7 +3,7 @@
  "version": "2026-12-04",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5547,
+ "count": 5653,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -102,6 +102,42 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "al.entry.visa-free-uk",
+   "place": "Albania",
+   "topic": "entry",
+   "claim": "The UK government's travel advice for Albania states that British citizens can visit Albania without a visa for up to 90 days in a 180-day period, for tourism or business.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/albania/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Albania entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "al.driving.uk-idp",
+   "place": "Albania",
+   "topic": "driving",
+   "claim": "The UK government's travel advice says British drivers in Albania may find it useful to have a 1968 international driving permit (IDP) as well as a UK licence, and that the 1949 IDP is not accepted any more.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/albania/safety-and-security",
+     "title": "UK Foreign, Commonwealth and Development Office: Albania safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -640,6 +676,24 @@
    "pages": []
   },
   {
+   "id": "ar.entry.uk-90-days",
+   "place": "Argentina",
+   "topic": "entry",
+   "claim": "The UK government's travel advice says UK passport holders can visit Argentina without a visa for tourism for up to 90 days, and the passport must be valid for the proposed duration of the stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/argentina/entry-requirements",
+     "title": "UK Foreign Office: Argentina travel advice, entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "aw.tourist-levy",
    "place": "Aruba",
    "topic": "tax",
@@ -988,6 +1042,24 @@
    ],
    "checked": "2026-12-03",
    "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "aw.fare.arubus-single",
+   "place": "Aruba",
+   "topic": "fare",
+   "claim": "Arubus (Aruba's public bus operator) says each trip costs $2.60 per person.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arubus.com/faq",
+     "title": "Arubus: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -3548,6 +3620,34 @@
    ]
   },
   {
+   "id": "au.pmc.2027-increase",
+   "place": "Australia",
+   "topic": "tax",
+   "claim": "The Australian Government's 2026-27 Budget measure raises the Passenger Movement Charge from 1 January 2027 by $10, from $70 to $80 per departing passenger; the Passenger Movement Charge Amendment Bill 2026 to make the change was before Parliament (introduced 12 August 2026, not yet law as of 4 December 2026), and the Australian Border Force page still lists the charge as AUD70.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://budget.gov.au/content/bp2/download/bp2_2026-27.pdf",
+     "title": "Budget Paper No. 2 2026-27: Uplift of the passenger movement charge",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7523",
+     "title": "Parliament of Australia: Passenger Movement Charge Amendment Bill 2026",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.abf.gov.au/entering-and-leaving-australia/crossing-the-border/passenger-movement/passenger-movement-charge-(pmc)",
+     "title": "Australian Border Force: Passenger Movement Charge",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -4927,6 +5027,42 @@
    ]
   },
   {
+   "id": "at.customs.goods-allowance",
+   "place": "Austria",
+   "topic": "customs",
+   "claim": "Austrian customs (BMF) says that for travellers entering from non-EU countries, other goods are duty-free up to a cumulative value of EUR 430 for airline travellers or EUR 300 for all other travellers per calendar day, if non-commercial; for travellers younger than 15 the amounts are generally reduced to EUR 150.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bmf.gv.at/en/topics/customs/travellers/entry-from-non-eu-countries/duty-free-amounts-and-allowances.html",
+     "title": "BMF Austria: Duty-free amounts and allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.pets.third-country-entry",
+   "place": "Austria",
+   "topic": "pets",
+   "claim": "Dogs, cats and ferrets entering Austria from third countries must be identified by microchip, and for countries not on the EU list a serological rabies test is also required; a border veterinarian checks the animals on arrival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bavg.gv.at/en/import/living-animals/import",
+     "title": "Austrian Federal Office for Consumer Health: import of dogs, cats and ferrets from third countries",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bs.departure-tax",
    "place": "The Bahamas",
    "topic": "tax",
@@ -5215,6 +5351,24 @@
     {
      "url": "https://www.evisa.gov.bh/list-of-online-visa-country.html",
      "title": "Bahrain eVisa: Countries eligible to get a visa online",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bh.driving.visitor-licence-stamping",
+   "place": "Bahrain",
+   "topic": "driving",
+   "claim": "The Bahrain national portal lists a General Directorate of Traffic service, stamping of a foreign international licence, for visitors without residency who need to use their licence during their visit; conditions are a valid original international foreign licence and a valid original private foreign licence.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=3249",
+     "title": "Bahrain National Portal: Stamping of Foreign International License",
      "kind": "official"
     }
    ],
@@ -6413,6 +6567,24 @@
    "pages": []
   },
   {
+   "id": "be.pets.non-eu-entry",
+   "place": "Belgium",
+   "topic": "pets",
+   "claim": "A pet brought to Belgium from outside the EU needs identification by microchip and vaccination against rabies, and, depending on the country of origin, a serological test (blood analysis) to verify that the vaccination was effective, plus a health certificate or EU pet passport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasfc.be/import-belgium/going-holiday/rabies-and-travelling-pets",
+     "title": "FASFC (Belgian food safety agency): rabies and travelling with pets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bm.hotel-occupancy-tax",
    "place": "Bermuda",
    "topic": "tax",
@@ -6793,6 +6965,42 @@
     {
      "url": "https://bhutan.travel/visa",
      "title": "Bhutan Tourism: Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bt.customs.alcohol",
+   "place": "Bhutan",
+   "topic": "customs",
+   "claim": "Bhutan's Department of Tourism says a tourist may import free of customs duty and tax used articles of personal effects and alcoholic beverage of one bottle not larger than one liter.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.doat.gov.bt/?p=66",
+     "title": "Bhutan Department of Tourism: customs and duty free",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bt.customs.tobacco",
+   "place": "Bhutan",
+   "topic": "customs",
+   "claim": "Bhutan's Department of Tourism says tobacco may be imported for personal consumption as 200 pieces of cigarettes or 3 tins of 50 grams of pipe tobacco, subject to payment of 100% duty; sale of tobacco products in the country is banned.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.doat.gov.bt/?p=66",
+     "title": "Bhutan Department of Tourism: customs and duty free",
      "kind": "official"
     }
    ],
@@ -8153,6 +8361,24 @@
    "pages": []
   },
   {
+   "id": "bg.entry.visa-free-uk",
+   "place": "Bulgaria",
+   "topic": "entry",
+   "claim": "The UK government's travel advice states that British citizens can travel without a visa to the Schengen area, which includes Bulgaria, for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/bulgaria/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Bulgaria entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cv.nomad.fee",
    "place": "Cabo Verde",
    "topic": "visa-long",
@@ -8202,6 +8428,29 @@
     {
      "url": "https://ease.gov.cv/",
      "title": "EASE Cabo Verde: traveller pre-registration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cv.customs.traveller-allowance",
+   "place": "Cabo Verde",
+   "topic": "customs",
+   "claim": "The Cabo Verde customs directorate (Direcao Geral das Alfandegas) FAQ lists, per traveller: 200 cigarettes, or 50 cigars, or 250 grams of tobacco (total weight not above 250 grams), plus two litres of wine and one litre of spirits.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mf.gov.cv/web/dnre/direca-geral-das-alfandegas",
+     "title": "Cabo Verde Direcao Geral das Alfandegas: FAQ",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mf.gov.cv/web/dnre/direca-geral-das-alfandegas",
+     "title": "Cabo Verde Direcao Geral das Alfandegas: FAQ",
      "kind": "official"
     }
    ],
@@ -8262,6 +8511,60 @@
     {
      "url": "https://www.cambodiaembassyuk.org/?p=3111",
      "title": "Royal Embassy of Cambodia, London: Tourist visa (T class)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.customs.alcohol-tobacco",
+   "place": "Cambodia",
+   "topic": "customs",
+   "claim": "Cambodia Airports (Siem Reap and Phnom Penh airports operator), describing customs rules for an incoming passenger, lists any type of alcohol no more than 2 liters and not exceeding 200 cigarettes, 50 cigars or 250 grams of tobacco; passengers aged under 18 are not allowed to carry those goods.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.cambodia-airports.aero/customs-excise",
+     "title": "Cambodia Airports (Siem Reap): Customs and excise",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.customs.cash-declaration",
+   "place": "Cambodia",
+   "topic": "customs",
+   "claim": "Cambodia Airports states that importing foreign currency is not limited, but declaration is required for sums over US$10,000 or the equivalent in a foreign currency.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.cambodia-airports.aero/customs-excise",
+     "title": "Cambodia Airports (Siem Reap): Customs and excise",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.driving.uk-fcdo-hire",
+   "place": "Cambodia",
+   "topic": "driving",
+   "claim": "The UK government's Cambodia travel advice says that to hire a car or a motorcycle over 125cc you may sometimes need the 1949 version of the international driving permit and your UK driving licence, and that to drive a private car on long-term rental you need a Cambodian driving licence.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/cambodia/safety-and-security",
+     "title": "UK FCDO: Cambodia safety and security",
      "kind": "official"
     }
    ],
@@ -11371,6 +11674,42 @@
    "pages": []
   },
   {
+   "id": "cl.driving.uk-3-months",
+   "place": "Chile",
+   "topic": "driving",
+   "claim": "The UK government's travel advice says a UK photocard driving licence can be used to drive in Chile for 3 months; a paper licence may need updating or the correct international driving permit as well.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security",
+     "title": "UK Foreign Office: Chile travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cl.santiago.tax-iva-foreign-tourists",
+   "place": "Chile",
+   "topic": "tax",
+   "claim": "Chile's tax service (SII) says foreign-currency income of registered hotel companies from services to foreign tourists with no domicile or residence in Chile is exempt from IVA (the VAT).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sii.cl/pagina/jurisprudencia/adminis/2008/ventas/ja1580.htm",
+     "title": "SII Chile: Ord. 1580 of 2008 on IVA and hotel services to foreign tourists",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cn.vat-services-6",
    "place": "China",
    "topic": "tax",
@@ -12527,6 +12866,29 @@
    "pages": []
   },
   {
+   "id": "cn.entry.visa-free-extended-2028",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's Ministry of Foreign Affairs announced on 1 December 2026 that the unilateral visa-free policy for 49 countries is extended to 24:00 on 31 December 2028; ordinary passport holders of listed countries, including Australia, Canada, Japan, the United Kingdom, Brazil, Switzerland, Norway and Saudi Arabia, may enter for business, tourism, family visit, exchange or transit for no more than 30 days; the United States is not on the list. Those who do not meet the conditions need a visa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://toronto.china-consulate.gov.cn/eng/zytzxx/202612/t20261202_12071291.htm",
+     "title": "Chinese Consulate-General in Toronto: Notice on the Extension of the Unilateral Visa-Free Policy",
+     "kind": "official"
+    },
+    {
+     "url": "https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm",
+     "title": "Chinese Embassy in Saudi Arabia: Notice on the Extension of the Unilateral Visa Exemption Policy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "co.nomad.income",
    "place": "Colombia",
    "topic": "visa-long",
@@ -12672,6 +13034,24 @@
     {
      "url": "https://bogota.gov.co/mi-ciudad/movilidad/que-documentos-requiere-un-extranjero-para-conducir-en-bogota",
      "title": "Bogota city government: documents a foreigner needs to drive in Bogota",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "co.tax.iva-exempt-non-resident-tourists",
+   "place": "Colombia",
+   "topic": "tax",
+   "claim": "Colombia's tax authority (DIAN) says the VAT exemption for tourist services provided to non-residents applies to hotel services regardless of who pays (Estatuto Tributario art. 481, literal d), and depends on the beneficiary being resident abroad, not on nationality.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_11050_2026.htm",
+     "title": "DIAN: Oficio 11050 of 2026",
      "kind": "official"
     }
    ],
@@ -14313,6 +14693,78 @@
    ]
   },
   {
+   "id": "hr.customs.goods-allowance",
+   "place": "Croatia",
+   "topic": "customs",
+   "claim": "The Croatian Customs Administration says goods in a traveller's personal luggage are exempt from duties up to a total value of EUR 430 for air and sea travellers, EUR 300 per traveller for other types of transport and EUR 150 for travellers under 15.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/relief-from-duties-and-restrictions-on-the-import-of-goods-in-the-passenger-s-personal-luggage/6715",
+     "title": "Carina: Relief from duties in the passenger's personal luggage",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.customs.air-excise-allowance",
+   "place": "Croatia",
+   "topic": "customs",
+   "claim": "For air passengers entering Croatia from outside the EU, Carina lists duty exemption for 200 cigarettes, 1 liter of spirits over 22% vol or 2 liters of drinks of 22% vol or less, 4 liters of still wine and 16 liters of beer, in addition to the goods value limit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/relief-from-duties-and-restrictions-on-the-import-of-goods-in-the-passenger-s-personal-luggage/6715",
+     "title": "Carina: Relief from duties in the passenger's personal luggage",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.customs.cash-declaration",
+   "place": "Croatia",
+   "topic": "customs",
+   "claim": "Carina says anyone entering or leaving the EU with cash of EUR 10,000 or more, or the equivalent in other currencies, must declare it to the customs officer at the border customs office; transfers of cash are otherwise without limit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/bringing-cash-and-goods-across-the-border/6711",
+     "title": "Carina: Bringing cash and goods across the border",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.pets.customs-check",
+   "place": "Croatia",
+   "topic": "pets",
+   "claim": "Croatian Customs states that, for bringing five or fewer pets, it performs a documentation check, identification and registration of the animals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/movement-ofanimals/6713",
+     "title": "Croatian Customs Administration: movement of animals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cw.curacao.sales-tax",
    "place": "Curaçao",
    "topic": "tax",
@@ -15845,6 +16297,60 @@
    "pages": []
   },
   {
+   "id": "cz.customs.goods-allowance",
+   "place": "Czechia",
+   "topic": "customs",
+   "claim": "The Czech Customs Administration says goods carried by travellers from outside the EU are relieved from customs duty, VAT and excise duty up to a total value of EUR 300 per person, and up to EUR 430 per person for travellers in air and sea transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://celnisprava.gov.cz/en/clo/informace-pro-fyzicke-osoby/Pages/information-of-the-customs-administration-of-the-czech-republic-for-travellers-regarding-modifications-as-regards-imports-o.aspx",
+     "title": "Czech Customs Administration: travellers, imports of goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.customs.tobacco-alcohol",
+   "place": "Czechia",
+   "topic": "customs",
+   "claim": "The Czech Customs Administration lists, for travellers from outside the EU, a tobacco allowance of 200 cigarettes (combinable up to 100 percent of the total allowed quantity) and 1 litre of alcohol above 22 volume percent, plus 4 litres of still wine and 16 litres of beer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://celnisprava.gov.cz/en/dane/informace-pro-fyzicke-osoby/Pages/quantity-limits-regarding-imports-of-goods-for-natural-persons.aspx",
+     "title": "Czech Customs Administration: quantity limits for natural persons",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.pets.third-country-rules",
+   "place": "Czechia",
+   "topic": "pets",
+   "claim": "Per the Czech Republic's consulate in New York, dogs, cats and ferrets travelling to the EU must be identified by a microchip and, if over twelve weeks of age, vaccinated against rabies; the veterinary certificate is valid for 10 days from issue by the official veterinarian of the exporting country.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mzv.gov.cz/consulate.newyork/en/useful_links/travelling_with_pet_animals_to_eu_the.html",
+     "title": "Czech Ministry of Foreign Affairs (Consulate General New York): travelling with pet animals to the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "dk.copenhagen.tourist-tax.none",
    "place": "Denmark",
    "topic": "tax",
@@ -16809,6 +17315,60 @@
    "pages": []
   },
   {
+   "id": "dk.customs.goods-threshold",
+   "place": "Denmark",
+   "topic": "customs",
+   "claim": "The Danish Customs Agency (Toldstyrelsen) says that travelling to Denmark from outside the EU you must pay customs duties, VAT and excise duties on goods bought for more than DKK 3,250 if you arrive by plane or ship, or DKK 2,250 by other means of transport; alcohol and tobacco do not count towards this threshold.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://toldst.dk/en-us/individuals/travel/travelling-outside-the-eu",
+     "title": "Toldstyrelsen: Travelling outside the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.customs.tobacco-allowance",
+   "place": "Denmark",
+   "topic": "customs",
+   "claim": "Toldstyrelsen says you may bring up to 200 cigarettes with you when travelling to Denmark from a country outside the EU before you are liable to pay customs duties, VAT and excise duties, and that you must be 17 years old to bring alcohol and tobacco.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://toldst.dk/en-us/individuals/travel/travelling-outside-the-eu",
+     "title": "Toldstyrelsen: Travelling outside the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.pets.non-listed-cat",
+   "place": "Denmark",
+   "topic": "pets",
+   "claim": "For a cat or ferret moved to Denmark, the rabies vaccination must be given at least 21 days before the movement; from a non-listed country it also needs a rabies antibody titration test, and no more than five dogs, cats and ferrets in total may travel in one non-commercial movement.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.foedevarestyrelsen.dk/animals/travelling-with-pet-animals/how-to-travel-with-your-cat-or-ferret",
+     "title": "Danish Veterinary and Food Administration: how to travel with your cat or ferret",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "dm.nomad.income",
    "place": "Dominica",
    "topic": "visa-long",
@@ -17239,6 +17799,42 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.entry.uk-90-days",
+   "place": "Ecuador",
+   "topic": "entry",
+   "claim": "The UK government's travel advice says UK passport holders can visit Ecuador without a visa for up to 90 days in any 12-month period, and the passport must have an expiry date at least 6 months after the arrival date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
+     "title": "UK Foreign Office: Ecuador travel advice, entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.driving.uk-6-months",
+   "place": "Ecuador",
+   "topic": "driving",
+   "claim": "The UK government's travel advice says a UK photocard driving licence can be used to drive in Ecuador for the first 6 months after arrival; a paper licence may need updating or the correct international driving permit as well.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/ecuador/safety-and-security",
+     "title": "UK Foreign Office: Ecuador travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -17782,6 +18378,24 @@
     {
      "url": "https://emta.ee/en/private-client/consignments-travel-settlement/travel/third-country-estonia",
      "title": "EMTA: From a third country to Estonia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ee.tallinn.fare-single",
+   "place": "Estonia",
+   "topic": "fare",
+   "claim": "Visit Tallinn, the city's tourism site, lists a Tallinn public transport 1-hour ticket at 2 euros.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visittallinn.ee/eng/visitor/plan/transport/public-transport",
+     "title": "Visit Tallinn: public transport",
      "kind": "official"
     }
    ],
@@ -20307,6 +20921,24 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-rovaniemi-reindeer-tour.html"
    ]
+  },
+  {
+   "id": "fi.pets.non-eu-entry",
+   "place": "Finland",
+   "topic": "pets",
+   "claim": "For a dog or cat brought to Finland from outside the EU, the microchip must comply with ISO 11784, rabies vaccination can be given earliest at 12 weeks of age, a rabies antibody test must be taken 30 days after vaccination if the departure country is not on the EU Commission's list, and pets must be brought through a permitted border crossing point.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/dogs-cats-and-ferrets/non-commercial-movement",
+     "title": "Finnish Food Authority: non-commercial movement of dogs, cats and ferrets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "fr.paris.tourist-tax-2026",
@@ -25212,6 +25844,78 @@
    "pages": []
   },
   {
+   "id": "fr.customs.goods-allowance",
+   "place": "France",
+   "topic": "customs",
+   "claim": "France: travellers aged 15 and over arriving from a non-EU country may bring goods worth 430 euros by plane or boat and 300 euros by car, train and other modes without declaration or duties; the allowance is 150 euros for travellers under 15 whatever the transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.douane.gouv.fr/fiche/franchises-douanieres-et-fiscales-en-valeur-et-en-quantites",
+     "title": "Douane française: Franchises douanières et fiscales en valeur et en quantités",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.customs.tobacco-allowance",
+   "place": "France",
+   "topic": "customs",
+   "claim": "France: the duty-free tobacco allowance for travellers from non-EU countries is 200 cigarettes (one carton), 100 cigarillos, 50 cigars or 250 g of smoking tobacco; travellers under 17 are excluded from these allowances.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.douane.gouv.fr/fiche/franchises-douanieres-et-fiscales-en-valeur-et-en-quantites",
+     "title": "Douane française: Franchises douanières et fiscales en valeur et en quantités",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.customs.cash-declaration",
+   "place": "France",
+   "topic": "customs",
+   "claim": "France: cross-border carriage of cash of 10,000 euros or more must be declared to French customs.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.douane.gouv.fr/fiche/obligation-declarative-des-sommes-titres-et-valeurs",
+     "title": "Douane française: Obligation déclarative des sommes, titres et valeurs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.pets.certificate-validity",
+   "place": "France",
+   "topic": "pets",
+   "claim": "For a dog or cat entering France from a non-EU country, the French agriculture ministry says the health certificate is valid only 10 days from its date of issue, extended for sea transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://agriculture.gouv.fr/faq-modalites-dimportation-des-animaux-de-compagnie-en-provenance-de-pays-tiers",
+     "title": "Ministere de l'Agriculture: FAQ importation des animaux de compagnie en provenance de pays tiers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -25537,6 +26241,24 @@
    "pages": []
   },
   {
+   "id": "pf.driving.uk-idp-1968",
+   "place": "French Polynesia",
+   "topic": "driving",
+   "claim": "The UK government's travel advice for French Polynesia says an international driving permit (IDP) cannot be bought outside the UK, so it must be obtained before travel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/french-polynesia/safety-and-security",
+     "title": "UK Foreign Office: French Polynesia travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ge.entry.visa-free-one-year",
    "place": "Georgia",
    "topic": "entry",
@@ -25546,6 +26268,78 @@
     {
      "url": "https://matsne.gov.ge/en/document/view/2867361",
      "title": "Legislative Herald of Georgia: Ordinance 255, list of countries whose citizens may enter Georgia without a visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ge.customs.alcohol",
+   "place": "Georgia",
+   "topic": "customs",
+   "claim": "The Georgian Revenue Service brochure on duty exemptions lists, per passenger in hand luggage for personal or family use or as gifts, 1 liter of alcoholic beverages of 22% alcohol or higher, or 2 liters of beverages under 22%, plus 16 liters of beer (limits applied per 30 calendar days or per calendar day depending on the checkpoint type; undated brochure).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Exemption%20of%20goods%20from%20duties%20and%20declaring.pdf",
+     "title": "Revenue Service of Georgia: exemption from import duties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ge.customs.tobacco",
+   "place": "Georgia",
+   "topic": "customs",
+   "claim": "The Georgian Revenue Service brochure on duty exemptions lists 200 cigarettes, or 50 cigars, or 50 cigarillos, or 250 grams of other tobacco products (undated brochure).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Exemption%20of%20goods%20from%20duties%20and%20declaring.pdf",
+     "title": "Revenue Service of Georgia: exemption from import duties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ge.customs.cash-declaration",
+   "place": "Georgia",
+   "topic": "customs",
+   "claim": "The Georgian Revenue Service brochure lists cash, cheques or securities with a total sum of more than GEL 30 000 (or equivalent in another currency) as subject to declaration on import or export.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Exemption%20of%20goods%20from%20duties%20and%20declaring.pdf",
+     "title": "Revenue Service of Georgia: exemption from import duties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ge.driving.uk-licence-12-months",
+   "place": "Georgia",
+   "topic": "driving",
+   "claim": "The UK government's guidance for living in Georgia says you can drive in Georgia using a valid UK driving licence for up to 12 months from your last entry into the country; after that you need an international driving permit or a Georgian licence.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/living-in-georgia",
+     "title": "UK government: Living in Georgia",
      "kind": "official"
     }
    ],
@@ -28861,6 +29655,114 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-cologne-carnival.html"
    ]
+  },
+  {
+   "id": "de.customs.goods-allowance",
+   "place": "Germany",
+   "topic": "customs",
+   "claim": "Germany: travellers arriving from a non-EU country may bring other goods (including substitutes for tobacco products for persons aged 17 or older) up to a value of 300 euros, up to 430 euros for air or sea travellers, and up to 175 euros for travellers under 15 years of age.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Duties-and-taxes/Travellers-allowances/travellers-allowances.html",
+     "title": "Zoll: Travellers' allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.customs.tobacco-alcohol-allowance",
+   "place": "Germany",
+   "topic": "customs",
+   "claim": "Germany: travellers arriving from a non-EU country who are at least 17 may bring 200 cigarettes or 100 cigarillos or 50 cigars or 250 grammes tobacco, and 1 litre of spirit drinks over 22 % alcohol by volume or 2 litres of alcoholic beverages up to 22 %, plus 4 litres of non-sparkling wine and 16 litres of beer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Duties-and-taxes/Travellers-allowances/travellers-allowances.html",
+     "title": "Zoll: Travellers' allowances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.customs.cash-declaration",
+   "place": "Germany",
+   "topic": "customs",
+   "claim": "Germany: anyone entering from a non-EU country with cash worth 10,000 or more euros must declare it immediately and unsolicited, in writing, to the competent German customs authorities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/Cash/Entering-Germany-from-non-EU-country/entering-germany-from-non-eu-country.html",
+     "title": "Zoll: Entering Germany from a non-EU country, cash",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.berlin.ber-airport-ticket-fare",
+   "place": "Germany",
+   "topic": "fare",
+   "claim": "A single ABC ticket is required between central Berlin and BER airport and costs €5.00 from 1 January 2026 (€4.70 before), with no surcharge, according to VBB; BVG lists the adult ABC single at 5,00 EUR and AB at 4,00 EUR.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vbb.de/en/driving-information/ber-airport/",
+     "title": "VBB: Taking public transport to BER Airport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.frankfurt.airport-single-fare",
+   "place": "Germany",
+   "topic": "fare",
+   "claim": "RMV states that a single ticket for journeys between Frankfurt's city area (zone 5000) and the airport (zone 5090) costs 6.90 euros for adults and 4.10 euros for children.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rmv.de/c/en/tickets/your-ticket/tickets-overview/single-tickets/single-ticket",
+     "title": "RMV: Single ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "de.pets.certificate-validity",
+   "place": "Germany",
+   "topic": "pets",
+   "claim": "Germany's agriculture ministry (BMLEH) says the animal health certificate for a dog or cat from a non-EU country is valid for ten days from issue by the official veterinarian until the documentary and identity check at entry, extended for sea transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bmleh.de/EN/topics/animals/pets-and-zoo-animals/eu-animal-health-certificate.html",
+     "title": "BMLEH: EU Animal Health Certificate and Declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "gr.climate-fee-rates",
@@ -34135,6 +35037,42 @@
    ]
   },
   {
+   "id": "hu.customs.cash-declaration",
+   "place": "Hungary",
+   "topic": "customs",
+   "claim": "Hungary's tax and customs authority (NAV) says there is no upper limit on cash crossing the EU external border, but cash or the equivalent in other currencies amounting to 10,000 euros must always be declared, on entry and exit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://nav.gov.hu/en/intormation_on_customs_matters/travel-guides---faq/english/declaring-cash",
+     "title": "NAV: Declaring cash",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hu.pets.third-country-rules",
+   "place": "Hungary",
+   "topic": "pets",
+   "claim": "For non-commercial movement from a third country to Hungary, the pet must be marked by implantation of a transponder and vaccinated against rabies by an authorised veterinarian; the rabies serological test is not required for animals from a territory or third country listed in Annex II to Regulation (EU) No 577/2013.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://portal.nebih.gov.hu/web/english/-/the-non-commercial-movement-of-pet-animals",
+     "title": "Nebih (Hungarian Food Chain Safety Office): the movement of pet animals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "is.accommodation-tax",
    "place": "Iceland",
    "topic": "tax",
@@ -36775,6 +37713,60 @@
     }
    ],
    "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.customs.tourist-allowance-2026",
+   "place": "India",
+   "topic": "customs",
+   "claim": "Under India's Baggage Rules 2026 (announced by the Press Information Bureau), a tourist of foreign origin has a general duty-free allowance of Rs 25,000, against Rs 75,000 for residents and tourists of Indian origin.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222384&reg=3&lang=1",
+     "title": "PIB: Baggage Rules, 2026 notified",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.customs.land-no-allowance",
+   "place": "India",
+   "topic": "customs",
+   "claim": "Under India's Baggage Rules 2026, passengers arriving by land borders do not have any general duty-free allowances.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222384&reg=3&lang=1",
+     "title": "PIB: Baggage Rules, 2026 notified",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.driving.visitor-idp",
+   "place": "India",
+   "topic": "driving",
+   "claim": "Incredible India (Ministry of Tourism) says foreign visitors with a valid international driving permit or licence can drive in India during their stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.incredibleindia.gov.in/en/faqs",
+     "title": "Incredible India: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -39549,6 +40541,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-cliffs-of-moher-tour.html"
    ]
+  },
+  {
+   "id": "ie.customs.goods-allowance",
+   "place": "Ireland",
+   "topic": "customs",
+   "claim": "Irish Revenue says travellers from outside the EU may bring goods free of duty and tax up to a combined value of EUR 430 if 15 or over, or EUR 215 if under 15.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://revenue.ie/en/customs/individuals/info-travelling-duty-free/from-outside-eu/allowances.aspx",
+     "title": "Revenue: Travelling from outside the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.customs.tobacco-alcohol",
+   "place": "Ireland",
+   "topic": "customs",
+   "claim": "Irish Revenue's allowance for travellers from outside the EU is 200 cigarettes, 1 litre of spirits or 2 litres of other drinks of no more than 22% alcohol, 4 litres of still wine and 16 litres of beer; oral smokeless tobacco is generally prohibited.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://revenue.ie/en/customs/individuals/info-travelling-duty-free/from-outside-eu/allowances.aspx",
+     "title": "Revenue: Travelling from outside the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
   },
   {
    "id": "il.entry.eta-il-required",
@@ -46162,6 +47190,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-lake-como-day-tour.html"
    ]
+  },
+  {
+   "id": "it.customs.cash-declaration",
+   "place": "Italy",
+   "topic": "customs",
+   "claim": "Italy: Agenzia delle Dogane e dei Monopoli tells travellers with more than 10,000 euro in cash to declare it and offers a declaration form for the transfer of cash.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://adm.gov.it/portale/en/carta-doganale-viaggiatore",
+     "title": "ADM: Traveller customs card",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "it.rome.fiumicino-leonardo-express-fare",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "The Leonardo Express train between Rome Fiumicino airport and Roma Termini costs €14 a ticket, as indicated by Trenitalia and quoted by Aeroporti di Roma; Aeroporti di Roma tells passengers to check Trenitalia for updates and promotions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.adr.it/en/web/aeroporti-di-roma-en/train",
+     "title": "Aeroporti di Roma: Train to and from Fiumicino airport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "jm.gct.tourism",
@@ -60302,6 +61366,24 @@
    "pages": []
   },
   {
+   "id": "jo.driving.home-licence-one-year",
+   "place": "Jordan",
+   "topic": "driving",
+   "claim": "The Jordan Tourism Board's ground-transport page, in its car-rental advice, says a driving licence valid in your country of origin is acceptable provided you have held it for at least one year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://international.visitjordan.com/page/19/Ground-Transportation?tabId=3",
+     "title": "Visit Jordan (Jordan Tourism Board): Ground Transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ke.pets.documents",
    "place": "Kenya",
    "topic": "pets",
@@ -63304,6 +64386,42 @@
    "pages": []
   },
   {
+   "id": "lv.riga.fare-90min",
+   "place": "Latvia",
+   "topic": "fare",
+   "claim": "Riga's city tourism site lists a 90-minute public transport ticket at 1.50 euros.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.liveriga.com/en/17-public-transportation",
+     "title": "Live Riga: public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lv.riga.fare-airport-bus22",
+   "place": "Latvia",
+   "topic": "fare",
+   "claim": "Riga's city tourism site states that on bus 22 to Riga airport a ticket bought from the driver by bank card costs 1.81 euros.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.liveriga.com/en/17-public-transportation",
+     "title": "Live Riga: public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "lu.driving.limit-alcohol",
    "place": "Luxembourg",
    "topic": "driving",
@@ -63538,6 +64656,24 @@
    "pages": []
   },
   {
+   "id": "lu.luxembourg-city.fare-free",
+   "place": "Luxembourg",
+   "topic": "fare",
+   "claim": "The City of Luxembourg states that public transport can be used free of charge in Luxembourg City and throughout the entire country.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vdl.lu/en/node/84265",
+     "title": "City of Luxembourg: Free public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.customs.goods-allowance",
    "place": "Malaysia",
    "topic": "customs",
@@ -63690,6 +64826,24 @@
    ],
    "checked": "2026-12-04",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.tax.tourism-tax-rm10",
+   "place": "Malaysia",
+   "topic": "tax",
+   "claim": "The Royal Malaysian Customs general guide on tourism tax says the tax on a tourist staying at any accommodation premises is fixed at RM 10.00 per room per night, paid by the tourist to the operator (guide as at 17 May 2018; Malaysian citizens and certain residence-pass holders are treated separately in the guide).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.myttx.customs.gov.my/wp-content/uploads/2022/05/APPENDIX-A-General-Guide.pdf",
+     "title": "Royal Malaysian Customs: General guide on tourism tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
    "note": "",
    "pages": []
   },
@@ -64238,6 +65392,42 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.entry.visa-free-uk",
+   "place": "Malta",
+   "topic": "entry",
+   "claim": "The UK government's travel advice states that British citizens can travel without a visa to the Schengen area, which includes Malta, for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/malta/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Malta entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mt.fare.single-day-winter",
+   "place": "Malta",
+   "topic": "fare",
+   "claim": "Malta Public Transport states a winter single journey fare of 2.00 euros on day services, valid for 2 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.publictransport.com.mt/en/fares",
+     "title": "Malta Public Transport: fares",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -66903,6 +68093,60 @@
    "pages": []
   },
   {
+   "id": "mc.customs.cash-declaration",
+   "place": "Monaco",
+   "topic": "customs",
+   "claim": "The UK government's travel advice for Monaco says France handles customs rules for Monaco and that cash or travellers cheques worth 10,000 euros or more must be declared.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/monaco/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Monaco entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mc.driving.uk-idp",
+   "place": "Monaco",
+   "topic": "driving",
+   "claim": "The UK government's travel advice for Monaco says British drivers need both the 1968 version of the international driving permit (IDP) and their UK driving licence in the car.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security",
+     "title": "UK Foreign, Commonwealth and Development Office: Monaco safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mc.fare.cam-single",
+   "place": "Monaco",
+   "topic": "fare",
+   "claim": "Monaco's bus company CAM lists a single bus trip at 2.00 euros on a paper ticket and 1.50 euros by card or Monapass, with a 24-hour pass at 5.50 euros.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cam.mc/en/commuting",
+     "title": "Compagnie des Autobus de Monaco: one-off journeys",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "me.budva.tourist-tax",
    "place": "Montenegro",
    "topic": "tax",
@@ -67041,6 +68285,24 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-montenegro.html"
    ]
+  },
+  {
+   "id": "me.entry.visa-free-uk",
+   "place": "Montenegro",
+   "topic": "entry",
+   "claim": "The UK government's travel advice for Montenegro states that British citizens can visit Montenegro without a visa for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/montenegro/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Montenegro entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "ma.stay-tax-rules",
@@ -67624,6 +68886,24 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-marrakech-desert-tour.html"
    ]
+  },
+  {
+   "id": "ma.customs.visitor-allowance",
+   "place": "Morocco",
+   "topic": "customs",
+   "claim": "Morocco Customs (ADII) guide for travellers lists what can be imported free of duty with no declaration: 200 grammes of manufactured tobacco for personal consumption, a one-litre bottle of wine and a one-litre bottle of liqueur or other spirits.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.douane.gov.ma/dms/loadDocument?documentId=43769",
+     "title": "Moroccan Customs: guide for travellers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "nl.amsterdam.tourist-tax",
@@ -70583,6 +71863,60 @@
    "pages": []
   },
   {
+   "id": "nl.customs.goods-430",
+   "place": "Netherlands",
+   "topic": "customs",
+   "claim": "Netherlands: the Dutch government says that purchases worth 430 euros or less brought into the Netherlands do not need to be declared to Customs (Russia excepted under sanctions rules).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nederlandwereldwijd.nl/reizen-naar-nederland/aankopen-meenemen-nederland",
+     "title": "NederlandWereldwijd: Mag ik dure aankopen meenemen naar Nederland?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.pets.rabies-21-days",
+   "place": "Netherlands",
+   "topic": "pets",
+   "claim": "NVWA says dogs and cats must be vaccinated against rabies 21 days prior to entry in the EU when travelling to the Netherlands from a third country.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.nvwa.nl/topics/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-third-countries-to-the-netherlands",
+     "title": "NVWA: Travelling from third countries to the Netherlands with your cat or dog",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.pets.certificate-validity",
+   "place": "Netherlands",
+   "topic": "pets",
+   "claim": "NVWA says the health certificate for a pet from a third country is valid for 10 days from issue by the official veterinarian in that country until the documentary and identity checks at the EU point of entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.nvwa.nl/topics/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-third-countries-to-the-netherlands",
+     "title": "NVWA: Travelling from third countries to the Netherlands with your cat or dog",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -73334,6 +74668,24 @@
    "pages": []
   },
   {
+   "id": "om.tax.tourist-service-charge",
+   "place": "Oman",
+   "topic": "tax",
+   "claim": "Under Article 77 of Oman's Tourism Law executive regulations, hotel and tourist establishments charge the customer a 4% tourist service charge on the total bill, in addition to the municipality's fixed taxes; the establishment may levy a service charge of not more than 8% on the total bill.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://oman.om/docs/default-source/default-document-library/tourism-law.pdf?sfvrsn=8d1c71a2_2",
+     "title": "Oman national portal: Executive Regulations of the Tourism Law",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pa.nomad.income",
    "place": "Panama",
    "topic": "visa-long",
@@ -73531,6 +74883,60 @@
    "checked": "2026-12-02",
    "recheck_days": 90,
    "note": "Fee amounts differ between the MIDA page and the Ministry of Health sheet, so none are given here.",
+   "pages": []
+  },
+  {
+   "id": "pa.entry.visa-free-90-days",
+   "place": "Panama",
+   "topic": "entry",
+   "claim": "The Panama tourism authority's travel guidelines say citizens of most countries do not need a visa to enter Panama and can stay for a maximum of 90 days, with a passport valid for at least 3 months, minimum economic solvency of US$500 and a return or onward ticket; some nationalities need a visa obtained before travel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismpanama.com/visitpanama_com/information/travel-guidelines",
+     "title": "Visit Panama (tourism authority): Travel requirements for Panama",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.customs.cash-declaration",
+   "place": "Panama",
+   "topic": "customs",
+   "claim": "The Panama tourism authority's travel guidelines say a declaration is needed only when carrying cash, objects or documents valued at more than US$10,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismpanama.com/visitpanama_com/information/travel-guidelines",
+     "title": "Visit Panama (tourism authority): Travel requirements for Panama",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pa.driving.uk-3-months",
+   "place": "Panama",
+   "topic": "driving",
+   "claim": "The UK government's travel advice says a UK photocard driving licence can be used to drive in Panama for up to 3 months, and that the Panamanian authorities will not accept a paper licence.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security",
+     "title": "UK Foreign Office: Panama travel advice, safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -74002,6 +75408,24 @@
     {
      "url": "https://www.gov.uk/foreign-travel-advice/philippines/safety-and-security",
      "title": "GOV.UK Foreign travel advice Philippines: Safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.tax.tourist-vat-refund",
+   "place": "Philippines",
+   "topic": "tax",
+   "claim": "The Philippine Department of Finance says non-resident tourists or foreign passport holders may apply for a VAT refund on locally purchased goods from accredited stores equivalent to at least PHP 3,000, with the goods taken out of the Philippines as accompanied baggage within 60 days of purchase; the refund applies to retail tangible goods only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dof.gov.ph/ph-is-now-vat-free-for-foreign-tourists/",
+     "title": "Philippines Department of Finance: PH is now VAT-free for foreign tourists",
      "kind": "official"
     }
    ],
@@ -74742,6 +76166,24 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.pets.third-country-rules",
+   "place": "Poland",
+   "topic": "pets",
+   "claim": "Per Poland's Chief Veterinary Inspectorate (GIW), an animal entering the EU from a third country must have individual identification and a valid anti-rabies vaccination, and a neutralising antibody titration test when travelling from third countries not listed in Annex II.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wetgiw.gov.pl/english/travelling-with-pets-from-third-countries",
+     "title": "Chief Veterinary Inspectorate (GIW): travelling with pets from non-EU countries",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -75842,6 +77284,78 @@
    ]
   },
   {
+   "id": "pt.customs.goods-allowance",
+   "place": "Portugal",
+   "topic": "customs",
+   "claim": "Portugal: travellers from third countries may bring goods of a non-commercial nature up to 430 euros by air or sea, 300 euros by road or rail, and 150 euros if under 15, per the Autoridade Tributária guide for travellers.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf",
+     "title": "Autoridade Tributária e Aduaneira: Guia viajantes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pt.customs.cash-declaration",
+   "place": "Portugal",
+   "topic": "customs",
+   "claim": "Portugal: travellers entering or leaving the European Union carrying 10,000 euros or more must declare it to Customs.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf",
+     "title": "Autoridade Tributária e Aduaneira: Guia viajantes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pt.lisbon.metro-fares",
+   "place": "Portugal",
+   "topic": "fare",
+   "claim": "Metro de Lisboa lists a single Metro journey at 1,72€ (1,92€ paid by bank card) and a Carris/Metro ticket at 1,90€ valid 60 minutes; its 24-hour Carris/Metro ticket is 7,25€.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.metrolisboa.pt/en/buy/",
+     "title": "Metro de Lisboa: Tickets and fares",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pt.pets.rabies-21-days",
+   "place": "Portugal",
+   "topic": "pets",
+   "claim": "DGAV says a dog or cat entering Portugal from outside the EU needs at least 21 days between a first rabies vaccination and entry, and the vaccination date may not precede the microchip date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dgav.pt/vaiviajar/conteudo/animais-de-companhia/transito-internacional/fora-da-uniao-europeia/entrada-em-portugal/caes-e-gatos/",
+     "title": "DGAV: Entrada em Portugal, caes e gatos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ro.nomad.income",
    "place": "Romania",
    "topic": "visa-long",
@@ -75922,6 +77436,24 @@
    "pages": []
   },
   {
+   "id": "ro.entry.visa-free-uk",
+   "place": "Romania",
+   "topic": "entry",
+   "claim": "The UK government's travel advice states that British citizens can travel without a visa to the Schengen area, which includes Romania, for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/romania/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Romania entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "sa.customs.tobacco",
    "place": "Saudi Arabia",
    "topic": "customs",
@@ -75959,6 +77491,24 @@
    "checked": "2026-12-01",
    "recheck_days": 180,
    "note": "Some older ZATCA pages still cite SAR 60,000; this page is the newer figure.",
+   "pages": []
+  },
+  {
+   "id": "sa.entry.evisa-72-countries",
+   "place": "Saudi Arabia",
+   "topic": "entry",
+   "claim": "The Saudi eVisa portal lists 72 eligible countries, including the United States, Canada, the United Kingdom, EU member states such as France and Germany, Japan, Australia and New Zealand; the eVisa is a one-year multiple-entry visa allowing up to 90 days in the country, and applications are made on the portal.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://visa.visitsaudi.com/",
+     "title": "Saudi eVisa portal (official tourism website)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
    "pages": []
   },
   {
@@ -76368,6 +77918,24 @@
    ],
    "checked": "2026-12-03",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "rs.belgrade.fare-airport-line72",
+   "place": "Serbia",
+   "topic": "fare",
+   "claim": "Belgrade's city website lists the fare on GSP bus line 72 to Nikola Tesla airport as 89 RSD if bought at a newsstand and 150 RSD if bought on the bus.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.beograd.rs/en/services/traffic-and-transport/a796/Traffic-and-transport.html",
+     "title": "City of Belgrade: Traffic and transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 30,
    "note": "",
    "pages": []
   },
@@ -78439,6 +80007,24 @@
    "pages": []
   },
   {
+   "id": "sg.fare.bus-adult-card-2025",
+   "place": "Singapore",
+   "topic": "fare",
+   "claim": "LTA's fare table effective 27 December 2025 lists the adult card fare for basic bus services starting at $1.28 for the first 3.2 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
+     "title": "LTA: Bus fare table",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "sk.driving.vignette",
    "place": "Slovakia",
    "topic": "driving",
@@ -78484,6 +80070,42 @@
    "pages": []
   },
   {
+   "id": "sk.entry.visa-free-uk",
+   "place": "Slovakia",
+   "topic": "entry",
+   "claim": "The UK government's travel advice states that British citizens can travel without a visa to the Schengen area, which includes Slovakia, for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/slovakia/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Slovakia entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sk.bratislava.tax-accommodation",
+   "place": "Slovakia",
+   "topic": "tax",
+   "claim": "The City of Bratislava states its accommodation tax is 3.50 euros per person per night in the Old Town district and 3.00 euros in other districts, from 1 July 2023.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bratislava.sk/en/city-of-bratislava/taxes-and-levies/tourist-tax",
+     "title": "City of Bratislava: Tourist tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "si.driving.vignette",
    "place": "Slovenia",
    "topic": "driving",
@@ -78518,6 +80140,60 @@
    ],
    "checked": "2026-12-02",
    "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "si.entry.visa-free-uk",
+   "place": "Slovenia",
+   "topic": "entry",
+   "claim": "The UK government's travel advice states that British citizens can travel without a visa to the Schengen area, which includes Slovenia, for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/slovenia/entry-requirements",
+     "title": "UK Foreign, Commonwealth and Development Office: Slovenia entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "si.customs.tobacco-alcohol",
+   "place": "Slovenia",
+   "topic": "customs",
+   "claim": "Slovenia's Financial Administration lists the relief for travellers from third countries (not under 17) as 200 cigarettes, 1 litre of spirits above 22 % vol, 4 litres of still wine and 16 litres of beer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fu.gov.si/en/life_events_individuals/import_of_alcoholic_beverages_and_tobacco_products",
+     "title": "Financial Administration of Slovenia: import of alcoholic beverages and tobacco products",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "si.customs.goods-value",
+   "place": "Slovenia",
+   "topic": "customs",
+   "claim": "Slovenia's Financial Administration states import relief for goods in travellers' luggage is limited to EUR 300 per person, and the threshold for travellers in air and maritime traffic is EUR 430.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fu.gov.si/en/life_events_individuals/relief_from_import_duties",
+     "title": "Financial Administration of Slovenia: relief from import duties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
    "note": "",
    "pages": []
   },
@@ -83406,6 +85082,96 @@
    ]
   },
   {
+   "id": "es.customs.goods-allowance",
+   "place": "Spain",
+   "topic": "customs",
+   "claim": "Spain: goods in the luggage of travellers from third countries are exempt from VAT and excise up to a total value of 300 euros per person by land and 430 euros per person by sea or air, and 150 euros for travellers under 15 whatever the transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/viajeros-trabajadores-desplazados-fronterizos/viajeros/franquicias-tabaco-alcohol-otras-mercancias.html",
+     "title": "Agencia Tributaria: Duty-free shops, tobacco, alcohol and other goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "es.customs.tobacco-allowance",
+   "place": "Spain",
+   "topic": "customs",
+   "claim": "Spain: the tobacco allowance for travellers from third countries is 200 cigarettes or 100 cigarillos or 50 cigars or 250 g of smoking tobacco.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/viajeros-trabajadores-desplazados-fronterizos/viajeros/franquicias-tabaco-alcohol-otras-mercancias.html",
+     "title": "Agencia Tributaria: Duty-free shops, tobacco, alcohol and other goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "es.customs.alcohol-allowance",
+   "place": "Spain",
+   "topic": "customs",
+   "claim": "Spain: the alcohol allowance for travellers from third countries is 1 litre of alcoholic drinks (spirits) of more than 22 per cent, or 2 litres of alcoholic beverages of less than 22 per cent, fortified wine or sparkling wine.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/viajeros-trabajadores-desplazados-fronterizos/viajeros/franquicias-tabaco-alcohol-otras-mercancias.html",
+     "title": "Agencia Tributaria: Duty-free shops, tobacco, alcohol and other goods",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "es.customs.cash-declaration",
+   "place": "Spain",
+   "topic": "customs",
+   "claim": "Spain: any amount of 10,000 euros or more, or its equivalent in any currency, per person and trip must be declared when entering or leaving Spanish territory.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/medios-pago.html",
+     "title": "Agencia Tributaria: Medios de pago",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "es.pets.point-of-entry",
+   "place": "Spain",
+   "topic": "pets",
+   "claim": "Dogs, cats and ferrets entering Spain from a non-EU country must come in through an authorised travellers' point of entry (PEV), according to Spain's agriculture ministry (MAPA).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mapa.gob.es/es/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/viajar-perros-gatos-hurones",
+     "title": "MAPA: Viajar con la mascota. Perros, gatos, hurones",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -84784,6 +86550,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-abisko-northern-lights-tour.html"
    ]
+  },
+  {
+   "id": "se.customs.cash-notification",
+   "place": "Sweden",
+   "topic": "customs",
+   "claim": "Swedish Customs (Tullverket) says you must give notification if you are carrying cash or equivalent assets of EUR 10,000 or more; from 1 April 2026 this also applies when travelling to or from another EU country.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tullverket.se/en/startpage/private/travelling/bringinggoodswhentravelling/travellingwithcashandorequivalentassets.4.311bf4f016e69d6ea0d9df.html",
+     "title": "Tullverket: Travelling with cash and/or equivalent assets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read through WebFetch; the source blocks scripted checks, so the daily verifier rechecks it by hand. Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "se.pets.non-eu-entry",
+   "place": "Sweden",
+   "topic": "pets",
+   "claim": "For a dog or cat coming to Sweden from a non-EU country where rabies is documented and monitored, the animal needs an ISO microchip, must be at least 12 weeks old for the primary rabies vaccination and wait 21 days after it before travelling, and needs a health certificate; the entry points are Arlanda and Landvetter airports.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets/movement-of-dogs-cats-and-ferrets-from-countries-outside-the-eu-where-the-rabies-situation-is-documented-and-monitored",
+     "title": "Swedish Board of Agriculture: dogs, cats and ferrets from countries outside the EU",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "ch.zurich.city-tax",
@@ -90653,6 +92455,24 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-bosphorus-cruise.html"
    ]
+  },
+  {
+   "id": "tr.accommodation-tax-1pc-2027",
+   "place": "Türkiye",
+   "topic": "tax",
+   "claim": "By Presidential Decision 12059 of 27 November 2026 (Official Gazette no. 33444, 28 November 2026), Türkiye's accommodation tax rate of 1%, which was to end on 31 December 2026, is extended to 31 December 2027 inclusive, per the Revenue Administration's explanatory note.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2FCK12059_not.pdf",
+     "title": "Revenue Administration (GİB): Explanatory note on Presidential Decision 12059",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "tc.accommodation-tax",
@@ -100514,6 +102334,114 @@
     }
    ],
    "checked": "2026-12-03",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.glasgow.visitor-levy-2027",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Glasgow's visitor levy is 5% of accommodation cost on any stay, from January 2027, per VisitScotland, which lists it as one of five council areas with a levy.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitscotland.com/planning/travel-information/visitor-levy",
+     "title": "VisitScotland: Visitor levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.aberdeen.visitor-levy-2027",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Aberdeen's visitor levy is 7% of accommodation cost on any stay, from April 2027, per VisitScotland.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitscotland.com/planning/travel-information/visitor-levy",
+     "title": "VisitScotland: Visitor levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.stirling.visitor-levy-2027",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Stirling's visitor levy is 3% of accommodation cost on the first 7 nights only, from June 2027, per VisitScotland.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitscotland.com/planning/travel-information/visitor-levy",
+     "title": "VisitScotland: Visitor levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.west-dunbartonshire.visitor-levy-2027",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "West Dunbartonshire's visitor levy is 5% of accommodation cost for any stay, from July 2027, per VisitScotland.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitscotland.com/planning/travel-information/visitor-levy",
+     "title": "VisitScotland: Visitor levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.apd.rates-2027-band-a",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "GOV.UK lists Air Passenger Duty rates for flights starting in the UK from 1 April 2027: domestic reduced rate £8.26, standard £16.52; Band A (0 to 2,000 miles) reduced rate £15.49, standard £33.04; the rates from 1 April 2026 were £8 and £16 domestic.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty",
+     "title": "GOV.UK: Rates for Air Passenger Duty",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.apd.rates-2027-long-haul",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "GOV.UK lists Air Passenger Duty rates for flights starting in the UK from 1 April 2027: Band B (2,001 to 5,500 miles) reduced rate £105.33, standard £251.95; Band C (over 5,500 miles) reduced rate £109.46, standard £261.25.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty",
+     "title": "GOV.UK: Rates for Air Passenger Duty",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
    "recheck_days": 90,
    "note": "",
    "pages": []
