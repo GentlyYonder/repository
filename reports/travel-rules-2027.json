@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-04).",
- "count": 43,
+ "count": 44,
  "changes": [
   {
    "date": "2027-01-01",
@@ -326,6 +326,20 @@
    "source_kind": "official",
    "checked": "2026-12-02",
    "fact": "ie.national.str-change"
+  },
+  {
+   "date": "2027-02-05",
+   "when": null,
+   "country": "Japan",
+   "place": "Fujiyoshida",
+   "kind": "Entry ticket",
+   "status": "in-force",
+   "change": "Fuji-Q's priority-admission one-day pass is not sold from December 2026 to 5 February 2027.",
+   "claim": "The one-day pass with priority admission is not on sale between December 2026 and 5 February 2027.",
+   "source": "https://www.fujiq.jp/en/ticket/index.html",
+   "source_kind": "official",
+   "checked": "2026-12-04",
+   "fact": "jp.fujiq.priority-pass-paused"
   },
   {
    "date": "2027-03-01",

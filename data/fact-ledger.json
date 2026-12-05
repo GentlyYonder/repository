@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder travel fact ledger",
- "version": "2026-12-04",
+ "version": "2026-12-05",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5653,
+ "count": 5796,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -3648,6 +3648,251 @@
    "pages": []
   },
   {
+   "id": "au.taronga.adult-online-price",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "Taronga Zoo Sydney's online ticket page lists adult A$51.30, child (4-15) A$29.70, concession A$38.70, infant (0-3) free; prices in Australian dollars.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ticketsales.taronga.org.au/Tickets/sydney",
+     "title": "Taronga Zoo, ticket checkout page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taronga-zoo-tickets.html"
+   ]
+  },
+  {
+   "id": "au.taronga.ticket-validity",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Taronga general admission tickets bought on its ticket page are valid for 12 months from the date of purchase; terms say valid for one use before the valid-until date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ticketsales.taronga.org.au/Tickets/sydney",
+     "title": "Taronga Zoo, ticket checkout page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.taronga.org.au/about/governance/terms-and-conditions",
+     "title": "Taronga, Terms and Conditions of Sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taronga-zoo-tickets.html"
+   ]
+  },
+  {
+   "id": "au.taronga.entry-rules",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Taronga requires the bar-coded tickets from the PDF (the confirmation email is not accepted); child tickets are ages 4 to 15, under-4s free; concession tickets need ID; tickets non-refundable except as required by law.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taronga.org.au/about/governance/terms-and-conditions",
+     "title": "Taronga, Terms and Conditions of Sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taronga-zoo-tickets.html"
+   ]
+  },
+  {
+   "id": "au.taronga.third-party-membership",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Taronga's terms say third-party and discount entry tickets cannot be upgraded to a membership.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taronga.org.au/about/governance/terms-and-conditions",
+     "title": "Taronga, Terms and Conditions of Sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taronga-zoo-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-summit-price",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "BridgeClimb's calendar showed the lowest adult Summit Climb price for Sat 19 Dec 2026 as A$343; December days ran from A$328 (15-16 Dec) to A$410 (25 Dec).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/book",
+     "title": "BridgeClimb booking calendar, Summit Climb",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-05; the checker cannot read it. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-dynamic-pricing",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "BridgeClimb prices vary by day and time like airlines and hotels.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/experiences/summit",
+     "title": "BridgeClimb Summit Climb page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-summit-facts",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "The Summit Climb takes 3 hours in total (2 on the Bridge), groups of up to 14, 1,332 steps.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/experiences/summit",
+     "title": "BridgeClimb Summit Climb page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-age-height",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Guests must be 8 or over and at least 120 cm; every three guests aged 8-15 need one paying guest aged 18+.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/terms-conditions",
+     "title": "BridgeClimb Terms & Conditions, clause 3.2",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-photo-id",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Guests aged 18 or over must show valid photo ID at check-in.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/terms-conditions",
+     "title": "BridgeClimb Terms & Conditions, clause 3.4",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-checkin-breath",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Check-in at least 15 minutes before departure; breath test, 0.05% or more means refusal without refund; no cameras, phones, bags on the Bridge, lockers provided.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/terms-conditions",
+     "title": "BridgeClimb Terms & Conditions, clauses 2, 3.6, 5.3",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-authorised-sale",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Terms say entry may be refused if proof of purchase was not bought from an authorised point of sale; they do not name sellers; reseller bookings are governed by the reseller's agreement.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/terms-conditions",
+     "title": "BridgeClimb Terms & Conditions, clauses 3.1 and 10",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.sydney.bridgeclimb-cancel-fees",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "Official cancellation: free up to 14 days before; $25 per adult from 13 days to 72 hours; 50% per booking within 72 hours. Date/time changes free up to 14 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bridgeclimb.com/terms-conditions",
+     "title": "BridgeClimb Terms & Conditions, clauses 7.2 and 8.3",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -5061,6 +5306,176 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "at.vienna.riesenrad.child-age",
+   "place": "Austria",
+   "topic": "entry",
+   "claim": "The Wiener Riesenrad's children's ticket price applies to ages 3 to 14, and children under 3 are admitted free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/tickets/",
+     "title": "Book tickets for the Vienna Giant Ferris Wheel online",
+     "kind": "official"
+    },
+    {
+     "url": "https://wienerriesenrad.com/en/faqs/",
+     "title": "Vienna Giant Ferris Wheel FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.ticket-includes",
+   "place": "Austria",
+   "topic": "entry",
+   "claim": "The dated online ticket includes admission to the panorama museum and one ride, and is valid only for the booked time period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/tickets/",
+     "title": "Book tickets for the Vienna Giant Ferris Wheel online",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-05 from the booking widget; the checker cannot read it. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.flex-ticket",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "The wheel's official page sells a Flex Ticket valid for 365 days, without a time slot, at EUR 17.00 for an adult single ticket.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/tickets/",
+     "title": "Book tickets for the Vienna Giant Ferris Wheel online",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-05 from the booking widget; the checker cannot read it. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.price-2026-12-19",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "On 5 December 2026 the official booking page offered the dated adult Tickets product for Saturday 19 December 2026 at EUR 14.50, with an opening window of 10:00 to 22:15.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/tickets/",
+     "title": "Book tickets for the Vienna Giant Ferris Wheel online",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.ride-wagon",
+   "place": "Austria",
+   "topic": "stat",
+   "claim": "One ride takes approximately 12 to 15 minutes and a wagon holds up to 15 people.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/faqs/",
+     "title": "Vienna Giant Ferris Wheel FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.wagon-rules",
+   "place": "Austria",
+   "topic": "entry",
+   "claim": "Eating and drinking and smoking are not permitted in the wagons, and dogs must be on a leash and wear a muzzle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/faqs/",
+     "title": "Vienna Giant Ferris Wheel FAQs",
+     "kind": "official"
+    },
+    {
+     "url": "https://wienerriesenrad.com/en/terms-and-conditions-of-carriage/",
+     "title": "Terms and Conditions of Carriage",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.ticket-validity",
+   "place": "Austria",
+   "topic": "entry",
+   "claim": "Regular online tickets are valid during opening hours on the booked date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/faqs/",
+     "title": "Vienna Giant Ferris Wheel FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
+  },
+  {
+   "id": "at.vienna.riesenrad.vienna-pass",
+   "place": "Austria",
+   "topic": "entry",
+   "claim": "The wheel's partner-offers page gives one free entry with the Vienna Pass.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wienerriesenrad.com/en/combination-tickets-partner-offers/",
+     "title": "Combination tickets and partner offers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-vienna-giant-ferris-wheel-tickets.html"
+   ]
   },
   {
    "id": "bs.departure-tax",
@@ -17369,6 +17784,146 @@
    "pages": []
   },
   {
+   "id": "dk.tivoli.price.2026-12-19",
+   "place": "Denmark",
+   "topic": "price",
+   "claim": "Tivoli lists adult/young entrance at DKK 230 (220 with ride pass) and ride pass DKK 229 (219 with entrance) for Saturday 19 December 2026; children 3-7 DKK 115/110; under 3 free entrance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/shop/entrance-and-ride-pass",
+     "title": "Tivoli Gardens entrance and ride pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
+   "id": "dk.tivoli.entry.non-refundable",
+   "place": "Denmark",
+   "topic": "entry",
+   "claim": "Tivoli's terms: admission tickets and ride passes are non-refundable; valid for one visit on the date on the ticket.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/trade-terms",
+     "title": "Trade terms | Tivoli",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
+   "id": "dk.tivoli.entry.date-change",
+   "place": "Denmark",
+   "topic": "entry",
+   "claim": "Tickets may be used up to 14 days after the chosen date, once per order, in person at a ticket booth, within the same calendar year; cheaper new date not refunded.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/practical-information/faq",
+     "title": "Tivoli FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
+   "id": "dk.tivoli.entry.bearer-barcode",
+   "place": "Denmark",
+   "topic": "entry",
+   "claim": "Tickets are bearer tickets; Tivoli is not liable where a barcode was not issued by Tivoli.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/trade-terms",
+     "title": "Trade terms | Tivoli",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
+   "id": "dk.tivoli.entry.under-3",
+   "place": "Denmark",
+   "topic": "entry",
+   "claim": "Admission tickets cannot be bought for children under 3; free with a paying adult, max four per adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/trade-terms",
+     "title": "Trade terms | Tivoli",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
+   "id": "dk.tivoli.entry.rides-separate",
+   "place": "Denmark",
+   "topic": "entry",
+   "claim": "Entrance does not include rides; the ride pass does not include entry; the package includes both.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/practical-information/faq",
+     "title": "Tivoli FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
+   "id": "dk.tivoli.entry.christmas-season-closed-24",
+   "place": "Denmark",
+   "topic": "entry",
+   "claim": "Christmas in Tivoli runs 13 November to 3 January; 24 December shows as closed in the date calendar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivoli.dk/en/shop/entrance-and-ride-pass",
+     "title": "Tivoli Gardens entrance and ride pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tivoli-gardens-tickets.html"
+   ]
+  },
+  {
    "id": "dm.nomad.income",
    "place": "Dominica",
    "topic": "visa-long",
@@ -25916,6 +26471,311 @@
    "pages": []
   },
   {
+   "id": "fr.parcasterix.open-19-dec-2026",
+   "place": "France",
+   "topic": "place",
+   "claim": "Parc Astérix announces its Gaulish Christmas season from 19 December 2026 to 3 January 2027, so Saturday 19 December 2026 is the first day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parcasterix.fr/en/opening-hours-calendar",
+     "title": "Parc Astérix calendar and opening hours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.price-19-dec-tiqets",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets Parc Astérix Entry Ticket, dated, 1 adult, Saturday 19 Dec 2026: EUR 57; non-refundable, no rescheduling.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/plailly-attractions-c178892/tickets-for-parc-asterix-p974657/",
+     "title": "Tiqets: Parc Astérix: Entry Ticket",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.price-19-dec-kkday",
+   "place": "France",
+   "topic": "price",
+   "claim": "KKday 607240 Liberté Flex entrance ticket, 1 adult, Saturday 19 Dec 2026: EUR 68.00; cannot be cancelled, modified or refunded; booking starts 2026-12-19.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/607240",
+     "title": "KKday: Entrance tickets 'Liberté Flex' to Parc Astérix Paris",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-05; the checker cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.viator-transfer",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator 178379P3 Transportation from Paris to Parc Asterix (private return transport plus park admission): from EUR 189.99 per person; non-refundable; calendar began May 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/France/Paris-Asterix-Park/d51-178379P3",
+     "title": "Viator: Transportation from Paris to Parc Asterix",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.terms-dated-undated",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Parc Astérix terms: a dated ticket is valid only for its date; an undated ticket does not guarantee access at high attendance; tickets are neither refundable, exchangeable nor modifiable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parcasterix.fr/en/terms-and-conditions-of-sale",
+     "title": "Parc Astérix general terms and conditions of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.half-day-christmas",
+   "place": "France",
+   "topic": "entry",
+   "claim": "The park's half-day (3 p.m.) ticket is not valid from 1 October 2026 to 3 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parcasterix.fr/en/tickets-and-prices",
+     "title": "Parc Astérix prices and ticket office",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.parking",
+   "place": "France",
+   "topic": "price",
+   "claim": "Parc Astérix lists car parking at EUR 25 per car per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parcasterix.fr/en/tickets-and-prices",
+     "title": "Parc Astérix prices and ticket office",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.parcasterix.child-ages",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Parc Astérix child rate is for ages 3 to 11; under 3 enter free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parcasterix.fr/en/terms-and-conditions-of-sale",
+     "title": "Parc Astérix terms of sale",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.parcasterix.fr/en/tickets-and-prices",
+     "title": "Parc Astérix prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-parc-asterix-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-no-refund",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Moulin Rouge tickets cannot be taken back, refunded or exchanged, and there is no right of withdrawal.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.moulinrouge.fr/conditions-generales-de-ventes/",
+     "title": "Moulin Rouge terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-doors",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Doors open 1h15 before the show and close 10 minutes before it; nobody is admitted after the start.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.moulinrouge.fr/conditions-generales-de-ventes/",
+     "title": "Moulin Rouge terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-min-age",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Children are accepted from age 6 with an adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.moulinrouge.fr/conditions-generales-de-ventes/",
+     "title": "Moulin Rouge terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-bags",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Backpacks, suitcases and large bags are not accepted in the room or cloakroom; photographing or filming is forbidden.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.moulinrouge.fr/conditions-generales-de-ventes/",
+     "title": "Moulin Rouge terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-order-limit",
+   "place": "France",
+   "topic": "entry",
+   "claim": "An online order is limited to 10 tickets without special agreement.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.moulinrouge.fr/conditions-generales-de-ventes/",
+     "title": "Moulin Rouge terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-show-prices-18dec",
+   "place": "France",
+   "topic": "price",
+   "claim": "On the booking calendar for 18 Dec 2026 the cheapest rates, without drinks, were EUR 315 (dinner 19h), EUR 173 (show 21h) and EUR 110 (show 23h).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://reservations.moulinrouge.fr/",
+     "title": "Moulin Rouge booking calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.moulin-rouge-19dec",
+   "place": "France",
+   "topic": "price",
+   "claim": "For Sat 19 Dec 2026 the dinner show and the 21h show were Complet and the 23h show was EUR 115; a Prestige 23h show was EUR 245.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://reservations.moulinrouge.fr/",
+     "title": "Moulin Rouge booking calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -29765,6 +30625,156 @@
    "pages": []
   },
   {
+   "id": "de.europapark.date-specific-ticket",
+   "place": "Germany",
+   "topic": "entry",
+   "claim": "Park tickets are date-specific, become invalid if not used on the booked date, cannot be exchanged, and cost EUR 10 more at the ticket office than online.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.mackinternational.de/en/europapark/1-day-admission-ticket-europapark",
+     "title": "Europa-Park ticket shop, 1-day admission ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.europapark.ages-and-id",
+   "place": "Germany",
+   "topic": "entry",
+   "claim": "Toddlers up to 3 are free; ages 4+ need a child ticket and 12+ an adult ticket; guests should carry photo ID.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.mackinternational.de/en/europapark/1-day-admission-ticket-europapark",
+     "title": "Europa-Park ticket shop, 1-day admission ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.europapark.2day-second-entry",
+   "place": "Germany",
+   "topic": "entry",
+   "claim": "The 2-day ticket takes only the first date; the second entry must be within 5 days of the first. Adult 2-day price on 19 Dec 2026: EUR 127.00 (EUR 143.50 from 23 Dec).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.mackinternational.de/en/europapark/2-day-admission-tickets-europapark",
+     "title": "Europa-Park ticket shop, 2-day admission tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.europapark.1day-price-19dec",
+   "place": "Germany",
+   "topic": "price",
+   "claim": "Park calendar, read 4 Dec 2026: 1-day adult EUR 67.00 on every date 4-22 Dec and EUR 76.00 from 23 Dec; 24-25 Dec closed. Calendar prices load after choosing a ticket, so evidence is the page's price statement.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.mackinternational.de/en/europapark/1-day-admission-ticket-europapark",
+     "title": "Europa-Park ticket shop, 1-day admission ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.europapark.not-personalised-resale",
+   "place": "Germany",
+   "topic": "entry",
+   "claim": "Tickets are not personalised and can be given away; commercial resale is forbidden (terms: business or commercial resale prohibited without permission).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.mackinternational.de/en/info/faq",
+     "title": "Europa-Park ticket shop, FAQ",
+     "kind": "official"
+    },
+    {
+     "url": "https://tickets.mackinternational.de/en/info/gtc",
+     "title": "Europa-Park ticket shop, general terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.europapark.winter-season-2026",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "Winter season 28 Nov 2026 to 9 Jan 2027, open daily 11:00 to at least 19:00, closed 24 and 25 Dec (per Tiqets/KKday; park calendar shows 24-25 Dec closed).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/rust-attractions-c158873/tickets-for-europa-park-1-day-admission-p1111705/",
+     "title": "Tiqets, Europa-Park 1-Day Admission Ticket",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.kkday.com/en/product/581020",
+     "title": "KKday, Europa-Park Admission Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.europapark.weather-closures",
+   "place": "Germany",
+   "topic": "entry",
+   "claim": "Park warns attractions and shows may close in ice, snow, extreme temperatures or for technical reasons.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.mackinternational.de/en/europapark/1-day-admission-ticket-europapark",
+     "title": "Europa-Park ticket shop, 1-day admission ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
    "id": "gr.climate-fee-rates",
    "place": "Greece",
    "topic": "tax",
@@ -33611,6 +34621,131 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "hk.peaktram.refund",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "The Peak says all Peak Tram and Sky Terrace 428 tickets sold are non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeak.com.hk/en/faq",
+     "title": "The Peak, FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.peaktram.date-slot",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "Online tickets are valid only on the date and timeslot specified at purchase.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeak.com.hk/en/faq",
+     "title": "The Peak, FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.peaktram.advance",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "Tickets can be bought online for the same day and up to 30 days in advance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeak.com.hk/en/faq",
+     "title": "The Peak, FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.peaktram.no-priority",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "Timed tickets bought online manage visitor flow but give no priority to board the tram.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeak.com.hk/en/faq",
+     "title": "The Peak, FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.peaktram.suspension",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "The company may suspend the tram or Sky Terrace 428 at any time, including for tropical cyclone signal no. 8 or above; within 30 days an on-day ticket can be exchanged at the tram terminus ticket office.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeak.com.hk/en/faq",
+     "title": "The Peak, FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.peaktram.heights",
+   "place": "Hong Kong",
+   "topic": "place",
+   "claim": "The Peak Tram rises to 396 metres above sea level; Sky Terrace 428 stands at 428 metres above sea level.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeak.com.hk/en/the-peak-experience/the-peak-tram",
+     "title": "The Peak, The Peak Tram",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thepeak.com.hk/en/the-peak-experience/the-sky-terrace-428",
+     "title": "The Peak, Sky Terrace 428",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
   },
   {
    "id": "chains.hilton.third-party-no-points",
@@ -61306,6 +62441,646 @@
    ]
   },
   {
+   "id": "jp.tokyo.teamlab-borderless.price-2026-12-19",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Official store adult Entrance Pass for Saturday 19 Dec 2026 was JPY 4,200 to 5,400 by entry time; ages 13-17 JPY 2,800; child 4-12 JPY 1,500; Flexible Pass JPY 12,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://borderless-azabudai.ticket.teamlab.art/#/?lang=en",
+     "title": "teamLab Borderless Official Ticket Store",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-borderless.hours-closures",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Hours are 8:30 to 21:00 with last entry one hour before closing; closes 22:00 on 26-30 Dec and 17:00 on 9 and 16 Feb.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://borderless-azabudai.ticket.teamlab.art/#/?lang=en",
+     "title": "teamLab Borderless Official Ticket Store",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-borderless.sellers-terms",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "teamLab says tickets are available on its official website and online booking sites, and that for tickets bought elsewhere you should check that site's terms; tickets generally cannot be cancelled.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.teamlab.art/faq/tokyo/",
+     "title": "teamLab Borderless FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-borderless.on-sale",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Tickets go on sale around the 1st of the month, two months before the admission date; March 2027 on sale 12:00 PM on 24 December (tentative).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.teamlab.art/faq/tokyo/",
+     "title": "teamLab Borderless FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-borderless.children-rules",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Children 3 and under free; elementary-school children and younger need an adult 18+, one adult per five children; junior-high and high-school students may enter without a parent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.teamlab.art/faq/tokyo/",
+     "title": "teamLab Borderless FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-borderless.access",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "The museum connects to Kamiyacho Station (Hibiya Line, Exit 5) and Roppongi-itchome Station (Namboku Line, Exit 4).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.teamlab.art/faq/tokyo/",
+     "title": "teamLab Borderless FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.official-price-19dec",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "On the venue's English ticket calendar, Saturday 19 December 2026 showed a Tembo Deck adult ticket at JPY 2,800 and a Tembo Deck plus Tembo Galleria adult ticket at JPY 4,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://global-official-ticket.tokyo-skytree.jp/en/skytree/product/prod_agohhqeglr4lbgcgtigwuc5lta",
+     "title": "Tokyo Skytree E-ticket (calendar)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.price-range",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "The venue states Tembo Deck tickets run from JPY 1,800 to 3,600 and Deck plus Galleria tickets from JPY 3,000 to 4,800, depending on ticket type, date and how you buy.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tokyo-skytree.jp/fake-website/",
+     "title": "Notice on unofficial ticket sites (Japanese)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.age-bands",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Adult means age 15 and over, a child is 6 to 14, and entry is free for children aged 5 and under.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/ticket/",
+     "title": "Tickets and prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.counter-fee",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "A JPY 500 service fee per ticket is added for purchases at the 4th-floor ticket counter or ticket vending machines.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/ticket/",
+     "title": "Tickets and prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.galleria-only",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "A Tembo Galleria-only ticket is JPY 1,400 for adults, bought at ticket machines inside the Tembo Deck on the day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/ticket/",
+     "title": "Tickets and prices",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.cancel-change",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Online tickets cannot be changed after purchase; a cancellation fee applies if you cancel less than 30 days before the admission date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/inquiry/faq/",
+     "title": "FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.transfer-resale",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "An online ticket can be transferred to others by bringing the QR code; resale or money conversion is prohibited and the ticket will be invalidated if discovered.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/inquiry/faq/",
+     "title": "FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.late-arrival",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "If late, join the end of the queue on your reserved date only; waits can be long in busy periods.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/inquiry/faq/",
+     "title": "FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.sales-channels",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The venue lists online purchase, 7-Eleven, the 4th-floor counter, and official hotels, partner hotels or an official travel agency as ways to buy; guests with online, convenience-store, travel-agency or hotel purchases bring the QR code.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/ticket/admission/",
+     "title": "Admission information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.lookalike-domains",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The venue names tokyoviewdeck.com and skytreejapan.com as ticket sites it does not operate or partner with.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tokyo-skytree.jp/fake-website/",
+     "title": "Notice on unofficial ticket sites (Japanese)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.ticket-operator",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The venue's English ticket site is operated by Linktivity Inc.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://global-official-ticket.tokyo-skytree.jp/en/skytree/product/prod_agohhqeglr4lbgcgtigwuc5lta",
+     "title": "Tokyo Skytree E-ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.price-2026-12-19",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Official adult day passport price for Saturday 19 Dec 2026 is JPY 5,900 (park open 8:30-18:00); 16 Dec JPY 4,300; 28-30 Dec JPY 6,600.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.puroland.jp/passport/",
+     "title": "Sanrio Puroland passport purchase and visit reservation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.reservation",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Entry requires a visit reservation as well as a passport; a reservation alone does not admit; no-reservation arrivals are refused and bought passports not refunded.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.puroland.jp/passport/",
+     "title": "Sanrio Puroland passport purchase and visit reservation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.ages-closed",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Adults are 18-64; children 3-17, high-school students and over-65s pay the lower tier; 2 and under free; closed Wed 9 and Thu 10 Dec 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.puroland.jp/passport/",
+     "title": "Sanrio Puroland passport purchase and visit reservation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.sales-partners",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Puroland's English overseas page links to Klook, KKday, MyRealTrip, Rakuten Travel and Trip.com as external ticket sellers; it names no others.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.puroland.jp/language/",
+     "title": "Sanrio Puroland overseas page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.access",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Tama Center Station is a 5-minute walk; from Shinjuku about 30 minutes on a Keio Line limited express; from Shin-Yurigaoka about 12 minutes on the Odakyu Line.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.puroland.jp/language/",
+     "title": "Sanrio Puroland overseas page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.kkday-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday Tokyo Sanrio Puroland Ticket: JPY 3,600 adult for 19 Dec 2026; non-cancellable; non-Japanese nationals only; valid to 31 Aug 2027; 4.7 from 1,218 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/10896-tokyo-sanrio-puroland-ticket",
+     "title": "KKday Tokyo Sanrio Puroland Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.tiqets-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Tiqets Sanrio Puroland 1-Day Pass: JPY 5,700 on 19 Dec 2026 (display currency, may be rounded); free cancellation and rescheduling until 24 hours before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/tokyo-attractions-c72181/tickets-for-sanrio-puroland-1-day-pass-p1108537/",
+     "title": "Tiqets Sanrio Puroland 1-Day Pass",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.gyg-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide Puroland ticket for overseas visitors: US$36.68 on 19 Dec 2026, non-refundable, non-Japanese passport holders only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tokyo-l193/tokyo-sanrio-puroland-entry-ticket-for-overseas-visitors-t1334431/",
+     "title": "GetYourGuide Sanrio Puroland Entry Ticket for Overseas Visitors",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.puroland.viator-terms",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Viator Sanrio Puroland Tokyo Admission Ticket: from US$33, free cancellation up to 24 hours before, supplied by Vivatrek.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Tokyo-Prefecture/Sanrio-Puroland-Tokyo-Admission-Ticket/d50157-5497382P141",
+     "title": "Viator Sanrio Puroland Tokyo Admission Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.fujiq.entry-free",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Entry to Fuji-Q Highland is free; a ticket is required to ride attractions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fujiq.jp/en/ticket/index.html",
+     "title": "Fuji-Q Highland, Prices and Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.fujiq.one-day-adult-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Adult (18 to 64) one-day pass prices for December 2026 run from JPY 6,000 to 7,900 depending on the date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fujiq.jp/en/ticket/index.html",
+     "title": "Fuji-Q Highland, Prices and Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.fujiq.afternoon-adult-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Adult afternoon pass (valid after 1 pm) for December 2026 runs from JPY 4,100 to 6,000 depending on the date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fujiq.jp/en/ticket/index.html",
+     "title": "Fuji-Q Highland, Prices and Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.fujiq.pass-no-refund",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Fuji-Q's passes cannot be refunded or changed after purchase.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fujiq.jp/en/ticket/index.html",
+     "title": "Fuji-Q Highland, Prices and Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.fujiq.priority-pass-paused",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The one-day pass with priority admission is not on sale between December 2026 and 5 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fujiq.jp/en/ticket/index.html",
+     "title": "Fuji-Q Highland, Prices and Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.fujiq.resale-invalidated",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Fuji-Q's notice of 7 January 2024 says tickets sold on flea-market apps, ticket-resale sites and net-auction sites are invalidated when found and cannot be used at the park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fujiq.jp/news/20240121tenbaiticket.html",
+     "title": "Fuji-Q Highland, notice on invalidated resold tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
+   ]
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -71917,6 +73692,126 @@
    "pages": []
   },
   {
+   "id": "nl.efteling.price-19-dec",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "An adult Efteling entrance ticket for Saturday 19 December 2026 costs EUR 56 on the park's ticket calendar, which marks the day Busy.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.efteling.com/en/tickets/order",
+     "title": "Efteling ticket calendar, December 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.efteling.price-range",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "Efteling says the entrance ticket costs EUR 40 to 56 in 2026 and EUR 42 to 59 in 2027, depending on the day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.efteling.com/en/park/information/ticket-overview",
+     "title": "Efteling, ticket prices and validity",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.efteling.date-validity",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "An Efteling ticket is only valid on the date selected; the date can be changed in an Efteling account within one year, with any price difference paid.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.efteling.com/en/park/information/ticket-overview",
+     "title": "Efteling, ticket prices and validity",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.efteling.children-free",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "Children up to 3 years old have free admission on presentation of a valid ID; the entrance ticket is from 4 years old.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.efteling.com/en/park/information/ticket-overview",
+     "title": "Efteling, ticket prices and validity",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.efteling.open-365",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "Efteling is open 365 days a year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.efteling.com/en/tickets",
+     "title": "Efteling, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.efteling.flexible-ticket",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "Efteling sells an undated flexible ticket at EUR 56 per person, valid one year from purchase.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.efteling.com/en/park/information/ticket-overview",
+     "title": "Efteling, ticket prices and validity",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
+   ]
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -80025,6 +81920,186 @@
    "pages": []
   },
   {
+   "id": "sg.sentosa.oceanarium.official-prices",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "Official booking page for 19 Dec 2026: adult (13-59) S$55, child (4-12) S$43, senior (60+) S$43; hours 10:00am-8:00pm; time slot required. Read 5 Dec 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.singaporeoceanarium.com/en/ticketing.html",
+     "title": "Singapore Oceanarium ticketing",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.closures",
+   "place": "Singapore",
+   "topic": "place",
+   "claim": "Full-day closures 5, 15 and 16 Dec 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rwsentosa.com/en/play/singapore-oceanarium",
+     "title": "Singapore Oceanarium (Official)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.timed-entry",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "Timed-entry tickets required in peak periods; 15-minute grace period after the chosen slot.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.singaporeoceanarium.com/en/faq.html",
+     "title": "Singapore Oceanarium FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.fan-village",
+   "place": "Singapore",
+   "topic": "place",
+   "claim": "From 17-22 Dec a same-day Oceanarium visit includes complimentary entry to BTS The City Arirang Fan Village (KKday says 16-22 Dec).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rwsentosa.com/en/play/singapore-oceanarium",
+     "title": "Singapore Oceanarium (Official)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.terms",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "Official terms: tickets non-transferable, non-refundable; resale prohibited unless authorised in writing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rwsentosa.com/en/play/ticketing-terms-and-conditions",
+     "title": "Attractions Ticketing Terms and Conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.kkday-listing",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "KKday 19 Dec 2026: adult S$48, child S$40, senior (65+) S$40; no cancellation; instant confirmation; combo from S$168.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en-sg/product/2467-singapore-oceanarium-tickets",
+     "title": "KKday Singapore Oceanarium Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.gyg-listing",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "GetYourGuide 19 Dec 2026: adult US$38.62 (USD only), non-refundable, operator GlobalTix Pte Ltd, hours 10:00 AM-7:00 PM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/singapore-l170/singapore-singapore-oceanarium-entrance-ticket-t1095926/",
+     "title": "GetYourGuide Singapore Oceanarium Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.tiqets-listing",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "Tiqets 19 Dec 2026: adult SGD 55, child SGD 43 incl. S$5 meal and S$5 retail vouchers; nonrefundable; non-residents.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/singapore-attractions-c78125/tickets-for-singapore-oceanarium-entry-p1117285/",
+     "title": "Tiqets Singapore Oceanarium Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.oceanarium.viator-listing",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "Viator attraction page: three packages (speedboat combo from EUR 106, private photo tour, Sentosa day), no plain ticket.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-SG/Singapore-attractions/Singapore-Oceanarium/d18-a15842",
+     "title": "Viator Singapore Oceanarium",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-sea-aquarium-singapore-tickets.html"
+   ]
+  },
+  {
    "id": "sk.driving.vignette",
    "place": "Slovakia",
    "topic": "driving",
@@ -85170,6 +87245,571 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "es.portaventura.park-1day-19dec",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "PortAventura Park's price calendar showed a 1-day adult ticket at EUR 55 for Saturday 19 December 2026 and every day to 31 December.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portaventuraworld.com/en/tickets/portaventura",
+     "title": "PortAventura World, tickets: 1-day PortAventura Park calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.cancel-3days",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The park's website allows cancelling a dated ticket at least 3 days before arrival for a full refund.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portaventuraworld.com/en/tickets/portaventura",
+     "title": "PortAventura World, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.no-rain-refund",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The park does not refund tickets for rain.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portaventuraworld.com/en/preguntas-frecuentes/entradas-a-los-parques",
+     "title": "PortAventura World FAQ, park tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.christmas-included",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "A full one-day ticket covers special events (Halloween, Christmas) at no extra cost.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portaventuraworld.com/en/preguntas-frecuentes/entradas-a-los-parques",
+     "title": "PortAventura World FAQ, park tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.withdrawal",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The park's legal notice excludes the right of withdrawal for ticket purchases.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portaventuraworld.com/en/condiciones-generales",
+     "title": "PortAventura World, general conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.age-bands",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "Adult is 11 to 59; junior/senior is 4 to 10 and 60 and over.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.portaventuraworld.com/en/tickets/portaventura",
+     "title": "PortAventura World, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.gyg-park-19dec",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "GetYourGuide's Park entry listing showed EUR 50.40 for one adult on 19 December 2026 with free cancellation until 16 December.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/port-aventura-world-l36939/portaventura-theme-park-tickets-1-4-or-7-day-entry-t33471/",
+     "title": "GetYourGuide, Salou: PortAventura Theme Park Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.gyg-bus-19dec",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "GetYourGuide's Barcelona day trip (Julia Travel Gray Line Spain) showed EUR 62.10 for 19 December 2026, 9:30 AM start, free cancellation until 18 December.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/barcelona-l45/port-aventura-1-day-tour-from-barcelona-t33320/",
+     "title": "GetYourGuide, From Barcelona: PortAventura Theme Park Ticket & Transfer",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.portaventura.tiqets-cancel",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "Tiqets lists free cancellation and rescheduling until 72 hours before the visit date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/vila-seca-attractions-c66128/tickets-for-portaventura-park-entry-p975600/",
+     "title": "Tiqets, PortAventura Park: Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-portaventura-tickets.html"
+   ]
+  },
+  {
+   "id": "es.siampark.general-ticket-price",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "The park's own ticket page listed a general adult ticket at EUR 44 and a child (3 to 11) ticket at EUR 32 for 19 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://siampark.net/ticketsonline/en/paso1?id_grupo=1",
+     "title": "Siam Park ticket shop, General Tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-siam-park-tickets.html"
+   ]
+  },
+  {
+   "id": "es.siampark.non-refundable",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "Siam Park's terms say its tickets are non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://siampark.net/terms-and-conditions/",
+     "title": "Siam Park, Terms & Conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-siam-park-tickets.html"
+   ]
+  },
+  {
+   "id": "es.siampark.all-inclusive-price",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "The park listed an All Inclusive ticket at EUR 165.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://siampark.net/ticketsonline/en/paso1?id_grupo=8",
+     "title": "Siam Park ticket shop, All Inclusive",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-siam-park-tickets.html"
+   ]
+  },
+  {
+   "id": "es.siampark.twin-ticket",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The Twin Ticket (Siam Park and Loro Parque) is a bearer ticket valid 15 days from first use; the park listed it at EUR 78 per adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://siampark.net/terms-and-conditions/",
+     "title": "Siam Park, Terms & Conditions",
+     "kind": "official"
+    },
+    {
+     "url": "https://siampark.net/ticketsonline/en/paso1?id_grupo=2",
+     "title": "Siam Park ticket shop, Twin Ticket",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-siam-park-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-children-free",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "Casa Batlló lists free entry for children aged 0 to 12.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.casabatllo.es/en/online-tickets/",
+     "title": "Casa Batlló, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-general-hours",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "General Visit first access 9am, last access 6:15pm, about 1 hr 15 min, from EUR 29.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.casabatllo.es/en/online-tickets/",
+     "title": "Casa Batlló, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-be-the-first",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "Morning Visit Be the First is online only, EUR 45, first access 8:30am, last access 8:45am, rooftop included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.casabatllo.es/en/online-tickets/",
+     "title": "Casa Batlló, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-night-visit",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The Winter Night Visit is on sale until 10 January 2027, first access 6:30pm, last access 8:15pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.casabatllo.es/en/online-tickets/",
+     "title": "Casa Batlló, tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-blue-gyg-price",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "GetYourGuide's Blue ticket for 19 Dec 2026, 9:45, was EUR 31.00 for one adult, taxes and fees included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/barcelona-l45/barcelona-casa-batllo-10d-experience-t398519/?date_from=2026-12-19",
+     "title": "GetYourGuide, Casa Batlló Entry with Self-Audioguide Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-gold-gyg-price",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "GetYourGuide's Gold ticket for 19 Dec 2026, 9:45, was EUR 41.00; Platinum EUR 51.00 with free cancellation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/barcelona-l45/barcelona-casa-batllo-10d-experience-t398519/?date_from=2026-12-19",
+     "title": "GetYourGuide, Casa Batlló Entry with Self-Audioguide Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-gyg-nonrefundable",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "GetYourGuide's listing is non-refundable and names Casa Batllo SLU as activity provider.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/barcelona-l45/barcelona-casa-batllo-10d-experience-t398519/",
+     "title": "GetYourGuide, Casa Batlló Entry with Self-Audioguide Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.batllo-kkday-nonrefundable",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "KKday's Gold listing cannot be canceled, modified or refunded once ordered.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/129228",
+     "title": "KKday, Casa Batlló Gold",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-casa-batllo-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.price.2026-12",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "La Pedrera's ticket calendar lists the Essential daytime adult ticket at €29.00 on 5-24 December 2026 (including Saturday 19 December) and €31.00 on 26-31 December, with 10% off using a December code.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.lapedrera.com/en/29-individual/37-la-pedrera-essential",
+     "title": "La Pedrera Essential tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.entry.cancellation",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "La Pedrera's regulations: no date changes or refunded cancellations once bought; one date or time change only with the €1.90 flexibility insurance, before the visit and before validation; the rooftop visit may be rescheduled if it rains and the ticket is not validated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lapedrera.com/en/regulations/",
+     "title": "Regulations | La Pedrera - Casa Milà",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.entry.authenticity",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "La Pedrera's regulations say the organisation does not guarantee the authenticity of tickets not bought at an official point of sale and will not allow access if a ticket is not authentic.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lapedrera.com/en/regulations/",
+     "title": "Regulations | La Pedrera - Casa Milà",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.entry.children",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "La Pedrera lists children aged 0-11 as free on its daytime, night and combined tickets; under-18s must be accompanied by an adult for the whole visit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lapedrera.com/en/tickets/",
+     "title": "Buy tickets | La Pedrera - Casa Milà",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.entry.night",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "La Pedrera Night Experience: guided tour in four languages with a rooftop show and a glass of cava, sessions 19:00 to 20:20, from €39.50; English slots on 19 December 2026 were 19:00, 19:40 and 20:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.lapedrera.com/en/29-individual/126-la-pedrera-night-experience",
+     "title": "La Pedrera Night Experience tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.entry.sunset",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "La Pedrera Sunset (€25 from the building's page) is listed as starting from 26 February 2027. (Sunset ticket also €25 on Tiqets and KKday listings.)",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lapedrera.com/en/tickets/",
+     "title": "Buy tickets | La Pedrera - Casa Milà",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.lapedrera.entry.bags",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "La Pedrera: backpacks carried on the front or left in free ground-floor lockers; professional photographic equipment and tripods not allowed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lapedrera.com/en/regulations/",
+     "title": "Regulations | La Pedrera - Casa Milà",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
+   ]
   },
   {
    "id": "lk.vat.standard-rate",
@@ -94691,6 +97331,146 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-abu-dhabi-day-tour.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-ticket-terms",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Atlantis's terms say Aquaventure Waterpark tickets are 100% non-refundable and should not be resold.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/terms-property",
+     "title": "Atlantis The Palm, terms and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-height",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Minimum rider height is 1.2 m on Trident Tower, Tower of Neptune and Poseidon's Revenge and Slitherine; Zoomerango and Aquaconda from 1.07 m with an adult for 1.07-1.2 m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/terms-property",
+     "title": "Atlantis The Palm, terms and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-lifejackets",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Lifejackets are required for all swimmers under 1.2 m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/terms-property",
+     "title": "Atlantis The Palm, terms and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-no-food",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Visitors may not bring food, beverages, glassware or alcohol into Aquaventure; bags can be inspected.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/terms-property",
+     "title": "Atlantis The Palm, terms and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-resort-guests",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Atlantis resort guests get complimentary Aquaventure admission for every night's stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/terms-property",
+     "title": "Atlantis The Palm, terms and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-hours",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Aquaventure opens daily 10am to sunset.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/experiences/aquaventure-world/waterpark",
+     "title": "Atlantis The Palm, Aquaventure Waterpark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.aquaventure-surfs-up",
+   "place": "United Arab Emirates",
+   "topic": "entry",
+   "claim": "Use of the Surf's Up wave rider is included in the Aquaventure ticket price.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atlantis.com/dubai/atlantis-the-palm/terms-property",
+     "title": "Atlantis The Palm, terms and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-05",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
    ]
   },
   {
@@ -117900,6 +120680,136 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-molokini-snorkel-tour.html"
+   ]
+  },
+  {
+   "id": "us.orlando.seaworld.gyg-1day-19dec",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On 4 Dec 2026 GetYourGuide priced one adult 1-day SeaWorld Orlando entry for Sat 19 Dec 2026 at $89.34, taxes and fees included, with free cancellation until 18 Dec.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/orlando-l191/seaworld-orlando-park-admission-ticket-t77944/",
+     "title": "GetYourGuide SeaWorld Orlando listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.seaworld.gyg-dining-19dec",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide's 1-day ticket with the dining bundle was $122.86 for 19 Dec 2026, $33.52 above the plain ticket (our arithmetic).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/orlando-l191/seaworld-orlando-park-admission-ticket-t77944/",
+     "title": "GetYourGuide SeaWorld Orlando listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.seaworld.tiqets-fasttrack",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Tiqets' SeaWorld Orlando Fast Track ticket showed $92 for Sat 19 Dec 2026 (rounded), valid 14 days after activation, nonrefundable and not reschedulable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/orlando-attractions-c79889/tickets-for-seaworld-orlando-fast-track-p975183/",
+     "title": "Tiqets SeaWorld Orlando Fast Track Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.seaworld.refund-change",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "SeaWorld Orlando says tickets are nonrefundable and nontransferable, but date-specific tickets can be changed by phone under a zero change fee policy, paying any difference.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://seaworld.com/orlando/tickets/",
+     "title": "SeaWorld Orlando tickets FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.seaworld.ages",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "SeaWorld Orlando's single-day ticket prices are for ages 3 and over; KKday says admission is free for children 3 and under with proof of age.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://seaworld.com/orlando/tickets/",
+     "title": "SeaWorld Orlando tickets page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.kkday.com/en/product/22907",
+     "title": "KKday SeaWorld Orlando listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.seaworld.parking-cashless",
+   "place": "United States",
+   "topic": "place",
+   "claim": "SeaWorld Orlando charges for parking (general, preferred, VIP bought in advance) and is cashless.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://seaworld.com/orlando/tickets/",
+     "title": "SeaWorld Orlando tickets FAQ",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.getyourguide.com/orlando-l191/seaworld-orlando-park-admission-ticket-t77944/",
+     "title": "GetYourGuide listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-04",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
    ]
   },
   {
