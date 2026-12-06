@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder ticket and tour price index",
- "version": "2026-12-05",
+ "version": "2026-12-06",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 556,
+ "count": 557,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -6570,6 +6570,20 @@
    "slot": "",
    "checked": "2026-12-05",
    "link": "https://kkday.tpx.lu/Netvd5UZ"
+  },
+  {
+   "attraction": "Taipei 101 Observatory",
+   "city": "Taipei",
+   "guide": "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html",
+   "product": "89F and 88F general ticket",
+   "seller": "Tiqets",
+   "price": "EUR 17.64",
+   "currency": "EUR",
+   "amount": 17.64,
+   "visit_date": "2026-12-26",
+   "slot": "",
+   "checked": "2026-12-06",
+   "link": "https://tiqets.tpx.lu/Yx7zKXD6"
   },
   {
    "attraction": "Taronga Zoo",

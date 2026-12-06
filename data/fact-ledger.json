@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder travel fact ledger",
- "version": "2026-12-05",
+ "version": "2026-12-06",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5796,
+ "count": 5804,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -92014,6 +92014,166 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "tw.taipei101.observatory-prices",
+   "place": "Taiwan",
+   "topic": "price",
+   "claim": "Taipei 101 Observatory's ticket page lists the general adult ticket (89F and 88F) at NT$600, a priority pass at NT$1,200 and Skyline 460 at NT$3,000, with NT$380 extra per person for the 101st floor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/observatory/ticket",
+     "title": "Ticket Information - Taipei 101",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.children-free",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Children under 115 cm enter the Taipei 101 Observatory free with a parent, and children under middle school age must be accompanied by an adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/observatory/ticket",
+     "title": "Ticket Information - Taipei 101",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.discount-counter-only",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Discounted Taipei 101 Observatory tickets must be bought at the 1F counter in the Office Tower and need a valid Taiwan ID; only full-price tickets are sold online.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/observatory/ticket",
+     "title": "Ticket Information - Taipei 101",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.ticket-counter",
+   "place": "Taiwan",
+   "topic": "place",
+   "claim": "The Taipei 101 Observatory ticket counter is on the 1st floor of the Office Tower (moved there from 1 July 2026 per the venue's notice).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/observatory/ticket",
+     "title": "Ticket Information - Taipei 101",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.hours",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "The observatory's ticket page gives 10:00 to 21:00 on weekdays and 10:00 to 21:00 at weekends and national holidays.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/observatory/ticket",
+     "title": "Ticket Information - Taipei 101",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.skyline460-rules",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Skyline 460 is reservation-only, limited to participants over 145 cm, needs safety equipment, and may be cancelled and rescheduled in unfavourable weather.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/observatory/ticket",
+     "title": "Ticket Information - Taipei 101",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.anti-fraud",
+   "place": "Taiwan",
+   "topic": "place",
+   "claim": "Taipei 101's anti-fraud notice (14 April 2026) names its own online platforms and says other fan pages or shopping links are fraudulent impersonations; it states no reseller ticket policy.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.taipei-101.com.tw/en/eventcontent/e20240527001--TAIPEI-101-Anti-Fraud-Alert-",
+     "title": "[TAIPEI 101 Anti-Fraud Alert]",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
+  },
+  {
+   "id": "tw.taipei101.kkday-price-rise",
+   "place": "Taiwan",
+   "topic": "price",
+   "claim": "KKday's listing says the Taipei 101 Observatory general ticket will rise from NT$600 to NT$800 when new floors open, scheduled for 18 January 2027 (reseller-reported, not on the venue's ticket page).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/8332-taipei-101-observatory-ticket",
+     "title": "KKday Taipei 101 Observatory Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-06",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
+   ]
   },
   {
    "id": "th.vat-rate",
