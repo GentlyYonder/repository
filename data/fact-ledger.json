@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder travel fact ledger",
- "version": "2026-12-06",
+ "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5804,
+ "count": 5806,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -18389,6 +18389,29 @@
     }
    ],
    "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ec.entry.insurance-galapagos",
+   "place": "Ecuador",
+   "topic": "entry",
+   "claim": "Ecuador's official tourism site says that before entering the province of Galapagos, foreign tourists must have private health insurance, without prejudice to international agreements on free mobility. The UK government's travel advice for British citizen passport holders also lists travel health insurance as mandatory for foreign tourists going to Galapagos. The same Ecuador tourism page says only that medical and travel insurance is recommended for the rest of the country.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ecuador.travel/en/travel-safe/",
+     "title": "Ecuador Travel (Ministry of Tourism): Travel safe",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
+     "title": "UK FCDO: Ecuador entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -79246,6 +79269,24 @@
     }
    ],
    "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "qa.entry.insurance-30days",
+   "place": "Qatar",
+   "topic": "entry",
+   "claim": "The UK government's travel advice for British citizen passport holders says that if staying in Qatar for more than 30 days, you must buy health insurance from a registered Ministry of Public Health (MOPH) insurance provider before you travel, and that the standard insurance premium is 50 Qatari riyals per person, per month.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar/entry-requirements",
+     "title": "UK FCDO: Qatar entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
    "recheck_days": 90,
    "note": "",
    "pages": []
