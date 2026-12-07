@@ -7,7 +7,7 @@
 <meta name="description" content="Free, dated data on tourist taxes, fees and entry rules: a one-line embed for your site and static JSON files, each fact with its official source and checked date. CC BY 4.0." />
 <link rel="canonical" href="https://gentlyyonder.com/developers.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css?v=9bcfa419" />
+<link rel="stylesheet" href="style-v2.css" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -27,7 +27,7 @@
 <body>
 <!-- BEGIN global-nav (managed by add_global_nav.py) -->
 <a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root=""><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="stay/index.html">Stay</a><a href="flights/index.html">Flights</a><a href="trains/index.html">Trains</a><a href="tours/index.html">Tours</a><a href="things-to-do/index.html">Things to do</a><a href="getting-around/index.html">Car hire &amp; transfers</a><a href="articles/best-travel-insurance-2026.html">Insurance</a><a href="cruises/index.html">Cruises</a><a href="articles/best-travel-esim-2026.html">eSIM</a><a href="all-guides.html">Trip ideas</a><a href="globe.html">Map</a><a href="food/index.html">Food &amp; drink</a><a href="tools/index.html">Tools</a><a href="field-notes.html">Field notes</a><a href="ready-score-pro.html">Pro</a></div><form action="search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
-<script defer="" src="js/gy-search.js?v=9f35cd78"></script>
+<script defer="" src="js/gy-search.js"></script>
 <!-- END global-nav -->
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
@@ -68,6 +68,7 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
 <ul>
 <li><a href="api/v1/index.json"><code>/api/v1/index.json</code></a>: the list of endpoints, the version and the licence.</li>
 <li><a href="data/travel-rules-v1.json"><code>/data/travel-rules-v1.json</code></a>: every rule in the <a href="schema/travel-rules/v1/">Gently Yonder Travel Rules Schema v1</a> format, validated against its <a href="schema/travel-rules/v1/schema.json">JSON Schema</a>; Japan only: <a href="data/travel-rules-v1-jp.json"><code>travel-rules-v1-jp.json</code></a>, described on the <a href="japan-rules-api.html">Gently Yonder Japan Rules API</a> page.</li>
+<li><a href="api/v1/jp/index.json"><code>/api/v1/jp/index.json</code></a>: the <a href="japan-rules-api.html">Gently Yonder Japan Rules API</a>, one rules file per place in Japan, with a change log (<a href="api/v1/jp/changes.json">changes.json</a>, <a href="feeds/japan-rules.xml">RSS</a>).</li>
 <li><a href="data/japan-minpaku-index.json"><code>/data/japan-minpaku-index.json</code></a>: the <a href="tools/japan-minpaku-market.html">Gently Yonder Japan Minpaku Index</a>, from the Japan Tourism Agency's figures.</li>
 <li><a href="api/v1/changes.json"><code>/api/v1/changes.json</code></a>: every dated change, oldest first.</li>
 <li><code>/api/v1/places/&lt;place&gt;.json</code>: every checked fact for one of 99 places (taxes, fares, transport, entry, prices, hotels), for example
@@ -94,9 +95,11 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
  &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#us.new-orleans.str-change&quot;
 }</code></pre>
 <h2 id="mcp">4. Use it from an AI assistant (MCP)</h2>
-<p>Our free <a href="mcp/gentlyyonder_mcp.py">MCP server</a> gives an AI assistant (Claude Desktop or any MCP client) three
-read-only tools over the same data: <code>rule_changes</code>, <code>travel_rules</code> and <code>place_facts</code>. Every
-answer carries the official source and the date we checked it. It needs Python 3.10 or newer. Set it up in three steps:</p>
+<p>Our free <a href="mcp/gentlyyonder_mcp.py">MCP server</a> gives an AI assistant (Claude Desktop or any MCP client) five
+read-only tools over the same data: <code>rule_changes</code>, <code>travel_rules</code>, <code>place_facts</code>,
+<code>japan_stay_rules</code> (every tax and minpaku rule where a guest stays in Japan) and <code>rule_records</code>.
+The last two answer in the <a href="schema/travel-rules/v1/">Gently Yonder Travel Rules Schema</a>, so a program can
+read the answer as well as a person. Every answer carries the official source and the date we checked it. It needs Python 3.10 or newer. Set it up in three steps:</p>
 <ol>
 <li>Download the server (one file) to a folder you will keep, for example your home folder:
 <pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px"><code>curl -o ~/gentlyyonder_mcp.py https://gentlyyonder.com/mcp/gentlyyonder_mcp.py</code></pre>
@@ -135,6 +138,6 @@ function upd(){var v=c.value,k=Math.max(1,Math.min(20,parseInt(n.value||'6',10))
 code.textContent=s;prev.innerHTML='<div data-gy-changes="'+v+'" data-gy-limit="'+k+'"></div>';var e=document.createElement('script');e.src='embed/changes.js?'+Date.now();document.body.appendChild(e);}
 c.onchange=upd;n.onchange=upd;upd();document.getElementById('gy-copy').onclick=function(){try{navigator.clipboard.writeText(code.textContent);document.getElementById('gy-ok').textContent='Copied.';
 if(window.gtag)gtag('event','embed_code_copy',{place:c.value});}catch(e){}};})();</script>
-<script defer src="js/gy-reveal.js?v=9917f4e1"></script>
+<script defer src="js/gy-reveal.js"></script>
 </body>
 </html>

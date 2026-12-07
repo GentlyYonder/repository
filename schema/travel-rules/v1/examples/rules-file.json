@@ -1,0 +1,78 @@
+{
+  "schema": "https://gentlyyonder.com/schema/travel-rules/v1/schema.json",
+  "name": "Example rules file",
+  "version": "2026-12-07",
+  "publisher": {
+    "name": "Your organisation",
+    "url": "https://example.org/"
+  },
+  "license": "CC BY 4.0",
+  "count": 2,
+  "rules": [
+    {
+      "id": "jp.niseko.accommodation-tax",
+      "jurisdiction": {
+        "name": "Japan",
+        "country": "JP",
+        "locality": "Niseko",
+        "within": [
+          "Hokkaido"
+        ]
+      },
+      "topic": "tax",
+      "statement": "Niseko Town's accommodation tax, in force since 1 November 2024, is a tiered fixed amount from ¥100 to ¥2,000 per person per night by room price; for stays from 1 November 2026 it becomes 3% of the room price in total, the town collecting Hokkaido's share within it (ministerial consent 27 March 2026).",
+      "sources": [
+        {
+          "url": "https://www.town.niseko.lg.jp/information/11706",
+          "kind": "official",
+          "title": "Niseko Town: the accommodation tax changes to a rate",
+          "evidence": [
+            "変更は令和8年（2026年）11月1日宿泊分から適用になります",
+            "100円から2,000円までの5段階の定額制で宿泊税が計算される仕組み"
+          ]
+        },
+        {
+          "url": "https://www.soumu.go.jp/main_content/001063500.pdf",
+          "kind": "official",
+          "title": "Ministry of Internal Affairs and Communications: consent to Niseko Town's change (PDF)",
+          "evidence": [
+            "税率 宿泊料金の３％",
+            "令和８年 ３月27 日 総務大臣同意"
+          ]
+        },
+        {
+          "url": "https://www.town.niseko.lg.jp/resources/output/contents/file/release/11706/61613/press_accomTAX.pdf",
+          "kind": "official",
+          "title": "Niseko Town: press release on the change (PDF)"
+        }
+      ],
+      "checked": "2026-12-02",
+      "recheck_days": 60
+    },
+    {
+      "id": "jp.tokyo.str-cap",
+      "jurisdiction": {
+        "name": "Japan",
+        "country": "JP",
+        "locality": "Tokyo"
+      },
+      "topic": "str",
+      "statement": "Under Japan's national Private Lodging Business Act, which applies in Tokyo, a home may be let as private lodging for at most 180 nights a year.",
+      "sources": [
+        {
+          "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/minpaku/law1_en.html",
+          "kind": "official",
+          "title": "MLIT / Japan Tourism Agency: About the Private Lodging Business Act",
+          "evidence": [
+            "Annual provision days shall be a maximum of 180 days (nights)"
+          ]
+        }
+      ],
+      "checked": "2026-12-01",
+      "value": {
+        "text": "180 nights a year (national Act)"
+      },
+      "recheck_days": 90
+    }
+  ]
+}

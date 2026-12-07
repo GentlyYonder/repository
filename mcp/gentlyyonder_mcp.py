@@ -24,7 +24,7 @@ mcp = FastMCP("gentlyyonder")
 
 
 def _get(path: str) -> dict:
-    req = urllib.request.Request(API + path, headers={"User-Agent": "gentlyyonder-mcp/1.0"})
+    req = urllib.request.Request(API + path, headers={"User-Agent": "gentlyyonder-mcp/1.1"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read().decode("utf-8"))
 
@@ -75,6 +75,40 @@ def place_facts(place: str) -> str:
         return "Not covered. Places: " + ", ".join(sorted(idx))
     facts = _get(idx[key].replace(API, ""))["facts"]
     return "\n".join(_fmt(f) for f in facts[:60]) + f"\n({len(facts)} facts; full list {idx[key]})"
+
+
+@mcp.tool()
+def japan_stay_rules(place: str) -> str:
+    """Every tax and minpaku (short-term rental) rule that applies where a guest stays in Japan: the place's own, the
+    prefecture's or city's around it, and Japan's national ones. place: a city, ward, town or prefecture (e.g. Kyoto,
+    Shinjuku, Niseko, Okinawa). Returns a rules file in the Gently Yonder Travel Rules Schema v1 (JSON)."""
+    places = _get("jp/index.json")["places"]
+    q = place.lower().strip().replace(" city", "").replace(" ward", "").replace(" prefecture", "")
+    hit = next((p for p in places if p["place"].lower().split(" (")[0].replace(" city", "").replace(" ward", "")
+                .replace(" prefecture", "") == q), None) or next((p for p in places if q and q in p["place"].lower()), None)
+    if not hit:
+        return "Not covered yet. Places: " + ", ".join(p["place"] for p in places)
+    return json.dumps(_get(hit["url"].replace(API, "")), ensure_ascii=False, indent=1)
+
+
+@mcp.tool()
+def rule_records(place: str, topic: str = "") -> str:
+    """Travel rules for a country or city as records in the Gently Yonder Travel Rules Schema v1 (JSON), each with its
+    official source, verbatim evidence where held and the date checked. topic: tax | entry | customs | driving | pets |
+    visa-long | str (empty = all)."""
+    req = urllib.request.Request("https://gentlyyonder.com/data/travel-rules-v1.json",
+                                 headers={"User-Agent": "gentlyyonder-mcp/1.1"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        doc = json.loads(r.read().decode("utf-8"))
+    q = place.lower().strip()
+    rows = [x for x in doc["rules"] if (not topic or x["topic"] == topic) and q and
+            (q == x["jurisdiction"]["name"].lower() or q == (x["jurisdiction"].get("locality") or "").lower()
+             or q == x["id"].split(".")[1].replace("-", " "))]
+    if not rows:
+        return f"No rules held for {place}{' on ' + topic if topic else ''}."
+    out = {k: doc[k] for k in ("schema", "version", "publisher", "license")}
+    out.update(name=f"Gently Yonder Travel Rules Ledger: {place}", count=len(rows[:40]), rules=rows[:40])
+    return json.dumps(out, ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

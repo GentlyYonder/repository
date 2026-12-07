@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Gently Yonder Travel Rules Schema v1: an open format for travel rules | Gently Yonder</title>
-<meta name="description" content="Gently Yonder Travel Rules Schema v1: an open JSON format for travel rules (taxes, entry, customs, driving, pets, long-stay visas, short-term rentals), each with its official source, verbatim evidence and check date. 1,975 rules published." />
+<meta name="description" content="Gently Yonder Travel Rules Schema v1: an open JSON format for travel rules (taxes, entry, customs, driving, pets, long-stay visas, short-term rentals), each with its official source, verbatim evidence and check date. 1,969 rules published." />
 <link rel="canonical" href="https://gentlyyonder.com/schema/travel-rules/v1/" />
 <meta name="robots" content="index, follow" />
 <meta property="og:title" content="Gently Yonder Travel Rules Schema v1" />
-<meta property="og:description" content="Gently Yonder Travel Rules Schema v1: an open JSON format for travel rules (taxes, entry, customs, driving, pets, long-stay visas, short-term rentals), each with its official source, verbatim evidence and check date. 1,975 rules published." />
+<meta property="og:description" content="Gently Yonder Travel Rules Schema v1: an open JSON format for travel rules (taxes, entry, customs, driving, pets, long-stay visas, short-term rentals), each with its official source, verbatim evidence and check date. 1,969 rules published." />
 <meta property="og:url" content="https://gentlyyonder.com/schema/travel-rules/v1/" />
-<link rel="stylesheet" href="../../../style-v2.css?v=9bcfa419" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Gently Yonder Travel Rules Schema v1", "url": "https://gentlyyonder.com/schema/travel-rules/v1/", "version": "1.0.0", "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com/"}, "about": {"@type": "Dataset", "name": "Gently Yonder Travel Rules Ledger", "url": "https://gentlyyonder.com/open-data.html"}}</script>
+<link rel="stylesheet" href="../../../style-v2.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Gently Yonder Travel Rules Schema v1", "url": "https://gentlyyonder.com/schema/travel-rules/v1/", "version": "1.1.0", "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com/"}, "about": {"@type": "Dataset", "name": "Gently Yonder Travel Rules Ledger", "url": "https://gentlyyonder.com/open-data.html"}}</script>
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -37,7 +37,7 @@
 <body>
 <!-- BEGIN global-nav (managed by add_global_nav.py) -->
 <a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root="../../../"><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="../../../index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="../../../stay/index.html">Stay</a><a href="../../../flights/index.html">Flights</a><a href="../../../trains/index.html">Trains</a><a href="../../../tours/index.html">Tours</a><a href="../../../things-to-do/index.html">Things to do</a><a href="../../../getting-around/index.html">Car hire &amp; transfers</a><a href="../../../articles/best-travel-insurance-2026.html">Insurance</a><a href="../../../cruises/index.html">Cruises</a><a href="../../../articles/best-travel-esim-2026.html">eSIM</a><a href="../../../all-guides.html">Trip ideas</a><a href="../../../globe.html">Map</a><a href="../../../food/index.html">Food &amp; drink</a><a href="../../../tools/index.html">Tools</a><a href="../../../field-notes.html">Field notes</a><a href="../../../ready-score-pro.html">Pro</a></div><form action="../../../search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
-<script defer="" src="../../../js/gy-search.js?v=9f35cd78"></script>
+<script defer="" src="../../../js/gy-search.js"></script>
 <!-- END global-nav -->
 <header class="hero article-hero">
 <p class="label">Open standard</p>
@@ -48,12 +48,15 @@
 <p class="article-lede">The Gently Yonder Travel Rules Schema is the open format behind the Gently Yonder Travel Rules Ledger. Each record is one
 rule a visitor must know (a tax, an entry condition, a customs allowance, a driving or pet rule, a long-stay visa
 requirement or a short-term rental rule), stated in one sentence, tied to the official page it rests on, with a
-verbatim quote from that page and the date it was last checked. Version 1.0.0, published 07 December 2026.</p>
+verbatim quote from that page and the date it was last checked. Version 1.1.0, published 07 December 2026.</p>
 <h2>Files</h2>
 <ul>
 <li><a href="schema.json">schema.json</a>: the JSON Schema (draft 2020-12) for a rules file and for one rule.</li>
-<li><a href="../../../data/travel-rules-v1.json">travel-rules-v1.json</a>: all 1,975 rules in the Gently Yonder Travel
+<li><a href="../../../data/travel-rules-v1.json">travel-rules-v1.json</a>: all 1,969 rules in the Gently Yonder Travel
 Rules Ledger for 97 countries and cities, exported in this format and validated against the schema.</li>
+<li><a href="examples/rules-file.json">examples/rules-file.json</a>: a small rules file to copy when you publish your own.</li>
+<li><a href="../../../api/v1/jp/index.json">/api/v1/jp/</a>: the <a href="../../../japan-rules-api.html">Gently Yonder Japan Rules API</a>, one rules file per place in Japan, with every layer of tax and minpaku rule that applies there.</li>
+<li>Versions: 1.1.0 (7 December 2026) adds the optional <code>jurisdiction.locality</code> and <code>jurisdiction.within</code>; files valid under 1.0.0 stay valid.</li>
 <li>Licence: CC BY 4.0. Credit "Gently Yonder Travel Rules Ledger" with a link to <a href="../../../open-data.html">the open data page</a>.</li>
 </ul>
 <h2>One rule</h2>
@@ -61,7 +64,7 @@ Rules Ledger for 97 countries and cities, exported in this format and validated 
 <thead><tr><th>Field</th><th>Required</th><th>Meaning</th></tr></thead>
 <tbody>
 <tr><td data-label="Field"><code>id</code></td><td data-label="Required">yes</td><td data-label="Meaning">Stable identifier: country or area code, then topic or place, then a slug.</td></tr>
-<tr><td data-label="Field"><code>jurisdiction</code></td><td data-label="Required">yes</td><td data-label="Meaning">Where the rule applies: a name, and the ISO 3166-1 country code (EU for European Union rules).</td></tr>
+<tr><td data-label="Field"><code>jurisdiction</code></td><td data-label="Required">yes</td><td data-label="Meaning">Where the rule applies: a name, and the ISO 3166-1 country code (EU for European Union rules). Since 1.1 it may also name a <code>locality</code> (the city, ward, town or prefecture that sets the rule) and <code>within</code> (the larger localities it sits in, nearest first), so one address can collect every layer of tax that applies.</td></tr>
 <tr><td data-label="Field"><code>topic</code></td><td data-label="Required">yes</td><td data-label="Meaning">One of the seven topics below.</td></tr>
 <tr><td data-label="Field"><code>statement</code></td><td data-label="Required">yes</td><td data-label="Meaning">The rule in one plain sentence that says only what the source says.</td></tr>
 <tr><td data-label="Field"><code>value</code></td><td data-label="Required">no</td><td data-label="Meaning">Structured figures where held: amounts, rates, currencies, thresholds, dates.</td></tr>
@@ -71,9 +74,9 @@ Rules Ledger for 97 countries and cities, exported in this format and validated 
 <tr><td data-label="Field"><code>recheck_days</code></td><td data-label="Required">no</td><td data-label="Meaning">How often the rule should be confirmed again.</td></tr>
 </tbody></table></div>
 <h2>Topics</h2>
-<div class="table-scroll"><table class="gy-stack">
+<div class="table-scroll"><table>
 <thead><tr><th>Topic</th><th>Covers</th><th>Rules now</th></tr></thead>
-<tbody><tr><td data-label="Topic"><code>customs</code></td><td data-label="Covers">Duty-free allowances and cash declaration thresholds for arriving travellers.</td><td data-label="Rules now">228</td></tr><tr><td data-label="Topic"><code>driving</code></td><td data-label="Covers">Whether a visitor's licence is accepted and when an International Driving Permit is required.</td><td data-label="Rules now">155</td></tr><tr><td data-label="Topic"><code>entry</code></td><td data-label="Covers">Visas, electronic travel authorisations, entry/exit systems and conditions such as mandatory insurance.</td><td data-label="Rules now">421</td></tr><tr><td data-label="Topic"><code>pets</code></td><td data-label="Covers">Rules for bringing a pet into the jurisdiction: microchip, vaccination, permits, waiting periods.</td><td data-label="Rules now">158</td></tr><tr><td data-label="Topic"><code>str</code></td><td data-label="Covers">Short-term rental rules: registration, night caps, zoning and the taxes hosts must collect.</td><td data-label="Rules now">137</td></tr><tr><td data-label="Topic"><code>tax</code></td><td data-label="Covers">Taxes and levies a visitor pays: tourist, accommodation, departure, city and bathing taxes.</td><td data-label="Rules now">553</td></tr><tr><td data-label="Topic"><code>visa-long</code></td><td data-label="Covers">Long-stay routes: digital nomad, working holiday and student visas and their requirements.</td><td data-label="Rules now">323</td></tr></tbody></table></div>
+<tbody><tr><td><code>customs</code></td><td>Duty-free allowances and cash declaration thresholds for arriving travellers.</td><td>228</td></tr><tr><td><code>driving</code></td><td>Whether a visitor&#x27;s licence is accepted and when an International Driving Permit is required.</td><td>155</td></tr><tr><td><code>entry</code></td><td>Visas, electronic travel authorisations, entry/exit systems and conditions such as mandatory insurance.</td><td>421</td></tr><tr><td><code>pets</code></td><td>Rules for bringing a pet into the jurisdiction: microchip, vaccination, permits, waiting periods.</td><td>158</td></tr><tr><td><code>str</code></td><td>Short-term rental rules: registration, night caps, zoning and the taxes hosts must collect.</td><td>137</td></tr><tr><td><code>tax</code></td><td>Taxes and levies a visitor pays: tourist, accommodation, departure, city and bathing taxes.</td><td>547</td></tr><tr><td><code>visa-long</code></td><td>Long-stay routes: digital nomad, working holiday and student visas and their requirements.</td><td>323</td></tr></tbody></table></div>
 <h2>Example</h2>
 <pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82rem">{
   &quot;id&quot;: &quot;fr.paris.tourist-tax-2026&quot;,

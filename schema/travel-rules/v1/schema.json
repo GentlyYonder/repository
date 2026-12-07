@@ -79,6 +79,17 @@
        ],
        "pattern": "^[A-Z]{2}$",
        "description": "ISO 3166-1 alpha-2 code, or EU for European Union rules."
+      },
+      "locality": {
+       "type": "string",
+       "description": "Optional (1.1): the city, ward, town or prefecture that sets the rule, when it is narrower than the country."
+      },
+      "within": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       },
+       "description": "Optional (1.1): the larger localities it sits in, nearest first (a Tokyo ward is within Tokyo), so a lookup can collect every layer that applies at one address."
       }
      },
      "additionalProperties": false
