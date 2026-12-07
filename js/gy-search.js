@@ -66,7 +66,7 @@
     klook:    'https://klook.tpx.lu/TgR5Suzs',
     kkday:    'https://kkday.tpx.lu/99SKEU6d',
     airalo:   'https://airalo.tpx.lu/ctddHmQY',
-    ekta:     'https://ektatraveling.tpx.lu/LXmPxVUQ',
+    ekta:     'https://safetywing.com/nomad-insurance?referenceID=26539242&campaign=gently-yonder&utm_campaign=gently-yonder&utm_source=26539242&utm_medium=Ambassador',
     aviasales:'https://aviasales.tpx.lu/dESAKheX'
   };
   var REL = 'rel="nofollow sponsored noopener" target="_blank"';
@@ -269,7 +269,7 @@
       (name ? ' in ' + esc(name) : '') + ' on Klook &rarr;</a></li>');
     links.push('<li><a href="' + AFFILIATE.kkday + '" ' + REL + '>Cross-check prices on KKday &rarr;</a></li>');
     links.push('<li><a href="' + AFFILIATE.airalo + '" ' + REL + '>Travel eSIM for your trip &rarr;</a></li>');
-    links.push('<li><a href="' + AFFILIATE.ekta + '" ' + REL + '>Compare travel insurance &rarr;</a></li>');
+    links.push('<li><a href="' + AFFILIATE.ekta + '" ' + REL + '>Check SafetyWing travel medical insurance &rarr;</a></li>');
     links.push('<li><a href="' + AFFILIATE.aviasales + '" ' + REL + '>Check current flight fares &rarr;</a></li>');
 
     parts.push(

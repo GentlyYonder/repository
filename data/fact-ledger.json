@@ -3,7 +3,7 @@
  "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5806,
+ "count": 5849,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -13812,6 +13812,42 @@
    "pages": []
   },
   {
+   "id": "cr.customs.alcohol-tobacco",
+   "place": "Costa Rica",
+   "topic": "customs",
+   "claim": "Costa Rica's customs guide (AduanaFácil, Ministry of Hacienda) lists as baggage, per traveller of adult age, 500 grams of manufactured tobacco and five litres of wine, spirits or liquor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://aduanafacil.hacienda.go.cr/aduanafacil/operaciones/8234ED55-97C2-41B0-A4B8-7EE424194A93",
+     "title": "Costa Rica Ministerio de Hacienda AduanaFácil: Viajando con equipaje",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 14,
+   "note": "AduanaFacil refuses scripted fetches; quote copied from the live page 2026-12-07, recheck by hand",
+   "pages": []
+  },
+  {
+   "id": "cr.customs.cash-10000",
+   "place": "Costa Rica",
+   "topic": "customs",
+   "claim": "Costa Rica's customs guide says a traveller must declare if carrying an amount above $10,000.00 for review and control.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://aduanafacil.hacienda.go.cr/aduanafacil/operaciones/8234ED55-97C2-41B0-A4B8-7EE424194A93",
+     "title": "Costa Rica Ministerio de Hacienda AduanaFácil: Viajando con equipaje",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 14,
+   "note": "AduanaFacil refuses scripted fetches; quote copied from the live page 2026-12-07, recheck by hand",
+   "pages": []
+  },
+  {
    "id": "hr.dubrovnik.tourist-tax-2026",
    "place": "Croatia",
    "topic": "tax",
@@ -15175,6 +15211,24 @@
     }
    ],
    "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cu.entry.insurance-proof",
+   "place": "Cuba",
+   "topic": "entry",
+   "claim": "The Government of Canada's travel advice for Cuba says you must be able to show proof of medical insurance upon entry to Cuba, and that if you do not have proof or it does not satisfy the Cuban immigration authorities, you may have to obtain health insurance from a Cuban insurance company upon arrival, which may have limited coverage.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://travel.gc.ca/destinations/cuba",
+     "title": "Government of Canada: Travel advice, Cuba",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -18111,6 +18165,42 @@
     }
    ],
    "checked": "2026-12-04",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dm.customs.cash-10000",
+   "place": "Dominica",
+   "topic": "customs",
+   "claim": "The Dominica landing card (ED card) asks whether you are carrying currency or monetary instruments over USD $10,000 or the equivalent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://edcard.dominica.gov.dm/EDCard_arr/Create",
+     "title": "Government of Dominica: ED card landing card customs declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dm.driving.overseas-licence-3months",
+   "place": "Dominica",
+   "topic": "driving",
+   "claim": "Government of Dominica's returning-residents manual says people without a Dominican licence may drive on a valid overseas licence for up to three months with a Traffic Department permit, available at ports of entry on arrival (2011 document).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dominica.gov.dm/images/docs/services/returning_residents_information_manual_2011.pdf",
+     "title": "Government of Dominica: Returning Residents Information Manual 2011",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -73835,6 +73925,66 @@
    ]
   },
   {
+   "id": "nl.ams.heineken.refunds",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "Heineken Experience tickets bought from the Experience are non-refundable; the tour can be rescheduled up to one hour before it starts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.heinekenexperience.com/en/rescheduling-and-refund",
+     "title": "Rescheduling and refund",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-heineken-experience-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.ams.heineken.age18",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "Legal drinking age is 18; children are not allowed into the Heineken Experience and staff may ask for photo ID.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.heinekenexperience.com/en/faqs",
+     "title": "Heineken Experience FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-heineken-experience-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.ams.heineken.price-from",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "On 7 Dec 2026 the FAQ listed the standard tour from €24.95, tour plus rooftop €29.95 and the VIP tour €65.00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.heinekenexperience.com/en/faqs",
+     "title": "Heineken Experience FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-heineken-experience-tickets.html"
+   ]
+  },
+  {
    "id": "nz.gst.rate",
    "place": "New Zealand",
    "topic": "tax",
@@ -94377,6 +94527,186 @@
    ]
   },
   {
+   "id": "th.chiangmai.elephant.gyg-livinggreen",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide Living Green half-day, 27 Dec 2026, EUR 39 per adult (EUR 43 struck through), 7 hours, free cancellation up to 24 hours ahead, 4.7 from 221 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/chiang-mai-l271/from-chiang-mai-living-green-elephant-sanctuary-tour-t913129/",
+     "title": "GetYourGuide: From Chiang Mai: Living Green Elephant Sanctuary Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-chiang-mai-elephant-sanctuary-tour.html"
+   ]
+  },
+  {
+   "id": "th.chiangmai.elephant.gyg-lanna",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide small-group Lanna Kingdom half-day, 27 Dec 2026, from EUR 65 per adult, limited to 10 participants, 4.9 from 1,626 reviews, children under 9 at 50% discount.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/chiang-mai-l271/ethical-choice-half-day-at-elephant-sanctuary-in-chiang-mai-t121815/",
+     "title": "GetYourGuide: Chiang Mai: Small-Group Ethical Elephant Sanctuary Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-chiang-mai-elephant-sanctuary-tour.html"
+   ]
+  },
+  {
+   "id": "th.chiangmai.elephant.kkday-lanna",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "KKday Lanna Elephant Sanctuary half-day, 27 Dec 2026, EUR 26.99 per adult (KKday Exclusive package), free cancellation up to 2 days ahead, Mandarin guide by default with English on request.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/286006",
+     "title": "KKday: Lanna Elephant Sanctuary Half-Day Tour from Chiang Mai",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-chiang-mai-elephant-sanctuary-tour.html"
+   ]
+  },
+  {
+   "id": "th.bkk-cnx.12go-train13",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 2 Feb 2027: Train 13, 2nd Class Sleeper AC, Krung Thep Aphiwat 20:05 to Chiang Mai 08:45 (12h 40m), JPY 5,333 per adult taxes included. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH0CgB0004007t00c03BNR3q/2027-02-02-20-05-00",
+     "title": "12Go: Train 13 Bangkok to Chiang Mai",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bangkok-to-chiang-mai-sleeper-train.html"
+   ]
+  },
+  {
+   "id": "th.bkk-cnx.12go-train9",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 2 Feb 2027: Train 9, 2nd Class Sleeper AC, 18:40 to 07:15 (12h 35m), JPY 6,325 per adult taxes included. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH0CgB0004007t00c01hdkRw/2027-02-02-18-40-00",
+     "title": "12Go: Train 9 Bangkok to Chiang Mai",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bangkok-to-chiang-mai-sleeper-train.html"
+   ]
+  },
+  {
+   "id": "th.bkk-cnx.12go-train7",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 2 Feb 2027: Train 7, 2nd Class AC seats only, 07:30 to 17:50 (10h 20m), JPY 4,056 per adult taxes included. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH0CgB0004007t00e02CsiAv/2027-02-02-07-30-00",
+     "title": "12Go: Train 7 Bangkok to Chiang Mai",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bangkok-to-chiang-mai-sleeper-train.html"
+   ]
+  },
+  {
+   "id": "th.bkk-cnx.12go-27dec-notbookable",
+   "place": "Thailand",
+   "topic": "transport",
+   "claim": "12Go results for 27 Dec 2026 showed Trains 9 (18:40), 7 (07:30) and 13 (20:05) as 'This trip is not bookable'; Class 3 Fan seats on Trains 51 and 109 from Don Mueang were bookable. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/train/bangkok/chiang-mai?date=2026-12-27&vehclasses_tab=train",
+     "title": "12Go: Bangkok to Chiang Mai trains, 27 Dec 2026",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bangkok-to-chiang-mai-sleeper-train.html"
+   ]
+  },
+  {
+   "id": "th.bkk-cnx.12go-14jan-109",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go results for 14 Jan 2027: Train 109, 14:15 to 04:00, 2nd Class Sleeper AC JPY 4,056 per adult; Train 13 Class 3 Fan JPY 1,762; Train 109 2nd Class Fan seats only JPY 2,205. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/train/bangkok/chiang-mai?date=2027-01-14&vehclasses_tab=train",
+     "title": "12Go: Bangkok to Chiang Mai trains, 14 Jan 2027",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bangkok-to-chiang-mai-sleeper-train.html"
+   ]
+  },
+  {
+   "id": "th.bkk-cnx.12go-reviews",
+   "place": "Thailand",
+   "topic": "stat",
+   "claim": "12Go route page shows 4.4 stars from 15,313 reviews across all classes; recent sleeper reviews mention small beds and bright lights, cold air conditioning, an unclean toilet. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/train/bangkok/chiang-mai?date=2027-02-02&vehclasses_tab=train",
+     "title": "12Go: Bangkok to Chiang Mai trains",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bangkok-to-chiang-mai-sleeper-train.html"
+   ]
+  },
+  {
    "id": "tr.accommodation-tax-rate",
    "place": "Türkiye",
    "topic": "tax",
@@ -97672,6 +98002,146 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-atlantis-aquaventure-tickets.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.tiqets-creek",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "Tiqets Dubai Creek Dhow Cruise with Dinner (Rayna Tourism): from GBP 13.62 with 27 Dec 2026 selected; 4.4 from 132 reviews; departs 20:30; free cancellation and rescheduling until 72 hours before; wheelchair accessible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-creek-dhow-cruise-dinner-p1039135/",
+     "title": "Tiqets: Dubai Creek Dhow Cruise with Dinner",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.gyg-creek-or-marina",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "GetYourGuide t630102 Dhow Dinner Cruise on Creek or Marina, EUR 30 with 27 Dec 2026 selected; 3.8 from 134 reviews; 1.5 hours; free cancellation 24 hours; not suitable for wheelchair users.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dubai-l173/dubai-dhow-cruise-buffet-dinner-live-entertainment-show-t630102/",
+     "title": "GetYourGuide: Dubai: Dhow Dinner Cruise on Creek or Marina with Live Shows",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.gyg-marina-wooden",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "GetYourGuide t1504104 Marina wooden dhow with Tanoura dance, EUR 26 (struck 44) with 27 Dec 2026 selected; 3.4 from 15 reviews; hotel transfers not included; departs 20:30 from Dubai Harbour Gate 3.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dubai-l173/dubai-marina-dhow-dinner-cruise-with-live-show-t1504104/",
+     "title": "GetYourGuide: Dubai Marina: Wooden Dhow Dinner Cruise with Tanoura Dance",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.gyg-catamaran",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "GetYourGuide t909954 Dubai Marina luxury dinner cruise (modern catamaran): from EUR 39 (struck 59) on the dhow-cruise category card with 27 Dec 2026 selected; 4.4 from about 1,170 reviews; wheelchair accessible; free cancellation 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dubai-l173/dubai-marina-luxury-dinner-cruise-with-buffet-and-live-ente-t909954/",
+     "title": "GetYourGuide: Dubai Marina: Luxury Dinner Cruise with Buffet and Live Entertainment",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.kkday-alexandra",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "KKday 120520 Alexandra Dhow Dinner Cruise in Dubai Marina: EUR 52.79 adult on 27 Dec 2026 (EUR 49.02 on 7 Dec), 21:00 session; free cancellation up to 2 days; instant confirmation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/120520",
+     "title": "KKday: Alexandra Dhow Dinner Cruise in Dubai Marina",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.kkday-creek",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "KKday 117222 Dubai Creek Dhow Dinner Cruise: from EUR 51 without transfer on 27 Dec 2026, 20:00 session; transfer option EUR 69 with minimum 2 adults; free cancellation up to 2 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/117222",
+     "title": "KKday: Dubai Creek Dhow Dinner Cruise",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
+   ]
+  },
+  {
+   "id": "ae.dubai.dhow.gyg-marina-soft-drinks",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "GetYourGuide t622139 Scenic Dhow Cruise, Marina (Dream Sea Lounge), EUR 32 with 27 Dec 2026 selected; 3.9 from 712 reviews; boarding 19:45, departure 20:30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dubai-l173/dubai-dhow-kreuzfahrt-mit-buffet-dinner-und-live-shows-t622139/",
+     "title": "GetYourGuide: Dubai: Scenic Dhow Cruise with Buffet Dinner and Live Shows",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-dhow-cruise.html"
    ]
   },
   {
@@ -105426,6 +105896,226 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "uk.edinburgh.lochness.kkday-582375",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "KKday 582375 (Hairy Coo tour) 30 Dec 2026 one adult GBP 66, 07:45 session; free cancellation up to 2 days ahead; instant confirmation; groups over 8 not allowed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/582375",
+     "title": "KKday: From Edinburgh: Loch Ness, Glencoe & Scottish Highlands Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-loch-ness-tour.html"
+   ]
+  },
+  {
+   "id": "uk.lon.bigbus.activation",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "A Big Bus digital ticket must be activated in the app on the travel date; the 24/48-hour countdown starts on activation and cannot be paused or cancelled.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/london/terms-and-conditions",
+     "title": "Terms & Conditions | London | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-london-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "uk.lon.bigbus.confirmation-not-ticket",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The booking confirmation email is not a valid ticket; add the booking to the app with the booking reference.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/london/terms-and-conditions",
+     "title": "Terms & Conditions | London | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-london-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "uk.lon.bigbus.ticket-agents",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Queries and refunds for tickets bought from a Big Bus ticket agent go to that agent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/london/terms-and-conditions",
+     "title": "Terms & Conditions | London | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-london-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "uk.lon.bigbus.non-transferable",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Big Bus tickets are non-transferable and may not be resold; the card used may be asked for; paper ticket available on request.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/london/terms-and-conditions",
+     "title": "Terms & Conditions | London | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-london-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "uk.lon.bigbus.closed-top",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Big Bus may run closed-top buses, especially in bad weather; upper-deck passengers must stay seated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/london/terms-and-conditions",
+     "title": "Terms & Conditions | London | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-london-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "uk.lon.bigbus.routes-hours",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "On 7 Dec 2026 the Big Bus London page listed Red route 08:42-16:42 every 15-30 minutes and Blue route 11:04-17:21 every 30 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/london/london-bus-tours",
+     "title": "London Bus Tours | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-london-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "uk.lon.abbey.prices",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Abbey price list: adults £32, adults 65+ £29, students £29, children 6-17 £14, children 0-5 free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.westminster-abbey.org/visit-us/opening-times-and-prices",
+     "title": "Opening times and prices | Westminster Abbey",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-westminster-abbey-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.lon.abbey.timed-ticket",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "Online tickets are valid only for the date and time specified; single entry; entry via the North Door only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.westminster-abbey.org/footer/index?pf=terms",
+     "title": "Westminster Abbey online ticket terms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-westminster-abbey-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.lon.abbey.resale-refund",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "Online tickets cannot be resold, exchanged or refunded; reschedule within 12 months for illness; closure extension up to 6 months. No authorised-seller list or reseller-voiding clause found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.westminster-abbey.org/footer/index?pf=terms",
+     "title": "Westminster Abbey online ticket terms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-westminster-abbey-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.lon.abbey.third-party-upgrade",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "Tickets bought via third parties cannot be upgraded to the annual pass; the multimedia guide is included in admission.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.westminster-abbey.org/visit-us/opening-times-and-prices",
+     "title": "Opening times and prices | Westminster Abbey",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-westminster-abbey-tickets.html"
+   ]
   },
   {
    "id": "uy.nomad.length",
@@ -121011,6 +121701,166 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-seaworld-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.bigbus.activation",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "A Big Bus digital ticket must be activated in the app on the travel date; the 24/48/72-hour countdown starts on activation and cannot be paused or cancelled.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/new-york/terms-and-conditions",
+     "title": "Terms & Conditions | New York | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.bigbus.confirmation-not-ticket",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The booking confirmation email is not a valid ticket; add the booking to the app with the booking reference.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/new-york/terms-and-conditions",
+     "title": "Terms & Conditions | New York | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.bigbus.ticket-agents",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Queries and refunds for tickets bought from a Big Bus ticket agent go to that agent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/new-york/terms-and-conditions",
+     "title": "Terms & Conditions | New York | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.bigbus.non-transferable",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Big Bus tickets are non-transferable and may not be resold; the card used may be asked for; a paper ticket may be issued before activation; closed-top buses may run.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/new-york/terms-and-conditions",
+     "title": "Terms & Conditions | New York | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.bigbus.price-from",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On 7 Dec 2026 Big Bus New York listed adult tickets from $49.00 (3-hour), $62.00 (24-hour Discover) and $83.00 (48-hour Essential with Night Tour).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/new-york/new-york-bus-tours",
+     "title": "Big Bus Tours New York | New York Open-Top Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.bigbus.routes",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Big Bus New York Downtown Loop (red) runs 9:00am-4:30pm every 30 minutes with 13 stops; Uptown Loop (blue) runs 10:00am-4:00pm every 60 minutes with 7 stops.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/new-york/new-york-bus-tours",
+     "title": "Big Bus Tours New York | New York Open-Top Bus Tours",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.gyg.bigbus-prices",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On 7 Dec 2026 GetYourGuide showed Big Bus New York for 30 Dec 2026 (1 adult, USD): 3-hour $49.00, 24-hour $62.00, 48-hour + Night Tour $83.00, 48-hour + Night Tour + cruise $99.00, 72-hour $109.00, each with free cancellation until Dec 29.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/new-york-hop-on-hop-off-sightseeing-tour-by-open-top-bus-t52377/",
+     "title": "GetYourGuide: New York: Hop-on Hop-off Sightseeing Tour by Open-top Bus",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.topview.third-party",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "TopView cannot change or reschedule tickets bought through Viator, GetYourGuide or other resellers; those requests go to the seller.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://topviewsightseeing.zendesk.com/hc/en-us/articles/55149910019867-Third-Party-Tickets-Changes-Rescheduling-and-Refunds",
+     "title": "Third-Party Tickets: Changes, Rescheduling, and Refunds - TopView Sightseeing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
    ]
   },
   {
