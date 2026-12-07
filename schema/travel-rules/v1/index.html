@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gently Yonder Travel Rules Schema v1: an open format for travel rules | Gently Yonder</title>
+<meta name="description" content="Gently Yonder Travel Rules Schema v1: an open JSON format for travel rules (taxes, entry, customs, driving, pets, long-stay visas, short-term rentals), each with its official source, verbatim evidence and check date. 1,975 rules published." />
+<link rel="canonical" href="https://gentlyyonder.com/schema/travel-rules/v1/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:title" content="Gently Yonder Travel Rules Schema v1" />
+<meta property="og:description" content="Gently Yonder Travel Rules Schema v1: an open JSON format for travel rules (taxes, entry, customs, driving, pets, long-stay visas, short-term rentals), each with its official source, verbatim evidence and check date. 1,975 rules published." />
+<meta property="og:url" content="https://gentlyyonder.com/schema/travel-rules/v1/" />
+<link rel="stylesheet" href="../../../style-v2.css?v=9bcfa419" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Gently Yonder Travel Rules Schema v1", "url": "https://gentlyyonder.com/schema/travel-rules/v1/", "version": "1.0.0", "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com/"}, "about": {"@type": "Dataset", "name": "Gently Yonder Travel Rules Ledger", "url": "https://gentlyyonder.com/open-data.html"}}</script>
+<!-- BEGIN GA4 (managed by add_ga4.py) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gyCfg = { anonymize_ip: true };
+  try {
+    if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
+    if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
+    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+  } catch (e) {}
+  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+</script>
+<!-- END GA4 -->
+<!-- BEGIN favicon (managed by add_favicon.py) -->
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- END favicon -->
+</head>
+<body>
+<!-- BEGIN global-nav (managed by add_global_nav.py) -->
+<a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root="../../../"><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="../../../index.html">Gently Yonder</a><div class="gy-topnav-links"><a href="../../../stay/index.html">Stay</a><a href="../../../flights/index.html">Flights</a><a href="../../../trains/index.html">Trains</a><a href="../../../tours/index.html">Tours</a><a href="../../../things-to-do/index.html">Things to do</a><a href="../../../getting-around/index.html">Car hire &amp; transfers</a><a href="../../../articles/best-travel-insurance-2026.html">Insurance</a><a href="../../../cruises/index.html">Cruises</a><a href="../../../articles/best-travel-esim-2026.html">eSIM</a><a href="../../../all-guides.html">Trip ideas</a><a href="../../../globe.html">Map</a><a href="../../../food/index.html">Food &amp; drink</a><a href="../../../tools/index.html">Tools</a><a href="../../../field-notes.html">Field notes</a><a href="../../../ready-score-pro.html">Pro</a></div><form action="../../../search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
+<script defer="" src="../../../js/gy-search.js?v=9f35cd78"></script>
+<!-- END global-nav -->
+<header class="hero article-hero">
+<p class="label">Open standard</p>
+<h1>Gently Yonder Travel Rules Schema v1</h1>
+</header>
+<main id="main">
+<section class="article">
+<p class="article-lede">The Gently Yonder Travel Rules Schema is the open format behind the Gently Yonder Travel Rules Ledger. Each record is one
+rule a visitor must know (a tax, an entry condition, a customs allowance, a driving or pet rule, a long-stay visa
+requirement or a short-term rental rule), stated in one sentence, tied to the official page it rests on, with a
+verbatim quote from that page and the date it was last checked. Version 1.0.0, published 07 December 2026.</p>
+<h2>Files</h2>
+<ul>
+<li><a href="schema.json">schema.json</a>: the JSON Schema (draft 2020-12) for a rules file and for one rule.</li>
+<li><a href="../../../data/travel-rules-v1.json">travel-rules-v1.json</a>: all 1,975 rules in the Gently Yonder Travel
+Rules Ledger for 97 countries and cities, exported in this format and validated against the schema.</li>
+<li>Licence: CC BY 4.0. Credit "Gently Yonder Travel Rules Ledger" with a link to <a href="../../../open-data.html">the open data page</a>.</li>
+</ul>
+<h2>One rule</h2>
+<div class="table-scroll"><table class="gy-stack">
+<thead><tr><th>Field</th><th>Required</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td data-label="Field"><code>id</code></td><td data-label="Required">yes</td><td data-label="Meaning">Stable identifier: country or area code, then topic or place, then a slug.</td></tr>
+<tr><td data-label="Field"><code>jurisdiction</code></td><td data-label="Required">yes</td><td data-label="Meaning">Where the rule applies: a name, and the ISO 3166-1 country code (EU for European Union rules).</td></tr>
+<tr><td data-label="Field"><code>topic</code></td><td data-label="Required">yes</td><td data-label="Meaning">One of the seven topics below.</td></tr>
+<tr><td data-label="Field"><code>statement</code></td><td data-label="Required">yes</td><td data-label="Meaning">The rule in one plain sentence that says only what the source says.</td></tr>
+<tr><td data-label="Field"><code>value</code></td><td data-label="Required">no</td><td data-label="Meaning">Structured figures where held: amounts, rates, currencies, thresholds, dates.</td></tr>
+<tr><td data-label="Field"><code>effective</code></td><td data-label="Required">no</td><td data-label="Meaning">The date the rule starts (and ends, if known).</td></tr>
+<tr><td data-label="Field"><code>sources</code></td><td data-label="Required">yes</td><td data-label="Meaning">Each with its URL, its kind (official, operator or secondary) and a verbatim evidence quote.</td></tr>
+<tr><td data-label="Field"><code>checked</code></td><td data-label="Required">yes</td><td data-label="Meaning">The date someone last confirmed the rule against its source.</td></tr>
+<tr><td data-label="Field"><code>recheck_days</code></td><td data-label="Required">no</td><td data-label="Meaning">How often the rule should be confirmed again.</td></tr>
+</tbody></table></div>
+<h2>Topics</h2>
+<div class="table-scroll"><table class="gy-stack">
+<thead><tr><th>Topic</th><th>Covers</th><th>Rules now</th></tr></thead>
+<tbody><tr><td data-label="Topic"><code>customs</code></td><td data-label="Covers">Duty-free allowances and cash declaration thresholds for arriving travellers.</td><td data-label="Rules now">228</td></tr><tr><td data-label="Topic"><code>driving</code></td><td data-label="Covers">Whether a visitor's licence is accepted and when an International Driving Permit is required.</td><td data-label="Rules now">155</td></tr><tr><td data-label="Topic"><code>entry</code></td><td data-label="Covers">Visas, electronic travel authorisations, entry/exit systems and conditions such as mandatory insurance.</td><td data-label="Rules now">421</td></tr><tr><td data-label="Topic"><code>pets</code></td><td data-label="Covers">Rules for bringing a pet into the jurisdiction: microchip, vaccination, permits, waiting periods.</td><td data-label="Rules now">158</td></tr><tr><td data-label="Topic"><code>str</code></td><td data-label="Covers">Short-term rental rules: registration, night caps, zoning and the taxes hosts must collect.</td><td data-label="Rules now">137</td></tr><tr><td data-label="Topic"><code>tax</code></td><td data-label="Covers">Taxes and levies a visitor pays: tourist, accommodation, departure, city and bathing taxes.</td><td data-label="Rules now">553</td></tr><tr><td data-label="Topic"><code>visa-long</code></td><td data-label="Covers">Long-stay routes: digital nomad, working holiday and student visas and their requirements.</td><td data-label="Rules now">323</td></tr></tbody></table></div>
+<h2>Example</h2>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82rem">{
+  &quot;id&quot;: &quot;fr.paris.tourist-tax-2026&quot;,
+  &quot;jurisdiction&quot;: {
+    &quot;name&quot;: &quot;France&quot;,
+    &quot;country&quot;: &quot;FR&quot;
+  },
+  &quot;topic&quot;: &quot;tax&quot;,
+  &quot;statement&quot;: &quot;From 1 January 2026 Paris&#x27;s taxe de séjour, all shares included, is per person per night: €15.93 at palaces, €11.70 at five-star, €8.45 at four-star, €5.53 at three-star, €3.25 at two-star and €2.60 at one-star hotels, B&amp;Bs and hostels; unclassified lodging pays 5% of the per-person price, capped at €15.93; minors are exempt.&quot;,
+  &quot;sources&quot;: [
+    {
+      &quot;url&quot;: &quot;https://files.parisjetaime.com/pro/taxe-de-sejour-paris-2026.pdf&quot;,
+      &quot;kind&quot;: &quot;official&quot;,
+      &quot;title&quot;: &quot;City of Paris: tourist tax rates from 1 January 2026 (PDF)&quot;
+    },
+    {
+      &quot;url&quot;: &quot;https://taxedesejour.paris.fr/&quot;,
+      &quot;kind&quot;: &quot;official&quot;,
+      &quot;title&quot;: &quot;City of Paris: taxe de séjour, exemptions&quot;
+    },
+    {
+      &quot;url&quot;: &quot;https://www.service-public.gouv.fr/particuliers/actualites/A17929?lang=fr&quot;,
+      &quot;kind&quot;: &quot;official&quot;,
+      &quot;title&quot;: &quot;service-public.gouv.fr: Paris taxe de séjour 2026&quot;,
+      &quot;evidence&quot;: [
+        &quot;Au 1er janvier 2026, le montant de la taxe de séjour évolue dans la ville de Paris.&quot;,
+        &quot;15,93&quot;
+      ]
+    }
+  ],
+  &quot;checked&quot;: &quot;2026-10-08&quot;,
+  &quot;value&quot;: {
+    &quot;from&quot;: &quot;2026-01-01&quot;,
+    &quot;palace&quot;: 15.93,
+    &quot;5star&quot;: 11.7,
+    &quot;4star&quot;: 8.45,
+    &quot;3star&quot;: 5.53,
+    &quot;2star&quot;: 3.25,
+    &quot;1star&quot;: 2.6
+  },
+  &quot;effective&quot;: {
+    &quot;from&quot;: &quot;2026-01-01&quot;
+  }
+}</pre>
+<h2>Principles</h2>
+<ul>
+<li>A rule rests on an official source: a government, a public authority or the operator of the service. A secondary
+source can support it, never carry it.</li>
+<li>The statement says what the source says, no more. No advice, no guarantees.</li>
+<li>Every main source has a short evidence quote copied verbatim, so anyone can confirm the rule by searching the page.</li>
+<li>A rule carries the date it was checked. A rule that is not rechecked in time should be treated as unconfirmed.</li>
+</ul>
+<h2>Publishing your own rules</h2>
+<p>Local authorities, tourism boards and travel sites can publish their own rules in this format: a JSON file with the
+fields above, validated against <a href="schema.json">schema.json</a>. Tell us where it lives on X at
+<a href="https://x.com/GentlyYonder" rel="noopener" target="_blank">@GentlyYonder</a> and we will read it into the
+Gently Yonder Travel Rules Ledger with a link back. Developers can also query the rules through our
+<a href="../../../developers.html">API and MCP server</a>.</p>
+</section>
+</main>
+</body>
+</html>
