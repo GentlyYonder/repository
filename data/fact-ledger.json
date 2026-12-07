@@ -3,7 +3,7 @@
  "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5893,
+ "count": 5936,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -38984,6 +38984,126 @@
    "pages": []
   },
   {
+   "id": "is.southcoast.gyg-classic",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide t72110 South Coast Classic, 28 Dec 2026, 1 adult: EUR 112.00 meeting point (BSI), EUR 124.00 hotel pickup, 9:00; free cancellation until 27 Dec; 4.6 from 2,716 reviews; no age limit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/reykjavik-l30/south-coast-classic-t72110/",
+     "title": "GetYourGuide: South Coast Classic: Full-Day Tour from Reykjavik",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-south-coast-tour.html"
+   ]
+  },
+  {
+   "id": "is.southcoast.gyg-67018",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide t67018 South Coast Waterfalls, Black Sand & Glacier (BusTravel Iceland), 28 Dec 2026: EUR 121.00 Bus Stop 12, EUR 133.00 pickup; 8:00 or 9:00; 4.8 from 13,288 reviews; not suitable under 2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/reykjavik-l30/from-reykjavik-south-of-iceland-full-day-trip-t67018/",
+     "title": "GetYourGuide: Reykjavík: South Coast Waterfalls, Black Sand & Glacier Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-south-coast-tour.html"
+   ]
+  },
+  {
+   "id": "is.southcoast.gyg-geoiceland",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide t154362 GeoIceland small-group South Coast, 28 Dec 2026: EUR 150.00, 9:00, max 19 passengers, pickup included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/reykjavik-l30/small-group-south-coast-experience-from-reykjavik-t154362/",
+     "title": "GetYourGuide: From Reykjavik: South Coast Full-Day Trip",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-south-coast-tour.html"
+   ]
+  },
+  {
+   "id": "is.southcoast.viator-16698",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "Viator 16698P3 South Coast day tour, 28 Dec 2026, 1 adult: EUR 113.36 Bus Stop 12 (was 125.95, deal ends 20 Dec), EUR 125.20 designated pickup; free cancellation before 8:00 on 27 Dec; 4.8 from 3,759 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Reykjavik/Southern-Iceland-Day-Tour/d905-16698P3",
+     "title": "Viator: South Coast Day Tour Black Sand Beach & Waterfalls from Reykjavik",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-south-coast-tour.html"
+   ]
+  },
+  {
+   "id": "is.reykjavik.daylight-dec28",
+   "place": "Iceland",
+   "topic": "place",
+   "claim": "Reykjavik 28 Dec 2026: sunrise 11:22, sunset 15:36, day length 4h13m (timeanddate.com).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.timeanddate.com/sun/iceland/reykjavik?month=12&year=2026",
+     "title": "timeanddate.com: Sunrise and sunset in Reykjavik, December 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-south-coast-tour.html"
+   ]
+  },
+  {
+   "id": "is.reynisfjara.safety",
+   "place": "Iceland",
+   "topic": "place",
+   "claim": "Safetravel: Reynisfjara sneaker waves occur with zero warning; yellow moderate, orange considerable (at least 25 m from sea), red closed to beach with viewing area open; stay back, never turn back on sea, children accompanied, falling rock; conditions change fast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://safetravel.is/travel-conditions/blackbeach-safety/",
+     "title": "Safetravel: Black Beach Safety",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-south-coast-tour.html"
+   ]
+  },
+  {
    "id": "in.pets.rabies",
    "place": "India",
    "topic": "pets",
@@ -63392,6 +63512,532 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
    ]
+  },
+  {
+   "id": "jp.sendai.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Sendai City's accommodation tax has applied since 13 January 2026: ¥300 per person per night when the room charge (room only, before consumption tax) is ¥6,000 or more per person per night, made up of ¥200 for the city and ¥100 for Miyagi Prefecture.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.sendai.jp/shoze/syukuhakuzei/syukuhakuzei_.html",
+     "title": "Sendai City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.sendai.accommodation-tax.base",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Sendai's accommodation tax is paid by guests of lodgings under the Ryokan Business Act (boarding houses excluded) or the Minpaku Act, so private-lodging stays are included; stays certified by a school head as school or childcare activities are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.sendai.jp/shoze/syukuhakuzei/syukuhakuzei_.html",
+     "title": "Sendai City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.sendai.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Sendai's own minpaku ordinance bans private lodging in first and second low-rise and mid-to-high-rise exclusively residential zones from Sunday noon to Saturday noon, so only the Saturday-noon-to-Sunday-noon stay is allowed there, with a longer window when a public holiday adjoins a weekend or another holiday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.sendai.jp/sekatsuese/jigyosha/kankyo/shokuhin/shisetsu/sonota/minpaku/jorei.html",
+     "title": "Sendai City: ordinance implementing the Minpaku Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.miyagi.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Miyagi Prefecture's accommodation tax has applied since 13 January 2026: ¥300 per person per night, none when the room-only, pre-tax charge is under ¥6,000, and it covers private lodging (shinpo minpaku and tokku minpaku); inside Sendai City the ¥300 is ¥100 prefecture plus ¥200 city.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pref.miyagi.jp/site/shukuhakuzei/index.html",
+     "title": "Miyagi Prefecture: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.otaru.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Otaru City's accommodation tax, for stays from 1 April 2026, is a flat ¥200 per person per night with no room-charge bands; it applies to hotels, ryokan, simple lodgings and registered minpaku, and Otaru collects Hokkaido's own accommodation tax together with it; school trips that meet the city's conditions are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.otaru.lg.jp/docs/2025032800044/",
+     "title": "Otaru City: about the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.hakodate.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Hakodate City's accommodation tax has applied to stays from 1 April 2026, including bookings made earlier; per person per night the city tax is ¥100 under ¥20,000, ¥200 from ¥20,000 to under ¥50,000, ¥500 from ¥50,000 to under ¥100,000 and ¥2,000 from ¥100,000 (combined with Hokkaido's tax: ¥200, ¥400, ¥1,000 and ¥2,500); school trips are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.hakodate.hokkaido.jp/docs/2025030700209/",
+     "title": "Hakodate City: introduction of the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.asahikawa.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Asahikawa City's accommodation tax is a flat ¥200 per person per night, with the tax start set at 1 April 2026; it applies to hotels, ryokan, simple lodgings and minpaku, and Hokkaido's accommodation tax is payable alongside it.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.asahikawa.hokkaido.jp/kurashi/112/113/1145/d081760.html",
+     "title": "Asahikawa City: about the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.furano.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Furano City's accommodation tax is ¥200 per person per night under ¥20,000, ¥300 from ¥20,000 to under ¥50,000 and ¥500 from ¥50,000, on top of Hokkaido's tax; Hokkaido's rate table lists it among the municipal taxes charged from 1 April 2026, and school trips and childcare events are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.soumu.go.jp/main_content/001021348.pdf",
+     "title": "Ministry of Internal Affairs and Communications: new Furano City accommodation tax (consent notice)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/0/4/4/4/1/3/_/%E7%A8%8E%E7%8E%87%E4%B8%80%E8%A6%A70301.pdf",
+     "title": "Hokkaido: accommodation tax rate list",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.karuizawa.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Karuizawa's accommodation tax applies from 1 June 2026; for the first three years (to 31 May 2029) it is ¥200 per person per night for ¥6,000 to under ¥10,000 (town ¥100, Nagano Prefecture ¥100), ¥250 for ¥10,000 to under ¥100,000 (town ¥150, prefecture ¥100) and ¥700 from ¥100,000 (town ¥600, prefecture ¥100); room-only charges under ¥6,000 are not taxed and minpaku are covered.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.town.karuizawa.lg.jp/site/syukuhakuzei/17149.html",
+     "title": "Karuizawa Town: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.karuizawa.accommodation-tax.base",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "In Karuizawa, a room-only charge under ¥6,000 per person per night is not taxed; the tax applies to ryokan, hotels, simple lodgings and minpaku, and stays certified by a school or facility head as educational or childcare events are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.town.karuizawa.lg.jp/site/syukuhakuzei/17149.html",
+     "title": "Karuizawa Town: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.karuizawa.accommodation-tax-2029",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "From 1 June 2029 Karuizawa's accommodation tax rises to ¥300 per person per night for ¥6,000 to under ¥10,000 (town ¥150, prefecture ¥150), ¥350 for ¥10,000 to under ¥100,000 (town ¥200, prefecture ¥150) and ¥800 from ¥100,000 (town ¥650, prefecture ¥150).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.town.karuizawa.lg.jp/site/syukuhakuzei/17149.html",
+     "title": "Karuizawa Town: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.matsumoto.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Matsumoto City's accommodation tax is ¥200 per person per night (city ¥100, Nagano Prefecture ¥100) for the first three years, 1 June 2026 to 31 May 2029, then a flat ¥300 (city ¥150, prefecture ¥150); room-only charges under ¥6,000 are not taxed and minpaku facilities are covered.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.matsumoto.nagano.jp/soshiki/76/177678.html",
+     "title": "Matsumoto City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.atami.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Atami City's accommodation tax has applied since 1 April 2025: a flat ¥200 per person per night for ryokan, hotels, simple lodgings and minpaku; school trips and certain evacuees are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.atami.lg.jp/kurashi/zeikin/1015193/1015196.html",
+     "title": "Atami City: overview of the accommodation tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.atami.lg.jp/kurashi/zeikin/1015193/1015195.html",
+     "title": "Atami City: latest accommodation tax information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.kamakura.accommodation-tax-2027",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kamakura City Assembly passed the Kamakura accommodation tax ordinance by majority on 30 September 2026; the city's 8 June 2026 proposal was a flat ¥300 per person per night with the tax starting in October 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html",
+     "title": "Kamakura City: September 2026 assembly session results",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.kamakura.kanagawa.jp/kankou/documents/seidoannituite-02.pdf",
+     "title": "Kamakura City: proposed accommodation tax system (8 June 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nara.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Nara City's own minpaku ordinance bans private lodging in low-rise and mid-to-high-rise exclusively residential zones from Monday noon to Friday noon during 1 April to 31 May and 1 October to 30 November, applies the same peak-period rule in historic-landscape zones, and bans it from Monday noon to Friday noon within 100 m of schools and nurseries; properties with proper on-site or managed operation are excluded.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.nara.lg.jp/site/ordinance/7963.html",
+     "title": "Nara City: ordinance on restricting minpaku operation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nagasaki.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Until 31 March 2027 Nagasaki City's accommodation tax is ¥100 per person per night for a room charge under ¥10,000, ¥200 from ¥10,000 to under ¥20,000 and ¥500 from ¥20,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html",
+     "title": "Nagasaki City: outline of the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nagasaki.accommodation-tax.base",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Nagasaki City has charged an accommodation tax since 1 April 2023. It applies to stays in ryokan, hotels and simple lodgings under the Hotel Business Act and to homes used for minpaku under the Private Lodging Business Act. Participants in school trips (including escorts) are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html",
+     "title": "Nagasaki City: outline of the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.nagasaki.accommodation-tax-2027",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "From stays on 1 April 2027 Nagasaki City's accommodation tax changes to ¥100 per person per night for a room charge under ¥6,000, ¥300 from ¥6,000 to under ¥20,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html",
+     "title": "Nagasaki City: outline of the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.kitakyushu.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kitakyushu City's accommodation tax is ¥150 per person per night, charged together with the Fukuoka Prefecture accommodation tax of ¥50, so ¥200 in total, and the city collects both together. The city page, last updated on 22 October 2025, shows no change to these amounts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kitakyushu.lg.jp/contents/08801084.html",
+     "title": "Kitakyushu City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.kitakyushu.accommodation-tax.base",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kitakyushu City's accommodation tax applies to hotels and ryokan, simple lodgings, special-zone minpaku and minpaku under the Private Lodging Business Act. The ordinance took effect on 1 April 2020.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kitakyushu.lg.jp/contents/08801084.html",
+     "title": "Kitakyushu City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.kumamoto.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kumamoto City's accommodation tax is ¥200 per person per night for every guest who pays a room charge, whatever the guest's age. It is charged from check-in on 1 July 2026, including stays booked before that date. The city sets no minimum-charge exemption.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kumamoto.jp/kiji00368347/index.html",
+     "title": "Kumamoto City: outline of the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Kumamoto City",
+   "pages": []
+  },
+  {
+   "id": "jp.kumamoto.accommodation-tax.base",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kumamoto City's accommodation tax is paid by guests of ryokan, hotels, simple lodgings and minpaku. Stays with no room charge are not taxed, and the only exemption is for stays of foreign ambassadors and similar officials on duty.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kumamoto.jp/kiji00368347/index.html",
+     "title": "Kumamoto City: outline of the accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Kumamoto City",
+   "pages": []
+  },
+  {
+   "id": "jp.okayama.accommodation-tax-2027",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Okayama City has no accommodation tax yet. On 27 May 2026 its study committee reported that introducing one is appropriate, and the city says it is working out the system with a view to introducing the tax during fiscal 2027 (April 2027 to March 2028). The city page gives no rate or start date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.okayama.jp/kurashi/0000084306.html",
+     "title": "Okayama City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.shinagawa.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Shinagawa ward limits minpaku by zoning. In commercial and neighbouring commercial zones (outside educational districts) there is no weekday restriction beyond the 180-day annual cap. In all other zones, for both host-present and host-absent types, minpaku may run only from noon Saturday to noon Monday, and not on weekday public holidays.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/eiseijigyosha/1009557/1003141.html",
+     "title": "Shinagawa ward: procedures under the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Shinagawa ward",
+   "pages": []
+  },
+  {
+   "id": "jp.ota.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Ota ward restricts host-absent minpaku in low-rise and mid-to-high-rise exclusive residential zones, industrial and exclusive industrial zones, educational and special business districts, the logistics district and five named district-plan areas. Within 100 metres of an elementary or middle school, a newly notified host-absent home may not operate from noon Monday to noon Friday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.html",
+     "title": "Ota ward: private lodging business (minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Ota ward",
+   "pages": []
+  },
+  {
+   "id": "jp.chiyoda.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Chiyoda ward restricts minpaku by type and area. In educational districts and around schools, host-present minpaku may not operate from noon Sunday to noon Friday and host-absent minpaku not on any day. In densely populated areas (every town block except Otemachi, Marunouchi, Yurakucho and similar) host-present minpaku has only the 180-day cap, while host-absent types with an on-site or nearby manager may not operate on any day. In less dense areas those manager types have only the 180-day cap, and host-absent homes whose manager does not meet the rush-to-site requirement may not operate on any day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.chiyoda.lg.jp/koho/kurashi/jutakushukuhakujigyo/jorei.html",
+     "title": "Chiyoda ward: ordinance and guideline on private lodging business",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Chiyoda ward",
+   "pages": []
+  },
+  {
+   "id": "jp.bunkyo.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Bunkyo ward bans minpaku from noon Sunday to noon Friday in exclusive residential zones, residential zones, quasi-industrial zones and educational districts. The ward's minpaku ordinance has also been amended with effect from 7 January 2027; the ward page links the outline and comparison tables for that amendment.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.bunkyo.lg.jp/b026/p003112/index.html",
+     "title": "Bunkyo ward: private lodging business (minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Bunkyo ward",
+   "pages": []
+  },
+  {
+   "id": "jp.nakano.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Nakano ward's own minpaku rule restricts lodging in low-rise and mid-to-high-rise exclusive residential zones to Fridays, Saturdays, Sundays and national holidays. A host-present operator who meets the requirements may, with the ward mayor's permission and under conditions, operate on weekdays there. Outside those zones there is no weekday restriction.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/kankyoueisei/jyutakusyukuhaku.html",
+     "title": "Nakano ward: private lodging business (minpaku) rules",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Nakano ward",
+   "pages": []
   },
   {
    "id": "jo.petra.reserve-rule-passport",
@@ -95107,6 +95753,111 @@
    ]
   },
   {
+   "id": "th.phangnga.park-fee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Tour listings state a Phang Nga Bay national park fee of 300 THB per adult and 150 THB per child.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/phang-nga-bay-canoeing-tour-by-big-boat-from-phuket-t518745/",
+     "title": "GetYourGuide listing, Oh-Hoo big boat",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.viator.com/tours/Phuket/James-Bond-Island-and-Phang-Nga-Bay-Tour-Canoeing-By-Speedboat-From-Phuket/d349-110534P191",
+     "title": "Viator listing, Oh-Hoo speedboat",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-james-bond-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phuket.jbi.price-big-boat-oh-hoo",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's Oh-Hoo big boat tour cost EUR 50.27 for one adult from Patong, Kata, Karon and Phuket Town hotels on 27 Dec 2026 (read 7 Dec 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/phang-nga-bay-canoeing-tour-by-big-boat-from-phuket-t518745/",
+     "title": "GetYourGuide listing, Oh-Hoo big boat",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-james-bond-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phuket.jbi.price-longtail-tripguru",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's TripGuru small-group longtail tour cost EUR 63.91 for one adult on 27 Dec 2026 at 8:30 (read 7 Dec 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/phuket-james-bond-island-by-longtail-boat-small-group-tour-t409946/",
+     "title": "GetYourGuide listing, TripGuru longtail",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-james-bond-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phuket.jbi.price-speedboat-phuket-paradise",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's Phuket Paradise Travel speedboat tour cost EUR 72.28 for one adult on 27 Dec 2026 at 9:00 (read 7 Dec 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/phuket-james-bond-island-speedboat-tour-with-canoeing-t854542/",
+     "title": "GetYourGuide listing, Phuket Paradise speedboat",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-james-bond-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.phangnga.james-bond-island.film",
+   "place": "Thailand",
+   "topic": "history",
+   "claim": "Khao Phing Kan, called James Bond Island, in Phang Nga Bay was a location in the 1974 film The Man with the Golden Gun.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/phuket-james-bond-island-by-longtail-boat-small-group-tour-t409946/",
+     "title": "GetYourGuide listing, TripGuru longtail",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-james-bond-island-tour.html"
+   ]
+  },
+  {
    "id": "tr.accommodation-tax-rate",
    "place": "Türkiye",
    "topic": "tax",
@@ -122564,6 +123315,91 @@
    ]
   },
   {
+   "id": "us.nyc.heli.heliny-19901",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide 19901 (HeliNY), 28 Dec 2026, USD 272.19 / 301.10 / 404.96 per adult for 12-15 / 17-20 / 25-30 minute flights from Manhattan; free cancellation until 27 Dec; all heliport fees and taxes included; group limit 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-manhattan-sightseeing-helicopter-tour-t19901/",
+     "title": "GetYourGuide: NYC: Manhattan Sightseeing Helicopter Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nyc.heli.charm-456488",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide 456488 (Charm Aviation), 28 Dec 2026, USD 319.54 / 351.34 / 457.34 per adult for 12-15 / 17-20 / 25-30 minute flights; free cancellation until 27 Dec; heliport fees, taxes and fuel surcharges included; departs Downtown Manhattan Heliport Pier 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-helicopter-tour-of-the-big-apple-all-inclusive-t456488/",
+     "title": "GetYourGuide: NYC: Sightseeing Helicopter Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nyc.heli.zip-15252",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide 15252 (Zip Aviation), 28 Dec 2026, USD 299.00 (15 min) and 319.00 (20 min) per adult; boarding fee USD 40.00 per passenger listed as not included on flights before 1 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/liberty-harbor-helicopter-adventure-t15252/",
+     "title": "GetYourGuide: NYC Helicopter Tour: Statue of Liberty & Skyline",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nyc.heli.entry-rules",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "Listings require photo ID (Charm: no valid ID means no flight or refund); children 2+ need a full-fare seat (HeliNY, Charm); no Manhattan helicopter flights on Sundays (HeliNY).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-manhattan-sightseeing-helicopter-tour-t19901/",
+     "title": "GetYourGuide: NYC: Manhattan Sightseeing Helicopter Tour",
+     "kind": "secondary"
+    },
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-helicopter-tour-of-the-big-apple-all-inclusive-t456488/",
+     "title": "GetYourGuide: NYC: Sightseeing Helicopter Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
    "id": "vn.vat-accommodation",
    "place": "Vietnam",
    "topic": "tax",
@@ -124255,9 +125091,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
-   ]
+   "pages": []
   },
   {
    "id": "vn.han-sapa.12go-sapaexplore-refund",
