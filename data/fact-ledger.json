@@ -3,7 +3,7 @@
  "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5849,
+ "count": 5864,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -98145,6 +98145,146 @@
    ]
   },
   {
+   "id": "ae.dxb.bigbus.activation",
+   "place": "United Arab Emirates",
+   "topic": "transport",
+   "claim": "A Big Bus digital ticket must be activated in the app on the travel date; the 24/48-hour countdown starts on activation and cannot be paused or cancelled.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/terms-and-conditions",
+     "title": "Terms & Conditions | Dubai | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "ae.dxb.bigbus.confirmation-not-ticket",
+   "place": "United Arab Emirates",
+   "topic": "transport",
+   "claim": "The booking confirmation email is not a valid ticket; add the booking to the app with the booking reference.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/terms-and-conditions",
+     "title": "Terms & Conditions | Dubai | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "ae.dxb.bigbus.ticket-agents",
+   "place": "United Arab Emirates",
+   "topic": "transport",
+   "claim": "Queries and refunds for tickets bought from a Big Bus ticket agent go to that agent; the terms do not void agent tickets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/terms-and-conditions",
+     "title": "Terms & Conditions | Dubai | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "ae.dxb.bigbus.non-transferable",
+   "place": "United Arab Emirates",
+   "topic": "transport",
+   "claim": "Big Bus tickets are non-transferable and may not be resold; the card used may be asked for; a paper ticket may be issued before activation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/terms-and-conditions",
+     "title": "Terms & Conditions | Dubai | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "ae.dxb.bigbus.closed-top",
+   "place": "United Arab Emirates",
+   "topic": "transport",
+   "claim": "Big Bus may run closed-top buses, especially in bad weather; upper-deck passengers must stay seated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/terms-and-conditions",
+     "title": "Terms & Conditions | Dubai | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "ae.dxb.bigbus.routes",
+   "place": "United Arab Emirates",
+   "topic": "transport",
+   "claim": "Big Bus Dubai Red route runs 10:00am-5:00pm every 60 minutes with 8 stops; Blue route 10:30am-4:30pm every 60 minutes with 5 stops.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/dubai-bus-tours",
+     "title": "Big Bus Tours Dubai | Dubai Hop on, Hop off Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "ae.dxb.bigbus.price-from",
+   "place": "United Arab Emirates",
+   "topic": "price",
+   "claim": "On 7 Dec 2026 Big Bus Dubai listed adult tickets from US$40.80 (24 hours), US$51.00 (48 hours with Lost World Aquarium) and US$68.85 (5 days with aquarium and Dubai Frame), after a 15% web discount.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/dubai/dubai-bus-tours",
+     "title": "Big Bus Tours Dubai | Dubai Hop on, Hop off Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
    "id": "gb.vat.hotel-rooms",
    "place": "United Kingdom",
    "topic": "tax",
@@ -106115,6 +106255,86 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-westminster-abbey-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.edi.castle.prices",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Castle ticket page: online adult £23.50, concession £19.00, child (7-15) £11.50.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.edinburghcastle.scot/plan-your-visit/tickets/",
+     "title": "Tickets | Edinburgh Castle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-edinburgh-castle-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.edi.castle.timed-entry",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "General admission is valid for one day on the date and time selected; entry outside the booked slot is not guaranteed; no re-entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.historicenvironment.scot/terms-and-conditions/ticketing-terms-and-conditions/consumer-terms/",
+     "title": "Consumer terms | Historic Environment Scotland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-edinburgh-castle-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.edi.castle.resale-terms",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "HES terms prohibit the holder copying, transferring or re-selling tickets; no authorised-seller list and no clause voiding partner-bought tickets found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.historicenvironment.scot/terms-and-conditions/ticketing-terms-and-conditions/consumer-terms/",
+     "title": "Consumer terms | Historic Environment Scotland",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-edinburgh-castle-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.edi.castle.sellout",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "The castle says tickets often sell out far in advance and none are sold at the castle once online is sold out.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.edinburghcastle.scot/plan-your-visit/tickets/",
+     "title": "Tickets | Edinburgh Castle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-edinburgh-castle-tickets.html"
    ]
   },
   {
@@ -121861,6 +122081,86 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "us.nyc.citypass.inclusions",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "New York CityPASS: choice of 5 from 10 attractions; Statue Crown and Pedestal not included; 9 attractions require reservations, Guggenheim recommended.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.citypass.com/new-york",
+     "title": "CityPASS New York",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-new-york-citypass.html"
+   ]
+  },
+  {
+   "id": "us.nyc.citypass.validity",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "New York CityPASS is valid 9 days; Tiqets says 9 consecutive days starting with and including the first day you visit an attraction.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.citypass.com/new-york",
+     "title": "CityPASS New York",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-new-york-citypass.html"
+   ]
+  },
+  {
+   "id": "us.nyc.citypass.resellers",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "CityPASS refund article: refunds on unused orders from approved third-party resellers go through the reseller's site; refers to approved resellers without naming them; passes non-transferable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://support.citypass.com/hc/en-us/articles/21853025422484-What-is-your-refund-policy",
+     "title": "What is your refund policy? - CityPASS Help Center",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-new-york-citypass.html"
+   ]
+  },
+  {
+   "id": "us.nyc.gocity.prices",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Go City New York: Explorer from $89, Essentials from $99, All-Inclusive 1 day $169, 3 days $269; free cancellation within 90 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://gocity.com/en/new-york/passes/all-inclusive",
+     "title": "Go City New York All-Inclusive Pass",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-new-york-citypass.html"
    ]
   },
   {
