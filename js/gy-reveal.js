@@ -974,3 +974,52 @@ window.gySaveTrip = function (box, dep) {
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
 }
+
+/* SafetyWing's price calculator (add_aeo._sw_calc): its script loads only when the box comes within 600px of the
+   screen; a tap on its Buy button (inside the widget's shadow root) is counted as a SafetyWing click. */
+(function () {
+  var boxes = document.querySelectorAll('.safetywing-price-widget');
+  if (!boxes.length) return;
+  var loaded = false;
+  function check() {
+    if (loaded) return;
+    for (var i = 0; i < boxes.length; i++) {
+      var r = boxes[i].getBoundingClientRect();
+      if (r.top < innerHeight + 600 && r.bottom > -600) {
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://storage.googleapis.com/safetywing-static/widget/safetywing-price-widget-v2.js';
+        document.body.appendChild(s);
+        removeEventListener('scroll', check);
+        return;
+      }
+    }
+  }
+  addEventListener('scroll', check, { passive: true });
+  check();
+  document.addEventListener('click', function (e) {
+    var path = e.composedPath ? e.composedPath() : [];
+    for (var i = 0; i < path.length; i++) {
+      var a = path[i];
+      if (a && a.tagName === 'A' && /safetywing\.com/.test(a.href || '')) {
+        if (window.gtag) gtag('event', 'affiliate_click', { partner: 'safetywing', page: location.pathname, placement: 'calculator' });
+        return;
+      }
+    }
+  });
+})();
+
+/* "Open our hotel guide for that city" (add_aeo.add_stay_router): choosing a city opens its stay guide; without
+   scripts the form falls back to the Stay Finder. */
+(function () {
+  var f = document.querySelector('form.gy-stay-router');
+  if (!f) return;
+  f.addEventListener('submit', function (e) {
+    var v = f.querySelector('select').value;
+    if (!v) return;
+    e.preventDefault();
+    if (window.gtag) gtag('event', 'stay_router', { page: location.pathname, city: v });
+    location.href = '../articles/' + v + '.html';
+  });
+})();

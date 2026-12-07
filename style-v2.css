@@ -5893,3 +5893,13 @@ html { background: #fff !important; }
   table.gy-pro-compare td:first-child { grid-column: 1 / -1; font-weight: 700; font-family: var(--sans); }
   table.gy-pro-compare td[data-label]::before { content: attr(data-label); display: block; font: 600 .78rem var(--sans); color: #5B6576; }
 }
+
+/* SafetyWing price calculator box (add_aeo._sw_calc, 2026-12-07) */
+.article .gy-sw-calc { margin: 0 0 24px; padding: 14px 0 6px; border-bottom: 1px solid var(--rule); }
+.article .gy-sw-calc .safetywing-price-widget { max-width: 420px; min-height: 300px; }
+
+/* "Open our hotel guide for that city" (add_aeo.add_stay_router, 2026-12-07) */
+.article .gy-stay-router { margin: 0 0 24px; padding: 14px 0 10px; border-top: 2px solid var(--gold); border-bottom: 1px solid var(--rule); }
+.article .gy-stay-router label { display: block; margin-bottom: 8px; }
+.article .gy-stay-router select { max-width: 100%; font: inherit; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 8px; margin: 0 8px 8px 0; }
+.article .gy-stay-router button { font: 600 15px var(--sans); padding: 9px 18px; border: 0; border-radius: 999px; background: var(--navy); color: #fff; cursor: pointer; }
