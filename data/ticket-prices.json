@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-07",
+ "version": "2026-12-08",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 654,
+ "count": 659,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -4764,6 +4764,76 @@
    "slot": "",
    "checked": "2026-11-22",
    "link": "https://getyourguide.tpx.lu/4O3aIxac"
+  },
+  {
+   "attraction": "Shirakawa-go Day Tour from Kanazawa",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html",
+   "product": "Morning tour from Kanazawa (about 5 hours, ends at Kenroku-en around 13:00)",
+   "seller": "GetYourGuide",
+   "price": "$74.68",
+   "currency": "USD",
+   "amount": 74.68,
+   "visit_date": "2027-01-24",
+   "slot": "",
+   "checked": "2026-12-08",
+   "link": "https://getyourguide.tpx.lu/gbnXt5C3"
+  },
+  {
+   "attraction": "Shirakawa-go Day Tour from Kanazawa",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html",
+   "product": "Morning tour from Kanazawa (about 5 hours, ends at Kenroku-en around 13:00)",
+   "seller": "Viator",
+   "price": "€72.35",
+   "currency": "EUR",
+   "amount": 72.35,
+   "visit_date": "2027-01-24",
+   "slot": "",
+   "checked": "2026-12-08",
+   "link": "https://viator.tpx.lu/H8CEjlzE"
+  },
+  {
+   "attraction": "Shirakawa-go Day Tour from Kanazawa",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html",
+   "product": "Morning tour from Kanazawa (about 5 hours, ends at Kenroku-en around 13:00)",
+   "seller": "KKday",
+   "price": "$76.63",
+   "currency": "USD",
+   "amount": 76.63,
+   "visit_date": "2027-01-24",
+   "slot": "",
+   "checked": "2026-12-08",
+   "link": "https://kkday.tpx.lu/oxZUDEjt"
+  },
+  {
+   "attraction": "Shirakawa-go Day Tour from Kanazawa",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html",
+   "product": "Full-day tour with Kenroku-en and two local experiences (9 hours)",
+   "seller": "GetYourGuide",
+   "price": "€109.23",
+   "currency": "EUR",
+   "amount": 109.23,
+   "visit_date": "2027-01-24",
+   "slot": "",
+   "checked": "2026-12-08",
+   "link": "https://getyourguide.tpx.lu/Hc6Ldy6k"
+  },
+  {
+   "attraction": "Shirakawa-go Day Tour from Kanazawa",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html",
+   "product": "Full-day tour with Kenroku-en and two local experiences (9 hours)",
+   "seller": "KKday",
+   "price": "$121.33",
+   "currency": "USD",
+   "amount": 121.33,
+   "visit_date": "2027-01-24",
+   "slot": "",
+   "checked": "2026-12-08",
+   "link": "https://kkday.tpx.lu/oxZUDEjt"
   },
   {
    "attraction": "Sintra Day Tour from Lisbon",

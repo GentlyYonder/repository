@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-07",
+ "version": "2026-12-08",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5936,
+ "count": 5946,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -64038,6 +64038,206 @@
    "note": "",
    "city": "Nakano ward",
    "pages": []
+  },
+  {
+   "id": "jp.shirakawago.lightup-2027-dates",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The 41st Shirakawa-go light-up includes Sunday 24 January 2027, 17:30-19:30, by advance reservation with admission ticket; no tickets sold on the day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/en/events/142/",
+     "title": "Overview of the 41st Shirakawa-go Light-Up Event (2027)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.lightup-2027-gate",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "From 15:30 on light-up days an entrance gate stops people without an admission ticket; regular-bus visitors must arrive by 15:20.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/en/events/142/",
+     "title": "Overview of the 41st Shirakawa-go Light-Up Event (2027)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.lightup-2027-daytime-parking",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "On light-up days daytime bus parking final entry is 14:00 and daytime car parking final entry is 15:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/en/events/142/",
+     "title": "Overview of the 41st Shirakawa-go Light-Up Event (2027)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.lightup-2027-deck",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Observation deck tickets come only with an overnight stay in the village or a light-up bus tour that includes one, and may not be resold or transferred.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/en/events/142/",
+     "title": "Overview of the 41st Shirakawa-go Light-Up Event (2027)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.lightup-2027-cancel",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The light-up may be cancelled if major transport disruption is expected from severe winter conditions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shirakawa-go.gr.jp/en/events/142/",
+     "title": "Overview of the 41st Shirakawa-go Light-Up Event (2027)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.gyg-morning-2027-01-24",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide Shirakawa-go Morning Guided Tour (t366250), 24 Jan 2027, one adult, USD 74.68, 7:50 AM; free cancellation 24 hours; Japan Panoramic Tours; ends Kenroku-en around 13:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/takayama-l32150/kanazawa-world-heritage-shirakawa-go-guided-tour-t366250/",
+     "title": "Kanazawa: World Heritage Shirakawa-go Morning Guided Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.gyg-fullday-2027-01-24",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide Shirakawa-go & 2 Local Experiences (t339566), 24 Jan 2027, one adult, EUR 109.23, 9 hours, 7:50 AM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/takayama-l32150/kanazawa-nostalgic-shirakawa-go-kanazawa-tour-t339566/",
+     "title": "Kanazawa: World Heritage Shirakawa-go & 2 Local Experiences",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.viator-morning-2027-01-24",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Viator morning tour 28575P44, 24 Jan 2027, one traveller, EUR 72.35, 7:50 AM; free cancellation before 7:50 on 23 Jan; hotel pickup not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Kanazawa/World-Heritage-Shirakawa-go-Morning-Tour/d4699-28575P44",
+     "title": "World Heritage Shirakawa-go Perfect Guided Tour from Kanazawa",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.kkday-265204-2027-01-24",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday 265204, 24 Jan 2027, one adult: AM tour USD 76.63, full day USD 121.33; free cancellation up to 8 days ahead; instant confirmation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/265204",
+     "title": "Shirakawa-go & Kanazawa Day Trip: Traditional Craft Experience",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.shirakawago.heritage-1995",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Shirakawa-go was registered as a World Heritage Site in 1995, per the tour listing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/takayama-l32150/kanazawa-world-heritage-shirakawa-go-guided-tour-t366250/",
+     "title": "Kanazawa: World Heritage Shirakawa-go Morning Guided Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
   },
   {
    "id": "jo.petra.reserve-rule-passport",
