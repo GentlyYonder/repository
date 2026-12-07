@@ -3,7 +3,7 @@
  "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5868,
+ "count": 5893,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -26886,6 +26886,206 @@
    "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.activation",
+   "place": "France",
+   "topic": "transport",
+   "claim": "A Big Bus digital pass must be activated in the app on the travel date; the 24/48-hour countdown starts on activation and cannot be paused or cancelled.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/terms-and-conditions",
+     "title": "Terms & Conditions | Paris Bus Tours | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.confirmation-not-ticket",
+   "place": "France",
+   "topic": "transport",
+   "claim": "The booking confirmation email is not a valid ticket; add the booking to the app with the booking reference.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/terms-and-conditions",
+     "title": "Terms & Conditions | Paris Bus Tours | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.ticket-agents",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Queries and refunds for tickets bought from a Big Bus ticket agent go to that agent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/terms-and-conditions",
+     "title": "Terms & Conditions | Paris Bus Tours | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.non-transferable",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Big Bus tickets are non-transferable and may not be resold; the card used may be asked for; paper ticket available before activation but not after.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/terms-and-conditions",
+     "title": "Terms & Conditions | Paris Bus Tours | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.closed-top",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Big Bus may run closed-top buses in bad weather; seating on either deck is not guaranteed in busy times.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/terms-and-conditions",
+     "title": "Terms & Conditions | Paris Bus Tours | Big Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.route-hours",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Big Bus Paris Red route: 10 stops, operating 09.45-17.30, every 10-20 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/paris-bus-tours",
+     "title": "Big Bus Tours Paris | Paris Hop on, Hop Off Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.child",
+   "place": "France",
+   "topic": "entry",
+   "claim": "Big Bus Paris child ticket is for ages 4 to 12; children aged 3 and under may travel free with a dedicated adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/paris-bus-tours",
+     "title": "Big Bus Tours Paris | Paris Hop on, Hop Off Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.xmas-tour",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Big Bus Paris Christmas lights night tour runs only 5 December to 2 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bigbustours.com/en/paris/paris-bus-tours",
+     "title": "Big Bus Tours Paris | Paris Hop on, Hop Off Bus Tours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.bigbus.cruise",
+   "place": "France",
+   "topic": "transport",
+   "claim": "The Big Bus cruise option is a one-hour Seine cruise by Les Bateaux Parisiens from Pontoon No. 3, Port de la Bourdonnais, every 45 minutes 10:30-21:00 (every 30 minutes at weekends); a time slot must be chosen before boarding.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/paris-full-day-classic-tour-cruise-t116032/",
+     "title": "Paris: Big Bus Hop-on Hop-off Tour and Seine River Cruise - GetYourGuide",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
+   ]
+  },
+  {
+   "id": "fr.par.gyg.bigbus.price",
+   "place": "France",
+   "topic": "price",
+   "claim": "On 7 Dec 2026 GetYourGuide's Big Bus Paris listing showed, for 14 Jan 2027, one adult: 24-hour EUR 47.00, 48-hour EUR 56.00, 24-hour + Notre Dame exterior walking tour EUR 56.00, 24-hour + Seine cruise EUR 58.00, 48-hour + cruise EUR 72.00, with free cancellation until 13 Jan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/paris-hop-on-hop-off-bus-tour-t4059/",
+     "title": "Big Bus Hop-On Hop-Off Tour with Optional River Cruise | GetYourGuide",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-paris-hop-on-hop-off-bus.html"
    ]
   },
   {
@@ -94787,6 +94987,126 @@
    ]
   },
   {
+   "id": "th.hkt-pp.12go-chaokoh-ferry",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Chaokoh Travel Center Pichamon 3 ferry, Rassada Pier Phuket 11:00 to Ton Sai Pier 13:00 (2h), USD 13 per adult taxes included; second departure 15:00. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH02jf01Nr0t0f01h03SPY6d/2027-01-14",
+     "title": "12Go: Chaokoh ferry Phuket to Koh Phi Phi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phuket-to-phi-phi-ferry.html"
+   ]
+  },
+  {
+   "id": "th.hkt-pp.12go-chaokoh-cancel",
+   "place": "Thailand",
+   "topic": "fare",
+   "claim": "12Go lists free cancellation for the Chaokoh ferry until 13 Jan 2027 11:00 UTC+7 with a full refund of USD 13.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH02jf01Nr0t0f01h03SPY6d/2027-01-14",
+     "title": "12Go: Chaokoh ferry cancellation",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phuket-to-phi-phi-ferry.html"
+   ]
+  },
+  {
+   "id": "th.hkt-pp.12go-chureang",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Chureang Travel ferry 11:00 to 13:00 (2h), USD 13 per adult, rated 4.5 from 111 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH02jf01Nr631f01h03SPY6d/2027-01-14-11-00-00",
+     "title": "12Go: Chureang Travel Phuket to Koh Phi Phi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phuket-to-phi-phi-ferry.html"
+   ]
+  },
+  {
+   "id": "th.hkt-pp.12go-bundhaya",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Bundhaya Speed Boat, four departures 08:30, 10:00, 12:00, 14:30, 1h each, USD 20 per adult; 4.6 from 4,671 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH02jf01Nr3rdf00H03SPY6d/2027-01-14",
+     "title": "12Go: Bundhaya Speed Boat Phuket to Koh Phi Phi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phuket-to-phi-phi-ferry.html"
+   ]
+  },
+  {
+   "id": "th.hkt-pp.12go-chaokoh-speed",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Chaokoh Travel Center speedboat 13:45 to 14:45 (1h), USD 26 per adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/TH02jf01Nr0t0f19103SPY6d/2027-01-14-13-45-00",
+     "title": "12Go: Chaokoh speedboat Phuket to Koh Phi Phi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phuket-to-phi-phi-ferry.html"
+   ]
+  },
+  {
+   "id": "th.hkt-pp.arrival-fee",
+   "place": "Thailand",
+   "topic": "fare",
+   "claim": "Koh Phi Phi arrival fees are not included in Chaokoh and Bundhaya tickets and are paid at the pier; 12Go's route page text states a THB 20 pier fee at Ton Sai (single source, 12Go).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/travel/phuket/koh-phi-phi?date=2027-01-14",
+     "title": "12Go: Phuket to Koh Phi Phi route page",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phuket-to-phi-phi-ferry.html"
+   ]
+  },
+  {
    "id": "tr.accommodation-tax-rate",
    "place": "Türkiye",
    "topic": "tax",
@@ -123917,6 +124237,186 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-mekong-delta-tour.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-sapaexplore-0630",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Sapa Explore Sleeper bus, 5 Tran Nguyen Han, Hanoi 06:30 to 78 Luong Dinh Cua, Sapa 12:30 (6h), USD 9 per adult taxes included, rated 4.0 from 6 reviews. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/VN0Cyh1DFpczsb0t303SPY6d/2027-01-14-06-30-00",
+     "title": "12Go: Sapa Explore Hanoi to Sapa",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-sapaexplore-refund",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "12Go Sapa Explore listing for 14 Jan 2027: refund $7.67 if requested before 12 Jan 2027 06:30, $3.83 before 13 Jan 2027 06:30; present at the station 30 minutes before departure; 20 kg luggage per person; no pets. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/VN0Cyh1DFpczsb0t303SPY6d/2027-01-14-06-30-00",
+     "title": "12Go: Sapa Explore Hanoi to Sapa",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-interbus-1300",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Inter Bus Lines Sleeper 44, 5 Tran Nguyen Han, Hanoi 13:00 to 436 Dien Bien Phu, Sapa 19:00, USD 10 per adult taxes included, rated 4.2, Bestseller/Recommended tags. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/bus/hanoi/sapa?date=2027-01-14&vehclasses_tab=bus",
+     "title": "12Go: Hanoi to Sapa buses, 14 Jan 2027",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-saoviet-1030",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: Sao Viet Single Cabin, 114 Tran Nhat Duat, Hanoi 10:30 to Van Phong Sapa 16:30, USD 18 per adult taxes included, rated 4.4, Hotel drop-off tag. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/bus/hanoi/sapa?date=2027-01-14&vehclasses_tab=bus",
+     "title": "12Go: Hanoi to Sapa buses, 14 Jan 2027",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-hk-2330",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: HK Buslines Upper Single Cabin, 70 Nguyen Huu Huan, Hanoi 23:30 to 734 Dien Bien Phu, Sapa 06:00 (6h 30m), USD 18 per adult taxes included, rated 4.5, Instant confirmation tag. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/bus/hanoi/sapa?date=2027-01-14&vehclasses_tab=bus",
+     "title": "12Go: Hanoi to Sapa buses, 14 Jan 2027",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-trains",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "12Go route page: night trains Hanoi to Lao Cai at 9.35 pm and 10 pm, about 8 hours, USD 22-85 and USD 22-165; Lao Cai station about 35 km from Sapa, then 1 hour to 90 minutes by taxi or shuttle bus. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/travel/hanoi/sapa",
+     "title": "12Go: Hanoi to Sapa",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-bus-times",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "12Go route page: bus journey likely five and a half to seven and a half hours; no toilets on Vietnamese buses, one quick rest stop; road winding; schedules may change without notice. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/travel/hanoi/sapa",
+     "title": "12Go: Hanoi to Sapa",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-reviews",
+   "place": "Vietnam",
+   "topic": "stat",
+   "claim": "12Go Hanoi to Sapa bus page: route score 4.4086 from 4432 customer reviews, across operators and dates; results 1,437 trips from $9 to $556, 1,202 buses, Vans from $19. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/bus/hanoi/sapa?date=2027-01-14&vehclasses_tab=bus",
+     "title": "12Go: Hanoi to Sapa buses",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.han-sapa.12go-g8-cabin",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "12Go, 14 Jan 2027: G8 Sapa Open Tour Upper Single Cabin bus, 160 Tran Quang Khai, Hanoi to G8 Open Tour Sapa Office, 6h 15m, USD 18 per adult taxes included, 27 departures from 03:20 to 23:59, rated 4.5 from 2,868 reviews; refund USD 18.25 if requested by 12 Jan 2027. Read 2026-12-07.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://12go.asia/en/trip-page/VN0Efz1fkL7K3b2aD03SPY6d/2027-01-14-23-59-00",
+     "title": "12Go: G8 Sapa Open Tour Hanoi to Sapa",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
    ]
   },
   {
