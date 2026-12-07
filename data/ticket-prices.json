@@ -3,7 +3,7 @@
  "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 626,
+ "count": 628,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -6584,6 +6584,34 @@
    "slot": "",
    "checked": "2026-11-19",
    "link": "https://kkday.tpx.lu/suPCQROU"
+  },
+  {
+   "attraction": "Jungfraujoch",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html",
+   "product": "Guided day trip",
+   "seller": "Viator",
+   "price": "US$374.28",
+   "currency": "USD",
+   "amount": 374.28,
+   "visit_date": "2026-12-19",
+   "slot": "",
+   "checked": "2026-12-07",
+   "link": "https://viator.tpx.lu/0Juw3E3d"
+  },
+  {
+   "attraction": "Jungfraujoch",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html",
+   "product": "Guided day trip",
+   "seller": "KKday",
+   "price": "US$341.22",
+   "currency": "USD",
+   "amount": 341.22,
+   "visit_date": "2026-12-19",
+   "slot": "",
+   "checked": "2026-12-07",
+   "link": "https://kkday.tpx.lu/dQdoka4L"
   },
   {
    "attraction": "La Pedrera",

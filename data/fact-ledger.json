@@ -3,7 +3,7 @@
  "version": "2026-12-07",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5864,
+ "count": 5868,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -90883,6 +90883,86 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "ch.jungfrau.fare-grindelwald",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "The Jungfrau Railways' Getting here page shows a Jungfraujoch return from Grindelwald Terminal (Eiger Express route) from CHF 129.60; no Interlaken Ost fare is printed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jungfrau.ch/en-gb/arriving/",
+     "title": "Getting Here | jungfrau.ch",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html"
+   ]
+  },
+  {
+   "id": "ch.jungfrau.seat-reservation",
+   "place": "Switzerland",
+   "topic": "entry",
+   "claim": "A paid seat reservation (CHF 10 per person) is strongly recommended for the Jungfraujoch trip; reservation is listed as mandatory 1 May to 31 October 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jungfrau.ch/en-gb/arriving/",
+     "title": "Getting Here | jungfrau.ch",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html"
+   ]
+  },
+  {
+   "id": "ch.jungfrau.journey-time",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "Grindelwald Terminal to Jungfraujoch via Eiger Express and Jungfrau Railway: approx. 50 minutes including transfer times.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jungfrau.ch/en-gb/arriving/",
+     "title": "Getting Here | jungfrau.ch",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html"
+   ]
+  },
+  {
+   "id": "ch.jungfrau.terms-copy",
+   "place": "Switzerland",
+   "topic": "entry",
+   "claim": "The railway's terms prohibit copying tickets; no authorised-reseller list and no reseller-voiding clause found. Linked third-party platforms' terms also apply.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jungfrau.ch/en-gb/gtc/",
+     "title": "GTC | jungfrau.ch",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-07",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html"
+   ]
   },
   {
    "id": "syd.nye.programme-2026",
