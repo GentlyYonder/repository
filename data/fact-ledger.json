@@ -3,7 +3,7 @@
  "version": "2026-12-08",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 6035,
+ "count": 6138,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -4030,6 +4030,106 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.gbr.emc.2027",
+   "place": "Australia",
+   "topic": "tax",
+   "claim": "From 1 April 2027 the Great Barrier Reef Marine Park full-day passenger EMC rises by $0.50 to $9.00 (part-day $4.50); collected by the permit holder.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+     "title": "What are the charges? | Reef Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-great-barrier-reef-tour.html"
+   ]
+  },
+  {
+   "id": "au.cairns.reef.gyg-65125",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "GetYourGuide 65125 Passions of Paradise catamaran, from $164 (struck $182), 14 Apr 2027 date param; 4.8 from 3,995 reviews; free cancellation 24h; pay later.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/cairns-l298/1-day-great-barrier-reef-snorkeling-trip-t65125/",
+     "title": "GetYourGuide: From Cairns: Great Barrier Reef Cruise by Premium Catamaran",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-great-barrier-reef-tour.html"
+   ]
+  },
+  {
+   "id": "au.cairns.reef.gyg-11604",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "GetYourGuide 11604 Down Under Cruise and Dive superyacht, from $164 (struck $183); 4.7 from 1,840 reviews; two sites, five hours snorkelling; departs 8 am, back about 4:30 pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/cairns-l298/great-barrier-reef-snorkel-full-day-tour-t11604/",
+     "title": "GetYourGuide: Cairns: Outer Great Barrier Reef Full-Day Tour with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-great-barrier-reef-tour.html"
+   ]
+  },
+  {
+   "id": "au.cairns.reef.viator-22448",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "Viator 22448P1 Reef Magic pontoon day, from $210.48 (currency symbol unlabelled), 4.6 from 875 reviews; taxes and fees included; free cancellation 24h; helicopter fuel levy A$11.00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Cairns-and-the-Tropical-North/Great-Barrier-Reef-Day-Cruise-from-Cairns-Including-Snorkeling-and-Marine-Biologist-Presentation/d754-22448P1",
+     "title": "Viator: Snorkel & Dive the Reef (Reef Magic)",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-great-barrier-reef-tour.html"
+   ]
+  },
+  {
+   "id": "au.cairns.reef.tiqets-1123245",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "Tiqets 1123245 Reef Magic day, from US$213.21; max group size 20; free cancellation and rescheduling until 24 hours before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/cairns-attractions-c60466/tickets-for-great-barrier-reef-cruise-from-cairns-semi-submarine-tour-snorkelling-p1123245/",
+     "title": "Tiqets: Great Barrier Reef: Cruise from Cairns + Semi-Submersible Tour + Snorkelling",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-great-barrier-reef-tour.html"
    ]
   },
   {
@@ -21777,6 +21877,11 @@
      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17929?lang=fr",
      "title": "service-public.gouv.fr: Paris taxe de séjour 2026",
      "kind": "official"
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17929",
+     "title": "Service-Public: Évolution en 2026 de la taxe de séjour à Paris",
+     "kind": "official"
     }
    ],
    "checked": "2026-10-08",
@@ -21785,6 +21890,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/hotel-taxes-around-the-world-2026.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-disneyland-paris.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-paris-christmas.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-paris.html"
    ]
@@ -27309,23 +27415,678 @@
    ]
   },
   {
-   "id": "fr.msm.tiqets-p997079",
+   "id": "fr.cannes.festival-2027-dates",
    "place": "France",
-   "topic": "transport",
-   "claim": "Tiqets p997079 related trip: from $107.11 (no date), max group 25, 07:00, abbey admission included, free cancellation 24 hours before; about 5 hours each way and 4 on site.",
+   "topic": "place",
+   "claim": "The 80th Cannes Film Festival runs 11 to 22 May 2027, per the Cannes tourist office and Screen Daily; festival-cannes.com could not be opened (HTTP 403).",
    "value": null,
    "sources": [
     {
-     "url": "https://www.tiqets.com/en/le-mont-saint-michel-attractions-c260936/tickets-for-mont-saint-michel-entry-ticket-and-guided-tour-from-paris-p997079/",
-     "title": "Tiqets: Mont Saint-Michel: Entry Ticket and Guided Day Tour from Paris",
-     "kind": "secondary"
+     "url": "https://en.cannes-france.com/offers/festival-de-cannes-cannes-en-3657207/",
+     "title": "Cannes tourist office: Festival de Cannes 2027",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.screendaily.com/news/cannes-film-festival-confirms-2027-dates-for-80th-edition/5217448.article",
+     "title": "Screen Daily: Cannes confirms 2027 dates",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-08",
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-mont-saint-michel-tour.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.cannes.taxe-de-sejour-2026",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Cannes 2026 taxe de séjour per person per night incl. 34% regional surcharge: palace 6.16, 5-star 4.42, 4-star 3.35, 3-star 2.14, 2-star 1.27, 1-star 1.07 EUR; unclassified 5% capped at 4.60 (6.16 at cap); minors and seasonal workers exempt; no 2027 rates shown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.ofeaweb.fr/ts/cannes",
+     "title": "Taxe de séjour - Mairie de Cannes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.cannes.festival-access",
+   "place": "France",
+   "topic": "place",
+   "claim": "Festival pages (read only as search-result quotes; site blocked) describe the festival as reserved for film industry professionals needing accreditation, and the Cinéma de la Plage as nightly at 9:30 pm at Plage Macé opposite the Majestic. UNVERIFIED at source.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.festival-cannes.com/en/cinema-de-la-plage/",
+     "title": "Festival de Cannes: Cinéma de la Plage",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.cannes.majestic",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Majestic Cannes: 10 Boulevard de la Croisette, more than 330 rooms (rooms page 349, meetings page 335), a few steps from the Palais; private beach restricted to guests, closed during congresses and special events.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelsbarriere.com/en/cannes/le-majestic",
+     "title": "Hôtels Barrière: Le Majestic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.cannes.gray-d-albion",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Le Gray d'Albion: 38 Rue des Serbes, set back from the Croisette, 5 min from Cannes station; cancellation policies listed to 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelsbarriere.com/en/cannes/le-gray-d-albion",
+     "title": "Hôtels Barrière: Le Gray d'Albion",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.cannes.canberra",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Le Canberra is a 4-star in central Cannes, near the Croisette, per the Ocre & Azur group page (no hotel address or room count on that page; 120 rue d'Antibes per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotels-ocre-azur.com/",
+     "title": "Hôtels Ocre & Azur: Le Canberra",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.cannes.ibis-centre",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "ibis Cannes Centre: 8 rue Marceau, 3-star, about 500 m (about 10-minute walk) from the Palais; two standard room types, no total.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/1370/index.en.shtml",
+     "title": "Accor: ibis Cannes Centre",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.lecannet.ibis-styles",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "ibis Styles Cannes Le Cannet: 102 Boulevard Sadi Carnot, 3-star, '7 min by bus and 5 min by car from La Croisette, Palais des Festivals'; transport section lists Palais at 3 km; breakfast and WiFi included; paid underground car park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/8957/index.en.shtml",
+     "title": "Accor: ibis Styles Cannes Le Cannet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.lecannet.zenitude",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Zenitude Hôtel-Résidences Le Cannet: 5 Rue de Cannes, apartments studios to superior, 4 km from Cannes and the Croisette, city centre 3 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zenitude-hotel-residences.com/en/hotel-residence/le-cannet",
+     "title": "Zenitude Hôtel-Résidences Le Cannet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.antibes.belles-rives",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Belles Rives: 33 Boulevard Edouard Baudoin, 5-star, 43 rooms and suites, Cap d'Antibes next to Port Gallice.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bellesrives.com/en/",
+     "title": "Belles Rives",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.antibes.juana",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Juana: La Pinède, Av. Gallice, Cap d'Antibes; classic rooms 24-26 m2, deluxe suite 60 m2; guests can use the Belles Rives private beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-juana.com/en/",
+     "title": "Hôtel Juana",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.antibes.journel",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Best Western Journel Antibes: 26 Avenue Gaston Bourgeois, Art Deco, 600 metres from the sea, check-in 15:00, check-out 10:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bestwestern.de/en/hotels/France/Antibes/Best-Western-Hotel-Journel-Antibes/93856",
+     "title": "Best Western Hotel Journel Antibes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.nice.aston-la-scala",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Aston La Scala: 12 avenue Felix Faure, Nice, 4-star, eight room categories.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-aston.com/",
+     "title": "Hôtel Aston La Scala",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.nice.villa-rivoli",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Villa Rivoli: 10 rue de Rivoli, Nice, 3-star, 24 rooms, 100 m from the beaches.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://villa-rivoli.com/",
+     "title": "Hôtel Villa Rivoli",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.nice.victor-hugo",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Victor Hugo: 59 Boulevard Victor Hugo, Nice, 2-star, 7 themed rooms, closed 1 Nov to 27 Dec 2026, not set up for reduced mobility.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotel-victor-hugo-nice.com/",
+     "title": "Hôtel Victor Hugo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html"
+   ]
+  },
+  {
+   "id": "fr.paris.roland-garros-2027-dates",
+   "place": "France",
+   "topic": "place",
+   "claim": "Roland-Garros 2027 takes place from 17 May to 6 June 2027, per the tournament's official site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rolandgarros.com/en-us/",
+     "title": "Roland-Garros 2027 official site",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.rolandgarros.com/en-us/article/2027-ticketing-roland-garros-draw-registration-ticket-sales",
+     "title": "2027 Ticketing: Register for the draw",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.roland-garros-2027-ticketing",
+   "place": "France",
+   "topic": "place",
+   "claim": "The 2027 ticket draw registration runs 3 to 17 December 2026; winners are notified before the end of March; a first-come phase opens on 30 March; purchase limits are 4 (main courts and outside courts 23-30 May) and 15 (Opening Week and outside courts 31 May-6 June).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rolandgarros.com/en-us/article/2027-ticketing-roland-garros-draw-registration-ticket-sales",
+     "title": "2027 Ticketing: Register for the draw",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.rg-stations",
+   "place": "France",
+   "topic": "transport",
+   "claim": "RATP lists Line 10 at Porte d'Auteuil and Lines 9 and 10 at Michel-Ange Molitor; its 2026 article gives walking times from stations to the three checkpoints and says there is no direct access to the stadium gates.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bonjour-ratp.fr/en/lieux/stade-rolland-garros/",
+     "title": "Bonjour RATP: Roland Garros",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.bonjour-ratp.fr/en/actualites/articles/iv-roland-garros-2026/",
+     "title": "Bonjour RATP: Roland-Garros 2026",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.tourist-tax-2027",
+   "place": "France",
+   "topic": "tax",
+   "claim": "The City of Paris says its tourist tax grid from 1 January 2027 will be identical to the 2026 grid, subject to later legislative change; the rate applies at the time of the stay; minors are exempt on proof.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.paris.fr/",
+     "title": "Taxe de séjour PARIS (Ville de Paris)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.boulogne.tourist-tax",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Boulogne-Billancourt sets its own tourist tax; its total is the town's tax plus a 10% departmental addition, a 15% Société du Grand Paris addition and a 200% transport addition.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boulognebillancourt.com/mes-demarches/particuliers/taxe-de-sejour",
+     "title": "Ville de Boulogne-Billancourt: Taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.transport-fares-2026",
+   "place": "France",
+   "topic": "fare",
+   "claim": "IDFM 2026 tariffs: Métro-Train-RER single ticket €2.55, bus-tram ticket €2.05, Paris Région to Airports ticket €14.00 and Orlyval ticket €14.00 at full fare.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iledefrance-mobilites.fr/tarifs-titre-de-transport-en-commun-2026",
+     "title": "Île-de-France Mobilités: tarifs 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.molitor",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Molitor Paris is a five-star hotel in the 16th arrondissement with 124 rooms and suites and a 1,700 m² Clarins spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.molitorparis.com/en/",
+     "title": "Molitor Hotel & Spa Paris (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.auteuil-tour-eiffel",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Auteuil Tour Eiffel is a four-star at 10 rue Félicien David with 102 rooms and suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-auteuil-toureiffel-paris.com/",
+     "title": "Hôtel Auteuil Tour Eiffel (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.queens",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Queens Hôtel Paris has 17 rooms, is 15 minutes on foot from Roland Garros per its page, and has Michel-Ange Auteuil (Métro 9 and 10) two minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://queens-hotel-paris.com/",
+     "title": "Queens Hôtel Paris (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.olympic",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Olympic Paris Boulogne has 36 rooms, is a 10-minute walk from Roland-Garros and 5 minutes from Marcel Sembat (line 9), per its page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotel-olympic.com/en/",
+     "title": "Hôtel Olympic Paris Boulogne (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.alpha",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Alpha Paris Eiffel is a three-star at 26 rue Emile Landrin with a sauna and fitness room, a few minutes from Marcel Sembat (Line 9).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://alpha-paris-hotel.com/en/",
+     "title": "Hôtel Alpha Paris Eiffel (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.de-paris-boulogne",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel de Paris Boulogne, 104 bis rue de Paris, has 31 rooms on four floors and is described as close to the Roland-Garros stadium.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hoteldeparisboulogne.fr/",
+     "title": "Hôtel de Paris Boulogne (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.ibis-styles-16",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "ibis Styles Paris 16 Boulogne is at 19 avenue Ferdinand Buisson, next to Porte de Saint-Cloud Métro, with Line 9 access to central Paris.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/B045/index.en.shtml",
+     "title": "ibis Styles Paris 16 Boulogne (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.parici",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Parici is a three-star at 63 rue Thiers, Boulogne-Billancourt, with Porte de Saint-Cloud (Line 9) listed at 10 minutes' walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.paricihotel.fr/en/",
+     "title": "Parici Hôtel (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.marceau",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Marceau Champs-Élysées has 35 air-conditioned rooms at 37 avenue Marceau and puts Alma Marceau (line 9) under five minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelmarceau.com/",
+     "title": "Hôtel Marceau Champs-Élysées (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.eiffel-trocadero",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Hôtel Eiffel Trocadéro, 35 rue Benjamin Franklin, has 16 rooms and a suite.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hoteleiffeltrocadero.com/en/",
+     "title": "Hôtel Eiffel Trocadéro (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.odeon",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Odeon Hotel, 3 rue de l'Odéon, has 35 rooms and is a few steps from the Odéon Métro station and the Luxembourg Gardens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.odeonhotel.fr/en/",
+     "title": "Odeon Hotel (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
+   ]
+  },
+  {
+   "id": "fr.paris.hotel.lutetia",
+   "place": "France",
+   "topic": "hotel",
+   "claim": "Mandarin Oriental Lutetia is at 45 Boulevard Raspail, Paris 6e, and calls itself a 5-star hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mandarinoriental.com/en/paris/lutetia",
+     "title": "Mandarin Oriental Lutetia (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html"
    ]
   },
   {
@@ -40801,6 +41562,66 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-nusa-penida-tour.html"
+   ]
+  },
+  {
+   "id": "id.bali.batur.gyg-pickup-times",
+   "place": "Indonesia",
+   "topic": "transport",
+   "claim": "GetYourGuide's Mount Batur hot-spring hike lists pickups from 1:30 AM (Kuta, Legian, Seminyak, Nusa Dua, Jimbaran, Canggu), 2 AM (Sanur) and 2:15 or 2:30 AM (Ubud).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/mount-batur-l84533/mount-batur-sunrise-hike-and-natural-hot-spring-visit-t102566/",
+     "title": "GetYourGuide listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mount-batur-sunrise-trek.html"
+   ]
+  },
+  {
+   "id": "id.bali.batur.gyg-price-2027-04-14",
+   "place": "Indonesia",
+   "topic": "price",
+   "claim": "On 14 April 2027, one adult, GetYourGuide showed $35 (meeting point) and $65 (pickup) for its Mount Batur sunrise hike and hot spring.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/mount-batur-l84533/mount-batur-sunrise-hike-and-natural-hot-spring-visit-t102566/",
+     "title": "GetYourGuide listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mount-batur-sunrise-trek.html"
+   ]
+  },
+  {
+   "id": "id.bali.batur.viator-terms",
+   "place": "Indonesia",
+   "topic": "price",
+   "claim": "Viator's Mt Batur Sunrise, Breakfast & Natural Hot Springs starts from $15 per person, cancels free up to 24 hours ahead and has a maximum of 30 travellers.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Ubud/Batur-Sunirse-Trek-and-Natural-Hot-Springs/d5467-64191P5",
+     "title": "Viator listing",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mount-batur-sunrise-trek.html"
    ]
   },
   {
@@ -55664,13 +56485,19 @@
      "url": "https://www.city.takayama.lg.jp/shisei/1000061/1022608/1022609.html",
      "title": "Takayama City: accommodation tax overview (updated 1 April 2026)",
      "kind": "official"
+    },
+    {
+     "url": "https://www.city.takayama.lg.jp/kurashi/1000015/1005408/1021226/1021230.html",
+     "title": "Takayama City: accommodation tax",
+     "kind": "official"
     }
    ],
    "checked": "2026-11-03",
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-shirakawa-go-light-up.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-shirakawa-go-light-up.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
    ]
   },
   {
@@ -65137,6 +65964,266 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.spring-festival.dates-2027",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Gifu Prefecture's tourism site lists the Spring Takayama Festival (Sanno Matsuri) for 14-15 April 2027 (Wednesday and Thursday) and says it is held on 14-15 April every year; 2027 details to be announced later.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kankou-gifu.jp/event/detail_8488.html",
+     "title": "Gifu Prefecture tourism: Spring Takayama Festival (Sanno Matsuri)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.spring-festival.programme-2026",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The 2026 programme on Gifu's page: float assembly 9:30-15:00 (14th) and 9:30-16:00 (15th); karakuri at 10:00 and 14:00 on both days; procession 12:45-16:00 (14th) and 12:30-15:30 (15th); night festival 14th 18:00-20:30; programme may change with the weather.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kankou-gifu.jp/event/detail_8488.html",
+     "title": "Gifu Prefecture tourism: Spring Takayama Festival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.spring-festival.access",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Gifu's page puts the festival venues 12 minutes' walk from JR Takayama Station and says the central area is closed to cars during the festival, with shuttle buses and car parks outside the zone.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kankou-gifu.jp/event/detail_8488.html",
+     "title": "Gifu Prefecture tourism: Spring Takayama Festival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.honjin-hiranoya-kachoan",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Honjin Hiranoya Kachoan: ryokan at Honmachi 1-34, 18 room types, about a 1-minute walk to Takayama Jinya, the old townscape and the morning market, sushi restaurant on the 1st floor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ssl.honjinhiranoya.com/",
+     "title": "Honjin Hiranoya Kachoan official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.hotel-wood-takayama",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "HOTEL WOOD TAKAYAMA: old-town hotel; its site says 30 seconds to the old streets, free local sake and soft drinks in the lounge, no TVs in rooms, single rooms shower only, and calls the location excellent for the spring festival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-wood.com/takayama/",
+     "title": "HOTEL WOOD TAKAYAMA official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.tokyu-stay-hida-takayama-musubi-no-yu",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "TOKYU STAY Hida-Takayama Musubi no Yu: about a 2-minute walk from JR Takayama Station; 2nd-floor garden bath, 9th-floor open-air and private baths and footbath.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tokyustay.co.jp/en/hotel/hida-takayama-gifu/",
+     "title": "TOKYU STAY Hida-Takayama Musubi no Yu official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.takayama-ouan",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Takayama Ouan: Hanasatomachi 4-313, about 5 minutes' walk from the station, natural hot spring on the 13th floor with large bath, open-air bath and three private baths.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dormy-hotels.com/resort/hotels/takayama/",
+     "title": "Takayama Ouan official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.fav-lux-hida-takayama",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "FAV LUX Hida Takayama: 5-minute walk from the east exit, 10 room types, black and white private saunas, cafe and bar, parking 1,000 yen first-come.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fav-hotels.com/hotels/lux/hidatakayama/",
+     "title": "FAV LUX Hida Takayama official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.hida-hotel-plaza",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hida Hotel Plaza: Hanaoka-cho 2-60, about 5 minutes' walk from the station, natural hot spring, free parking, phone reception 9:00-18:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hida-hotelplaza.co.jp/",
+     "title": "Hida Hotel Plaza official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.takayama-green-hotel",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Takayama Green Hotel: Nishinoisshiki-machi 2-180, 6 minutes' walk from JR Takayama Station, natural hot spring Tenryo no Yu with garden open-air bath.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.takayama-gh.com/",
+     "title": "Takayama Green Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.super-hotel-hida-takayama",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Super Hotel Hida Takayama: Tenma-machi 4-76, about 2 minutes' walk from JR Takayama Station, natural hot-spring large bath, free breakfast buffet 6:30-8:30, free welcome bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.superhotel.co.jp/s_hotels/takayama/",
+     "title": "Super Hotel Hida Takayama official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.hotel-and-spa-gift-takayama",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hotel and Spa Gift TAKAYAMA: Tenma-cho 6-22, about 5 minutes' walk from the station, public bath and sauna 6:00-10:00 and 15:00-24:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://gift-takayama.com/",
+     "title": "Hotel and Spa Gift TAKAYAMA official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.takayama.hotel.rickshaw-inn",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Rickshaw Inn: Suehiro-cho 54, machiya-style inn near the station, rooms BAMBOO, SAKURA, SARUBOBO, ASAICHI, JINYA; bookings within a week of check-in by phone.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rickshawinn.com/",
+     "title": "Rickshaw Inn official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
    ]
   },
   {
@@ -75928,6 +77015,166 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-heineken-experience-tickets.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.2027.season",
+   "place": "Netherlands",
+   "topic": "place",
+   "claim": "Keukenhof 2027 season 18 March to 9 May, 08:00-19:00, entry closes 18:15.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://keukenhof.nl/en/",
+     "title": "Keukenhof",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.timed-slot",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "Each Keukenhof ticket is valid for a specific date and arrival time; can be rescheduled up to 24 hours before; not personalised.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://keukenhof.nl/en/frequently-asked-questions/",
+     "title": "Keukenhof FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.entry-price",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "Keukenhof online entry: adult from EUR 21.00, child 4-18 from EUR 11.00, 0-3 free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.keukenhof.nl/en/visit/order-your-tickets",
+     "title": "Keukenhof tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.resellers",
+   "place": "Netherlands",
+   "topic": "entry",
+   "claim": "Keukenhof terms: online reseller purchases are cancelled with the reseller; own tickets cannot be cancelled.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.keukenhof.nl/en/terms-and-conditions",
+     "title": "Keukenhof terms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.tiqets-coach",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "Tiqets entry+coach from Amsterdam, 15 Apr 2027 USD 53; free cancellation 24h; 5h30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/amsterdam-attractions-c75061/tickets-for-keukenhof-entry-roundtrip-transport-from-amsterdam-p1140043/",
+     "title": "Tiqets Keukenhof entry + roundtrip transport",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.tiqets-windmill",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "Tiqets Keukenhof Day Trip + Windmill Cruise, 4.6 from 779 reviews, 8h30, from USD 71.14.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/amsterdam-attractions-c75061/tickets-for-keukenhof-full-day-tour-p1111407/",
+     "title": "Tiqets Keukenhof: Day Trip + Windmill Cruise",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.gyg-flex",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "GetYourGuide Keukenhof Entry & Flexible Return, from USD 41, 4.7 from 15,484 reviews, free cancellation 24h, return coaches every 30 min to 19:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/amsterdam-l36/amsterdam-keukenhof-entry-shuttlebus-with-flexible-return-t85542/",
+     "title": "GetYourGuide Keukenhof Entry & Flexible Return Bus Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
+   ]
+  },
+  {
+   "id": "nl.keukenhof.viator-flex",
+   "place": "Netherlands",
+   "topic": "price",
+   "claim": "Viator Keukenhof Entry & Shuttle Bus Flexible Return, from USD 42, 4.6 from 1,224 reviews, Hop on Hop off Holland.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Amsterdam/Amsterdam-Keukenhof-Entry-and-Shuttle-Bus-with-Flexible-Return/d525-332919P1",
+     "title": "Viator Keukenhof Entry & Shuttle Bus with Flexible Return",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-keukenhof-tour.html"
    ]
   },
   {
@@ -90116,6 +91363,106 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "es.toledo.cathedral.basic-ticket",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "Toledo Cathedral lists a basic ticket at 12 euros, sold online or at the Cathedral Shop.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://catedralprimada.es/en/cultural-visit/tickets-toledo-cathedral/",
+     "title": "Toledo Cathedral tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-toledo-day-trip.html"
+   ]
+  },
+  {
+   "id": "es.toledo.cathedral.ticket-validity",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "A Toledo Cathedral ticket is valid only for the stated date and time, allows no re-entry and is not refunded once bought, except for access or service issues.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://catedralprimada.es/en/cultural-visit/tickets-toledo-cathedral/",
+     "title": "Toledo Cathedral tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-toledo-day-trip.html"
+   ]
+  },
+  {
+   "id": "es.toledo.cathedral.opening-hours",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Toledo Cathedral opens Monday to Saturday 10:00 to 18:30 and Sunday 14:00 to 18:30, with access closing 30 minutes before closing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://catedralprimada.es/en/",
+     "title": "Toledo Cathedral",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-toledo-day-trip.html"
+   ]
+  },
+  {
+   "id": "es.toledo.day-trip.tiqets-cathedral-tour",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "Tiqets' Toledo City & Cathedral tour (Julia Travel) showed about $96 for 4 June 2027, from $96.68, 8 hours, with free cancellation until 24 hours before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/madrid-attractions-c66254/tickets-for-toledo-day-trip-from-madrid-with-cathedral-guided-visit-p1015866/",
+     "title": "Toledo City & Cathedral: Guided Tour from Madrid | Tiqets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-toledo-day-trip.html"
+   ]
+  },
+  {
+   "id": "es.toledo.day-trip.viator-julia-travel",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "Viator's Julia Travel Toledo tour showed Half Day Morning $65.33 and Full Day $98.54 for 4 June 2027, with free cancellation before the start time on 3 June 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Madrid/Toledo-Half-Day-or-Full-Day-Trip-from-Madrid/d566-2140JTEMA20",
+     "title": "Toledo Half or Full Day Tour with Optional Lunch from Madrid | Viator",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-toledo-day-trip.html"
    ]
   },
   {
@@ -125457,6 +126804,691 @@
    ]
   },
   {
+   "id": "us.miami-gp.dates-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 2027 Formula 1 Hard Rock Miami Grand Prix is listed as round 6, on 30 April to 2 May 2027, at the Miami International Autodrome.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "title": "Formula 1: 2027 race calendar",
+     "kind": "official"
+    },
+    {
+     "url": "https://f1miamigp.com/",
+     "title": "F1 Miami Grand Prix official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.tickets-2027",
+   "place": "United States",
+   "topic": "price",
+   "claim": "The race's official site lists 2027 view options at $685 (grandstands), $1,500 (hospitality), $16,500 (Paddock Club) and $67,000 (suites), with tickets on sale now.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://f1miamigp.com/",
+     "title": "F1 Miami Grand Prix official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.brightline-shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The organiser says Brightline riders go to the Aventura Station, where a complimentary shuttle runs to the Miami International Autodrome, departing 10 minutes after each train; the return shuttle leaves from Lot 16 on the south side.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://f1miamigp.com/the-circuit/faqs/",
+     "title": "F1 Miami Grand Prix: A-Z guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.rideshare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The organiser says all rideshare lots are off-site, to expect surge pricing and extended waits, that the Brightline Aventura Station (19796 West Dixie Highway) shuttle runs every 10 minutes, and that the walk from Lot 21 to Entry Gate 14B is 1.4 miles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://f1miamigp.com/rideshare/",
+     "title": "F1 Miami Grand Prix: rideshare",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.taxis-parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Taxis wait outside Gate 4 on 199th Street after on-track activity, first come first served; the parking page said parking was not available for purchase when checked.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://f1miamigp.com/the-circuit/faqs/",
+     "title": "F1 Miami Grand Prix: A-Z guide",
+     "kind": "official"
+    },
+    {
+     "url": "https://f1miamigp.com/parking/",
+     "title": "F1 Miami Grand Prix: parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.tax-state",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Florida levies 6% on the total rental charged for hotel and similar accommodation (s. 212.03).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0200-0299/0212/Sections/0212.03.html",
+     "title": "Florida Statutes 212.03",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.tax-surtax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Miami-Dade County's discretionary sales surtax is 1% for calendar year 2026 (DR-15DSS).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf",
+     "title": "Florida DOR: DR-15DSS 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.tax-county",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Miami-Dade says the 6% tourist tax is 3% Convention Development Tax (except Surfside and Bal Harbour), 2% Tourist Development Tax and 1% Professional Sports Facilities Franchise Tax (both except Surfside, Bal Harbour and Miami Beach).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868",
+     "title": "Miami-Dade County: Convention and Tourist Taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.tax-combined",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Our arithmetic: mainland Miami-Dade 6% + 1% + 3% + 2% + 1% = 13%; on a $300 room, $39 tax and $339 total.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868",
+     "title": "Miami-Dade County: Convention and Tourist Taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.jw-marriott-miami-turnberry-resort-spa",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "JW Marriott Miami Turnberry is operating at 19999 West Country Club Drive, Aventura, with two 18-hole championship golf courses, Tidal Cove Waterpark and Bourbon Steak by Michael Mina.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miajt-jw-marriott-miami-turnberry-resort-and-spa/overview/",
+     "title": "JW Marriott Miami Turnberry Resort & Spa official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.hilton-miami-aventura",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Miami Aventura is operating at 2885 NE 191st Street; its page says it is nine miles from Hard Rock Stadium, with an afternoon shuttle to Sunny Isles Beach, Aventura Mall and Gulfstream Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/fllavhh-hilton-miami-aventura/",
+     "title": "Hilton Miami Aventura official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.serena-hotel-aventura-miami",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "SERENA Hotel Aventura Miami is operating at 2820 NE 214th St: 100 rooms, 10 floors, 2 restaurants, within a mile of the mall and Gulfstream Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/fllitup-serena-hotel-aventura-miami/",
+     "title": "SERENA Hotel Aventura Miami official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.ac-hotel-miami-aventura",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "AC Hotel Miami Aventura is operating at 20805 Biscayne Blvd, with an outdoor pool, AC Lounge and Twenty 805 Pool Bar; its page says it is steps from Aventura Mall and names Hard Rock Stadium events.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miaan-ac-hotel-miami-aventura/overview/",
+     "title": "AC Hotel Miami Aventura official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.aloft-miami-aventura",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Aloft Miami Aventura is operating at 2910 NE 207th Street with an outdoor heated pool, gym and 2 restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miaaa-aloft-miami-aventura/overview/",
+     "title": "Aloft Miami Aventura official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.courtyard-miami-aventura-mall",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Miami Aventura Mall is operating at 2825 NE 191st Street with an outdoor pool and one restaurant; its page lists Hard Rock Stadium as minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miaav-courtyard-miami-aventura-mall/overview/",
+     "title": "Courtyard Miami Aventura Mall official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.sonesta-select-miami-lakes",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sonesta Select Miami Lakes is operating at 15700 NW 77th Court with an outdoor pool, fitness centre, bar and laundry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sonesta.com/sonesta-select/fl/miami-lakes/sonesta-select-miami-lakes",
+     "title": "Sonesta Select Miami Lakes official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.la-quinta-by-wyndham-miami-lakes",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "La Quinta Miami Lakes is operating at 7925 NW 154th Street; its page says the fitness centre and pool are closed until further notice and that it is 13 miles from MIA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/laquinta/miami-florida/la-quinta-miami-lakes/overview",
+     "title": "La Quinta by Wyndham Miami Lakes official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.candlewood-suites-miami-lakes",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Candlewood Suites Miami Lakes is operating at 8079 NW 154th St: extended stay, full kitchens, pool, complimentary daily self parking, limited housekeeping, $200 pet stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/candlewood/hotels/us/en/miami-lakes/mialk/hoteldetail",
+     "title": "Candlewood Suites Miami Lakes official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.four-seasons-hotel-miami",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Four Seasons Hotel Miami is operating at 1435 Brickell Avenue with what it calls the city's largest rooftop deck.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fourseasons.com/miami/",
+     "title": "Four Seasons Hotel Miami official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.kimpton-epic-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Kimpton EPIC Hotel is operating at 270 Biscayne Boulevard Way with two pools and Privai Spa + Fitness.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/kimptonhotels/hotels/us/en/epic-hotel-miami-fl/miaep/hoteldetail",
+     "title": "Kimpton EPIC Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.miami-gp.hotel.citizenm-miami-brickell",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "citizenM Miami Brickell is operating (its own page now sits on Marriott's site) in Brickell with XL king beds and a rooftop bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miabr-citizenm-miami-brickell/overview/",
+     "title": "citizenM Miami Brickell official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.indy500-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 111th Running of the Indianapolis 500 is Sunday 30 May 2027; Carb Day is Friday 28 May and Legends Day Saturday 29 May 2027, per the speedway and INDYCAR.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indianapolismotorspeedway.com/events/indy500/event-info/future-schedule",
+     "title": "IMS: Indy 500 future schedule",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.indycar.com/news/2026/08/08-12-early-2027-sked",
+     "title": "INDYCAR: Phase One of 2027 schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.indy500-2027-rideshare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "For the 2027 race the speedway says rideshare and taxi guests are dropped off and picked up at 10th and Polco on race day; other May days use Lot 3P.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indianapolismotorspeedway.com/events/indy500/plan-ahead/transportation-services",
+     "title": "IMS: transportation services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.indy500-2027-shuttle",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "The speedway's 2027 race-day shuttle pass is $50 per person for the airport and downtown routes; parking at the airport lot is $20 per vehicle and separate; the two IMS pages give different shuttle hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indianapolismotorspeedway.com/events/indy500/buy-tickets/products-shuttles",
+     "title": "IMS: race day transportation",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.indianapolismotorspeedway.com/events/indy500/plan-ahead/transportation-services",
+     "title": "IMS: transportation services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.indy500-2027-bikes",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Guests can park bicycles outside Gates 1, 6 and 9; bicycles are not allowed inside the IMS gates.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indianapolismotorspeedway.com/events/indy500/plan-ahead/transportation-services",
+     "title": "IMS: transportation services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.marion.innkeepers-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Marion County's county innkeeper's tax is 10% (effective 1 September 2009) and applies in addition to Indiana sales tax; Hamilton County's is 8% (effective 1 January 2024).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/county-innkeepers-tax/",
+     "title": "Indiana DOR: county innkeeper's tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.state.sales-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Indiana's state sales tax is 7%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/i-am-a/business-corp/sales-tax/",
+     "title": "Indiana DOR: sales tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.ind-ground",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "IND taxis wait at the lower-level curb outside Baggage Claim with a $20 minimum for all fares from the airport; Uber/Lyft pick up at the Ground Transportation Center on the first floor of the Terminal Garage.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ind.com/transportation-car-rental/taxi-service",
+     "title": "IND: taxi service",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.ind.com/transportation-car-rental/uber-lyft",
+     "title": "IND: Uber and Lyft",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.hotel.jw-marriott-indianapolis",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "JW Marriott Indianapolis describes a skywalk to the Indiana Convention Center and Lucas Oil Stadium.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/indjw-jw-marriott-indianapolis/overview/",
+     "title": "JW Marriott Indianapolis official page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.hotel.hampton-west-speedway",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn & Suites Indianapolis West Speedway, 2608 Founders Square Drive, says it is two and a half miles from the Indianapolis Motor Speedway and a 15-minute drive to downtown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/indswhx-hampton-suites-indianapolis-west-speedway/",
+     "title": "Hampton Inn & Suites Indianapolis West Speedway official page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.hotel.hgi-carmel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Indianapolis/Carmel, 13090 Pennsylvania Street, says it is a half-hour from the Indianapolis Motor Speedway.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/indcagi-hilton-garden-inn-indianapolis-carmel/",
+     "title": "Hilton Garden Inn Indianapolis/Carmel official page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.hotel.microtel-airport",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Microtel Inn & Suites Indianapolis Airport, 5815 Rockville Road, lists a free airport shuttle and free breakfast and puts downtown attractions 6 miles away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/microtel/indianapolis-indiana/microtel-inn-and-suites-indianapolis-airport/overview",
+     "title": "Microtel Inn & Suites by Wyndham Indianapolis Airport official page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
+   "id": "us.in.indianapolis.hotel.hgi-airport",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Indianapolis Airport, 8910 Hatfield Drive, lists a free airport shuttle and says it is 14 miles from downtown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/indaggi-hilton-garden-inn-indianapolis-airport/",
+     "title": "Hilton Garden Inn Indianapolis Airport official page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html"
+   ]
+  },
+  {
    "id": "vn.vat-accommodation",
    "place": "Vietnam",
    "topic": "tax",
@@ -127308,6 +129340,86 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-hanoi-to-sapa-bus.html"
+   ]
+  },
+  {
+   "id": "vn.hcmc.cuchi.tiqets-p1116113",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "Tiqets p1116113 Cu Chi morning tour, 14 Apr 2027, from USD 21.60 per adult, 08:00, max group 12, entry ticket included, free cancellation 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/things-to-do-in-ho-chi-minh-city-c272460/tickets-for-cu-chi-tunnels-guided-morning-tour-from-ho-chi-minh-city-p1116113/",
+     "title": "Tiqets: Cu Chi Tunnels: Guided Morning Tour from Ho Chi Minh City",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cu-chi-tunnels-tour.html"
+   ]
+  },
+  {
+   "id": "vn.hcmc.cuchi.gyg-t812366",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "GetYourGuide t812366, 14 Apr 2027: Standard (large bus, up to 35) USD 19.95; Small Group (up to 15) USD 27.54; Cu Chi entrance ticket included; free cancellation 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/from-ho-chi-minh-city-cu-chi-tunnels-guided-half-day-tour-t812366/",
+     "title": "GetYourGuide: Ho Chi Minh: Cu Chi Tunnels Small-Group Guided Tour | AM/PM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cu-chi-tunnels-tour.html"
+   ]
+  },
+  {
+   "id": "vn.hcmc.cuchi.gyg-t323003",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "GetYourGuide t323003 5-hour half-day, 14 Apr 2027, USD 35.00, 07:30; lacquer shop stop; shooting range not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-half-day-tour-of-cu-chi-tunnel-t323003/",
+     "title": "GetYourGuide: Cu Chi Tunnels Half-Day Tour From Ho Chi Minh",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cu-chi-tunnels-tour.html"
+   ]
+  },
+  {
+   "id": "vn.hcmc.cuchi.viator-11894p2",
+   "place": "Vietnam",
+   "topic": "price",
+   "claim": "Viator 11894P2 small-group mini-van, 14 Apr 2027, USD 40.00 per adult, 08:00 and 13:00; private car USD 164; admission included; free cancellation before 08:00 on 13 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Ho-Chi-Minh-City/Half-Day-Cu-Chi-Tunnels-Tour-from-Ho-Chi-Minh-City/d352-11894P2",
+     "title": "Viator: Small-Group Cu Chi Tunnel Half-day Tour: Morning or Afternoon",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-cu-chi-tunnels-tour.html"
    ]
   },
   {

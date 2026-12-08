@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-08).",
- "count": 45,
+ "count": 47,
  "changes": [
   {
    "date": "2027-01-01",
@@ -256,6 +256,20 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "fr.marseille.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Paris",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "The City of Paris says the 2027 tourist tax grid will match 2026, subject to later legislative change.",
+   "claim": "The City of Paris says its tourist tax grid from 1 January 2027 will be identical to the 2026 grid, subject to later legislative change; the rate applies at the time of the stay; minors are exempt on proof.",
+   "source": "https://taxedesejour.paris.fr/",
+   "source_kind": "official",
+   "checked": "2026-12-08",
+   "fact": "fr.paris.tourist-tax-2027"
   },
   {
    "date": "2027-01-18",
@@ -536,6 +550,20 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "gb.wales.visitor-levy-2027"
+  },
+  {
+   "date": "2027-04-14",
+   "when": null,
+   "country": "Japan",
+   "place": "Takayama",
+   "kind": "Festival dates",
+   "status": "scheduled",
+   "change": "Spring Takayama Festival (Sanno Matsuri) is listed for 14-15 April 2027.",
+   "claim": "Gifu Prefecture's tourism site lists the Spring Takayama Festival (Sanno Matsuri) for 14-15 April 2027 (Wednesday and Thursday) and says it is held on 14-15 April every year; 2027 details to be announced later.",
+   "source": "https://www.kankou-gifu.jp/event/detail_8488.html",
+   "source_kind": "official",
+   "checked": "2026-12-08",
+   "fact": "jp.takayama.spring-festival.dates-2027"
   },
   {
    "date": "2027-06-01",
