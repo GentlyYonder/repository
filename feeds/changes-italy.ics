@@ -9,8 +9,25 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Ital
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:6e6cd997385ab990@gentlyyonder.com
+DTSTAMP:20261208T185018Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Milan: Milan's nightly city tax is EUR 10 per person in 4-5 star ho
+ tels in 2026\; the city says the rates are valid only for 2026.
+DESCRIPTION:Milan city tax from 1 Jan 2026\, per person per night: 4-5 star
+  EUR 10\, 3-star 7.40\, 2-star 5\, 1-star 4\, holiday homes/short lets/B&B
+  9.50\, case per ferie 7\, hostels and camping 3\; rates valid only for 20
+ 26\; no 2027 rates found.\n\nOfficial source: https://www2.comune.milano.i
+ t/-/turismo.-approvate-tariffe-imposta-di-soggiorno-in-vigore-dal-1-gennai
+ o-2026\nLast checked: 2026-12-08\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ad14302d80875679@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Milan: Tourist tax up to €12 a night at five-star hotels
@@ -28,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7371db70198becd2@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Turin: Turin's city tax rates in force from 1 April 2026: €3.00 t
@@ -45,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23c64a2c4f871062@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: Day-tripper access fee on 72 days from 26 March to 15 Augus
@@ -56,6 +73,44 @@ DESCRIPTION:The City of Venice's council (giunta) approved the 2027 access-
  with none in January or February\; exclusions/exemptions\, booking and pay
  ment rules still to be set.\n\nOfficial source: https://cda.ve.it/en/\nLas
  t checked: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55094e726cb4ee0c@gentlyyonder.com
+DTSTAMP:20261208T185018Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Venice: Venice day-visitor access fee returns on 72 days from 26 Ma
+ rch to 15 August 2027\, 8:30-16:30\, maximum EUR 10\; exemptions and booki
+ ng rules still to be set.
+DESCRIPTION:The City of Venice council approved on 15 Oct 2026 the 2027 acc
+ ess-fee calendar: 72 days from 26 March to 15 August 2027\, 8:30-16:30\, a
+ mount a maximum of EUR 10\; May days 1\, 2\, 7\, 8\, 9\, 14\, 15\, 16\, 21
+ \, 22\, 23\, 28\, 29\, 30\, 31\; exclusions\, exemptions\, booking and pay
+ ment rules still to be set\; the fee site says arrangements will be announ
+ ced by 31 Dec 2026. We did not find the exemption rules and make no claim 
+ about overnight guests.\n\nOfficial source: https://live.comune.venezia.it
+ /it/2026/10/contributo-di-accesso-la-giunta-approva-il-calendario-2027-72-
+ giornate-da-venerdi-santo\nLast checked: 2026-12-08\nConfirm with the sour
+ ce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eca975e533cb79a8@gentlyyonder.com
+DTSTAMP:20261208T185018Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Venice: La Biennale's Early Bird Architecture Biennale ticket rate 
+ ends 31 March 2027\; standard prices apply afterwards.
+DESCRIPTION:Early Bird tickets for the 2027 architecture exhibition: one-ac
+ cess EUR 24 (instead of 30)\, 3-day EUR 30 (instead of 40)\, accreditation
+  EUR 60 (instead of 80)\; Early Bird runs 1 Dec 2026 to 31 March 2027\; gu
+ ided tours EUR 8 per venue per person\, to be booked no later than 31 July
+  2027.\n\nOfficial source: https://www.labiennale.org/en/architecture/2027
+ /information\nLast checked: 2026-12-08\nConfirm with the source before you
+  travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

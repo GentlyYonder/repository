@@ -32,7 +32,7 @@
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
 <h1>Travel tax and entry rule data, free to embed or read as JSON</h1>
-<p class="subtitle">93 dated changes and 6,138 checked facts for 99 places, each with its official source and the day we checked it.</p>
+<p class="subtitle">98 dated changes and 6,324 checked facts for 99 places, each with its official source and the day we checked it.</p>
 </header>
 <main id="main">
 <section class="article">
@@ -82,17 +82,17 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
 <h3>Fields in a change</h3>
 <div class="gy-scroll"><table><thead><tr><th>Field</th><th>What it holds</th></tr></thead><tbody><tr><td><code>fact</code></td><td>Stable id of the fact in our ledger</td></tr><tr><td><code>place / country</code></td><td>City or area, and the country it belongs to</td></tr><tr><td><code>date</code></td><td>ISO date the change applies from</td></tr><tr><td><code>status</code></td><td>in-force, scheduled (adopted), planned or proposed</td></tr><tr><td><code>kind / change</code></td><td>Type of change and a one-line summary</td></tr><tr><td><code>claim</code></td><td>The full checked statement</td></tr><tr><td><code>checked</code></td><td>The day we last checked it against the source</td></tr><tr><td><code>source</code></td><td>The official page it rests on</td></tr><tr><td><code>link</code></td><td>Its entry on our public tracker</td></tr></tbody></table></div>
 <pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px;font-size:.85rem"><code>{
- &quot;fact&quot;: &quot;us.new-orleans.str-change&quot;,
- &quot;place&quot;: &quot;New Orleans&quot;,
- &quot;country&quot;: &quot;United States&quot;,
- &quot;date&quot;: &quot;2023-07-01&quot;,
+ &quot;fact&quot;: &quot;ca.ottawa.mat-6pct&quot;,
+ &quot;place&quot;: &quot;Ottawa&quot;,
+ &quot;country&quot;: &quot;Canada&quot;,
+ &quot;date&quot;: &quot;2018-01-01&quot;,
  &quot;status&quot;: &quot;in-force&quot;,
- &quot;kind&quot;: &quot;Short-term rental rule&quot;,
- &quot;change&quot;: &quot;Residential STR permits ended; non-commercial permit needed&quot;,
- &quot;when&quot;: &quot;1 July 2023&quot;,
- &quot;checked&quot;: &quot;2026-12-01&quot;,
- &quot;source&quot;: &quot;https://nola.gov/next/short-term-rental-administration/announcements/changes-to-str-laws/&quot;,
- &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#us.new-orleans.str-change&quot;
+ &quot;kind&quot;: &quot;Tourist or accommodation tax&quot;,
+ &quot;change&quot;: &quot;Ottawa charges a 6% Municipal Accommodation Tax on the room portion of overnight stays.&quot;,
+ &quot;when&quot;: &quot;1 January 2018&quot;,
+ &quot;checked&quot;: &quot;2026-12-09&quot;,
+ &quot;source&quot;: &quot;https://ottawa.ca/en/living-ottawa/taxes/hotel-and-short-term-accommodation-tax/visitors-frequently-asked-questions&quot;,
+ &quot;link&quot;: &quot;https://gentlyyonder.com/travel-changes.html#ca.ottawa.mat-6pct&quot;
 }</code></pre>
 <h2 id="mcp">4. Use it from an AI assistant (MCP)</h2>
 <p>Our free <a href="mcp/gentlyyonder_mcp.py">MCP server</a> gives an AI assistant (Claude Desktop or any MCP client) five
@@ -117,7 +117,7 @@ Ask your assistant "What travel rule changes are coming in Kyoto?" to check it w
 <li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Credit "Gently Yonder" with a link to <a href="open-data.html">gentlyyonder.com/open-data.html</a> or the tracker.</li>
 <li>Every fact is rechecked against its source on a schedule; the <code>checked</code> date tells you when. Fixes are logged in public on our <a href="corrections.html">corrections page</a>.</li>
 <li>Rules change. Show the source next to anything that decides an entry or a payment. This is preparation guidance, not legal advice.</li>
-<li>Current data version: <code>2026-12-08</code>.</li>
+<li>Current data version: <code>2026-12-09</code>.</li>
 </ul>
 <h2 id="contact">Need something else?</h2>
 <p>A feed for one region, a field we do not publish yet, or a place we do not cover: write to <a href="mailto:gentlyyonder@gmail.com">gentlyyonder@gmail.com</a>

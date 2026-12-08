@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-08",
+ "version": "2026-12-09",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 6138,
+ "count": 6324,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -12150,6 +12150,306 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-niagara-falls-tour.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.tulip-festival-2027-dates",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "The 75th Canadian Tulip Festival runs 7 to 16 May 2027 at Commissioners Park, Ottawa, with 300,000+ tulips; free attractions daily 10:00-19:00; paid attractions $6.00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tulipfestival.ca/",
+     "title": "Canadian Tulip Festival home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.tulip-festival-travel",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "Festival travel page: O-Train Dow's Lake Station on north side of Carling Avenue; Route 85 stops at Carling / Booth; Uber/Lyft/taxi drop-off at Dows Lake roundabout; bike racks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tulipfestival.ca/pages/travel",
+     "title": "Canadian Tulip Festival travel page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.mat-6pct",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "Ottawa Municipal Accommodation Tax is 6% of the room portion, mandatory, includes Airbnb stays; HST charged on the MAT if business is an HST registrant. City's owners page snippet mentions a 4% adoption in 2017 (history); the visitors FAQ gives 6%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ottawa.ca/en/living-ottawa/taxes/hotel-and-short-term-accommodation-tax/visitors-frequently-asked-questions",
+     "title": "City of Ottawa: MAT visitors FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.lord-elgin",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Lord Elgin Hotel: 100 Elgin Street, locally owned boutique hotel, over eighty-five years.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lordelginhotel.ca/",
+     "title": "lord-elgin",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.business-inn",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "The Business Inn: 180 Maclaren Street, suite hotel at Elgin and Maclaren.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thebusinessinn.com/",
+     "title": "business-inn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.cartier-place",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Cartier Place Suite Hotel: 180 Cooper Street, studio, 1 and 2 bedroom suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.suitedreams.com/",
+     "title": "cartier-place",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.arc",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "ARC The.Hotel Ottawa: 140 Slater Street, downtown Ottawa's first design hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.arcthehotel.com/",
+     "title": "arc",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.alt-downtown",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Alt Hotel Ottawa Downtown: 148 rooms, walking distance of Parliament Hill, Elgin Street and ByWard Market (185 Slater Street per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.germainhotels.com/en/alt-hotel/ottawa",
+     "title": "alt-downtown",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.marriott",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Ottawa Marriott Hotel: 100 Kent Street, indoor pool and gym.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/yowmc-ottawa-marriott-hotel/overview/",
+     "title": "marriott",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.chateau-laurier",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Fairmont Château Laurier: 1 Rideau Street, ByWard Market on one side and the Rideau Canal locks on the other.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chateaulaurier.com/",
+     "title": "chateau-laurier",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.le-germain",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Le Germain Hotel Ottawa: close to Parliament and key sites, refined design, spectacular views (30 Daly Avenue per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.germainhotels.com/en/le-germain-hotel/ottawa",
+     "title": "le-germain",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.swiss",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Swiss Hotel: independent boutique hotel established 1985 in a restored historic stone building (89 Daly Avenue per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://swisshotel.ca/",
+     "title": "swiss",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.mcgees",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "McGee's Inn: historic B&B in downtown Ottawa, individually decorated rooms, full breakfast (185 Daly Avenue per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mcgeesinn.ca/",
+     "title": "mcgees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.bw-plus",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Best Western Plus Ottawa City Centre: outdoor pool, on-site dining, free Wi-Fi, near Civic Hospital and Heart Institute.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ottawabestwestern.com/",
+     "title": "bw-plus",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
+   ]
+  },
+  {
+   "id": "ca.ottawa.alt-airport",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Alt Hotel Ottawa Airport: 178 rooms, directly connected to the terminal, now open (1085 Airport Parkway Private per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.germainhotels.com/en/alt-hotel/ottawa-airport",
+     "title": "alt-airport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html"
    ]
   },
   {
@@ -34568,6 +34868,7 @@
    "recheck_days": 30,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
@@ -34914,6 +35215,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -34939,6 +35241,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -34959,6 +35262,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -34984,6 +35288,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -35004,6 +35309,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -35024,6 +35330,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -35064,6 +35371,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -35084,6 +35392,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -35104,6 +35413,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -35149,6 +35459,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hong-kong-new-years-eve.html"
    ]
   },
@@ -36059,6 +36370,292 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-peak-tram-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.artbasel.2027-dates",
+   "place": "Hong Kong",
+   "topic": "place",
+   "claim": "Art Basel Hong Kong's next edition takes place 25 to 27 March 2027, per the organiser's overview page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.artbasel.com/hong-kong",
+     "title": "Art Basel Hong Kong overview",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html"
+   ]
+  },
+  {
+   "id": "hk.artbasel.schedule-venue",
+   "place": "Hong Kong",
+   "topic": "place",
+   "claim": "Venue is the Hong Kong Convention & Exhibition Centre, 1 Harbour Road, Wan Chai; VIP days (by invitation) from Tuesday 23 March 2027, Vernissage Wednesday 24 March 4pm-8pm, public days Thursday 25 and Friday 26 March 2pm-8pm and Saturday 27 March 12nn-6pm; last admission thirty minutes before closing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.artbasel.com/hong-kong/at-the-show",
+     "title": "Art Basel Hong Kong visitor information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html"
+   ]
+  },
+  {
+   "id": "hk.hotel-accommodation-tax",
+   "place": "Hong Kong",
+   "topic": "tax",
+   "claim": "Hong Kong's Hotel Accommodation Tax is 3% on all accommodation charges, effective 1 January 2025 (IRD).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ird.gov.hk/eng/tax/hat.htm",
+     "title": "IRD: Hotel Accommodation Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.hotel.regal",
+   "place": "Hong Kong",
+   "topic": "hotel",
+   "claim": "Regal Hongkong Hotel: 88 Yee Wo Street, 481 rooms of which 33 suites, 3 min walk to Causeway Bay MTR, 5 min to HKCEC by car.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.regalhotel.com/en/regal-hongkong-hotel/about",
+     "title": "Regal Hongkong Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html"
+   ]
+  },
+  {
+   "id": "hk.hotel.harbour-grand",
+   "place": "Hong Kong",
+   "topic": "hotel",
+   "claim": "Harbour Grand Hong Kong: 23 Oil Street, North Point (Booking); site lists LE 188 restaurant and lounge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.harbourgrand.com/hongkong/en/",
+     "title": "Harbour Grand Hong Kong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-art-basel-hong-kong.html"
+   ]
+  },
+  {
+   "id": "hk.sevens.2027-dates-venue",
+   "place": "Hong Kong",
+   "topic": "place",
+   "claim": "The 2027 Cathay/HSBC Hong Kong Sevens is at Kai Tak Stadium, 38 Shing Kai Road, Kai Tak, Kowloon, Friday 9 to Sunday 11 April 2027, per the organiser's FAQ.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hksevens.com/faqs",
+     "title": "Hong Kong Sevens: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.sevens.tickets",
+   "place": "Hong Kong",
+   "topic": "price",
+   "claim": "Organiser FAQ: buy only from official sources; adult 3-day pass HK$2,250, handling fees extra.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hksevens.com/faqs",
+     "title": "Hong Kong Sevens: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.sevens.transport",
+   "place": "Hong Kong",
+   "topic": "transport",
+   "claim": "Organiser FAQ: Kai Tak Sports Park is near Kai Tak and Sung Wong Toi MTR stations, about 10 minutes' walk; ferries North Point to Kowloon City Ferry Pier; buses, minibuses, taxis. Evidence quotes taken from a fetch summary of the page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hksevens.com/faqs",
+     "title": "Hong Kong Sevens: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.dorsett-kai-tak",
+   "place": "Hong Kong",
+   "topic": "hotel",
+   "claim": "Dorsett Kai Tak: 43 Shing Kai Road, 373 rooms, one-minute walk to Kai Tak Stadium, free shuttle to Kai Tak MTR 10:00-20:30, rooftop pool closed until 31 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dorsetthotels.com/dorsett-kai-tak/",
+     "title": "Dorsett Kai Tak",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.royal-plaza",
+   "place": "Hong Kong",
+   "topic": "hotel",
+   "claim": "Royal Plaza Hotel: 193 Prince Edward Road West, atop Mong Kok East Station; page gives Kai Tak Sports Park as 20-minute taxi or 25-minute MTR; pool closed 1 Feb-15 Mar 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.royalplaza.com.hk/",
+     "title": "Royal Plaza Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.dorsett-wanchai-mongkok",
+   "place": "Hong Kong",
+   "topic": "hotel",
+   "claim": "Dorsett Wanchai is an 8-minute walk from Wan Chai and Causeway Bay metro stations (454 rooms); Dorsett Mongkok is a 7-minute stroll from Olympic MTR (285 rooms).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dorsetthotels.com/dorsett-wanchai/",
+     "title": "Dorsett Wanchai",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.dorsetthotels.com/dorsett-mongkok/",
+     "title": "Dorsett Mongkok",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html"
+   ]
+  },
+  {
+   "id": "hk.esim.airalo.plans",
+   "place": "Hong Kong",
+   "topic": "price",
+   "claim": "Airalo Hong Kong eSIM, read 8 Dec 2026 (USD): 3 days 1 GB $4.00; 7 days 3 GB $8.50, 10 GB $17.00; unlimited 5 days $19.00; network HKT.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.airalo.com/hong-kong-esim",
+     "title": "Airalo: Hong Kong eSIM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/best-esim-hong-kong-2026.html"
+   ]
+  },
+  {
+   "id": "hk.esim.saily.plans",
+   "place": "Hong Kong",
+   "topic": "price",
+   "claim": "Saily Hong Kong eSIM, read 8 Dec 2026 (USD): 1 GB 7 days $3.99; 3 GB 30 days $8.99; 5 GB 30 days $11.99; 10 GB $19.99; 20 GB $36.99; unlimited $48.99; auto-activates on arrival; 180-day activation period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://saily.com/esim-hong-kong/",
+     "title": "Saily: eSIM for Hong Kong",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/best-esim-hong-kong-2026.html"
+   ]
+  },
+  {
+   "id": "hk.esim.yesim.plans",
+   "place": "Hong Kong",
+   "topic": "price",
+   "claim": "Yesim Hong Kong eSIM, read 8 Dec 2026 (USD): 1 GB 30 days $2.75; 5 GB $10.56; 10 GB $17.60; 20 GB $24.20; 30 GB $30.80; unlimited 1 day $3.85 at 5-10 Mbps; data only; validity begins upon connection to a compatible network.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://yesim.app/country/hong-kong/",
+     "title": "Yesim: Hong Kong eSIM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/best-esim-hong-kong-2026.html"
    ]
   },
   {
@@ -43495,6 +44092,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rome.html"
    ]
   },
@@ -43545,6 +44143,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rome.html"
    ]
   },
@@ -50080,6 +50679,1021 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "it.milan.salone-2027-dates",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Salone del Mobile.Milano 2027 is scheduled for 13 to 18 April 2027 at Fiera Milano, Rho, per the organiser's own site (fuorisalone.it returned HTTP 502, so Fuorisalone 2027 dates are unverified).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.salonemilano.it/en",
+     "title": "Salone del Mobile.Milano: home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.salone-2027-access",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "2027: fair reserved for sector operators; suppliers/manufacturers Fri 16 to Sun 18 April; general public Sat 17 and Sun 18 April; students 16-18 April; hours 9.30am-6.30pm; under-10s not admitted except free on public days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.salonemilano.it/en/visitor-information",
+     "title": "Salone del Mobile.Milano: visitor information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.salone-tickets",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "2027 ticket rates are not yet published; 2026 online presale was EUR 60 (trade season ticket) and EUR 38 (general public two-day); visit dates can be changed from the reserved area even during the event.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.salonemilano.it/en/admissions-and-tickets",
+     "title": "Salone del Mobile.Milano: admissions and tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.fair-transport",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "The organiser says the fair is reached by the M1 Red line to Rho-Fiera (last stop); ordinary 3-zone ticket EUR 2.20, daily ticket EUR 7.60; Malpensa Express from T1 to Cadorna about 37 minutes, every 30 minutes 5.26am-00.26am.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.salonemilano.it/en/how-get-there",
+     "title": "Salone del Mobile.Milano: how to get there",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.tourist-tax-2026",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Milan city tax from 1 Jan 2026, per person per night: 4-5 star EUR 10, 3-star 7.40, 2-star 5, 1-star 4, holiday homes/short lets/B&B 9.50, case per ferie 7, hostels and camping 3; rates valid only for 2026; no 2027 rates found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www2.comune.milano.it/-/turismo.-approvate-tariffe-imposta-di-soggiorno-in-vigore-dal-1-gennaio-2026",
+     "title": "Comune di Milano: tariffe imposta di soggiorno 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.nh-fiera",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "NH Milano Fiera: Viale degli Alberghi 1, Rho; 398 rooms; two towers by Dominique Perrault in the FieraMilano complex.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nh-hotels.com/en/hotel/nh-milano-fiera",
+     "title": "NH Milano Fiera",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.hotel-fiera-rho",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Fiera Milano Rho: Via S. Bernardo 74; 4-star; Rho-Pero exhibition centre 2 km away; city centre under 20 minutes by car; free Wi-Fi; 24hr reception. Booking.com page 'Hotel Fiera Rho' lists Via Ariosto 29, so not matched (null).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fieramilanohotel.com/",
+     "title": "Hotel Fiera Milano Rho",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.ibis-centro",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "ibis Milano Centro: Via Finocchiaro Aprile 2; 440 rooms; 200 m from Repubblica metro; Centrale 10 minutes on foot.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/0933/index.en.shtml",
+     "title": "Accor: ibis Milano Centro",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.ibis-styles-centro",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "ibis Styles Milano Centro: Via Ruggero Boscovich 57 59; 56 rooms; Corso Buenos Aires; 2-min walk to the Red line (Lima); family rooms on request.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/A024/index.en.shtml",
+     "title": "Accor: ibis Styles Milano Centro",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.nh-machiavelli",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "NH Milano Machiavelli: 103 rooms over three floors; Special Family XL rooms for up to 3 people.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nh-hotels.com/en/hotel/nh-milano-machiavelli",
+     "title": "NH Milano Machiavelli",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.hilton-milan",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hilton Milan: Via Luigi Galvani 12; minutes from Central Station; 24-hour fitness centre access.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/milhitw-hilton-milan/",
+     "title": "Hilton Milan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.crowne-plaza-city",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Crowne Plaza Milan City: next to Sondrio metro station, 750 m from Milano Centrale; outdoor pool closed up to 31 May 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/milan/milcc/hoteldetail",
+     "title": "Crowne Plaza Milan City",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.casa-brera",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Casa Brera, a Luxury Collection Hotel, Milan: just steps from Teatro alla Scala in Brera; page title cites a rooftop pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/milcb-casa-brera-a-luxury-collection-hotel-milan/overview/",
+     "title": "Marriott: Casa Brera",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.four-seasons",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Four Seasons Hotel Milano: Via Gesu 6/8; page cites Via Monte Napoleone shopping streets next to the hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fourseasons.com/milan/",
+     "title": "Four Seasons Milano",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.indigo-monforte",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Indigo Milan - Corso Monforte: boutique hotel in the historical centre, 800 metres from the Duomo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/hotelindigo/hotels/us/en/milan/linit/hoteldetail",
+     "title": "Hotel Indigo Milan - Corso Monforte",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.mercure-solari",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Mercure Milano Solari: Via Pietro Orseolo 1; steps from the Navigli, Via Savona and Via Tortona; Sant'Agostino metro nearby; 47 standard rooms and 8 apartments.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/7926/index.en.shtml",
+     "title": "Accor: Mercure Milano Solari",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.milan.hgi-north",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Milan North: Via Lucio Giunio Columella 36; steps from the Villa San Giovanni metro link; event space for 850 guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/milgigi-hilton-garden-inn-milan-north/",
+     "title": "Hilton Garden Inn Milan North",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html"
+   ]
+  },
+  {
+   "id": "it.rome.ibi-2027-dates",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Internazionali BNL d'Italia (Italian Open) 2027 is shown on the tournament's own home page as Rome, Foro Italico, 27 April to 16 May 2027; the ticket shop is titled for 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://internazionalibnlditalia.com/en/home",
+     "title": "Internazionali BNL d'Italia: home",
+     "kind": "official"
+    },
+    {
+     "url": "https://ticketing.internazionalibnlditalia.com/en",
+     "title": "Internazionali BNL d'Italia ticket shop 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.ibi-getting-there",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "The organiser's route from Termini: metro A towards Battistini to Ottaviano (Via Barletta exit), then bus 32 towards Stazione Saxa Rubra to De Bosis/Stadio Tennis; by car, GRA towards Flaminia and exit 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ticketing.internazionalibnlditalia.com/en/how-get-there",
+     "title": "Internazionali BNL d'Italia: how to get there",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.metro-a-line",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "Roma Metropolitane's network map shows Flaminio, Spagna, Termini and Battistini as stops on Linea A; the organiser's page places Ottaviano on the same line.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.romametropolitane.it/immagini/Mappa%20metro%20LD.pdf",
+     "title": "Roma Metropolitane: metro map",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-dei-consoli",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel dei Consoli is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hoteldeiconsoli.com/where-to-sleep-in-rome",
+     "title": "Hotel dei Consoli: official site",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hoteldeiconsoli.com/hotel-near-st-peter-rome/how-to-reach-us",
+     "title": "Hotel dei Consoli: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-dei-mellini",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel dei Mellini is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmellini.com/en/best-location-to-stay-rome",
+     "title": "Hotel dei Mellini: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-residenza-paolo-vi",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Residenza Paolo VI is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.residenzapaolovi.com/en/rooms/",
+     "title": "Residenza Paolo VI: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-palazzo-cardinal-cesi",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Palazzo Cardinal Cesi is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palazzocesi.it/en/",
+     "title": "Palazzo Cardinal Cesi: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-bramante",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Bramante is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelbramante.com/about-us.php?la=en",
+     "title": "Hotel Bramante: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-locarno",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Locarno is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotellocarno.com/en",
+     "title": "Hotel Locarno: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-valadier",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Valadier is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelvaladier.com/",
+     "title": "Hotel Valadier: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hassler-roma",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hassler Roma is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelhasslerroma.com/",
+     "title": "Hassler Roma: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-palazzo-montemartini",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Palazzo Montemartini is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhcgroup.it/en/palazzo-montemartini/index",
+     "title": "Palazzo Montemartini: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-quirinale",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Quirinale is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelquirinale.it/en/index",
+     "title": "Hotel Quirinale: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-hotel-artemide",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Artemide is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelartemide.it/",
+     "title": "Hotel Artemide: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.rome.hotel-the-romehello",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "The RomeHello is operating per its own site; address, rooms or category and location line as printed in the guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.theromehello.com/",
+     "title": "The RomeHello: official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.dates-2027",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "La Biennale's architecture page gives the 20th International Architecture Exhibition (curators Wang Shu and Lu Wenyu) as 8 May to 21 November 2027 at the Giardini and the Arsenale, 10 am-6 pm (last admission 5:45 pm), Arsenale open to 7 pm on Fridays and Saturdays until 25 September, closed Mondays except 10 May, 6 Sept, 4 Oct, 1 and 15 Nov. The same page mentions the 19th exhibition once in an educational paragraph; no pre-opening dates found on the official pages.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.labiennale.org/en/architecture/2027/information",
+     "title": "La Biennale: Biennale Architettura 2027, Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.tickets-2027",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "Early Bird tickets for the 2027 architecture exhibition: one-access EUR 24 (instead of 30), 3-day EUR 30 (instead of 40), accreditation EUR 60 (instead of 80); Early Bird runs 1 Dec 2026 to 31 March 2027; guided tours EUR 8 per venue per person, to be booked no later than 31 July 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.labiennale.org/en/architecture/2027/information",
+     "title": "La Biennale: Biennale Architettura 2027, Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.access-fee-2027",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "The City of Venice council approved on 15 Oct 2026 the 2027 access-fee calendar: 72 days from 26 March to 15 August 2027, 8:30-16:30, amount a maximum of EUR 10; May days 1, 2, 7, 8, 9, 14, 15, 16, 21, 22, 23, 28, 29, 30, 31; exclusions, exemptions, booking and payment rules still to be set; the fee site says arrangements will be announced by 31 Dec 2026. We did not find the exemption rules and make no claim about overnight guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-la-giunta-approva-il-calendario-2027-72-giornate-da-venerdi-santo",
+     "title": "Comune di Venezia: Contributo di accesso, il calendario 2027",
+     "kind": "official"
+    },
+    {
+     "url": "https://cda.ve.it/en/",
+     "title": "Contributo di Accesso",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Venice imposta di soggiorno is per person per night, for a maximum of 5 consecutive nights, by property type, star rating, zone and season. Brochure valid from 1 Apr 2025 (read on 2026-10-26; PDF could not be re-opened on 2026-12-08, download prompt): high season 1 Feb-31 Dec, historic centre and Giudecca EUR 1.00/2.00/3.50/4.50/5.00 for 1-5 stars, mainland EUR 0.70/1.40/2.40/3.10/3.50. No 2027 table found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comune.venezia.it/it/content/tariffe-ids-dal-19052020",
+     "title": "Comune di Venezia: Tariffe IDS",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.actv-fares",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "AVM/Actv: standard 75-minute Rete Unica ticket EUR 9.50; Venezia Daily Pass EUR 25 (1 day), EUR 35 (2), EUR 45 (3), EUR 65 (7); Mestre Daily Pass EUR 5, app only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://avm.avmspa.it/en/content/venice-urban-services-0",
+     "title": "AVM: Venice Urban Services",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.actv-routes",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "ACTV's navigation route list names Giardini Biennale on line 6 (Piazzale Roma - Zattere - Giardini Biennale - S. Elena - Lido) and Giardini on line 10; line 1 is listed Piazzale Roma - Ferrovia - Rialto - S. Marco - Lido. Stop-by-stop lists were not read.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://actv.avmspa.it/en/content/orari-servizio-di-navigazione-0",
+     "title": "ACTV: orari servizio di navigazione",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.metropole",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Metropole: Riva degli Schiavoni 4149, next to the Pieta church; its page puts Piazza San Marco and the Giardini della Biennale gardens a few steps away and the San Zaccaria stop 200 metres from the hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmetropole.com/en/hotel-venice-riva-degli-schiavoni",
+     "title": "Hotel Metropole: location",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.savoia",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Savoia & Jolanda: Riva degli Schiavoni 4187; rooms with a view of the lagoon and rooms in the heart of Venice, steps from St Mark's Square by its own page; no room count or Biennale distance on the page read.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelsavoiajolanda.com/en/",
+     "title": "Hotel Savoia & Jolanda",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.bucintoro",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Bucintoro: Castello 2135/A; 4-star with 21 rooms all with lagoon view; near the Arsenale and the Biennale, a few minutes' walk from Piazza San Marco.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelbucintoro.com/",
+     "title": "Hotel Bucintoro",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.paganelli",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Paganelli: Riva degli Schiavoni 4182 facing St Mark's Basin; its page describes the Riva reaching the Gardens of the Biennale and the Arsenal and Gardens along the Riva; Alilaguna stops at San Zaccaria a few metres away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelpaganelli.com/location/",
+     "title": "Hotel Paganelli: location",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.monaco",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Monaco & Grand Canal: 4-star at San Marco 1332 in Palazzo Dandolo, site of the Ridotto (1638).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmonaco.it/en/",
+     "title": "Hotel Monaco & Grand Canal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.concordia",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Concordia: 51 rooms; says it is the only hotel overlooking Piazza San Marco; run by the Beggiato family for four generations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelconcordia.com/hotel-4-star-hotels-in-venice-italy",
+     "title": "Hotel Concordia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.american",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel American Dinesen: Dorsoduro 628; cocktail bar, terrace; Classic, Superior & Canal View and Dependance categories.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelamerican.it/en/",
+     "title": "Hotel American Dinesen",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.accademia",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Pensione Accademia: Fondamenta Bollani 1058, Dorsoduro; Accademia water ferry 300 m and Zattere stop 400 m by its own page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pensioneaccademia.it/en/hotel-venice-dorsoduro",
+     "title": "Hotel Pensione Accademia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.generator",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Generator Venice: hostel at Fondamenta Zitelle 86 on Giudecca, originally a warehouse, 24-hour reception, bar, female-only dorms; vaporetto 2 or 4.1 to Zitelle, hotel 100 metres away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://staygenerator.com/hostels/venice",
+     "title": "Generator Venice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.combo",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Combo Venezia: Campo dei Gesuiti, Cannaregio 4878, in the restored Ex Convento dei Crociferi, a few steps from Rialto and the fish market; 255 beds, ensuite bathrooms, reception 24/7.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thisiscombo.com/en/destinations/venezia",
+     "title": "Combo Venezia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.plaza",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Hotel Plaza (Mestre): 4-star at Viale Stazione 36, right in front of Venice Mestre Train Station; 10 minutes to Venice island, 15 minutes to Marco Polo Airport by its page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelplazavenice.com/",
+     "title": "Hotel Plaza, Mestre",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
+  },
+  {
+   "id": "it.venice-biennale.anda",
+   "place": "Italy",
+   "topic": "hotel",
+   "claim": "Anda Venice Hostel: Via Ortigara 10, Mestre; 200 metres from Mestre train station; 10-minute train/bus ride to Venice island by its page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.andavenice.com/hostel-mestre-station/",
+     "title": "Anda Venice Hostel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html"
+   ]
   },
   {
    "id": "jm.gct.tourism",
@@ -68737,6 +70351,331 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-n-seoul-tower-tickets.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.llf-2027-parade",
+   "place": "South Korea",
+   "topic": "place",
+   "claim": "The Lotus Lantern Festival parade is listed for Saturday 8 May 2027, 7:00 to 9:30 pm, from Heunginjimun through Jongno to Jogyesa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.llf.or.kr/info/festival.php?wr_id=7",
+     "title": "Lotus Lantern Festival: lantern parade page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.llf.or.kr/",
+     "title": "Lotus Lantern Festival: home page schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.llf-2027-programme",
+   "place": "South Korea",
+   "topic": "place",
+   "claim": "The 2027 programme lists Eoullim Madang on 8 May 4:30-6:00 pm at Dongguk University, the closing gathering 8 May 9:30-11:00 pm at Jonggak, and on 9 May a culture area 11:00-19:00, a stage noon-6:00 pm and Yeondeung-nori 7:00-9:00 pm; the lantern lighting and exhibition are planned for April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.llf.or.kr/",
+     "title": "Lotus Lantern Festival: home page schedule",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.llf.or.kr/info/festival.php?wr_id=8",
+     "title": "Lotus Lantern Festival: Eoullim Madang page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.llf.or.kr/info/festival.php?wr_id=6",
+     "title": "Lotus Lantern Festival: closing gathering page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.llf.or.kr/info/festival.php?wr_id=4",
+     "title": "Lotus Lantern Festival: lantern play page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.llf.or.kr/info/festival.php?wr_id=9",
+     "title": "Lotus Lantern Festival: lantern exhibition page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.llf-parade-transport",
+   "place": "South Korea",
+   "topic": "transport",
+   "claim": "The organiser says traffic is controlled on parade day so buses cannot be used, and asks visitors to use the subway; it lists Dongdaemun, Jongno 5-ga, Jongno 3-ga and Jonggak stations for the route.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.llf.or.kr/info/festival.php?wr_id=7",
+     "title": "Lotus Lantern Festival: lantern parade page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.nine-tree-insadong",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Nine Tree by Parnas Seoul Insadong lists Gyeongbokgung, Insadong, Gwanghwamun and Cheonggyecheon as within easy reach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ninetreehotels.com/en/insadong",
+     "title": "Nine Tree by Parnas Seoul Insadong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.ibis-insadong",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "ibis Ambassador Seoul Insadong is in Jongno 3-ga in front of Ikseon-dong Hanok Village and has 363 recently renovated rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ambatel.com/ibis/insadong/en/main.do",
+     "title": "ibis Ambassador Seoul Insadong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.orakai-insadong",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Orakai Insadong Suites lists indoor swimming pools, a sauna and steam room, a gymnasium, a children's playroom and a lounge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://insa.orakaihotels.com/en/",
+     "title": "Orakai Insadong Suites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.four-seasons",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Four Seasons Hotel Seoul is at 97 Saemunan-ro, Jongno-gu, with a spa, a year-round pool and the Cantonese restaurant Yu Yuan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fourseasons.com/seoul/",
+     "title": "Four Seasons Hotel Seoul",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.bukchon-binkwan",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Bukchon Binkwan is a public hanok opened in 2022 with the Seoul Metropolitan Government, with a hinoki cypress tub.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://seoul.rakkojae.com/en/seoul/bukchon-binkwan",
+     "title": "Bukchon Binkwan by Rakkojae",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.novotel-dongdaemun",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Novotel Ambassador Seoul Dongdaemun has 523 rooms (331 hotel rooms and 192 residences) and a rooftop outdoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ambatel.com/novotel/dongdaemun/en/main.do",
+     "title": "Novotel Ambassador Seoul Dongdaemun",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.skypark-kingstown",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Hotel Skypark Kingstown Dongdaemun is at Jangchungdan-ro 13-gil 20, a five-minute walk from Dongdaemun Station Line 4 exit 8, with free parking for one car per room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.skyparkhotel.com/html/accommdation/accom6_tab1_01.asp",
+     "title": "Hotel Skypark Kingstown Dongdaemun",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.skypark-dongdaemun-1",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Hotel Skypark Dongdaemun I is at 335 Dongho-ro, a five-minute walk from Dongdaemun History & Culture Park Station Line 5 exit 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.skyparkhotel.com/html/accommdation/accom5_tab1_01.asp",
+     "title": "Hotel Skypark Dongdaemun I",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.grand-lotte",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "The Grand Lotte Seoul says it is ideally located in Sogong-dong, and an announcement refers to Lotte Hotel Seoul's new brand.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lottehotel.com/seoul-grand/en",
+     "title": "The Grand Lotte Seoul",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.solaria-myeongdong",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Solaria Nishitetsu Hotel Seoul Myeongdong describes itself as a three-minute walk from Myeongdong Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://solaria-seoul.nnr-h.com/",
+     "title": "Solaria Nishitetsu Hotel Seoul Myeongdong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.courtyard-myeongdong",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Seoul Myeongdong (formerly Courtyard Seoul Namdaemun) is within walking distance of Myeongdong and near the Seoul KTX station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/selsn-courtyard-seoul-myeongdong/overview/",
+     "title": "Courtyard by Marriott Seoul Myeongdong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.skypark-central-myeongdong",
+   "place": "South Korea",
+   "topic": "hotel",
+   "claim": "Hotel Skypark Central Myeongdong is at 16 Myeongdong 9-gil, 150 m from Euljiro 1-ga Station Line 2 exit 5.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.skyparkhotel.com/html/accommdation/accom4_tab1_01.asp",
+     "title": "Hotel Skypark Central Myeongdong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html"
    ]
   },
   {
@@ -91466,6 +93405,206 @@
    ]
   },
   {
+   "id": "es.madrid.open-2027-dates",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The 2027 Mutua Madrid Open runs 19 April to 2 May 2027 at the Caja Mágica, per the organiser's ticket page (page HTML reads APRIL 19 - 2 MAY 2027).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mutuamadridopen.com/en/tickets/",
+     "title": "Mutua Madrid Open: tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.open-faq",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Organiser FAQ: tickets sold per session and per stadium; night ticket gives no daytime entry; no re-entry; purchase final, no returns or exchanges; no duplicates; no Wi-Fi for attendees; accommodation question answered by pointing to madrid.es.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mutuamadridopen.com/en/faq/",
+     "title": "Mutua Madrid Open: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.emt-180-2026",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "For the 2026 tournament (20 April to 3 May) EMT reinforced line 180 (Legazpi-Caja Mágica shuttle, every 10 min evenings and weekends); lines 23, 78, 123 stop at the San Martín de la Vega roundabout about 300 m from the main entrances; T32 does not run on public holidays. Notice dated 17/04/2026; no 2027 plan found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.emtmadrid.es/Noticias/La-linea-180-de-EMT-Madrid-ampliara-su-servicio-co.aspx",
+     "title": "EMT Madrid: line 180 and Mutua Madrid Open 2026",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.metro-san-fermin",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "San Fermín-Orcasur is on Metro line 3, accesses on Avenida Perla and Avenida de Andalucía, open 6.00 a.m. to 1.30 a.m. every day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.metromadrid.es/en/viaja_en_metro/red_de_metro/estaciones/SanFermin_Orcasur.html",
+     "title": "Metro de Madrid: San Fermín-Orcasur",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.hospitality-vat-10",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Hospitality services (hostelería) fall under Spain's reduced 10% VAT rate; no Madrid tourist tax found for 2026 (Ministry of Finance page read October 2026, could not be reopened 2026-12-09).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2025/capitulo-04-sujetos-pasivos-repercusion-impositivo/tipo-impositivo/tipo-impositivo-reducido-10-ciento.html",
+     "title": "Agencia Tributaria: reduced 10% VAT",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.mercader",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Mercader: four-star, 123 rooms, 24-hour reception, free parking, in Mercamadrid, under twenty minutes from the centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmercader.com/",
+     "title": "Hotel Mercader",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.madrid-rio",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Madrid Río: Calle de Antonio López 168, about 500 m from Matadero Madrid, very close to the Caja Mágica; Usera (L6) and Legazpi (L3) listed; parking EUR 20/night subject to availability.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmadridrio.com/",
+     "title": "Hotel Madrid Río",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.only-you-atocha",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Only YOU Hotel Atocha: 1886 building, 204 rooms around a central courtyard.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.onlyyouhotels.com/en/hotels/only-you-hotel-atocha/",
+     "title": "Only YOU Hotel Atocha",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.four-seasons",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Four Seasons Madrid: Centro Canalejas, seven historic buildings.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fourseasons.com/madrid/",
+     "title": "Four Seasons Madrid",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
+   "id": "es.madrid.hat",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "The Hat Madrid: Calle Imperial 9; Plaza Mayor 1 min, Puerta del Sol 3 min by its own count.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thehatmadrid.com/",
+     "title": "The Hat Madrid",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html"
+   ]
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -94731,6 +96870,336 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-sydney-new-years-eve.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.vivid-2027-dates",
+   "place": "Sydney",
+   "topic": "place",
+   "claim": "Vivid Sydney 2027 runs 28 May to 19 June 2027 (23 nights), owned and produced by Destination NSW, per the festival's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vividsydney.com/info/contact-us/frequently-asked-questions",
+     "title": "Vivid Sydney: FAQ",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.vividsydney.com/info/about-vivid-sydney",
+     "title": "Vivid Sydney: About",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.vividsydney.com/",
+     "title": "Vivid Sydney: home",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.vivid-crowds-free",
+   "place": "Sydney",
+   "topic": "place",
+   "claim": "The Light Walk is free; Friday, Saturday and Sunday nights attract the largest crowds; Lights On is at 6pm nightly; Tumbalong Nights free music runs all 23 nights; app no longer available; all-weather event.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vividsydney.com/info/contact-us/frequently-asked-questions",
+     "title": "Vivid Sydney: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.vivid-stay-areas",
+   "place": "Sydney",
+   "topic": "place",
+   "claim": "The festival recommends staying in The Rocks, Circular Quay, Sydney CBD, Barangaroo, Darling Harbour, Pyrmont or North Sydney, and lists best light vantage points.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vividsydney.com/info/contact-us/frequently-asked-questions",
+     "title": "Vivid Sydney: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.vivid-transport",
+   "place": "Sydney",
+   "topic": "transport",
+   "claim": "Extra weekend trains and buses; Opal card or single ticket needed; road closures and clearways nightly 3pm-1am; weeknight closures around Circular Quay, weekend closures extend into the CBD.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vividsydney.com/info/contact-us/frequently-asked-questions",
+     "title": "Vivid Sydney: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.shangri-la",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Shangri-La Sydney: 565 rooms and suites over 36 levels, at the highest point in The Rocks; rooms max two adults and two children under 12.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.shangri-la.com/sydney/shangrila/",
+     "title": "Shangri-La Sydney",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.harbour-rocks",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Harbour Rocks Hotel: 34-52 Harrington Street, The Rocks, built 1887, 24-hour reception, parking fees apply.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.odehotels.com/harbour-rocks-hotel/",
+     "title": "Harbour Rocks Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.yha-harbour",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "YHA Sydney Harbour: built above archaeological remnants of The Rocks, ensuite private rooms, co-living rooms 18+, rooftop bar and cafe, no alcohol brought on.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.yha.com.au/hostels/nsw/sydney-surrounds/sydney-harbour/",
+     "title": "YHA Sydney Harbour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.four-seasons",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Four Seasons Hotel Sydney: 199 George Street, 34 stories, 531 rooms and suites, Mode Kitchen & Bar and Grain Bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fourseasons.com/sydney/",
+     "title": "Four Seasons Hotel Sydney",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.pullman-quay-grand",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Pullman Quay Grand Sydney Harbour: 61 Macquarie Street, apartment-style suites, steps from transport, The Rocks and the Royal Botanic Gardens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/8779/index.en.shtml",
+     "title": "Accor: Pullman Quay Grand Sydney Harbour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.fullerton",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "The Fullerton Hotel Sydney: No. 1 Martin Place, five-star, in the 152-year-old former General Post Office; driveway at 159 Pitt Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fullertonhotels.com/fullerton-hotel-sydney",
+     "title": "The Fullerton Hotel Sydney",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.wentworth",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Sofitel Sydney Wentworth: 61-101 Phillip Street, five stars, four restaurants and bars, Club Millesime, calls itself Sydney's first international luxury hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/3665/index.en.shtml",
+     "title": "Accor: Sofitel Sydney Wentworth",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.hyde-park-inn",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Hyde Park Inn: corner of Elizabeth and Liverpool Streets opposite Museum station; self-catering rooms; complimentary parking, light continental breakfast, laundry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hydeparkinn.com.au/",
+     "title": "Hyde Park Inn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.sofitel-darling-harbour",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Sofitel Sydney Darling Harbour: 12 Darling Drive, 590 rooms and suites, next door to the ICC, infinity pool, five restaurants and bars.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/9729/index.en.shtml",
+     "title": "Accor: Sofitel Sydney Darling Harbour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.novotel-darling-square",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Novotel Sydney Darling Square: 17 Little Pier Street, four-minute stroll from ICC Sydney, Pier St. Grill and Pumphouse.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/3021/index.en.shtml",
+     "title": "Accor: Novotel Sydney Darling Square",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.mercure",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "Mercure Sydney: 818-820 George Street, 517 rooms and suites, indoor rooftop pool, next to Central Station and the Light Rail, parking fees apply.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/2073/index.en.shtml",
+     "title": "Accor: Mercure Sydney",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
+   ]
+  },
+  {
+   "id": "au.sydney.ibis-darling-harbour",
+   "place": "Sydney",
+   "topic": "hotel",
+   "claim": "ibis Sydney Darling Harbour: 70 Murray Street, directly behind ICC Sydney, 24-hour reception, restaurant and bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/1757/index.en.shtml",
+     "title": "Accor: ibis Sydney Darling Harbour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html"
    ]
   },
   {
@@ -110290,6 +112759,786 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-edinburgh-castle-tickets.html"
+   ]
+  },
+  {
+   "id": "im.tt.2027-dates",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The 2027 Isle of Man TT runs Monday 31 May to Saturday 12 June 2027 per the organiser (iomttraces.com) and Visit Isle of Man (31 May - 12 June 2027). 2028 provisional dates: 29 May to 10 June 2028.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iomttraces.com/",
+     "title": "Isle of Man TT Races: home page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.visitisleofman.com/isle-of-man-tt",
+     "title": "Visit Isle of Man: TT Races 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.tt.2027-schedule",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Provisional 2027 schedule (updated 18 Sep 2026, subject to road closure approval): qualifying 31 May, 1, 2 and 4 June; rest day 3 June; RST Superbike TT 5 June; Senior TT 11 June (Isle of Man bank holiday); contingency days 7 and 10 June; sidecar race 2 and Sportbike race 2 on 12 June; 2028 provisional 29 May to 10 June.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iomttraces.com/racing/page/schedule/",
+     "title": "Isle of Man TT Races: 2027 schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.tt.hotels-fill",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The organiser's hotels page says most of the island's hotels are in Douglas, Douglas Promenade is a popular spot for TT fans, and hotels fill up fast during the TT fortnight so book early. Ramsey Park says rooms are typically booked well in advance; Sleepwell handles TT enquiries by email in order received.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iomttraces.com/visit/accommodation/hotels/",
+     "title": "Isle of Man TT Races: hotels",
+     "kind": "official"
+    },
+    {
+     "url": "https://ramseyparkhotel.com/isle-of-man-tt-racing/",
+     "title": "Ramsey Park Hotel: TT racing",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.sleepwellhotels.com/isle-man-tt/",
+     "title": "Sleepwell: Isle of Man TT",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.tt.booking-search",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Our own Booking.com search on 8 Dec 2026 (2 adults, 4 to 7 June 2027, whole island) showed 3 properties and the line '97% of places to stay are unavailable for your dates on our site'; a March 2027 search listed 24 hotels. One search, not a count of all beds. Source is Booking.com, not official.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.booking.com/searchresults.html?ss=Isle+of+Man&group_adults=2&no_rooms=1",
+     "title": "Booking.com search results: Isle of Man",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.tt.grandstand-travel",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Organiser's Grandstand travel page: free public parking at St George's off Dukes Avenue; motorcycles use Noble's Park; Glencrutchery Road closed throughout the TT; TT1 from the south, TT6 and TT3 from Lord Street Douglas stop at the Grandstand and Paddock; parking limited.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iomttraces.com/visit/travel/travelling-to-the-grandstand-and-paddock/",
+     "title": "Isle of Man TT Races: getting to the Grandstand and Paddock",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.tt.travel-bike",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Organiser's travel page: two ways to the island, boat or flight; bikes must come by boat.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iomttraces.com/visit/travel/",
+     "title": "Isle of Man TT Races: travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.sefton",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Sefton: Harris Promenade, Douglas IM1 2RW; guestrooms incl. Accessible Bedrooms, the Atrium, the Library, beauty salon per own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://seftonhotel.co.im/",
+     "title": "Sefton Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.claremont",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Claremont Hotel per Sleepwell: 'only 4 Star Gold hotel on the Isle of Man', a la carte breakfast at Coast Brasserie, superfast Wi-Fi. Loch Promenade address per Booking and Visit Isle of Man.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sleepwellhotels.com/claremont/",
+     "title": "Sleepwell: Claremont",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.palace",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Best Western Palace: Central Promenade, Douglas IM2 4NA, Victorian Promenade overlooking Douglas Bay; casino per Visit Isle of Man.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bestwestern.com/en_US/book/hotels-in-douglas/best-western-palace-hotel-casino/propertyCode.83942.html",
+     "title": "Best Western Palace Hotel & Casino",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.empress",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Empress: own site lists Brasserie, Piano Bar, Lounge & Conservatory and Sunday Lunch; no address or room count on the page read; Central Promenade per Booking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://theempresshotel.net/",
+     "title": "The Empress Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.townhouse",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Town House: apartment hotel, 24 Loch Promenade, Douglas per own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thetownhouse.im/",
+     "title": "The Town House",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.regency",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Regency Hotel: Queens Promenade IM2 4NN, 4 Star, La Table French restaurant, north end of Douglas promenade, external steps to entrance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.regency.im/",
+     "title": "The Regency Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.rutland",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Rutland: 19-23 Palace Terrace, Queens Promenade; 64 en-suite rooms, 3 Star, on street parking, 24 hr reception; page footer 2016.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sleepwellhotels.com/rutland/",
+     "title": "Sleepwell: Rutland",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.promenadehouse",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Promenade House: suites and apartments, north end of Douglas promenade; Manx Electric Railway and Horse Tram depots 5 minute walk; Booking lists Summerhill, IM2 4PL.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.promenadehouse.im/",
+     "title": "Promenade House",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.comis",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Comis: 106 bedrooms, suites and apartments, spa, heated indoor pool, gymnasium per own site; Ballacutchel Road, Mount Murray per Booking; outskirts of Douglas per Visit Isle of Man.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.comishotel.com/",
+     "title": "Comis Hotel & Golf Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.george",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The George: heritage pub with rooms, The Parade, Castletown IM9 1LG per own site; opposite Castle Rushen per Visit Isle of Man.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thegeorge.im/",
+     "title": "The George Castletown",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.falcons",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Falcon's Nest: 20 en-suite bedrooms, two bars, restaurant, start of Port Erin promenade, 10 min from airport, 30 min from Douglas per own site (Visit Isle of Man says 39 rooms).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thenest.im/",
+     "title": "Falcon's Nest Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "im.ramseypark",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Ramsey Park: Park Road Ramsey IM8 3AR, 60 bedrooms, free on-site parking, short walk to Parliament Square TT viewing spot.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ramseyparkhotel.com/isle-of-man-tt-racing/",
+     "title": "Ramsey Park Hotel: TT",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.show-2027-dates",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "RHS Chelsea Flower Show 2027 runs 18-22 May at the Royal Hospital Chelsea, London SW3 4SR: members' days Tue 18-Wed 19 May, public days Thu 20-Sat 22 May 8am-8pm (closes 5:30pm Saturday), Chelsea Late Fri 21 May 5:30-10pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show",
+     "title": "RHS: RHS Chelsea Flower Show 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.tickets-2027",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "RHS Chelsea 2027 member tickets from £48.00, public tickets from £61.00; RHS says book before Monday 4 January 2027 for best prices; tickets delivered via AXS Mobile ID app or emailed PDF.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show",
+     "title": "RHS: RHS Chelsea Flower Show 2027",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit",
+     "title": "RHS: plan your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.transport-2027",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "RHS getting-there page: Sloane Square tube (District and Circle) is a 10-minute walk; London Victoria is the closest train station; shuttle from Battersea Park to Bull Ring Gate runs 7.15am-8.30pm Tue-Fri and 6pm Saturday, included in parking ticket price; Uber Boat to Cadogan Pier, pier about 15-minute walk; Battersea Park parking pre-booked, about 20-minute walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit",
+     "title": "RHS: plan your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.london.hotel-vat",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "UK guidance: VAT on hotel and holiday accommodation is accounted for at the standard rate (or the temporary reduced rate where it applies); the page excerpt read did not state the percentage.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+     "title": "GOV.UK: Hotels and holiday accommodation (VAT Notice 709/3)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.london.visitor-levy",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "As of the House of Commons Library briefing of 12 Nov 2026 there is no power to establish a visitor levy in any part of England; the Visitor Levy (England) Bill had First Reading 4 Nov 2026, Second Reading scheduled 16 Nov 2026, and would let mayors incl. London introduce a levy on commercially let overnight stays. No rate or start date.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12288/",
+     "title": "House of Commons Library: Visitor Levy (England) Bill 2026-27",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.cadogan",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Cadogan: 75 Sloane St SW1X 9SG; 15 rooms, 37 suites and 2 Signature Suites; Cadogan Place Gardens access.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.belmond.com/en/hotels/europe/uk/the-cadogan-london",
+     "title": "The Cadogan, A Belmond Hotel (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.sp",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Sloane Place: 60 Lower Sloane Street, Chelsea SW1W 8BP; boutique hotel in Chelsea.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sloaneplace.com/",
+     "title": "Sloane Place (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.ssh",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Sloane Square Hotel: page title describes a boutique hotel in the heart of Chelsea; live booking widget on 8 Dec 2026. No address or room count read from its own page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sloanesquarehotel.co.uk/",
+     "title": "Sloane Square Hotel (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.goring",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Goring: 15 Beeston Place SW1W 0JW, family-owned five-star by its page title.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thegoring.com/",
+     "title": "The Goring (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.rubens",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Rubens: 39 Buckingham Palace Road SW1W 0PS, opposite the Royal Mews, five-minute walk from Victoria Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://rubenshotel.com/",
+     "title": "The Rubens at the Palace (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.lime",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Lime Tree Hotel: 135-137 Ebury Street SW1W 9QU; 26 bedrooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.limetreehotel.co.uk/rooms/",
+     "title": "The Lime Tree Hotel (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.pi-v",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Premier Inn Victoria: 82-83 Eccleston Square SW1V 1PS, Grade II listed, near Victoria station, 20-minute walk from Buckingham Palace.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-victoria.html",
+     "title": "Premier Inn London Victoria (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.egerton",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Egerton House: 17-19 Egerton Terrace SW3 2BX, 1843 townhouse, 28 bedrooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://egertonhousehotel.com/about",
+     "title": "The Egerton House Hotel (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.n16",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Number Sixteen: 16 Sumner Place SW7 3EG, 41 bedrooms, South Kensington 3 min walk, Gloucester Road 10 min.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.firmdalehotels.com/hotels/number-sixteen",
+     "title": "Number Sixteen (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.remb",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Rembrandt: 11 Thurloe Place SW7 2RS, across from the V&A, 10-minute walk to Natural History Museum, Science Museum, Hyde Park, Harrods, Royal Albert Hall.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sarova-rembrandthotel.com/about-hotel/",
+     "title": "The Rembrandt (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.pi-k",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Premier Inn Earl's Court: 11 Knaresborough Place SW5 0TJ, next to Earl's Court station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-kensington-earls-court.html",
+     "title": "Premier Inn London Kensington (Earl's Court) (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.chelsea.hotel.ibis",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "ibis London Earls Court: 47 Lillie Road SW6 1UD, 3-star, 12-storey.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/5623/index.en.shtml",
+     "title": "ibis London Earls Court (own site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html"
+   ]
+  },
+  {
+   "id": "uk.esim.airalo.plans",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Airalo UK eSIM, read 9 Dec 2026 (USD): 1 GB 3 days $4.00; 3 GB 3 days $8.50, 7 days $9.00; 5 GB 7 days $12.00; 10 GB 7 days $18.00; unlimited 3 days $11.50, 5 days $18.50; network EE +2 others; EU+UK regional from $4.00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.airalo.com/united-kingdom-esim",
+     "title": "Airalo: United Kingdom eSIM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/best-esim-uk-2026.html"
+   ]
+  },
+  {
+   "id": "uk.esim.saily.plans",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Saily UK eSIM, read 9 Dec 2026 (USD): 1 GB 7 days $4.49; 3 GB 30 days $8.99; 5 GB $12.99; 10 GB $18.99; 20 GB $30.99; unlimited $48.99; auto-activates on arrival; 180-day activation period; Europe plan from $3.99 (35 countries) says it also covers UK.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://saily.com/esim-united-kingdom/",
+     "title": "Saily: eSIM for the UK",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/best-esim-uk-2026.html"
+   ]
+  },
+  {
+   "id": "uk.esim.yesim.plans",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Yesim UK eSIM, read 9 Dec 2026 (USD): 1 GB 30 days $2.75; 5 GB $10.56; 10 GB $17.60; 20 GB $24.20; 30 GB $30.80; unlimited 1 day $3.85 at 5-10 Mbps; data only; coverage 1 country; validity begins upon connection; activation within 180 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://yesim.app/country/united-kingdom/",
+     "title": "Yesim: United Kingdom eSIM",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/best-esim-uk-2026.html"
    ]
   },
   {
@@ -127489,6 +130738,341 @@
    ]
   },
   {
+   "id": "us.sa.fiesta-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Fiesta San Antonio 2027 runs 15 to 25 April 2027, per the organiser's own parades page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fiestasanantonio.org/parade/",
+     "title": "Fiesta San Antonio: Parades & Carnival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.fiesta-parades-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "2027 parades: Texas Cavaliers River Parade Mon 19 Apr 7 pm; Battle of Flowers Fri 23 Apr 10:30 am, 3.2 miles; Fiesta Flambeau Sat 24 Apr 7:45 pm; Fiesta Carnival 15-25 Apr at Alamodome Parking Lot C, 100 Montana St; River Parade 18,000 reserved seats. No route maps found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fiestasanantonio.org/parade/",
+     "title": "Fiesta San Antonio: Parades & Carnival",
+     "kind": "official"
+    },
+    {
+     "url": "https://battleofflowers.org/events/about-the-parade/",
+     "title": "Battle of Flowers Parade",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.texascavaliers.org/river-parade",
+     "title": "Texas Cavaliers River Parade",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.flambeau.org/",
+     "title": "Fiesta Flambeau Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.hotel-occupancy-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "San Antonio city hotel occupancy tax is 9% (7% general + 2% Convention Center expansion), plus 2% for Bexar County collected by the city, in addition to the 6% Texas state rate; our sum is 17%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sa.gov/Directory/Departments/Finance/Taxes-Fees/HOT",
+     "title": "City of San Antonio: Hotel Occupancy Tax (HOT)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.tx.state-hotel-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Texas state hotel occupancy tax is 6% of the cost of a room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://comptroller.texas.gov/taxes/hotel/",
+     "title": "Texas Comptroller: Hotel Occupancy Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.menger",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Menger: 316 rooms and suites, oldest continuously operating hotel west of the Mississippi by its own account.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mengerhotel.com/",
+     "title": "The Menger Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.crockett",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Crockett: independently operated, 138 rooms and suites, next to the Alamo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.crocketthotel.com/",
+     "title": "The Crockett Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.emily-morgan",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Emily Morgan: 705 East Houston Street, built 1926, Official Hotel of the Alamo, River Walk three blocks away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/satemdt-the-emily-morgan-san-antonio/",
+     "title": "The Emily Morgan San Antonio",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.palacio",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Palacio del Rio: 200 South Alamo Street, five-minute walk from Rivercenter Mall and the Alamo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/satpdhf-hilton-palacio-del-rio/",
+     "title": "Hilton Palacio del Rio",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.westin",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Westin Riverwalk: Alamo under half a mile away on foot by its own page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/satvw-the-westin-riverwalk-san-antonio/overview/",
+     "title": "The Westin Riverwalk, San Antonio",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.omni",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Omni La Mansión del Rio: on the River Walk, quick stroll to the Alamo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio",
+     "title": "Omni La Mansión del Rio",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.drury",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Drury Plaza Riverwalk: 105 South St Mary's Street, free hot breakfast, 5:30 Kickback, rooftop pool; guest rooms start on the 5th floor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.druryhotels.com/locations/san-antonio-tx/drury-plaza-hotel-san-antonio-riverwalk",
+     "title": "Drury Plaza Hotel San Antonio Riverwalk",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.courtyard",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard Market Square: 600 S. Santa Rosa; just a short walk to the Alamodome by its own page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/satcd-courtyard-san-antonio-downtown-market-square/overview/",
+     "title": "Courtyard by Marriott San Antonio Downtown/Market Square",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.hampton",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn & Suites Market Square: 411 South Flores Street; Market Square moments away; River Walk, Alamo, courthouse just blocks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/satsfhx-hampton-suites-san-antonio-downtown-market-square/",
+     "title": "Hampton Inn & Suites San Antonio-Downtown/Market Square",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.laquinta",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "La Quinta Market Square: 900 Dolorosa; less than a mile from the River Walk; free breakfast, Wi-Fi, parking, outdoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/laquinta/san-antonio-texas/la-quinta-inn-san-antonio-market-square",
+     "title": "La Quinta Inn by Wyndham San Antonio Market Square",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.emma",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Emma: 146-room riverfront hotel at the Pearl, northern edge of downtown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thehotelemma.com/",
+     "title": "Hotel Emma",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.sa.st-anthony",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "St. Anthony: 300 East Travis Street, overlooking Travis Park, AAA Four Diamond by its own account.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/satlc-the-st-anthony-a-luxury-collection-hotel-san-antonio/overview/",
+     "title": "The St. Anthony",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
    "id": "vn.vat-accommodation",
    "place": "Vietnam",
    "topic": "tax",
@@ -130996,6 +134580,246 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/solo-travel-safety-rules-10-practical-habits-for-safer-trips.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.holy-week-2027-dates",
+   "place": "World",
+   "topic": "place",
+   "claim": "Easter Sunday is 28 March 2027 and Ash Wednesday 10 February 2027 per the US bishops' liturgical calendar; Palm Sunday 21 March, Holy Thursday 25 March and Good Friday 26 March are our arithmetic from the Easter date. No official 2027 Antigua procession programme was found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.usccb.org/resources/2027cal.pdf",
+     "title": "USCCB 2027 liturgical calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.inguat-visitors-2023",
+   "place": "World",
+   "topic": "place",
+   "claim": "INGUAT's 2023 Semana Santa release lists La Antigua Guatemala with 1,630,302 arrivals (52% in its destination table) for 1 to 9 April 2023; no 2027 figure found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inguat.gob.gt/es/?catid=57&id=1656&view=article",
+     "title": "INGUAT: turismo alcanza 90% de recuperacion, Semana Santa 2023",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.unesco-semana-santa",
+   "place": "World",
+   "topic": "history",
+   "claim": "INGUAT's 30 November 2022 article states that Guatemala's Semana Santa was declared Intangible Cultural Heritage of Humanity by UNESCO.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inguat.gob.gt/prensa/noticias-recientes.html?view=article&id=1599&catid=17",
+     "title": "INGUAT: nombramiento de la Semana Santa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.inguat-kiosks-2023",
+   "place": "World",
+   "topic": "transport",
+   "claim": "INGUAT's 2023 Semana Santa plan included six information kiosks across several destinations (the page lists Antigua Guatemala among them).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inguat.gob.gt/es/?view=article&id=1646&catid=57",
+     "title": "INGUAT: Plan de Acciones para la Semana Santa 2023",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.programme-not-announced",
+   "place": "World",
+   "topic": "place",
+   "claim": "A tourism-information site reported the 2027 local vigil and procession programme was not announced as of 23 October 2026 (secondary source; municipality site not reached).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://livinginguatemala.com/events/lent-processions-antigua-guatemala/",
+     "title": "Living in Guatemala: Lent processions in Antigua",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-donaluisa",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Posada Doña Luisa: eight rooms, two blocks from Central Park, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hoteldonaluisa.com/about-posada-dona-luisa/",
+     "title": "Posada Doña Luisa: About",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-casaantigua",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Hotel Casa Antigua: 22 rooms after remodelling a 10-room hotel, 3rd West Street #5, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelcasa-antigua.com/en",
+     "title": "Hotel Casa Antigua",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-donrodrigo",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Posada de Don Rodrigo: 41 guestrooms, Calle del Arco No.17, in three historic colonial houses, per its own site (footer shows 2017).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.posadadedonrodrigo.com/antigua/accommodations-en.html",
+     "title": "Posada de Don Rodrigo: accommodations",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-cacao",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Cacao Boutique Hotel: six suites, ten-minute walk to the Arch and Central Park, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cacaohotelantigua.com/",
+     "title": "Cacao Boutique Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-casasantodomingo",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Hotel Museo Spa Casa Santo Domingo: six permanent museums and two art galleries, 3a Calle Oriente No. 28 A, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.casasantodomingo.com.gt/",
+     "title": "Hotel Casa Santo Domingo",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-caminoreal",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Camino Real Antigua: 86 Deluxe rooms listed in its double-room section, 7A Calle Poniente 33B, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.caminorealantigua.com.gt/en/",
+     "title": "Camino Real Antigua",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
+   ]
+  },
+  {
+   "id": "gt.antigua.hotel-casacarmina",
+   "place": "World",
+   "topic": "hotel",
+   "claim": "Hotel Casa Carmina: 32 rooms, 9a Calle Poniente No. 17, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelcasacarmina.com/",
+     "title": "Hotel Casa Carmina",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-antigua-guatemala-holy-week.html"
    ]
   },
   {

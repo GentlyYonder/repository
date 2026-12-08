@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ff9ad37d41f62243@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:Edinburgh: Scotland's first visitor levy: 5% on the first five nigh
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e33f1742a3ac90df@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Glasgow: Visitor levy of 5% of the accommodation cost
@@ -42,8 +42,26 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06d943b56a055b7f@gentlyyonder.com
+DTSTAMP:20261208T185018Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:London: A bill to let mayors of English strategic authorities\, inc
+ luding London\, introduce a visitor levy on overnight stays had its First 
+ Reading on 4 November 2026\; no levy is in force.
+DESCRIPTION:As of the House of Commons Library briefing of 12 Nov 2026 ther
+ e is no power to establish a visitor levy in any part of England\; the Vis
+ itor Levy (England) Bill had First Reading 4 Nov 2026\, Second Reading sch
+ eduled 16 Nov 2026\, and would let mayors incl. London introduce a levy on
+  commercially let overnight stays. No rate or start date.\n\nOfficial sour
+ ce: https://commonslibrary.parliament.uk/research-briefings/cbp-12288/\nLa
+ st checked: 2026-12-08\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2e7c2b5a8c05419d@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Aberdeen: Visitor levy of 7% of the accommodation cost
@@ -56,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1196fb602ea70ef1@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:United Kingdom: New Air Passenger Duty rates on flights departing t
@@ -72,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02a42188cab7ef1a@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Wales: Wales visitor levy starts: £1.30 a person a night\, 75p for
@@ -88,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a601c6f406544bb5@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Stirling: Visitor levy of 3% on the first 7 nights
@@ -101,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2376db9878ca33b4@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:West Dunbartonshire: Visitor levy of 5% of the accommodation cost

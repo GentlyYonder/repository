@@ -9,8 +9,25 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Cana
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:711a7f731a1a1c2e@gentlyyonder.com
+DTSTAMP:20261208T185018Z
+DTSTART;VALUE=DATE:20180101
+DTEND;VALUE=DATE:20180102
+SUMMARY:Ottawa: Ottawa charges a 6% Municipal Accommodation Tax on the room
+  portion of overnight stays.
+DESCRIPTION:Ottawa Municipal Accommodation Tax is 6% of the room portion\, 
+ mandatory\, includes Airbnb stays\; HST charged on the MAT if business is 
+ an HST registrant. City's owners page snippet mentions a 4% adoption in 20
+ 17 (history)\; the visitors FAQ gives 6%.\n\nOfficial source: https://otta
+ wa.ca/en/living-ottawa/taxes/hotel-and-short-term-accommodation-tax/visito
+ rs-frequently-asked-questions\nLast checked: 2026-12-09\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:26e9ab25eefafc0c@gentlyyonder.com
-DTSTAMP:20261208T085955Z
+DTSTAMP:20261208T185018Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Quebec City: The Quebec Winter Carnival's Effigy pass rises from $2
