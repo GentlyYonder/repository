@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-04).",
- "count": 44,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-08).",
+ "count": 45,
  "changes": [
   {
    "date": "2027-01-01",
@@ -564,6 +564,20 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "jp.oita.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-06-05",
+   "when": null,
+   "country": "Spain",
+   "place": "Madrid",
+   "kind": "Champions League final",
+   "status": "scheduled",
+   "change": "UEFA schedules the 2027 final at the Estadio Metropolitano on Saturday 5 June 2027; the city page marks the date to be confirmed.",
+   "claim": "UEFA lists the 2027 Champions League final for Saturday 5 June 2027 at the Estadio Metropolitano, Madrid, capacity about 70,000; the city tourism page lists the same date marked 'Date to be confirmed'.",
+   "source": "https://www.uefa.com/uefachampionsleague/news/029d-1eb2d8025bd9-7d47da8e4b35-1000--final-de-la-uefa-champions-league-2027-estadio-metropolit/",
+   "source_kind": "official",
+   "checked": "2026-12-08",
+   "fact": "es.madrid.ucl-final-2027.date-venue"
   },
   {
    "date": "2027-07-01",

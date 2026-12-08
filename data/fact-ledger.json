@@ -3,7 +3,7 @@
  "version": "2026-12-08",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 5946,
+ "count": 6035,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -3890,6 +3890,146 @@
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.gyg-20604",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "GetYourGuide 20604 (Bunyip Tours), 15 Mar 2027, USD 102.04 one adult, 11:00 start, free cancellation until 14 Mar, pay later, max 24 guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/melbourne-l202/phillip-island-ultimate-full-day-tour-from-melbourne-t20604/",
+     "title": "GetYourGuide: From Melbourne: Phillip Island Penguin Parade Eco Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.gyg-553160",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "GetYourGuide 553160 (Sightseeing Tours Australia), 15 Mar 2027, USD 98.09 one adult, 12:30 start, 11 hours, free cancellation until 14 Mar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/melbourne-l202/from-melbourne-phillip-island-penguin-parade-tour-t553160/",
+     "title": "GetYourGuide: From Melbourne: Phillip Island and Penguin Parade Day Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.viator-5325P23",
+   "place": "Australia",
+   "topic": "price",
+   "claim": "Viator 5325P23, 15 Mar 2027, USD 103.90 one adult, 11:00 start, free cancellation before 11:00 on 14 Mar, general admission at the Penguin Parade included, max 24 travellers.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Melbourne/Phillip-Island-Penguin-Parade-Small-Group-tour-from-Melbourne/d384-5325P23",
+     "title": "Viator: Phillip Island Penguins & Wildlife Day Tour from Melbourne",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.general-viewing-price",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Nature Parks Penguin Parade general viewing: adult (16+) A$34, child (4-15) A$17; children under 16 must be accompanied by an adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.penguins.org.au/penguin-parade/",
+     "title": "Penguin Parade - Phillip Island Nature Parks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.arrival",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "Nature Parks say penguins arrive at sunset every day of the year and to arrive one hour before penguin arrival time for general viewing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.penguins.org.au/faqs/",
+     "title": "FAQs - Phillip Island Nature Parks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.cameras",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Nature Parks FAQ: cameras or camcorders cannot be used at the Penguin Parade because a sudden flash can frighten or disorientate a penguin.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.penguins.org.au/faqs/",
+     "title": "FAQs - Phillip Island Nature Parks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
+   ]
+  },
+  {
+   "id": "au.phillip-island.penguin.ticket-terms",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Nature Parks terms: tickets non-refundable, non-changeable, non-transferable, cannot be rescheduled; may not be resold without written consent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://penguins.org.au/terms-and-conditions",
+     "title": "Terms and conditions - Phillip Island Nature Parks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-phillip-island-penguin-tour.html"
    ]
   },
   {
@@ -27089,6 +27229,106 @@
    ]
   },
   {
+   "id": "fr.msm.abbey.entry",
+   "place": "France",
+   "topic": "entry",
+   "claim": "The abbey's page showed admission of 13 euros, open 9:30-18:00 with last admission 17:00, and free admission for EU-resident under-26s (read 2026-12-08).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.abbaye-mont-saint-michel.fr/en/",
+     "title": "Abbaye du Mont-Saint-Michel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mont-saint-michel-tour.html"
+   ]
+  },
+  {
+   "id": "fr.msm.cmn.resale",
+   "place": "France",
+   "topic": "entry",
+   "claim": "CMN terms of sale: tickets may not be resold to third parties, tourism professionals must buy via its B2B platform, access may be refused for tickets from unauthorised resellers, tickets are final and non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tickets.monuments-nationaux.fr/en-GB/terms-of-sales",
+     "title": "CMN online ticket office, general terms of sale",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mont-saint-michel-tour.html"
+   ]
+  },
+  {
+   "id": "fr.msm.gyg-118750",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide 118750 (City Wonders Ltd), 12 Apr 2027, 'without abbey' option USD 129.37 per adult, 7:00 AM, free cancellation until 11 Apr, 4.6 from 2,521 reviews, 14 hours, meets Place du General Koenig 75017.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/from-paris-full-day-mont-saint-michel-guided-tour-t118750/",
+     "title": "GetYourGuide: From Paris: Mont Saint Michel Day Trip with a Guide",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mont-saint-michel-tour.html"
+   ]
+  },
+  {
+   "id": "fr.msm.viator-3731P179",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator 3731P179, 12 Apr 2027, 'Without Abbey' USD 131.24 per adult, 7:00 AM, free cancellation before 7:00 AM on 11 Apr, 4.7 from 4,212 reviews, ends at Porte Maillot, hotel pickup not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Paris/Mont-Saint-Michel-Full-Day-Trip-from-Paris-by-Coach/d479-3731P179",
+     "title": "Viator: Mont Saint Michel Day Trip from Paris with English Speaking Guide",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mont-saint-michel-tour.html"
+   ]
+  },
+  {
+   "id": "fr.msm.tiqets-p997079",
+   "place": "France",
+   "topic": "transport",
+   "claim": "Tiqets p997079 related trip: from $107.11 (no date), max group 25, 07:00, abbey admission included, free cancellation 24 hours before; about 5 hours each way and 4 on site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/le-mont-saint-michel-attractions-c260936/tickets-for-mont-saint-michel-entry-ticket-and-guided-tour-from-paris-p997079/",
+     "title": "Tiqets: Mont Saint-Michel: Entry Ticket and Guided Day Tour from Paris",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-mont-saint-michel-tour.html"
+   ]
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -42145,6 +42385,231 @@
    "recheck_days": 180,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "ie.limerick.ryder-cup-2027-dates",
+   "place": "Ireland",
+   "topic": "place",
+   "claim": "The 2027 Ryder Cup is at Adare Manor, County Limerick, from 13 to 19 September 2027: build-up Monday 13 to Thursday 16, competition Friday 17 to Sunday 19 September.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rydercup.com/news-media/dates-announced-for-the-2027-ryder-cup",
+     "title": "Dates announced for the 2027 Ryder Cup",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.rydercup.com/future-venues/2027",
+     "title": "Ryder Cup future venues",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.limerick.ryder-cup-tickets",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "General admission tickets sold out after the ballot (release of 31 July 2026); attendance expected to exceed 250,000 with a daily capacity of 55,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rydercup.com/news-media/general-admission-tickets-sold-out-for-the-2027-ryder-cup",
+     "title": "General admission tickets sold out",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.limerick.ryder-cup-transport",
+   "place": "Ireland",
+   "topic": "transport",
+   "claim": "No parking on site; park-and-ride shuttle 10-20 min (West) and 20-30 min (East); Limerick Junction to Adare Manor 45 min by train; Limerick Colbert shuttle 35-40 min; Dublin Heuston to Limerick Junction 1h30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rydercup.com/attend/transport",
+     "title": "Ryder Cup transport and parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.limerick.ryder-cup-accommodation",
+   "place": "Ireland",
+   "topic": "place",
+   "claim": "The organiser lists an official campsite, ticket-inclusive cruise ship, glamping, hotel packages (arrive Wednesday 15, depart Monday 20 September) and a property rental programme.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rydercup.com/attend/accommodation",
+     "title": "Ryder Cup accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.accommodation.vat-13-5",
+   "place": "Ireland",
+   "topic": "tax",
+   "claim": "Irish accommodation is taxable at 13.5% VAT; restaurant and catering services moved to the second reduced rate from 1 July 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.revenue.ie/en/tax-professionals/tdm/value-added-tax/part03-taxable-transactions-goods-ica-services/Services/services-guest-and-holiday-accommodation.pdf",
+     "title": "Revenue: guest and holiday accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.hotel.dunraven-arms",
+   "place": "Ireland",
+   "topic": "hotel",
+   "claim": "Dunraven Arms Hotel, Adare, has 89 bedrooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dunravenhotel.com/",
+     "title": "dunraven-arms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.hotel.woodlands-house",
+   "place": "Ireland",
+   "topic": "hotel",
+   "claim": "Fitzgeralds Woodlands House Hotel & Spa has 98 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.woodlands-hotel.ie/",
+     "title": "woodlands-house",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.hotel.savoy-limerick",
+   "place": "Ireland",
+   "topic": "hotel",
+   "claim": "The Savoy Hotel Limerick has 107 guestrooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thesavoycollection.com/the-savoy/",
+     "title": "savoy-limerick",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.hotel.limerick-strand",
+   "place": "Ireland",
+   "topic": "hotel",
+   "claim": "The Limerick Strand Hotel has 184 bedrooms and a 20-metre heated pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.strandhotellimerick.ie/",
+     "title": "limerick-strand",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.hotel.radisson-limerick",
+   "place": "Ireland",
+   "topic": "hotel",
+   "claim": "Radisson Blu Limerick is 10 minutes outside the centre; Shannon Airport is 10 km away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-limerick-spa",
+     "title": "radisson-limerick",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
+  },
+  {
+   "id": "ie.hotel.adare-manor",
+   "place": "Ireland",
+   "topic": "hotel",
+   "claim": "Adare Manor's own site says it hosts the Ryder Cup 2027 and lists an 842-acre estate.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.adaremanor.com/",
+     "title": "adare-manor",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-ryder-cup.html"
+   ]
   },
   {
    "id": "il.entry.eta-il-required",
@@ -64237,6 +64702,441 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-shirakawa-go-tour.html"
+   ]
+  },
+  {
+   "id": "jp.miyajima.visitor-tax.2026-12",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Hatsukaichi City's Miyajima Visitor Tax, in force since 1 October 2023, applies to people entering Miyajima by boat: 100 yen per person per visit or 500 yen per person per year; page updated 28 January 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/59551.html",
+     "title": "Hatsukaichi City: outline of the Miyajima Visitor Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hiroshima-miyajima-tour.html"
+   ]
+  },
+  {
+   "id": "jp.miyajima.itsukushima-admission",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Itsukushima Shrine adult admission is 300 yen; combined shrine and Treasure Hall ticket 500 yen, obtainable only at the shrine entrance; hours 6:30 a.m. to 6:00 p.m. from 1 March to 14 October.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://itsukushimajinja.jp/en/admission.html",
+     "title": "Itsukushima Shrine: admission and hours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hiroshima-miyajima-tour.html"
+   ]
+  },
+  {
+   "id": "jp.hiroshima.tour.gyg-t177477",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide t177477 (Japan Panoramic Tours), 1 Apr 2027, one adult: from Hiroshima no lunch USD 130.96, with lunch 137.20, from Kyoto no lunch 280.63; 10:00 start from Hiroshima, 7:40 from Kyoto; free cancellation until 31 March; includes Atomic Museum and Miyajima entrance fees and ferry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/hiroshima-l32662/hiroshima-hiroshima-and-miyajima-unesco-sites-full-day-tour-t177477/",
+     "title": "GetYourGuide: From Kyoto/Hiroshima: Hiroshima and Miyajima 1-Day Bus Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hiroshima-miyajima-tour.html"
+   ]
+  },
+  {
+   "id": "jp.hiroshima.tour.gyg-t969219",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide t969219, 1 Apr 2027, one adult: from Hiroshima Station without Osaka train USD 119.00 (10:00, 8 h); from Osaka by bullet train USD 336.00 (8:15 Shin-Osaka, 11.5 h); free cancellation until 31 March; includes Itsukushima Shrine admission and ferry; museum admission not named.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/osaka-l1204/from-osaka-hiroshima-and-miyajima-day-trip-by-bullet-train-t969219/",
+     "title": "GetYourGuide: From Osaka: Hiroshima & Miyajima Day Trip by Bullet Train",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hiroshima-miyajima-tour.html"
+   ]
+  },
+  {
+   "id": "jp.hiroshima.tour.viator-28575P37",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Viator 28575P37 (Japan Panoramic Tours), 1 Apr 2027, one adult: from Hiroshima no lunch USD 137.20, with lunch 143.73, from Kyoto 293.99 and 300.53; free cancellation before 10:00 on 31 March 2027; pay nothing until 30 March; includes Peace Memorial Museum admission.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Kyoto/Hiroshima-and-Miyajima-1-Day-Tour-from-Hiroshima/d332-28575P37",
+     "title": "Viator: From Kyoto/Hiroshima: Hiroshima & Miyajima 1 Day Bus Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hiroshima-miyajima-tour.html"
+   ]
+  },
+  {
+   "id": "jp.hiroshima.tour.tiqets-p1135618",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Tiqets p1135618 (Amigo Tours Japan GK), 1 Apr 2027, English start times and prices: 6:00 USD 516, 8:00 354, 8:15 336, 10:00 119, 10:50 45 (Miyajima only); max group 25; free cancellation until 24 hours before; includes Itsukushima Shrine entry and ferry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/kyoto-attractions-c72420/tickets-for-hiroshima-miyajima-guided-tour-roundtrip-ferry-optional-bullet-train-p1135618/",
+     "title": "Tiqets: Hiroshima & Miyajima: Guided Tour + Roundtrip Ferry + Optional Bullet Train",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-hiroshima-miyajima-tour.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.festival-2027-dates",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Hirosaki Cherry Blossom Festival 2027 is listed as 16 April (Fri) to 5 May (Wed, holiday) 2027, 20 days; organisers may change dates depending on the blossom.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_spring_sakura",
+     "title": "Hirosaki City tourism: Hirosaki Cherry Blossom Festival",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hirosakipark.jp/sakura/",
+     "title": "Hirosaki Cherry Blossom Festival official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.festival-2026-dates",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The 2026 Hirosaki Cherry Blossom Festival ran 10 April to 5 May 2026, 26 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_spring_sakura",
+     "title": "Hirosaki City tourism: Hirosaki Cherry Blossom Festival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.bloom-2026",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The city announced Somei Yoshino full bloom in Hirosaki Park on 17 April 2026, 10 days earlier than normal and six days earlier than 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosakipark.jp/sakura/2026/04/19314/",
+     "title": "Hirosaki Cherry Blossom Festival: 2026 full bloom",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.bloom-normals",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Hirosaki Park's 1991-2020 normals for Somei Yoshino are first flowers 22 April and full bloom 27 April; 2021-2025 records are listed on the festival site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosakipark.jp/sakura/kaika/data/",
+     "title": "Hirosaki Park past flowering and full-bloom dates",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.accommodation-tax",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Hirosaki City charges an accommodation tax of 200 yen per person per night, flat regardless of price, from 1 December 2025; exemptions for ambassadors' duty stays and school/educational trips.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://city.hirosaki.aomori.jp/kurashi/zeikin/syukuhakuzeinogaiyou.html",
+     "title": "Hirosaki City: outline of the accommodation tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00410292105179322",
+     "title": "Hirosaki tourism: accommodation tax notice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.aomori-train",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Aomori and Shin-Aomori stations to Hirosaki Station take about 25 to 40 minutes by JR (limited express, rapid, local).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosakipark.jp/sakura/access/bytrain-aomori/",
+     "title": "Festival access from Aomori and Shin-Aomori",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.station-to-park",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Hirosaki Station is about 2 km from the park: about 15 minutes by bus, about 10 minutes by taxi (not at peak) and about 30 minutes on foot.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosakipark.jp/sakura/access/",
+     "title": "Festival access",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hirosakipark.jp/sakura/access/hirosakistation/",
+     "title": "Festival access from Hirosaki Station",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.festival-traffic",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "The festival says roads near the park are very congested in the festival period and suggests public transport; about 25 minutes by car from the Owani-Hirosaki interchange.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hirosakipark.jp/sakura/access/",
+     "title": "Festival access",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.dormy-2027-notice",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Dormy Inn Hirosaki's own site lists a notice about booking for the 2027 Hirosaki Cherry Blossom Festival period (dated 2 November 2026 by search listing); hot-spring bath on the 10th floor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dormy-hotels.com/dormyinn/hotels/hirosaki/",
+     "title": "Dormy Inn Hirosaki official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.hotel-art",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Art Hotel Hirosaki City is about one minute on foot from Hirosaki Station and has four restaurants/bars.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.art-hirosaki-city.com/",
+     "title": "Art Hotel Hirosaki City official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.hotel-routeinn",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hotel Route-Inn Hirosaki Ekimae has 212 rooms, about 200 m from the station, large bath and free buffet breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_258/",
+     "title": "Route-Inn Hirosaki Ekimae official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.hotel-park",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hirosaki Park Hotel is about 12 minutes on foot from JR Hirosaki Station and the park; single rooms 12.5 sq m, twins 22.2 sq m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hirosakiparkhotel.jp/",
+     "title": "Hirosaki Park Hotel official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.hirosaki.hotel-kai",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hoshino Resorts KAI Tsugaru has 40 rooms, about 30 minutes by car from Hirosaki and about 5 minutes by taxi from Owani-Onsen Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hoshinoresorts.com/en/hotels/kaitsugaru/",
+     "title": "KAI Tsugaru official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.aomori.hotel-roynet",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Daiwa Roynet Hotel Aomori has 218 rooms, five minutes' walk from JR Aomori Station; parking garage suspended in heavy snow in Feb 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daiwaroynet.jp/en/aomori/",
+     "title": "Daiwa Roynet Hotel Aomori official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "jp.aomori.hotel-jal",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hotel JAL City Aomori is about six minutes on foot from Aomori Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aomori-jalcity.co.jp/",
+     "title": "Hotel JAL City Aomori official",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html"
    ]
   },
   {
@@ -89049,6 +89949,176 @@
    ]
   },
   {
+   "id": "es.madrid.ucl-final-2027.date-venue",
+   "place": "Spain",
+   "topic": "history",
+   "claim": "UEFA lists the 2027 Champions League final for Saturday 5 June 2027 at the Estadio Metropolitano, Madrid, capacity about 70,000; the city tourism page lists the same date marked 'Date to be confirmed'.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/029d-1eb2d8025bd9-7d47da8e4b35-1000--final-de-la-uefa-champions-league-2027-estadio-metropolit/",
+     "title": "UEFA: Final de la UEFA Champions League 2027, Estadio Metropolitano",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.madridcitytourism.com/en/whats-on/uefa-champions-league-final-2027-riyadh-air-metropolitano-stadium",
+     "title": "Madrid City Tourism: UEFA Champions League Final 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "es.madrid.metropolitano.transport",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "The Estadio Metropolitano (Avenida de Luis Aragonés, s/n) is served by Metro line 7, station Estadio Metropolitano, and by buses N5, 167, 38, N6, 140, 153, 28, SE721, E2 and 48; Bicimad stations are on Avenida de Arcentales and Avenida de Niza 67.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.madridcitytourism.com/en/whats-on/uefa-champions-league-final-2027-riyadh-air-metropolitano-stadium",
+     "title": "Madrid City Tourism: UEFA Champions League Final 2027",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/029d-1eb2d8025bd9-7d47da8e4b35-1000--final-de-la-uefa-champions-league-2027-estadio-metropolit/",
+     "title": "UEFA: Final de la UEFA Champions League 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "es.madrid.metro.airport-supplement-ucl",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "Metro de Madrid: the airport stations Aeropuerto T1-T2-T3 and T4 are on line 8; a zone A single costs €1.50-€2 plus a €3 airport supplement; the Multi card costs €2.50.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.metromadrid.es/en/viaja-en-metro/titulos-y-tarifas/aeropuerto",
+     "title": "Metro de Madrid: Airport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "es.madrid.no-tourist-tax-ucl",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "No tourist tax applies in Madrid in 2026: the Comunidad de Madrid has no taxes or surcharges of its own in force in 2026 (Ministry of Finance); VAT on hotel stays is 10%. Carried over from the Madrid guide's fact es.madrid.no-tourist-tax (checked 2026-10-14); the Hacienda page timed out and the browser was refused on 2026-12-08, so not re-read.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hacienda.gob.es/ca-ES/Areas%20Tematicas/Financiacion%20Autonomica/Paginas/tributiosPropiosMadrid.aspx",
+     "title": "Ministerio de Hacienda: tributos propios, Comunidad de Madrid",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "hotel.madrid.ilunion-alcala-norte",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "ILUNION Alcalá Norte, Calle de San Romualdo 30, San Blas, is a 4-star with 201 double rooms of 28 m2 and says it is a few minutes' walk from the stadium.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ilunionhotels.com/en/hotels/ilunion-alcala-norte",
+     "title": "ILUNION Alcalá Norte: official website",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "hotel.madrid.sercotel-alcala-611",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Sercotel Alcalá 611, Calle Alcalá 611, is a 4-star five minutes by car from Barajas and ten from IFEMA, with an outdoor pool open 31 May to 21 September and Classic Doubles of 16 m2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sercotelhoteles.com/en/hotel-alcala-611",
+     "title": "Sercotel Alcalá 611: official website",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "hotel.madrid.eurostars-puerta-madrid",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Eurostars Puerta Madrid, Calle Juan Rizi 5, San Blas-Canillejas, has 194 rooms, paid indoor parking at €15 a day, no pets, five minutes by car from IFEMA and ten from the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eurostarshotels.co.uk/eurostars-puerta-madrid.html",
+     "title": "Eurostars Puerta Madrid: official website",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
+   "id": "hotel.madrid.pestana-plaza-mayor",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Pestana Collection Plaza Mayor, Calle Imperial 8, has a heated indoor pool, spa, gym and seasonal rooftop pool; external parking is €37 a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pestana.com/en/hotel/pestana-madrid-plaza-mayor",
+     "title": "Pestana Plaza Mayor: official website",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html"
+   ]
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -93514,6 +94584,7 @@
    "recheck_days": null,
    "note": "KPMG reports the decree itself as Royal Decree No. 807, issued 20 August 2026; the Royal Gazette text was not opened.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
@@ -93535,6 +94606,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
@@ -93566,6 +94638,7 @@
    "recheck_days": null,
    "note": "The 10% service charge is the hotel's own and not fixed by law; only a secondary source (and bangkok.json th.plus-plus) gives the usual 10%. Consider upgrading th.plus-plus with the Revenue Department source.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
@@ -93587,6 +94660,7 @@
    "recheck_days": null,
    "note": "Check mots.go.th / Royal Gazette before publishing; press reports say consultation ran to 28 September and early 2027 for air arrivals, but only the PRD notice was read as an official source.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
@@ -94058,6 +95132,7 @@
    "recheck_days": null,
    "note": "AOT's closing time is stored as 00:00:59. The page itself says to verify fares and routes before travel.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94078,6 +95153,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94103,6 +95179,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94123,6 +95200,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94148,6 +95226,7 @@
    "recheck_days": null,
    "note": "A single day's reading, not a season average. Sub-district names are the PCD's (Thai); the hotel sub-districts come from each hotel's Booking.com or own address.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94178,6 +95257,7 @@
    "recheck_days": null,
    "note": "Site has no dated content; operating status rests on the live Booking.com listing (rachamankha) as well.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94208,6 +95288,7 @@
    "recheck_days": null,
    "note": "The site still carries an expired September 2025 pool-maintenance notice; ignore. Live Booking.com listing confirms operating.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94238,6 +95319,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94268,6 +95350,7 @@
    "recheck_days": null,
    "note": "'Direct access to One Nimman' is from the site's structured-data description, not visible body copy.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94288,6 +95371,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94313,6 +95397,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94338,6 +95423,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94358,6 +95444,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94388,6 +95475,7 @@
    "recheck_days": null,
    "note": "Booking.com lists this hotel under its former name slug (royal-princess-chiang-mai); title and Chang Klan Road address match.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94408,6 +95496,7 @@
    "recheck_days": null,
    "note": "Site has no dated content; operating status rests on the live Booking.com listing as well.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94428,6 +95517,7 @@
    "recheck_days": null,
    "note": "Address (43 Taeparak Road) matches the hotel's structured data and Booking.com; the score card is B2's own, shown as 'Rated in October 2026'.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94458,6 +95548,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html"
    ]
   },
@@ -94483,7 +95574,8 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-bangkok-songkran.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-bangkok-songkran.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html"
    ]
   },
   {
@@ -96055,6 +97147,171 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-james-bond-island-tour.html"
+   ]
+  },
+  {
+   "id": "th.ayutthaya.gyg-383879",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide t383879, 12 Apr 2027, one adult, USD: River City meeting point $44.29, hotel pickup $50.20, train and bus transfer $53.15; free cancellation until 11 Apr; 4.7 from 12,886 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/bangkok-l169/from-bangkok-ayutthaya-temples-guided-tour-with-lunch-t383879/",
+     "title": "GetYourGuide: From Bangkok: Ayutthaya Temples Guided Tour with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ayutthaya-day-tour.html"
+   ]
+  },
+  {
+   "id": "th.ayutthaya.gyg-entry",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "GetYourGuide says lunch and temple entrance fees are included unless the English Tour Only option is selected.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/bangkok-l169/from-bangkok-ayutthaya-temples-guided-tour-with-lunch-t383879/",
+     "title": "GetYourGuide: From Bangkok: Ayutthaya Temples Guided Tour with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ayutthaya-day-tour.html"
+   ]
+  },
+  {
+   "id": "th.ayutthaya.viator-8374P33",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "Viator 8374P33 (Bigcountry Experience), 12 Apr 2027, one adult, USD: River City $45.41, Hotel Pick Up (One Way Only) $51.46, Premium Group max 9 $66.60, English Tour Without Ticket $33.30; max 25 travellers; free cancellation up to 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Bangkok/From-Bangkok-Ayutthaya-Temples-Small-Group-Tour-with-Lunch/d343-8374P33",
+     "title": "Viator: Ayutthaya Temples Tour from Bangkok with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ayutthaya-day-tour.html"
+   ]
+  },
+  {
+   "id": "th.ayutthaya.viator-entry",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Viator lists admission tickets as included at all four temple stops (Wat Lokayasutharam, Wat Phra Sri Sanphet, Wat Mahathat, Wat Chaiwatthanaram); hotel drop-off not included; drop-off BTS Chong Nonsi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Bangkok/From-Bangkok-Ayutthaya-Temples-Small-Group-Tour-with-Lunch/d343-8374P33",
+     "title": "Viator: Ayutthaya Temples Tour from Bangkok with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-ayutthaya-day-tour.html"
+   ]
+  },
+  {
+   "id": "th.chiangmai.songkran2026.municipality",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "Chiang Mai Municipality announced a Chiang Mai Songkran Festival 2026 from 6 to 17 April 2026 with water tunnel activities at Tha Phae Gate, and asked visitors to celebrate in a safe, polite and respectful way.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chiangmaicitylife.com/citynow/social-life/live-events/cnx-songkran-festival-2026-press-conference/",
+     "title": "Chiang Mai Citylife: CNX Songkran Festival 2026 press conference",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html"
+   ]
+  },
+  {
+   "id": "th.chiangmai.songkran2026.tha-pae",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "The municipality's World Songkran Tha Pae 2026 ran 13 to 15 April, 6pm to midnight, with a 130-metre water tunnel on Tha Pae Road closed to traffic; the 13 April schedule listed a road closure from the Wat Saen Fang intersection to Tha Pae, a Buddha-image procession from Nawarat Bridge along Tha Pae Road to Ratchadamnoen Road, and celebrations at Maya Mall, One Nimman and Think Park from 6pm to midnight.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chiangmaicitylife.com/citynews/general/world-songkran-tha-pae-chiang-mai-2026-returns-for-third-year-with-130-metre-water-tunnel/",
+     "title": "Chiang Mai Citylife: World Songkran Tha Pae 2026",
+     "kind": "news"
+    },
+    {
+     "url": "https://www.chiangmaicitylife.com/citynews/general/monday-13th-songkran-schedule",
+     "title": "Chiang Mai Citylife: Monday 13th Songkran schedule",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html"
+   ]
+  },
+  {
+   "id": "th.chiangmai.songkran2026.tat",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "TAT's 26 March 2026 release listed the Chiang Mai Water Festival 2026 on 11-13 April 2026 at Wat Chedi Luang.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tatnews.org/2026/03/songkran-festival-2026-to-proceed-nationwide-welcoming-global-visitors-to-thailands-unesco-recognised-new-year-celebration/",
+     "title": "TAT: Songkran Festival 2026 to proceed nationwide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html"
+   ]
+  },
+  {
+   "id": "th.chiangmai.songkran2026.thairath-13apr",
+   "place": "Thailand",
+   "topic": "place",
+   "claim": "Thairath reported on 13 April 2026 splashing around Chiang Mai's city moat and at Tha Phae Gate Square, tourists driving pickup trucks with water tanks around the moat, a Phra Buddha Sihing procession with over 50 temple processions, and (citing IQAir) PM2.5 of 166 micrograms per cubic metre, 4th worst globally, with 82 hotspots.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.thairath.co.th/news/local/2926495",
+     "title": "Thairath: Songkran in Chiang Mai, 13 April 2026",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html"
    ]
   },
   {
@@ -114747,6 +116004,7 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-mardi-gras.html"
    ]
   },
@@ -114772,6 +116030,7 @@
    "recheck_days": 90,
    "note": "Fares from the airport's own pages; they may change without notice.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-mardi-gras.html"
    ]
   },
@@ -114797,6 +116056,7 @@
    "recheck_days": 30,
    "note": "The state FAQ lists the Stadium and Exposition District tax for rooms at 10 or more rooms, while the city table gives 17% for nine or fewer rooms; the two were not reconciled, so the text tells readers to check a small property's bill.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-mardi-gras.html"
    ]
   },
@@ -114817,6 +116077,7 @@
    "recheck_days": 30,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-mardi-gras.html"
    ]
   },
@@ -114837,6 +116098,7 @@
    "recheck_days": null,
    "note": "Editors' arithmetic from the city's rates.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-mardi-gras.html"
    ]
   },
@@ -123597,6 +124859,601 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.dates-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 2027 New Orleans Jazz & Heritage Festival runs Thursday 22 to Sunday 25 April and Thursday 29 April to Sunday 2 May 2027 at the Fair Grounds Race Course.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nojazzfest.com/faq/",
+     "title": "Jazz Fest FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.venue-hours",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Fair Grounds Race Course is at 1751 Gentilly Boulevard, 10 minutes from the French Quarter; hours are 11 a.m. to 7 p.m., last admission 6:30 p.m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nojazzfest.com/faq/",
+     "title": "Jazz Fest FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Jazz Fest Express runs from five departure points on all eight days, 10:30 am to 7:30 pm; round-trip tickets are sold at the departure points on festival days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nojazzfest.com/faq/",
+     "title": "Jazz Fest FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.parking-rideshare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "On-site parking is very limited, neighbourhood parking is residents-only and rideshare is excluded within a perimeter of the venue.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nojazzfest.com/faq/",
+     "title": "Jazz Fest FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.taxi-stands",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Taxi stands are at Stallings Playground on Gentilly Boulevard and Walter Wolfman Washington Memorial Park at Esplanade Avenue and Mystery Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nojazzfest.com/faq/",
+     "title": "Jazz Fest FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.norta-2026",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "NORTA's April 2026 Jazz Fest notice added extra #91 buses, extra Canal buses and one extra streetcar toward Esplanade/City Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.norta.com/news-list/rta-encourages-festivalgoers-to-roll-to-jazz-fest%E2%80%9D-with-convenient-transit-options",
+     "title": "NORTA Roll to Jazz Fest notice (2026)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-the-windsor-court",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "300 Gravier Street, one block from the French Quarter, with a rooftop saltwater pool, a spa and The Polo Club.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thewindsorcourt.com/",
+     "title": "The Windsor Court official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-le-pavillon",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Opened in 1907 as the New Hotel Denechaud and added to the National Register of Historic Places in 1991, on Poydras Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lepavillon.com/",
+     "title": "Le Pavillon official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-the-eliza-jane",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "315 Magazine Street, in restored 19th-century warehouses, two blocks from the French Quarter, with the Couvant brasserie and The Press Room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.theelizajane.com/",
+     "title": "The Eliza Jane official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-hotel-monteleone",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "214 Royal Street with a rooftop pool, Criollo restaurant and the Carousel Bar & Lounge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmonteleone.com/",
+     "title": "Hotel Monteleone official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-hotel-mazarin",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "730 Bienville Street, 102 rooms and suites, complimentary hot breakfast, about half a block from Bourbon and Royal Streets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmazarin.com/",
+     "title": "Hotel Mazarin official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-hotel-provincial",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "1024 Chartres, in five restored historic buildings, with a courtyard pool and the French Toast restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelprovincial.com/",
+     "title": "Hotel Provincial official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-hotel-peter-paul",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "71-room boutique hotel in the Marigny near Frenchmen Street with a heated outdoor pool and the Elysian Bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ash.world/hotels/peter-and-paul/",
+     "title": "Hotel Peter & Paul official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-royal-street-inn-and-bar",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "1431 Royal Street, corner of Royal and Kerlerec Streets; the policy page charges a non-refundable 50% deposit at booking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://royalstreetinn.com/",
+     "title": "Royal Street Inn and Bar official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-india-house-hostel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Mid-City near the Canal Street streetcar, about ten minutes from the French Quarter by streetcar, with dorms, private rooms and a pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://the.indiahousehostel.com/",
+     "title": "India House Hostel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-the-pontchartrain-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Garden District hotel, a 14-storey building from about 1927, on the streetcar route, with Jack Rose and a rooftop lounge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thepontchartrainhotel.com/",
+     "title": "The Pontchartrain Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-hotel-saint-vincent",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "1507 Magazine Street at Race Street, 75 rooms, first built in 1861 and restored in 2021.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://saintvincentnola.com/",
+     "title": "Hotel Saint Vincent official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.nola.jazzfest.hotel-the-chloe",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "4125 St Charles Ave, 14 rooms in a restored 19th-century Uptown mansion with a saltwater pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thechloenola.com/",
+     "title": "The Chloe official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.sxsw-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "SXSW 2027 runs 15 to 21 March 2027 in downtown Austin; the Innovation Conference is 15 to 20 March and the Comedy Festival 17 to 20 March, per the organiser.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sxsw.com/?p=533",
+     "title": "SXSW 2027 dates",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.sxsw.com/",
+     "title": "SXSW home",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.sxsw-2027-venues",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The organiser says the Austin Convention Center is still under construction and the Paramount Theatre is under construction during SXSW 2027; it lists ACL Live, State Theatre, Violet Crown, Zach Theatre, Alamo Drafthouse South Lamar and Rollins Theatre for Film & TV, clubhouses at Brazos Hall, 800 Congress and the Thompson Hotel, and complimentary shuttles for badge holders.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sxsw.com/everything-you-need-to-know-about-sxsw-2027/",
+     "title": "Everything you need to know about SXSW 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Austin's city hotel occupancy tax is 11 percent (9 percent occupancy tax plus a 2 percent venue project tax) and the State of Texas imposes a separate 6 percent hotel occupancy tax, so 17 percent combined by our addition.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.austintexas.gov/page/hotel-occupancy-taxes",
+     "title": "City of Austin: hotel occupancy taxes",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.austintexas.gov/budget-excellence/tax-rates",
+     "title": "City of Austin: tax rates",
+     "kind": "official"
+    },
+    {
+     "url": "https://comptroller.texas.gov/taxes/hotel/",
+     "title": "Texas Comptroller: hotel occupancy tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.airport-route-20",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "CapMetro Route 20 runs from Austin-Bergstrom airport every 15 to 30 minutes, 7 days a week, about 35 minutes to downtown, at $1.25 a single ride with no surge pricing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.capmetro.org/airport",
+     "title": "CapMetro: airport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.airport-rideshare-pickup",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "At Austin-Bergstrom airport, rideshare, autonomous-vehicle and taxi pick-up for arriving passengers is under the Consolidated Rental Car Facility, just north of or behind the Red Garage.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal",
+     "title": "Austin airport: ground transportation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-driskill",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Driskill (604 Brazos St) has 189 individually styled guestrooms and four dining venues, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.driskillhotel.com/",
+     "title": "The Driskill (own site)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-fairmont",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Fairmont Austin (101 Red River Street) has 1,048 guest rooms and suites and says its 7th-floor pool and hot tub close for maintenance from 30 November 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fairmont.com/austin/",
+     "title": "Fairmont Austin (own site)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-firehouse",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Firehouse Hostel (605 Brazos St) describes itself as Austin's oldest standing fire station, dating to 1885, and is for guests aged 18 and over.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.firehousehostel.com/",
+     "title": "Firehouse Hostel (own site)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-east-austin",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "East Austin Hotel (1108 East Sixth Street) has 49 rooms and suites plus 26 European-style rooms at The Cabins that share bathrooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eastaustinhotel.com/",
+     "title": "East Austin Hotel (own site)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-saint-cecilia",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Saint Cecilia (112 Academy Drive) was built in 1888 and has been awarded 1 MICHELIN Key for 2024, 2025 and 2026, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bunkhousehotels.com/hotel-saint-cecilia/",
+     "title": "Hotel Saint Cecilia (own site)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
+   ]
+  },
+  {
+   "id": "us.tx.austin.hotel-frame-soco",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Frame Hotel - SoCo (110 West Elizabeth St) has 20 suites, is adults-only and has no front desk, per its own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://framehotel.com/",
+     "title": "Frame Hotel (own site)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-sxsw.html"
    ]
   },
   {
