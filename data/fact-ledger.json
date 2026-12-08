@@ -3,7 +3,7 @@
  "version": "2026-12-09",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 6324,
+ "count": 6328,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -67838,6 +67838,86 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html"
+   ]
+  },
+  {
+   "id": "jp.nikko.toshogu.admission-hours",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Toshogu Shrine's visitor page lists adult/high-school admission at 1,600 yen (individual, 1-34 people); 9:00-17:00 from 1 Apr to 31 Oct and 9:00-16:00 from 1 Nov to 31 Mar; entry closes 30 minutes before the gate shuts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://toshogu.jp/pages/25/",
+     "title": "Toshogu Shrine: hours and fees (Japanese)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.nikko.viator-100913P14",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Viator 100913P14 (GORYO), 27 Dec 2026, 1 adult USD 75.16, 8:00 from SMBC Bank Shinjuku Nishiguchi; Toshogu entrance fee included, lunch not included; max 30 travellers; free cancellation 24 hours before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Tokyo/From-Tokyo-Nikko-Toshogu-Shrine-and-Kegon-Waterfall-Tour/d334-100913P14",
+     "title": "Viator: From Tokyo: Nikko Toshogu Shrine and Kegon Waterfall Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.nikko.gyg-205102",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide 205102 (GORYO TRAVEL), 27 Dec 2026, 1 adult USD 77.00 (struck 110), 8:00 from Shinjuku Station; Toshogu entry ticket included; free cancellation until 26 Dec; 4.5 from 1,625 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tokyo-l193/tokyo-nikko-toshogu-shrine-and-kegon-waterfall-tour-t205102/",
+     "title": "GetYourGuide: Tokyo: Nikko Toshogu Shrine and Kegon Waterfall Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.nikko.kkday-12060",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday 12060 Plan A, 27 Dec 2026: USD 75.91 with Toshogu admission, USD 51.03 without; min 15 travellers to depart; free cancellation until 11 days before, then 20/30/40% fees; meets 07:45 GinzaNovo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/12060-nikko-day-tour-from-tokyo-unesco-world-heritage-sites-and-more-japan",
+     "title": "KKday: Nikko Day Tour from Tokyo (Departing from Ginza)",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html"
    ]
   },
   {

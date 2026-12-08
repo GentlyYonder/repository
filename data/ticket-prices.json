@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-08",
+ "version": "2026-12-09",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 700,
+ "count": 704,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -4274,6 +4274,62 @@
    "slot": "",
    "checked": "2026-12-04",
    "link": "https://kkday.tpx.lu/WeEdWrYO"
+  },
+  {
+   "attraction": "Nikko Day Tour from Tokyo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html",
+   "product": "Coach tour with Toshogu entry, Shinjuku start",
+   "seller": "Viator",
+   "price": "$75.16",
+   "currency": "USD",
+   "amount": 75.16,
+   "visit_date": "2026-12-27",
+   "slot": "",
+   "checked": "2026-12-09",
+   "link": "https://viator.tpx.lu/IRmptbXh"
+  },
+  {
+   "attraction": "Nikko Day Tour from Tokyo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html",
+   "product": "Coach tour with Toshogu entry, Shinjuku start",
+   "seller": "GetYourGuide",
+   "price": "$77.00",
+   "currency": "USD",
+   "amount": 77.0,
+   "visit_date": "2026-12-27",
+   "slot": "",
+   "checked": "2026-12-09",
+   "link": "https://getyourguide.tpx.lu/I8ehi3Yg"
+  },
+  {
+   "attraction": "Nikko Day Tour from Tokyo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html",
+   "product": "Hot-spring coach tour from Ginza, Toshogu entry added (Plan A)",
+   "seller": "KKday",
+   "price": "$75.91",
+   "currency": "USD",
+   "amount": 75.91,
+   "visit_date": "2026-12-27",
+   "slot": "",
+   "checked": "2026-12-09",
+   "link": "https://kkday.tpx.lu/cGTcCOuz"
+  },
+  {
+   "attraction": "Nikko Day Tour from Tokyo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html",
+   "product": "Same KKday tour, Toshogu entry left out",
+   "seller": "KKday",
+   "price": "$51.03",
+   "currency": "USD",
+   "amount": 51.03,
+   "visit_date": "2026-12-27",
+   "slot": "",
+   "checked": "2026-12-09",
+   "link": "https://kkday.tpx.lu/cGTcCOuz"
   },
   {
    "attraction": "Nusa Penida Day Tour from Bali",
