@@ -5932,3 +5932,10 @@ html { background: #fff !important; }
   .gy-ctags { gap: 6px; }
   .gy-ctag { padding: 5px 8px; font-size: .84rem; }
 }
+
+/* Rule-hub tools: one partner box under the lede (ops/build_rule_hubs.partner_box, 2026-12-09) */
+.gy-tool-partner { margin: 18px 0 22px; padding: 14px 16px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); background: var(--ts-soft); }
+.gy-tool-partner p { margin: 0 0 10px; }
+.gy-tool-partner .gy-btn-partner { display: inline-block; padding: 9px 18px; border-radius: 999px; background: var(--cta); color: #fff;
+  font: 600 15px var(--sans); text-decoration: none; }
+.gy-tool-partner .gy-tool-partner-note { margin: 0; font-size: .82rem; color: var(--ts-mute); }
