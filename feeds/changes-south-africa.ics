@@ -8,4 +8,33 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Sout
  h Africa that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7f34e5cf718e3d3a@gentlyyonder.com
+DTSTAMP:20261209T192734Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Timbavati: Tanda Tula's published sustainability levy rises from ZA
+ R 1\,815 to ZAR 1\,955 per adult per night in its 2027 rates.
+DESCRIPTION:Tanda Tula's sustainability levy is R1\,815 per adult (12+) and
+  R910 per child (6-11) per night in 2026\, and R1\,955 and R1\,085 in 2027
+ .\n\nOfficial source: https://www.tandatula.com/rates/\nLast checked: 2026
+ -12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad615a297abb135e@gentlyyonder.com
+DTSTAMP:20261209T192734Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Sabi Sabi Private Reserve: Sabi Sabi's Sabie Game Reserve Conservat
+ ion Levy rises from R450 to R495 per person per night on 1 March 2027.
+DESCRIPTION:Sabi Sabi charges a Sabie Game Reserve Conservation Levy of R45
+ 0 per person per night (VAT inclusive) from 1 March 2026 to 28 February 20
+ 27 and R495 from 1 March 2027.\n\nOfficial source: https://www.sabisabi.co
+ m/rates\nLast checked: 2026-12-10\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

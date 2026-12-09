@@ -3,7 +3,7 @@
  "version": "2026-12-10",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 742,
+ "count": 746,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -326,6 +326,62 @@
    "slot": "",
    "checked": "2026-12-09",
    "link": "https://viator.tpx.lu/hhlplLEd"
+  },
+  {
+   "attraction": "Antelope Canyon Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-antelope-canyon-tour.html",
+   "product": "Upper Canyon, guided, shuttle to the canyon",
+   "seller": "GetYourGuide",
+   "price": "$120",
+   "currency": "USD",
+   "amount": 120.0,
+   "visit_date": "2027-01-16",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://getyourguide.tpx.lu/LE1wnWgm"
+  },
+  {
+   "attraction": "Antelope Canyon Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-antelope-canyon-tour.html",
+   "product": "Upper Canyon, guided, shuttle to the canyon",
+   "seller": "Viator",
+   "price": "$119",
+   "currency": "USD",
+   "amount": 119.0,
+   "visit_date": "2027-01-16",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://viator.tpx.lu/zBljzb2u"
+  },
+  {
+   "attraction": "Antelope Canyon Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-antelope-canyon-tour.html",
+   "product": "Upper Canyon, all-hiking, no shuttle",
+   "seller": "GetYourGuide",
+   "price": "$90",
+   "currency": "USD",
+   "amount": 90.0,
+   "visit_date": "2027-01-16",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://getyourguide.tpx.lu/LE1wnWgm"
+  },
+  {
+   "attraction": "Antelope Canyon Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-antelope-canyon-tour.html",
+   "product": "Day trip from Las Vegas, with lunch",
+   "seller": "GetYourGuide",
+   "price": "$210.32",
+   "currency": "USD",
+   "amount": 210.32,
+   "visit_date": "2027-01-16",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://getyourguide.tpx.lu/PC7Ksr2m"
   },
   {
    "attraction": "Ayutthaya Day Tour from Bangkok",

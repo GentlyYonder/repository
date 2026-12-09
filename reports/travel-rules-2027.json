@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-09).",
- "count": 66,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-10).",
+ "count": 71,
  "changes": [
   {
    "date": "2027-01-01",
@@ -358,6 +358,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "South Africa",
+   "place": "Timbavati",
+   "kind": "Sustainability levy",
+   "status": "scheduled",
+   "change": "Tanda Tula's published sustainability levy rises from ZAR 1,815 to ZAR 1,955 per adult per night in its 2027 rates.",
+   "claim": "Tanda Tula's sustainability levy is R1,815 per adult (12+) and R910 per child (6-11) per night in 2026, and R1,955 and R1,085 in 2027.",
+   "source": "https://www.tandatula.com/rates/",
+   "source_kind": "operator",
+   "checked": "2026-12-10",
+   "fact": "za.tandatula.levy"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "France",
    "place": "Marseille",
    "kind": "Tourist or accommodation tax",
@@ -396,6 +410,34 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "fr.val-d-isere.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Paris",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The City of Paris says the 2027 tourist tax grid will equal 2026 (Palace €15.93, five-star €11.70, four-star €8.45 per adult per night) unless the law changes.",
+   "claim": "Paris's tourist tax for 2027 is expected to match 2026: €15.93 per adult per night at a Palace (€4.90 + €0.49 + €0.74 + €9.80), €11.70 at a five-star and €8.45 at a four-star.",
+   "source": "https://taxedesejour.paris.fr/",
+   "source_kind": "official",
+   "checked": "2026-12-10",
+   "fact": "fr.paris.tax-2027-palace"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Saint-Jean-Cap-Ferrat and Èze",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The Métropole Nice Côte d'Azur portal says 2027 taxe de séjour rates stay identical to 2026.",
+   "claim": "Métropole Nice Côte d'Azur's 2026 grid (which covers Saint-Jean-Cap-Ferrat and Èze) is palace EUR 6.43, 5-star EUR 4.69, 4-star EUR 3.48 per person per night, and the portal says 2027 rates stay identical.",
+   "source": "https://taxedesejour.ofeaweb.fr/ts/metropole-nca",
+   "source_kind": "official",
+   "checked": "2026-12-10",
+   "fact": "fr.nca.tourist-tax-2026-2027"
   },
   {
    "date": "2027-01-18",
@@ -522,6 +564,20 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "jp.wakkanai.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-03-01",
+   "when": null,
+   "country": "South Africa",
+   "place": "Sabi Sabi Private Reserve",
+   "kind": "Conservation levy",
+   "status": "scheduled",
+   "change": "Sabi Sabi's Sabie Game Reserve Conservation Levy rises from R450 to R495 per person per night on 1 March 2027.",
+   "claim": "Sabi Sabi charges a Sabie Game Reserve Conservation Levy of R450 per person per night (VAT inclusive) from 1 March 2026 to 28 February 2027 and R495 from 1 March 2027.",
+   "source": "https://www.sabisabi.com/rates",
+   "source_kind": "operator",
+   "checked": "2026-12-10",
+   "fact": "za.sabisabi.sgr-levy"
   },
   {
    "date": "2027-03-17",
@@ -816,6 +872,20 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "at.salzburg.mobilitaetsbeitrag-2027-05"
+  },
+  {
+   "date": "2027-05-01",
+   "when": null,
+   "country": "Spain",
+   "place": "Ibiza and the Balearic Islands",
+   "kind": "Tourist or accommodation tax",
+   "status": "in-force",
+   "change": "The ITS is €4 per person per night in five-star hotels from 1 May to 31 October, shown without 10% VAT; no 2027 schedule found.",
+   "claim": "The Balearic sustainable tourism tax (ITS) in five-star, five-star gran lujo and four-star superior hotels is €4 per person per night in high season (1 May to 31 October), shown without 10% VAT.",
+   "source": "https://illessostenibles.travel/es/calculadora-its",
+   "source_kind": "official",
+   "checked": "2026-12-10",
+   "fact": "es.ibiza.its-high-season-rate"
   },
   {
    "date": "2027-06-01",

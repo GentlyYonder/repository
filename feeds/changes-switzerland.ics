@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:973a051e33010d8d@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Lucerne: Canton of Lucerne accommodation levy of CHF 1.10 per perso
@@ -24,8 +24,24 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dcb0d02ce945d7ad@gentlyyonder.com
+DTSTAMP:20261209T192734Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Gstaad: Saanen visitor's tax is CHF 5.80 per person per night for h
+ otel guests in Gstaad\, Saanen\, Schönried and Saanenmöser.
+DESCRIPTION:From 1 January 2026 the Saanen visitor's tax for hotel guests i
+ s CHF 5.80 per person per night in the Gstaad\, Grund\, Saanen\, Schönrie
+ d\, Saanenmöser and Turbach postal areas (CHF 3.00 in Abländschen).\n\nO
+ fficial source: https://bow.datacycle.cloud/assets/kurtaxenreglement-saane
+ n_ab-01-01-2026.pdf\nLast checked: 2026-12-10\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b64bbda75932abe7@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Interlaken: The Interlaken West to Interlaken Ost line is listed as

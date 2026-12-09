@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:da415b89b5fdce5b@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Paris: Taxe de séjour up to €15.93 a night at palaces
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e48fbfee6ccf18e1@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Paris: Airport ticket €14 a journey by metro 14\, Orlyval or RER 
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d2aa4309c94e6652@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Louvre: Reservation needed for all visitors\, 19 Dec 2026 to 4 Jan 
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6694d58d94d45001@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Saint-Tropez: New taxe de séjour rates: €7.05 a night at a palac
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fd5f4924c04bd4ab@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Marseille: Marseille's tourist tax rises on 1 January 2027\, for ex
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:14533f45353be0f1@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Paris: The City of Paris says the 2027 tourist tax grid will match 
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af80bdd329d572be@gentlyyonder.com
-DTSTAMP:20261209T190747Z
+DTSTAMP:20261209T192734Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Val d'Isère: The commune's provisional poster for 1 January 2027 l
@@ -112,6 +112,37 @@ DESCRIPTION:The commune's portal publishes a provisional poster for 1 Janua
  uary.\n\nOfficial source: https://valdisere.taxesejour.fr/portail/333501/d
  ownload\nLast checked: 2026-12-09\nConfirm with the source before you trav
  el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecca47b3c2b00854@gentlyyonder.com
+DTSTAMP:20261209T192734Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Paris: The City of Paris says the 2027 tourist tax grid will equal 
+ 2026 (Palace €15.93\, five-star €11.70\, four-star €8.45 per adult p
+ er night) unless the law changes.
+DESCRIPTION:Paris's tourist tax for 2027 is expected to match 2026: €15.9
+ 3 per adult per night at a Palace (€4.90 + €0.49 + €0.74 + €9.80)\
+ , €11.70 at a five-star and €8.45 at a four-star.\n\nOfficial source: 
+ https://taxedesejour.paris.fr/\nLast checked: 2026-12-10\nConfirm with the
+  source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:253056577e1acf57@gentlyyonder.com
+DTSTAMP:20261209T192734Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Saint-Jean-Cap-Ferrat and Èze: The Métropole Nice Côte d'Azur po
+ rtal says 2027 taxe de séjour rates stay identical to 2026.
+DESCRIPTION:Métropole Nice Côte d'Azur's 2026 grid (which covers Saint-Je
+ an-Cap-Ferrat and Èze) is palace EUR 6.43\, 5-star EUR 4.69\, 4-star EUR 
+ 3.48 per person per night\, and the portal says 2027 rates stay identical.
+ \n\nOfficial source: https://taxedesejour.ofeaweb.fr/ts/metropole-nca\nLas
+ t checked: 2026-12-10\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

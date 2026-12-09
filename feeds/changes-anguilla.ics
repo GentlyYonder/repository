@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anguilla: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Angu
+ illa that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0f6233a7fc0c8448@gentlyyonder.com
+DTSTAMP:20261209T192734Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:Anguilla: The General Services Tax came into force on 1 August 2025
+ \; IRD's page gives no accommodation rate.
+DESCRIPTION:IRD says the General Services Tax came into force on 1 August 2
+ 025 and is charged on the value-added (mark-up) on services supplied by re
+ gistered businesses\; its page gives no accommodation rate.\n\nOfficial so
+ urce: https://ird.gov.ai/Services/Tax/GenST\nLast checked: 2026-12-10\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
