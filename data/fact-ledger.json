@@ -3,7 +3,7 @@
  "version": "2026-12-09",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 6328,
+ "count": 6500,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -9034,6 +9034,171 @@
    "pages": []
   },
   {
+   "id": "bg.burgas.eurovision-2027-dates",
+   "place": "Bulgaria",
+   "topic": "place",
+   "claim": "Eurovision 2027 has three live shows in Burgas on Tuesday 11, Thursday 13 and Saturday 15 May 2027, at Arena Burgas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eurovision.com/stories/host-city-guide-burgas-2027/",
+     "title": "eurovision.com: Burgas 2027 host city guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.burgas.airport-distance",
+   "place": "Bulgaria",
+   "topic": "transport",
+   "claim": "Burgas airport is about 10 km north-east of the city centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eurovision.com/stories/host-city-guide-burgas-2027/",
+     "title": "eurovision.com: Burgas 2027 host city guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.burgas.eurovision-faq",
+   "place": "Bulgaria",
+   "topic": "place",
+   "claim": "Official FAQ: tickets not yet on sale; transport to be announced; wait before non-refundable arrangements.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eurovision.com/newsroom/frequently-asked-questions/faqs-burgas-2027/",
+     "title": "eurovision.com: FAQs Burgas 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.tourist-tax.national",
+   "place": "Bulgaria",
+   "topic": "tax",
+   "claim": "Bulgarian law subjects overnight stays to a municipal tourist tax; Burgas council's local-tax ordinance was amended on 20 December 2024. Current euro rates not confirmed on an official page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.minfin.bg/bg/781",
+     "title": "Ministry of Finance: tourist tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://burgascouncil.org/node/1715",
+     "title": "Burgas council: local tax ordinance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.sunny-beach.distance",
+   "place": "Bulgaria",
+   "topic": "place",
+   "claim": "Hotel Burgas Beach's own page puts Sunny Beach about 35 km north of Burgas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelburgas.eu/",
+     "title": "Hotel Burgas Beach",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.hotel.marina-rooms",
+   "place": "Bulgaria",
+   "topic": "hotel",
+   "claim": "Marina Burgas Hotel: 81 rooms and 3 apartments, at the Sea Station near the port.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marinaburgas.bg/",
+     "title": "Marina Burgas Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.hotel.gardenia-apartments",
+   "place": "Bulgaria",
+   "topic": "hotel",
+   "claim": "Gardenia Beach Palace: 59 apartments, 3 km from Pomorie centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://gardenia-palace.com/en/",
+     "title": "Gardenia Beach Palace",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
+   "id": "bg.hotel.das-club-distances",
+   "place": "Bulgaria",
+   "topic": "hotel",
+   "claim": "DAS Club Hotel Sunny Beach: about 100 to 150 m from the beach, about 500 m from the resort centre, park over 50,000 sq m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dasclubhotel.com/bg/nachalo",
+     "title": "DAS Club Hotel Sunny Beach",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html"
+   ]
+  },
+  {
    "id": "cv.nomad.fee",
    "place": "Cabo Verde",
    "topic": "visa-long",
@@ -12453,6 +12618,331 @@
    ]
   },
   {
+   "id": "ca.mtl.gp-2027-dates",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "The 2027 Canadian Grand Prix is 20-23 May 2027 at Circuit Gilles Villeneuve, per the organiser; Formula 1's calendar lists Round 7 on 21-23 May.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gpcanada.ca/",
+     "title": "Grand Prix du Canada",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "title": "Formula 1: 2027 calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.gp-access",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "Organiser: Yellow line (line 4) to Jean-Drapeau station in fare zone A; river shuttle from Longueuil or the Old Port, reservations mandatory; no vehicles without a parking pass.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gpcanada.ca/en/getting-there",
+     "title": "Grand Prix du Canada: Getting there",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.stm-fares",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "STM zone A fares: $3.75 single trip with transfer, $11.25 24-hour pass, $21.75 three-day pass; page does not state the year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stm.info/en/info/fares/transit-fares",
+     "title": "STM: transit fares",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.qc.lodging-tax",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "Quebec tax on lodging is usually 3.5% of the overnight price (room only), $3.50 per night via an intermediary; GST and QST apply on the total incl. the lodging tax; stays under 32 nights.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.revenuquebec.ca/en/citizens/consumption-taxes/taxable-zero-rated-or-tax-exempt-goods-and-services/tax-on-lodging/",
+     "title": "Revenu Québec: Tax on lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.vieux-port",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Auberge du Vieux-Port: 97 rue de la Commune Est, Old Montreal, beside the Grande Roue, Place Jacques-Cartier and Marché Bonsecours; Gray Collection.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aubergeduvieuxport.com/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.william-gray",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel William Gray: 421 rue Saint-Vincent, Old Montreal; spa on underground level; Condé Nast Traveler 2025 ranking claimed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelwilliamgray.com/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.place-darmes",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel Place d'Armes: 55 rue Saint-Jacques, four 19th-century buildings opposite Notre-Dame Basilica, eight room types.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelplacedarmes.com/en/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.saint-sulpice",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel Saint-Sulpice: 414 rue Saint-Sulpice; lofts min 500 sq ft, apartments min 600 sq ft; penthouse size inconsistent on page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelsaintsulpice.com/en/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.mount-stephen",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Le Mount Stephen: 1440 Drummond Street, 90 rooms and suites, building dates to 1880, Bar George.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lemountstephen.com/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.germain",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel Le Germain Montréal: downtown, steps from restaurants, shops, museums, metro and REM; 24/7 valet and fitness centre; no address on page (2050 rue Mansfield per Booking).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.germainhotels.com/en/le-germain-hotel/montreal",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.cantlie",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hôtel Le Cantlie Suites: 255 studios and suites, near the Museum of Fine Arts, McGill, Bell Centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelcantlie.com/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.square-phillips",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Le Square Phillips: 164 studios, rooms and suites, indoor heated pool, complimentary breakfast, near the Place des Festivals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.squarephillips.com/en/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.quartier-spectacles",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hotel Quartier des Spectacles: budget boutique hotel in the entertainment district; standard, budget (shared washroom) rooms and studios; booking links on page showed May 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelquartierdesspectacles.com/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.fontaine",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Auberge de la Fontaine: 1301 rue Rachel Est, 21 rooms, facing La Fontaine Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aubergedelafontaine.com/en/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.sandman-longueuil",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Sandman Hotel Montréal-Longueuil: page promotes Race Weekend stays, six room types; no address on page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sandmanhotels.com/montreal-longueuil/",
+     "title": "Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "ca.mtl.st-paul",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Hotel St. Paul: 355 McGill Street, Old Montreal, 1908 Beaux-Arts building between the Old Port and the business district; valet parking; no room count on page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelstpaul.com/",
+     "title": "Hotel St. Paul",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html"
+   ]
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -12691,6 +13181,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12716,6 +13207,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12736,6 +13228,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12756,6 +13249,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12781,6 +13275,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12801,6 +13296,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12831,6 +13327,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12886,6 +13383,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12906,6 +13404,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12926,6 +13425,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12946,6 +13446,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12971,6 +13472,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -12991,6 +13493,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13011,6 +13514,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13031,6 +13535,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13051,6 +13556,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13076,6 +13582,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13101,6 +13608,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13121,6 +13629,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13141,6 +13650,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13161,6 +13671,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13181,6 +13692,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13201,6 +13713,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13221,6 +13734,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13241,6 +13755,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13261,6 +13776,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13281,6 +13797,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13301,6 +13818,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13321,6 +13839,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13341,6 +13860,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-shanghai.html"
    ]
   },
@@ -13842,6 +14362,26 @@
    "recheck_days": 90,
    "note": "",
    "pages": []
+  },
+  {
+   "id": "cn.shanghai.f1-2027-dates",
+   "place": "China",
+   "topic": "place",
+   "claim": "The 2027 Formula 1 Heineken Chinese Grand Prix is Round 5 at the Shanghai International Circuit: Practice 1 and 2 on 16 April, Practice 3 and qualifying on 17 April, race on 18 April 2027, times TBC; the page says to take Metro Line 11 to the Shanghai Circuit stop, about 60 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027/china",
+     "title": "Formula 1: Chinese Grand Prix 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html"
+   ]
   },
   {
    "id": "co.nomad.income",
@@ -32386,6 +32926,191 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
+   ]
+  },
+  {
+   "id": "de.hannover.messe-2027-dates",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "HANNOVER MESSE 2027 runs 5 to 8 April, Monday to Thursday 9.00 a.m. to 6.00 p.m., at the Messegelände, 30521 Hannover.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hannovermesse.de/en/",
+     "title": "HANNOVER MESSE home page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hannovermesse.de/en/for-visitors/opening-hours/",
+     "title": "HANNOVER MESSE opening hours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.messe-accommodation",
+   "place": "Germany",
+   "topic": "place",
+   "claim": "The organiser's accommodation page lists HotelMap, get2fairs and Messe Selected Hotels and names no individual hotels or towns.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hannovermesse.de/en/for-visitors/accommodation-stay/",
+     "title": "HANNOVER MESSE accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.messe-transport",
+   "place": "Germany",
+   "topic": "transport",
+   "claim": "The organiser names tram 8/18 (Messe/Nord), tram 6/16 (Messe/Ost), buses 340/341 and S-Bahn S4 to Hannover Messe/Laatzen, about 400 m via the Skywalk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hannovermesse.de/en/for-visitors/travel/index-2",
+     "title": "HANNOVER MESSE travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.beherbergungsteuer-rates",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "From 1 January 2026 Hannover charges per adult guest per night 3 euros (over 25 to 50 euros gross), 4 euros (over 50 to 100), plus 1 euro per further started 50 euros, and 12 euros above 450 euros.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hannover.gov.de/Beherbergungsteuer",
+     "title": "Landeshauptstadt Hannover: Beherbergungsteuer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.beherbergungsteuer-rules",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "The tax is per adult guest on the gross price; the operator is the taxpayer and may pass it on; business stays are not exempt; shared rooms are divided by adult guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hannover.gov.de/Beherbergungsteuer",
+     "title": "Landeshauptstadt Hannover: Beherbergungsteuer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.beherbergungsteuer-since-2024",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "The city has levied the Beherbergungsteuer since 1 January 2024.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hannover.de/Leben-in-der-Region-Hannover/Verwaltungen-Kommunen/Die-Verwaltung-der-Landeshauptstadt-Hannover/Dezernate-und-Fachbereiche-der-LHH/Finanzen,-Ordnung-und-Feuerwehr/Fachbereich-Finanzen/Beherbergungsteuersatzung-der-Landeshauptstadt-Hannover",
+     "title": "Hannover: Beherbergungsteuersatzung",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.hotel-h4",
+   "place": "Germany",
+   "topic": "hotel",
+   "claim": "H4 Hotel Hannover Messe, Wuerzburger Strasse 21, Laatzen: 221 rooms, within walking distance of the Messe and Laatzen Zentrum tram station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/en-uk/trademark/laatzen-germany/h4-hannover-messe/overview",
+     "title": "H4 Hotel Hannover Messe",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.hotel-novotel",
+   "place": "Germany",
+   "topic": "hotel",
+   "claim": "Novotel Hannover page: Deutsche Messe is a 15-minute drive; main station about 2 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/5390/index.gb.shtml",
+     "title": "Novotel Hannover",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
+   ]
+  },
+  {
+   "id": "de.hannover.hotel-leonardo-cc",
+   "place": "Germany",
+   "topic": "hotel",
+   "claim": "Leonardo Hotel Hannover City Center: 220 rooms, 0.2 km from the main station, 12.0 km to the exhibition grounds, breakfast 19 euros.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.leonardo-hotels.com/hanover/leonardo-hotel-hannover-city-center",
+     "title": "Leonardo Hotel Hannover City Center",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hannover-messe.html"
    ]
   },
   {
@@ -53272,6 +53997,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/hotel-taxes-around-the-world-2026.html",
     "https://gentlyyonder.com/articles/japan-tourist-taxes-2026.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-hakata-dontaku.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-fukuoka.html"
    ]
   },
@@ -67918,6 +68644,386 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-nikko-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.expo2027-dates",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "GREEN×EXPO 2027 runs 19 March to 26 September 2027 per the organiser's home page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://expo2027yokohama.or.jp/",
+     "title": "GREEN×EXPO 2027 official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.expo2027-venue",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The venue is the former Kamiseya Communication Facility in Yokohama.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://expo2027yokohama.or.jp/access/",
+     "title": "Expo access page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.expo2027-shuttle",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "A reservation-only four-station shuttle serves Seya, Mitsukyo, Minami-machida Grandberry Park and Tokaichiba, about 10 to 25 minutes from each station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://expo2027yokohama.or.jp/access/",
+     "title": "Expo access page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.expo2027-direct-buses",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Direct buses are planned from Shin-Yokohama, Yokohama, Minatomirai/Kannai and Haneda; operators, timetables and fares not final.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://expo2027yokohama.or.jp/access/",
+     "title": "Expo access page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.expo2027-walk-seya",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "The walk from Seya Station to the site is about 30 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://expo2027yokohama.or.jp/access/",
+     "title": "Expo access page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.expo2027-peak-park-ride",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Park-and-ride shuttles run only in peak periods (Golden Week and September weekends/holidays), by reservation, about 20 to 30 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://expo2027yokohama.or.jp/access/",
+     "title": "Expo access page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.splaisir-walk",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "3-minute walk from Yokohama Station north-west exit; reception on 4F.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sp-yokohama.sotetsu-hotels.com/en/access/",
+     "title": "Sotetsu Hotels The Splaisir Yokohama official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.mets-walk",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "3-minute walk from Yokohama Station north gate by pedestrian deck.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmets.jp/en/yokohama/",
+     "title": "JR-East Hotel Mets Yokohama official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.higashiguchi",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "283 rooms; about 2 minutes from the north-east exit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sotetsu-hotels.com/en/fresa-inn/yokohama-higashiguchi/",
+     "title": "Sotetsu Fresa Inn Yokohama Higashiguchi official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.toyoko-nishiguchi",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "7-minute walk from the south-west exit; free onigiri breakfast 6:30-9:00; check-out 10:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.toyoko-inn.com/eng/search/detail/00357/",
+     "title": "Toyoko Inn Yokohama-eki Nishi-guchi official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.mitsui-garden",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "About 5 minutes from Exit 1 of Minatomirai Station; sky pool on 20th floor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gardenhotels.co.jp/yokohama-minatomirai-premier/eng/",
+     "title": "Mitsui Garden Hotel Yokohama Minatomirai Premier official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.new-grand",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "About 1 minute from Exit 1 of Motomachi-Chukagai Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-newgrand.co.jp/en/",
+     "title": "Hotel New Grand official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.tokyu-rei",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "About 2 minutes from Shin-Takashima Station, about 10 from Yokohama Station east exit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tokyuhotels.co.jp/en/yokohama-r/index.html",
+     "title": "Yokohama Tokyu REI Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.sakuragicho",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "128 rooms; about 1 minute from Exit 3 of Bashamichi Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sotetsu-hotels.com/en/fresa-inn/sakuragicho/",
+     "title": "Sotetsu Fresa Inn Yokohama Sakuragicho official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.shin-prince",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "875 guest rooms; beside the Shinkansen station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.princehotels.com/en/shinyokohama/",
+     "title": "Shin Yokohama Prince Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.toyoko-shinkan",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "4-minute walk from JR north exit; free buffet breakfast 6:30-9:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.toyoko-inn.com/eng/search/detail/00061/",
+     "title": "Toyoko Inn Shin-yokohama Ekimae Shinkan official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.yokohama.toyoko-minamimachida",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "3-minute walk from Minami-machida Grandberry Park Station north exit; free breakfast 6:30-9:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.toyoko-inn.com/eng/search/detail/00358/",
+     "title": "Toyoko Inn Tokyo Minami-machida official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html"
+   ]
+  },
+  {
+   "id": "jp.fukuoka.dontaku-dates",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The organiser says Hakata Dontaku is held every year on 3 and 4 May; no 2027 programme was published when checked.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dontaku.fukunet.or.jp/",
+     "title": "Hakata Dontaku Port Festival: organiser",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hakata-dontaku.html"
+   ]
+  },
+  {
+   "id": "jp.fukuoka.dontaku-2026-programme",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Fukuoka City's 2026 briefing lists the Dontaku Plaza (Meiji-dori) parade on 3 May 13:00-19:00 and 4 May 14:00-19:00, the eve festival on 2 May 17:00-20:30, the Hakata Station-front street 3 May 9:30-11:30 and 4 May 9:30-12:15, and 5 main and 25 smaller stages (2026 figures, not 2027).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.fukuoka.lg.jp/soki/kikaku/shisei/chougi/reiwa8nenndo/documents/04_dontakukaisai.pdf",
+     "title": "Fukuoka City: 65th Hakata Dontaku briefing, 9 April 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hakata-dontaku.html"
    ]
   },
   {
@@ -93685,6 +94791,431 @@
    ]
   },
   {
+   "id": "es.barcelona.primavera-sound-2027-dates",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Primavera Sound Barcelona 2027 runs 2 to 6 June at Parc del Fòrum; day tickets are for Thursday 3, Friday 4 and Saturday 5 June, with Primavera Bits on Sunday 6 June.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.primaverasound.com/en/barcelona",
+     "title": "Primavera Sound Barcelona",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.primaverasound.com/en/barcelona/tickets-info-barcelona",
+     "title": "Tickets Information for Primavera Sound Barcelona 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.tourist-tax-2026-table",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Barcelona tourist tax per person per night as of 1 April 2026: 5-star 12.00 EUR, 4-star 8.40, tourist flat 9.50, youth hostel 6.00, other 7.00, each incl. a 5.00 city surcharge; maximum seven nights.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf",
+     "title": "Agència Tributària de Catalunya: IEET rates (English)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.tourist-surcharge-2027",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Barcelona's tourist-tax city surcharge is 5 EUR for 1 April 2026 to 31 March 2027 and 6 EUR for 1 April 2027 to 31 March 2028.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2026-02/2.2-ordenanca-recarrec-turistic.pdf",
+     "title": "Ajuntament de Barcelona: ordenança del recàrrec turístic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.tmb-primavera-2024-metro",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "For Primavera Sound 2024, TMB pointed passengers to El Maresme | Fòrum on L4, with Selva de Mar and Besòs Mar also nearest, added L4 trains, and ran the metro to 2am on Fridays and non-stop on Saturdays; no 2027 plan found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://noticies.tmb.cat/sala-de-premsa/tmb-reforca-servei-de-metro-festival-primavera-sound-2024",
+     "title": "TMB: metro service for Primavera Sound 2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-diagonal-mar-hilton",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hilton Diagonal Mar says the beach is 550 m away, El Maresme metro is five minutes away and the metro ride to the centre takes 20 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/bcndmhi-hilton-diagonal-mar-barcelona/",
+     "title": "Hilton Diagonal Mar Barcelona",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-princess",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Barcelona Princess is a 4-star hotel with 363 rooms and two heated outdoor pools; its page names the Maresme Forum (L4) station as nearby.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.princess-hotels.com/en/barcelona/barcelona-princess",
+     "title": "Barcelona Princess",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-hoxton-poblenou",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "The Hoxton, Poblenou has 240 hotel rooms and names Glories as the closest metro station, a one-minute walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thehoxton.com/barcelona",
+     "title": "The Hoxton, Poblenou",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-arts-works",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Arts Barcelona says the final phase of its reimagination continues through May 2027, with selected spaces possibly partly closed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/",
+     "title": "Hotel Arts Barcelona",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.mwc-2027-dates",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "MWC Barcelona 2027 runs 1 to 4 March 2027 at Fira Gran Via, Av. Joan Carles I, 64, L'Hospitalet de Llobregat.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mwcbarcelona.com/",
+     "title": "MWC Barcelona",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.mwc-demand",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The organiser's homepage says reserving early gives the best choice before demand increases as March approaches; no minimum stay published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mwcbarcelona.com/",
+     "title": "MWC Barcelona",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.mwc-transport",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Organiser's routes: free Zone 1 pass incl. one airport journey; FGC Europa Fira to Pl. Espanya then L1/L3; L9S at Fira station (South Entrance) to centre or airport; buses H12 and V1.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mwcbarcelona.com/transportation",
+     "title": "Transportation at MWC Barcelona",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.tourist-tax-2026-table-mwc",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Barcelona tourist tax per person per night as of 1 April 2026 incl. 5.00 EUR city surcharge: 5-star 12.00, 4-star 8.40, tourist flat 9.50, hostel 6.00, other 7.00; max seven nights; part of VAT base.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf",
+     "title": "Agència Tributària de Catalunya: IEET rates (English)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.hospitalet.tourist-tax-2026-10",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "L'Hospitalet de Llobregat tourist tax per person per night as of 1 October 2026: 5-star 8.50, 4-star 3.60, tourist dwelling 3.50, hostel 1.60, other 1.80 EUR (general rate plus municipal surcharge).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf",
+     "title": "Agència Tributària de Catalunya: IEET rates (English)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.tourist-surcharge-to-mar-2027",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Barcelona's city surcharge is 5 EUR from 1 April 2026 to 31 March 2027 and 6 EUR from 1 April 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2026-02/2.2-ordenanca-recarrec-turistic.pdf",
+     "title": "Ajuntament de Barcelona: ordenança del recàrrec turístic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.fira.hotel-alexandre",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Alexandre Fira Congress is a four-star built in 2004, opposite Fira Gran Via.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.alexandrehotels.com/en/alexandre-fira-congress.html",
+     "title": "Alexandre Fira Congress",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.fira.hotel-sb-plaza-europa",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel SB Plaza Europa is a 4-star with a rooftop terrace with a pool, a few minutes' walk from Fira Gran Via.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sb-hotels.com/en/hotels/barcelona/plaza-europa/",
+     "title": "Hotel SB Plaza Europa",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.fira.hotel-travelodge",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Travelodge Barcelona Fira has 83 rooms, is on Gran Via and two minutes' walk from Fira metro station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.travelodge.es/en/hotels-barcelona/fira",
+     "title": "Travelodge Barcelona Fira",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.fira.hotel-meininger",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "MEININGER Barcelona Fira Gran Via lists Fira subway station 2 min, Fira Barcelona Gran Via 7 min and Europa-Fira Station 11 min on foot; rooms up to 20 m2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.meininger-hotels.com/en/hotels/barcelona/hotel-barcelona-fira-gran-via/",
+     "title": "MEININGER Hotel Barcelona Fira Gran Via",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-catalonia-plaza",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Catalonia Barcelona Plaza is at Pl. Espanya 6-8 with Superior Plaza View rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cataloniahotels.com/en/hotel/catalonia-barcelona-plaza",
+     "title": "Catalonia Barcelona Plaza",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-barcelo-sants",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Barceló Sants is a 4-star above Sants Station; 4 minutes by train to Plaza Catalunya, 15 to the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.barcelo.com/en-us/barcelo-sants/",
+     "title": "Barceló Sants",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
+   "id": "es.barcelona.hotel-alma",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Alma Barcelona is a 5-star with 70 rooms and suites at Mallorca and Passeig de Gràcia; Casa Batlló two minutes' walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://almahotels.com/barcelona/en/",
+     "title": "Alma Barcelona",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html"
+   ]
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -97551,6 +99082,266 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.computex-2027-dates",
+   "place": "Taipei",
+   "topic": "place",
+   "claim": "COMPUTEX Taipei 2027 runs 1 to 4 June 2027, per the organiser's home page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.computextaipei.com.tw/en/index.html",
+     "title": "COMPUTEX Taipei home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.computex-2027-venues",
+   "place": "Taipei",
+   "topic": "place",
+   "claim": "The organiser's home page lists four 2027 venues: TaiNEX 1, TaiNEX 2, TWTC Exhibition Hall 1 and TICC.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.computextaipei.com.tw/en/index.html",
+     "title": "COMPUTEX Taipei home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.computex-2026-shuttle",
+   "place": "Taipei",
+   "topic": "transport",
+   "claim": "The organiser's 2026 shuttle ran 2-5 June 2026 between Grand Hyatt Taipei or TICC and Nangang Hall 2; no 2027 shuttle published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.computextaipei.com.tw/en/menu/4578B78D07B3BC07D0636733C6861689/info.html",
+     "title": "COMPUTEX Taipei shuttle service (2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.mrt-nangang-exhibition-lines",
+   "place": "Taipei",
+   "topic": "transport",
+   "claim": "The Wenhu Line (from Taipei Zoo) and the Bannan Line (from Dingpu) both end at Taipei Nangang Exhibition Center Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.metro.taipei/cp.aspx?n=E6F97A6FF9935E98",
+     "title": "Taipei Rapid Transit Corporation: Metro Network",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel-service-charge",
+   "place": "Taipei",
+   "topic": "tax",
+   "claim": "The Taiwan Tourism Administration says a 10% service charge is customary in hotels and restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eng.taiwan.net.tw/m1.aspx?sNo=0002064",
+     "title": "Taiwan Tourism Administration: Useful Tips",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.grand-hilai",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "Grand HiLai Taipei says it is a 6-minute walk from Nangang Exhibition Center Station and has 425 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taipei.grand-hilai.com.tw/en/",
+     "title": "Grand Hilai Taipei",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.courtyard-nangang",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Taipei is built on top of the Nangang MRT, HSR and train station, with 465 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/tpecy-courtyard-taipei/overview/",
+     "title": "Courtyard by Marriott Taipei",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.green-world-nangang",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "Green World NanGang lists a Standard Room of 26.0 m2 and a Superior Room of 30 m2 and is close to the Nangang Exhibition Center.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://nangang.greenworldhotels.com/en/?lang=en",
+     "title": "Green World NanGang",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.w-taipei",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "W Taipei sits atop Taipei City Hall station, next to Taipei 101 and Taipei Dome.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/tpewh-w-taipei/overview/",
+     "title": "W Taipei",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.mandarin-oriental",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "Mandarin Oriental, Taipei lists Deluxe Rooms of 55 sqm and Mandarin Rooms of 70 sqm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mandarinoriental.com/en/taipei/songshan",
+     "title": "Mandarin Oriental, Taipei",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.courtyard-downtown",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Taipei Downtown is an 8-minute walk from Xingtian Temple MRT Station and a 10-minute drive from Songshan Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/tpecd-courtyard-taipei-downtown/overview/",
+     "title": "Courtyard by Marriott Taipei Downtown",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.palais-de-chine",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "Palais de Chine runs a free A1 Taipei Station shuttle 11:00-16:00 by reservation (airport-to-hotel reservation 3 days ahead).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palaisdechinehotel.com/",
+     "title": "Palais de Chine Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
+   ]
+  },
+  {
+   "id": "tw.taipei.hotel.citizenm-north-gate",
+   "place": "Taipei",
+   "topic": "hotel",
+   "claim": "citizenM Taipei North Gate is a 5-minute stroll from Beimen MRT and 8 minutes from Taipei Main Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/tpecm-citizenm-taipei-north-gate/overview/",
+     "title": "citizenM Taipei North Gate",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html"
    ]
   },
   {
@@ -104810,6 +106601,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html",
@@ -106758,12 +108550,18 @@
      "url": "https://www.gov.uk/vat-rates",
      "title": "GOV.UK: VAT rates",
      "kind": "official"
+    },
+    {
+     "url": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+     "title": "GOV.UK: Notice 709/3",
+     "kind": "official"
     }
    ],
    "checked": "2026-11-03",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-wimbledon.html"
    ]
@@ -111420,6 +113218,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111480,6 +113279,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111500,6 +113300,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111520,6 +113321,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111540,6 +113342,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111560,6 +113363,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111580,6 +113384,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111600,6 +113405,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111620,6 +113426,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111680,6 +113487,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -111720,6 +113528,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-liverpool.html"
    ]
   },
@@ -113619,6 +115428,446 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/best-esim-uk-2026.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.festival-2027-dates",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The 2027 Cheltenham Festival runs Tuesday 16 to Friday 19 March 2027 at Cheltenham Racecourse, Evesham Road, GL50 4SH; gates open 10:30 each day; Champion Day 16, Ladies Day 17, St Patrick's Thursday 18, Gold Cup Day 19.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/cheltenham-festival/",
+     "title": "The Jockey Club: Cheltenham Festival",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thejockeyclub.co.uk/cheltenham-festival/plan-your-day/when-and-what-time",
+     "title": "The Jockey Club: when and what time",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.racecourse-travel",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Racecourse is a five-minute drive from Cheltenham town centre; about a 30-40 minute walk from Cheltenham Spa station; Stagecoach Festival shuttle between station, town centre and racecourse at £6.50 single (PM only) and £10 return per a page with 2026 footer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/cheltenham/visitor-info/directions-and-parking/",
+     "title": "The Jockey Club: directions and parking",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thejockeyclub.co.uk/cheltenham-festival/plan-your-day/travel/",
+     "title": "The Jockey Club: travel to the Festival",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thejockeyclub.co.uk/cheltenham-festival/plan-your-day/travel/stagecoach/",
+     "title": "The Jockey Club: Stagecoach raceday shuttles",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.park-and-ride",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Park and ride from Arle Court off M5 Junction 11: first bus inbound 09:15, last 14:30; returns 16:00 to 19:30; on-site parking needs a pass bought beforehand.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/cheltenham-festival/plan-your-day/travel/",
+     "title": "The Jockey Club: travel to the Festival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-du-vin",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hotel du Vin Cheltenham: has 49 rooms and suites, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelduvin.com/locations/cheltenham/",
+     "title": "Hotel du Vin: Cheltenham",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-malmaison",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Malmaison Cheltenham: 61 rooms; 2.5 miles to racecourse; Montpellier Gardens 0.3 miles, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.malmaison.com/locations/cheltenham/",
+     "title": "Malmaison Cheltenham",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-hie",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Holiday Inn Express Cheltenham Town Centre: 138 rooms, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/cheltenham/glcch/hoteldetail",
+     "title": "IHG: Holiday Inn Express Cheltenham Town Centre",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-leonardo",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Leonardo Hotel Cheltenham: 10-minute drive to racecourse, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.leonardohotels.co.uk/cheltenham",
+     "title": "Leonardo Hotel Cheltenham",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-no38",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "No. 38 The Park: town centre 5-minute walk, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.no38thepark.com/",
+     "title": "No. 38 The Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-ellenborough",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Ellenborough Park: over 120 parking spaces, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ellenboroughpark.com/",
+     "title": "Ellenborough Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-cowley",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Cowley Manor Experimental: 36 rooms, 55-acre estate, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.experimentalgroup.com/cotswolds/cowley-manor-experimental",
+     "title": "Cowley Manor Experimental",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-lion",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Lion Inn: nine bedrooms, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://butcombe.com/the-lion-inn-gloucestershire/",
+     "title": "Butcombe: The Lion Inn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-mercure",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Mercure Gloucester Bowden Hall Hotel: 72 bedrooms, 12 acres, 4 miles from station, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mercuregloucester.co.uk/a-hotel-in-gloucester/",
+     "title": "Mercure Gloucester Bowden Hall",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.cheltenham.hotel-greenway",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Greenway Hotel & Spa: eight acres of grounds, seven room types, per the hotel's own site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thegreenwayhotelandspa.com/",
+     "title": "The Greenway Hotel & Spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html"
+   ]
+  },
+  {
+   "id": "gb.aintree.grand-national-2027-dates",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The 2027 Randox Grand National Festival runs Thursday 8 to Saturday 10 April 2027 at Aintree Racecourse; gates open 11am, 10:30am and 10am on the three days; the Grand National is scheduled for 4.00pm on Saturday 10 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/aintree/",
+     "title": "The Jockey Club: Aintree Racecourse",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thejockeyclub.co.uk/the-grand-national/event-schedule/",
+     "title": "The Jockey Club: Grand National 2027 event schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.aintree.tickets-advance",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The organiser says booking Grand National tickets in advance is strongly advised because some enclosures are likely to sell out.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/the-grand-national/",
+     "title": "The Jockey Club: The Grand National 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.aintree.merseyrail-2027",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Merseyrail will run a special festival timetable with a seven-and-a-half-minute service between Liverpool Central/Moorfields and Aintree, about 11:00-13:00 towards the course and 16:30-20:30 back; buses 300, 310 and 345 serve Aintree; the Southport line runs an amended 15-minute timetable; the Wirral line changes at Moorfields.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/the-grand-national/plan-your-day/travel/",
+     "title": "The Jockey Club: Travel & Parking, The Randox Grand National",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.aintree.air-car",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The organiser says car parking must be booked in advance; Liverpool John Lennon Airport is a 20-minute drive from the racecourse (or a bus to South Parkway then a train, about 1 hour) and Manchester Airport about a 45-minute drive.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thejockeyclub.co.uk/the-grand-national/plan-your-day/travel/",
+     "title": "The Jockey Club: Travel & Parking, The Randox Grand National",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.aintree.hotel.stables",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Stables Inn Aintree, Ormskirk Road, Aintree, Liverpool L9 5AH: describes itself as next door to Aintree Racecourse and a short ride to the city centre; family rooms; restaurant next door.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stablesinnaintree.co.uk/",
+     "title": "Stables Inn Aintree, Ormskirk Road, Aintree, Liverpool L9 5AH",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.aintree.hotel.orrell-park",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Orrell Park Hotel, 109 Orrell Lane, Liverpool L9 8BL: family-run boutique hotel listing Standard, Twin, Executive Deluxe and Family rooms; says it is near Aintree Racecourse.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.orrellparkhotel.co.uk/",
+     "title": "Orrell Park Hotel, 109 Orrell Lane, Liverpool L9 8BL",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.southport.hotel.vincent",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Vincent Hotel, Lord Street, Southport: lifestyle hotel on Lord Street, 'Southport's Parisienne Boulevard'; Penthouse Suite with rooftop hot tub, Junior Suite, V Studio and V Corner Studio rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thevincenthotel.com/our-rooms/",
+     "title": "The Vincent Hotel, Lord Street, Southport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
+   ]
+  },
+  {
+   "id": "gb.southport.hotel.waterfront",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Waterfront Southport Hotel: overlooking the Marine Lake, 131 bedrooms, Roof Garden & Bar, Waterfront Marina Restaurant; dogs welcome.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.waterfrontsouthporthotel.co.uk/",
+     "title": "Waterfront Southport Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-grand-national.html"
    ]
   },
   {
@@ -118573,6 +120822,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc-cherry-blossom.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
@@ -118734,6 +120984,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118754,6 +121005,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118774,6 +121026,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118794,6 +121047,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118814,6 +121068,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118854,6 +121109,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118874,6 +121130,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118934,6 +121191,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -118954,6 +121212,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc.html"
    ]
   },
@@ -121615,6 +123874,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-washington-dc-cherry-blossom.html"
    ]
   },
@@ -131150,6 +133410,1381 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.dates-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Miami Open site's banner says '2027 Tournament Date: March 14 – 28 (subject to change)'; the tournament 'will return to Hard Rock Stadium in 2027'; address 347 Don Shula Drive, Miami Gardens, FL 33056.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamiopen.com/",
+     "title": "Miami Open: home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.transport",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Organiser's parking page: rideshare drop-off Gate 18, pick-up Gate 17; bus drop-off Gate 18, pick-up Gate 17; continuous shuttle from more distant lots; Brightline to Aventura Station then one rideshare; yellow passes $35 prepaid, $40 SunPass, $45 day-of; no cash; parking map labelled 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamiopen.com/parking-transportation/",
+     "title": "Miami Open: parking and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.tax-state",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Florida levies 6% on the total rental charged for hotel and similar accommodation (s. 212.03).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0200-0299/0212/Sections/0212.03.html",
+     "title": "Florida Statutes 212.03",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.tax-surtax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Miami-Dade County's discretionary sales surtax is 1% for calendar year 2026 (DR-15DSS).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf",
+     "title": "Florida DOR: DR-15DSS 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.tax-county",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Miami-Dade says the 6% tourist tax is 3% Convention Development Tax (except Surfside and Bal Harbour), 2% Tourist Development Tax and 1% Professional Sports Facilities Franchise Tax (both except Surfside, Bal Harbour and Miami Beach).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868",
+     "title": "Miami-Dade County: Convention and Tourist Taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.tax-miamibeach",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Miami Beach levies a 4% resort tax on the rent of a room in any hotel, motel, rooming house or apartment house (and 2% on food and drink); Miami-Dade County lists the same 4% on top of the 3% Convention Development Tax for Miami Beach facilities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamibeachfl.gov/city-hall/finance/filepay-resort-tax/",
+     "title": "City of Miami Beach: File/Pay Resort Tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868",
+     "title": "Miami-Dade County: Tourist and Restaurant Taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.tax-combined",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Our arithmetic: mainland Miami-Dade 6+1+3+2+1 = 13%; $300 room = $39 tax, $339; Miami Beach 6+1+3+4 = 14%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868",
+     "title": "Miami-Dade County: Convention and Tourist Taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.fll",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Broward County's FLL page: free shuttle buses run from the terminals to the Tri-Rail station at Dania Beach (Tri-Rail serves Miami-Dade, Broward and Palm Beach counties), and Broward County Transit Route 1 stops at the Rental Car Center.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.broward.org/Airport/passengers/Transportation",
+     "title": "Broward County: FLL Ground Transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.brightline",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Brightline runs between Miami and Orlando with stops in Aventura, Fort Lauderdale, Boca Raton and West Palm Beach; MiamiCentral is at 600 NW 1st Avenue, and the county names Metrorail's Historic Overtown/Lyric Theatre station as the Brightline transfer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gobrightline.com/",
+     "title": "Brightline",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.gobrightline.com/offers/airport-connector-shuttles",
+     "title": "Brightline: Airport Shuttle",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.miamidade.gov/global/transportation/metrorail.page",
+     "title": "Miami-Dade County: Metrorail",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.sonesta-select-miami-lakes",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sonesta Select Miami Lakes is operating at 15700 NW 77th Court with an outdoor pool, fitness centre, bar and laundry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sonesta.com/sonesta-select/fl/miami-lakes/sonesta-select-miami-lakes",
+     "title": "Sonesta Select Miami Lakes official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.la-quinta-by-wyndham-miami-lakes",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "La Quinta Miami Lakes is operating at 7925 NW 154th Street; its page says the fitness centre and pool are closed until further notice and that it is 13 miles from MIA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/laquinta/miami-florida/la-quinta-miami-lakes/overview",
+     "title": "La Quinta by Wyndham Miami Lakes official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.hilton-miami-aventura",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Miami Aventura is operating at 2885 NE 191st Street; its page says it is nine miles from Hard Rock Stadium, with an afternoon shuttle to Sunny Isles Beach, Aventura Mall and Gulfstream Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/fllavhh-hilton-miami-aventura/",
+     "title": "Hilton Miami Aventura official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.ac-hotel-miami-aventura",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "AC Hotel Miami Aventura is operating at 20805 Biscayne Blvd, with an outdoor pool, AC Lounge and Twenty 805 Pool Bar; its page says it is steps from Aventura Mall and names Hard Rock Stadium events.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miaan-ac-hotel-miami-aventura/overview/",
+     "title": "AC Hotel Miami Aventura official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.courtyard-miami-aventura-mall",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Miami Aventura Mall is operating at 2825 NE 191st Street with an outdoor pool and one restaurant; its page lists Hard Rock Stadium as minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/miaav-courtyard-miami-aventura-mall/overview/",
+     "title": "Courtyard Miami Aventura Mall official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-08",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.four-seasons-hotel-miami",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Four Seasons Hotel Miami (1435 Brickell Avenue): describes a two-acre rooftop deck, the city's largest, with pool, cabanas and hammocks; Cityscape Room 500 sq ft; valet $65 a day, self-parking $60; MIA 8 miles/20 minutes and FLL 45 minutes by car per the hotel; no resort fee amount stated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fourseasons.com/miami/",
+     "title": "Four Seasons Hotel Miami",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.fourseasons.com/miami/accommodations/",
+     "title": "Four Seasons Hotel Miami: Accommodations",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.fourseasons.com/miami/getting-here/",
+     "title": "Four Seasons Hotel Miami: Location",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.east-miami",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "EAST Miami (Brickell City Centre neighbourhood): four outdoor pools; Urban King 300 sq ft with private balcony; destination fee $54 plus tax per night; check-in age 21; $250 per night security deposit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.easthotels.com/en/miami/",
+     "title": "EAST Miami",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.easthotels.com/en/Miami/rooms/urban-king/",
+     "title": "EAST Miami: Urban King",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.easthotels.com/en/Miami/hotel-policies/",
+     "title": "EAST Miami: Hotel Policies",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.eurostars-langford",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Eurostars Langford (121 SE 1st St): 126 rooms in a 1925 Beaux Arts building that once housed the Miami National Bank; Deluxe room 26 m2; rooftop temporarily closed; external parking USD 64.2 per night taxes included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eurostarshotels.co.uk/eurostars-langford.html",
+     "title": "Eurostars Langford Miami",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.eurostarshotels.co.uk/eurostars-langford/rooms.html",
+     "title": "Eurostars Langford: Rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.the-betsy",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Betsy (1440 Ocean Drive): two pools, direct beach access, nightly live jazz at the Piano Bar; Classic King 250 to 275 sq ft; resort fee $62 plus tax per room per night; check-in age 21; describes itself as on the quiet end of Ocean Drive.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thebetsyhotel.com/",
+     "title": "The Betsy Hotel",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.thebetsyhotel.com/stay/rooms-suites/classic-king",
+     "title": "The Betsy: Classic King (hotel policy: resort fee)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.thebetsyhotel.com/faqs",
+     "title": "The Betsy: FAQs",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.catalina-hotel-beach-club",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Catalina Hotel & Beach Club (1732 Collins Avenue): across the street from a public beach, two pools, three bars, complimentary beach towels; mandatory resort fee $30 plus tax; check-in age 21; third-party valet $40 a day plus taxes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.catalinahotel.com/",
+     "title": "Catalina Hotel & Beach Club",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.catalinahotel.com/faqs",
+     "title": "Catalina Hotel & Beach Club: FAQs",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.faena-hotel-miami-beach",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Faena Hotel Miami Beach (3201 Collins Avenue): Bay View Room 489 to 615 sq ft, Premier Oceanfront Room 727 sq ft; resort fee $65 plus 14% tax; overnight valet $68++ per vehicle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.faena.com/miami-beach",
+     "title": "Faena Hotel Miami Beach",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.faena.com/miami-beach/accommodations",
+     "title": "Faena Miami Beach: Rooms & Suites",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.faena.com/hotel-policies",
+     "title": "Faena Miami Beach: Hotel Policies",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.miami-open.hotel.national-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "National Hotel (1677 Collins Avenue): adults-only, check-in age 21; 137 rooms and suites; calls its infinity pool the longest infinity-edge pool in Miami Beach; Classic rooms 250 to 300 sq ft; a daily resort fee applies, amount not stated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://nationalhotel.com/",
+     "title": "National Hotel Miami Beach",
+     "kind": "operator"
+    },
+    {
+     "url": "https://nationalhotel.com/hotel-policies/",
+     "title": "National Hotel: Hotel Policies",
+     "kind": "operator"
+    },
+    {
+     "url": "https://nationalhotel.com/frequently-asked-questions/",
+     "title": "National Hotel: FAQ",
+     "kind": "operator"
+    },
+    {
+     "url": "https://nationalhotel.com/miami-beach-hotel-rooms/",
+     "title": "National Hotel: Rooms & Suites",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.bnp-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The BNP Paribas Open runs 28 February to 14 March 2027 at the Indian Wells Tennis Garden, 78-200 Miles Ave, Indian Wells, CA 92210.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bnpparibasopen.com/",
+     "title": "BNP Paribas Open: home",
+     "kind": "official"
+    },
+    {
+     "url": "https://bnpparibasopen.com/visit/getting-here",
+     "title": "BNP Paribas Open: getting here",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.bnp-drive-times",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The tournament FAQ lists Palm Springs, Palm Desert, Rancho Mirage, Cathedral City and La Quinta as within a 20-30 minute drive of the Tennis Garden, and Palm Springs airport as about a half hour drive.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bnpparibasopen.com/visit/faqs",
+     "title": "BNP Paribas Open: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.bnp-parking-shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "General parking is free via Miles Avenue; rideshare and taxi drop-off is near the North Gate via Gate 10 off Warner Trail; hotel-package guests at official partner hotels get a complimentary shuttle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bnpparibasopen.com/visit/getting-here",
+     "title": "BNP Paribas Open: getting here",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.tot",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "City of Indian Wells: the City's TOT rate is 12.25% from 1 January 2019, as stated on its short-term residential rentals page; no separate hotel rate was found there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indianwellsca.gov/residents/short_term_residential_rentals.php",
+     "title": "City of Indian Wells: short-term residential rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.palmdesert.tot-2",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "City of Palm Desert short-term-rental page: 11% monthly TOT on gross rent plus a 1% GPSTBID assessment; hotel rate not stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palmdesert.gov/businesses/short-term-rental",
+     "title": "City of Palm Desert: short-term rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.palmsprings.tot-2",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "City of Palm Springs: TOT is 13.5% for Group Meeting hotels and 11.5% for all other hotels.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palmspringsca.gov/government/departments/finance-treasury/transient-occupancy-tax-tot",
+     "title": "City of Palm Springs: TOT",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.laquinta.tot-2",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "La Quinta Municipal Code 3.24: 11% of rent for group hotels (125 or more rooms with group meeting space) and 10% for all other hotels.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://library.municode.com/ca/la_quinta/codes/municipal_code?nodeId=TIT3REFI_CH3.24TROCTA_3.24.020DE",
+     "title": "La Quinta Municipal Code ch. 3.24",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.gpstbid.rate-2",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Visit Greater Palm Springs: 3% assessment of gross short-term room rental revenue on stays of 27 days or less, for hotels with 50 rooms or more.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitgreaterpalmsprings.com/2020-tbid/",
+     "title": "Visit Greater Palm Springs: TBID",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.grand-hyatt",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Grand Hyatt Indian Wells Resort & Villas: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hyattindianwells.com/",
+     "title": "Grand Hyatt Indian Wells Resort & Villas official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.miramonte",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Tommy Bahama Miramonte Resort & Spa: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tommybahamamiramonte.com/",
+     "title": "Tommy Bahama Miramonte Resort & Spa official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.sands",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sands Hotel & Spa: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sandshotelandspa.com/",
+     "title": "Sands Hotel & Spa official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.iw-resort",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Indian Wells Resort Hotel: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indianwellsresort.com/",
+     "title": "Indian Wells Resort Hotel official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.paseo",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Paseo: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelpaseo.com/",
+     "title": "Hotel Paseo official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.mojave",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Mojave Resort: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mojaveresort.com/",
+     "title": "Mojave Resort official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.mod",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Mod Palm Desert: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.modpalmdesert.com/",
+     "title": "Mod Palm Desert official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.la-quinta",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "La Quinta Resort & Club: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laquintaresort.com/",
+     "title": "La Quinta Resort & Club official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.ritz",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Ritz-Carlton, Rancho Mirage: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/pspps-the-ritz-carlton-rancho-mirage/overview/",
+     "title": "The Ritz-Carlton, Rancho Mirage official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.westin",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Westin Rancho Mirage Golf Resort & Spa: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.westinranchomiragegolf.com/",
+     "title": "The Westin Rancho Mirage Golf Resort & Spa official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.saguaro",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Saguaro Palm Springs: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thesaguaro.com/",
+     "title": "The Saguaro Palm Springs official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.ca.indianwells.hotel.bw-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Best Western Inn at Palm Springs: operating on its own site in December 2026; address and features as stated there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bestwestern.com/en-us/book/hotel/palm-springs/best-western-inn-at-palm-springs/05466",
+     "title": "Best Western Inn at Palm Springs official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html"
+   ]
+  },
+  {
+   "id": "us.dc.nfl-draft-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 2027 NFL Draft takes place Thursday 29 April to Saturday 1 May 2027 in Washington, DC; free three-day event; Draft Theater on the National Mall in front of the Capitol; NFL Draft Experience on Pennsylvania Avenue NW between 3rd and 7th Streets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nfl.com/news/nfl-announces-dates-for-2027-draft-in-washington-d-c",
+     "title": "NFL: NFL announces dates for 2027 draft in Washington, D.C.",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.dc.tax-hotel-rate-2027",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "DC sales and use tax on hotel rooms is 15.95%, extended through 30 September 2027 (OTR); general sales tax 6.0% through 30 Sep 2026, 7.0% from 1 Oct 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://otr.cfo.dc.gov/page/sales-and-use-tax-faqs",
+     "title": "DC OTR: Sales and Use Tax FAQs",
+     "kind": "official"
+    },
+    {
+     "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2025-tax-changes",
+     "title": "DC OTR: Notice of Oct. 1, 2025 Tax Changes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.va.arlington-tot-2027",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Arlington County transient occupancy tax is 8.25% (5% county, 0.25% tourism, 3% state regional) on rooms rented for fewer than 30 consecutive days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.arlingtonva.us/Government/Programs/Taxes/Business-License-and-Taxes/Custodial-Taxes",
+     "title": "Arlington County: Custodial Taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.dc.tax-example-nfl",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Our arithmetic: $300 x 15.95% = $47.85 (total $347.85); $300 x 8.25% = $24.75 (total $324.75).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://otr.cfo.dc.gov/page/sales-and-use-tax-faqs",
+     "title": "DC OTR: Sales and Use Tax FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.va.hotel-meridien",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Le Méridien Arlington: details as printed in the guide, carried over from the verified Washington cherry-blossom draft (hotel site is bot-blocked, not re-read on 2026-12-09).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/wasrl-le-meridien-arlington/overview/",
+     "title": "Le Méridien Arlington",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.va.hotel-homewood",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Homewood Suites by Hilton Arlington Rosslyn Key Bridge: details as printed in the guide, carried over from the verified Washington cherry-blossom draft (hotel site is bot-blocked, not re-read on 2026-12-09).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dcalhhw-homewood-suites-arlington-rosslyn-key-bridge/",
+     "title": "Homewood Suites by Hilton Arlington Rosslyn Key Bridge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.va.hotel-courtyard",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Arlington Crystal City/Reagan National Airport: details as printed in the guide, carried over from the verified Washington cherry-blossom draft (hotel site is bot-blocked, not re-read on 2026-12-09).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/wasct-courtyard-arlington-crystal-city-reagan-national-airport/overview/",
+     "title": "Courtyard by Marriott Arlington Crystal City/Reagan National Airport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-10-30",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-nfl-draft-washington-dc.html"
+   ]
+  },
+  {
+   "id": "us.detroit.final-four-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NCAA lists the 2027 Men's Final Four at Ford Field, Detroit, April 2-5; semifinals Saturday 3 April, National Championship Monday 5 April; Final Four Friday 2 April (times ET, subject to change).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ncaa.com/mens-final-four/schedule",
+     "title": "NCAA: Men's Final Four daily schedule",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.ncaa.com/mens-final-four",
+     "title": "NCAA: 2027 Men's Final Four",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.final-four-fanfest",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Fan Fest presented by Capital One at Huntington Place 2-5 April; NIT Championship Game Sunday 4 April at Calihan Hall, University of Detroit Mercy; Tip-Off Tailgate, Music Festival and Dribble locations TBA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ncaa.com/mens-final-four/schedule",
+     "title": "NCAA: Men's Final Four daily schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.qline",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "QLINE describes itself as free service powered by the RTA, streetcars every 15 minutes, Woodward corridor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.qlinedetroit.com/",
+     "title": "QLINE",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.people-mover",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Detroit People Mover: all passengers ride free; stations include Huntington Place, Renaissance Center, Greektown, Grand Circus Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thepeoplemover.com/",
+     "title": "Detroit People Mover",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.shinola",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Shinola Hotel: 1400 Woodward Avenue, historic Woodward shopping district, buildings more than a century old, San Morello and Evening Bar, hotel art collection; no room count.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.shinolahotel.com/",
+     "title": "Hotel page: Shinola Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.westin-book-cadillac",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Westin Book Cadillac: 1114 Washington Boulevard; page title calls it a historic downtown Detroit hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwcw-the-westin-book-cadillac-detroit/overview/",
+     "title": "Hotel page: The Westin Book Cadillac Detroit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.courtyard",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard Detroit Downtown: 333 East Jefferson Ave; page lists Ford Field among attractions steps away; QLINE right outside; indoor pool; 3 restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwdc-courtyard-detroit-downtown/overview/",
+     "title": "Hotel page: Courtyard by Marriott Detroit Downtown",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.element",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Element Detroit at the Metropolitan: 33 John R Street; within walking distance of Ford Field, Comerica Park, Little Caesars Arena.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwel-element-detroit-at-the-metropolitan/overview/",
+     "title": "Hotel page: Element Detroit at the Metropolitan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.hgi",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Detroit Downtown: 351 Gratiot Avenue; Ford Field and Comerica Park each 0.10 miles; free WiFi; 24-hour fitness center; valet parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/detdhgi-hilton-garden-inn-detroit-downtown/",
+     "title": "Hotel page: Hilton Garden Inn Detroit Downtown",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.rencen",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Detroit Marriott at the Renaissance Center: Riverwalk hotel near Huntington Place, Ford Field, Little Caesars Arena, Comerica Park; 3 restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwdt-detroit-marriott-at-the-renaissance-center/overview/",
+     "title": "Hotel page: Detroit Marriott at the Renaissance Center",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.atheneum",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Atheneum Suite Hotel: 1000 Brush Street, 173 suites, Greektown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.atheneumsuites.com/",
+     "title": "Hotel page: Atheneum Suite Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.godfrey",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Godfrey Detroit: 1401 Michigan Avenue, Corktown; 227 rooms, 7 floors, 2 restaurants, rooftop lounge; around a mile from the waterfront and the heart of downtown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dtwktqq-the-godfrey-detroit/",
+     "title": "Hotel page: The Godfrey Detroit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.henry",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Henry, Autograph Collection: Fairlane Plaza, 300 Town Center Drive, Dearborn; art-inspired; near Ford Motor Company and The Henry Ford Museum.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwak-the-henry-autograph-collection/overview/",
+     "title": "Hotel page: The Henry, Autograph Collection",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.hampton-dearborn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn Detroit Dearborn: 22324 Michigan Avenue; free hot breakfast, free WiFi, indoor pool; airport 15-minute drive; City Center 4 miles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dttmahx-hampton-detroit-dearborn/",
+     "title": "Hotel page: Hampton Inn by Hilton Detroit Dearborn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.westin-airport",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Westin Detroit Metropolitan Airport: 2501 Worldgateway Place, within the McNamara Terminal of DTW Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwma-the-westin-detroit-metropolitan-airport/overview/",
+     "title": "Hotel page: The Westin Detroit Metropolitan Airport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.detroit.airport-marriott",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Detroit Metro Airport Marriott: 30559 Flynn Drive, Romulus.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dtwrm-detroit-metro-airport-marriott/overview/",
+     "title": "Hotel page: Detroit Metro Airport Marriott",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
    ]
   },
   {

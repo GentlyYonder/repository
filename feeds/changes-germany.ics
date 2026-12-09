@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:dd604f155612e59b@gentlyyonder.com
-DTSTAMP:20261208T213319Z
+DTSTAMP:20261209T114326Z
 DTSTART;VALUE=DATE:20240701
 DTEND;VALUE=DATE:20240702
 SUMMARY:Cologne: Business stays taxed by the Kulturförderabgabe since 1 Ju
@@ -21,6 +21,21 @@ DESCRIPTION:Cologne's Kulturförderabgabe is generally 5% of the amount the
   the fee the guest pays\; 7% VAT on short-term lodging.\n\nOfficial source
  : https://www.stadt-koeln.de/service/produkte/01051/index.html\nLast check
  ed: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b38e2539a8222f4d@gentlyyonder.com
+DTSTAMP:20261209T114326Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Hannover: Beherbergungsteuer rates raised to a 3 euro tier from 25 
+ euros and capped at 12 euros above 450 euros per guest and night.
+DESCRIPTION:From 1 January 2026 Hannover charges per adult guest per night 
+ 3 euros (over 25 to 50 euros gross)\, 4 euros (over 50 to 100)\, plus 1 eu
+ ro per further started 50 euros\, and 12 euros above 450 euros.\n\nOfficia
+ l source: https://hannover.gov.de/Beherbergungsteuer\nLast checked: 2026-1
+ 2-09\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

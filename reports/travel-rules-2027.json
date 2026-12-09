@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-08).",
- "count": 50,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-09).",
+ "count": 52,
  "changes": [
   {
    "date": "2027-01-01",
@@ -594,6 +594,20 @@
    "fact": "gb.wales.visitor-levy-2027"
   },
   {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Spain",
+   "place": "Barcelona",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The Barcelona city surcharge on the Catalan tourist tax rises from 5 to 6 EUR per person per night.",
+   "claim": "Barcelona's tourist-tax city surcharge is 5 EUR for 1 April 2026 to 31 March 2027 and 6 EUR for 1 April 2027 to 31 March 2028.",
+   "source": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2026-02/2.2-ordenanca-recarrec-turistic.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "es.barcelona.tourist-surcharge-2027"
+  },
+  {
    "date": "2027-04-14",
    "when": null,
    "country": "Japan",
@@ -690,6 +704,20 @@
    "source_kind": "official",
    "checked": "2026-10-19",
    "fact": "th.vat-rate"
+  },
+  {
+   "date": "2027-09-30",
+   "when": null,
+   "country": "United States",
+   "place": "Washington, DC",
+   "kind": "Hotel tax",
+   "status": "in-force",
+   "change": "The 15.95% DC hotel sales tax rate is extended through 30 September 2027.",
+   "claim": "DC sales and use tax on hotel rooms is 15.95%, extended through 30 September 2027 (OTR); general sales tax 6.0% through 30 Sep 2026, 7.0% from 1 Oct 2026.",
+   "source": "https://otr.cfo.dc.gov/page/sales-and-use-tax-faqs",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "us.dc.tax-hotel-rate-2027"
   },
   {
    "date": "2027-10-01",
