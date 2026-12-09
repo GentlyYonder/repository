@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-09).",
- "count": 63,
+ "count": 66,
  "changes": [
   {
    "date": "2027-01-01",
@@ -176,6 +176,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Norway",
+   "place": "Oslo",
+   "kind": "Cruise passenger levy",
+   "status": "proposed",
+   "change": "Oslo's city government wants a cruise-visit levy from January 2027 if it wins a council majority; it is not planned for hotel stays.",
+   "claim": "Reiseliv1 reported on 28 September 2026 that Oslo's city government wants a levy on cruise visits, not on hotel overnight stays, from January 2027 if it gets a majority in the city council.",
+   "source": "https://www.reiseliv1.no/politikk/oslo-vil-innfore-avgift-pa-cruise-ikke-pa-hotellovernatting/1453886",
+   "source_kind": "news",
+   "checked": "2026-12-09",
+   "fact": "no.oslo.cruise-levy-proposal"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Japan",
    "place": "Taito Ward",
    "kind": "Short-term rental rule",
@@ -298,6 +312,20 @@
    "source_kind": "official",
    "checked": "2026-12-01",
    "fact": "at.vienna.str-change"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Austria",
+   "place": "Salzburg",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The city's general overnight tax rises from EUR 3.00 to EUR 3.50 per overnight stay.",
+   "claim": "Salzburg city's general overnight tax (allgemeine Nächtigungsabgabe) is EUR 3.50 per overnight stay from 1 January 2027, and EUR 3.00 per overnight stay from 1 May 2025.",
+   "source": "https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "at.salzburg.nachtigungsabgabe-general-2027"
   },
   {
    "date": "2027-01-01",
@@ -774,6 +802,20 @@
    "source_kind": "official",
    "checked": "2026-12-08",
    "fact": "jp.takayama.spring-festival.dates-2027"
+  },
+  {
+   "date": "2027-05-01",
+   "when": null,
+   "country": "Austria",
+   "place": "Salzburg",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The mobility levy on overnight stays rises from EUR 0.50 to EUR 1.10 per night.",
+   "claim": "Salzburg's mobility levy rises to EUR 1.10 per overnight stay from 1 May 2027.",
+   "source": "https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "at.salzburg.mobilitaetsbeitrag-2027-05"
   },
   {
    "date": "2027-06-01",

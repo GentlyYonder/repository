@@ -8,4 +8,35 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Swit
  zerland that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:973a051e33010d8d@gentlyyonder.com
+DTSTAMP:20261209T190747Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Lucerne: Canton of Lucerne accommodation levy of CHF 1.10 per perso
+ n per night.
+DESCRIPTION:The canton of Lucerne charges a cantonal accommodation levy of 
+ CHF 1.10 per person per night\, in force since 1 January 2026\, as the mun
+ icipality of Kriens states it.\n\nOfficial source: https://www.stadt-krien
+ s.ch/stadtbuero/dienstleistungen/kurtaxen.page/1725\nLast checked: 2026-12
+ -10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b64bbda75932abe7@gentlyyonder.com
+DTSTAMP:20261209T190747Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Interlaken: The Interlaken West to Interlaken Ost line is listed as
+  closed to trains for construction work until 11 December 2026\, with repl
+ acement buses.
+DESCRIPTION:The Interlaken West to Interlaken Ost rail line is listed as cl
+ osed for construction from 19 October to 11 December 2026\, with replaceme
+ nt buses.\n\nOfficial source: https://www.interlaken.swiss/en/planning/get
+ ting-here\nLast checked: 2026-12-09\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -8,4 +8,20 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Belg
  ium that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6f11b44db66dfc15@gentlyyonder.com
+DTSTAMP:20261209T190747Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Brussels: The regional tax on tourist accommodation rose to EUR 5 p
+ er accommodation unit per night (EUR 4 for homestays and campsites).
+DESCRIPTION:From 1 January 2026 the Brussels-Capital Region's tax on touris
+ t accommodation establishments is EUR 5 per overnight stay for each accomm
+ odation unit in a standard establishment\, municipal surcharges included.\
+ n\nOfficial source: https://be.brussels/en/taxes-finances/tax-tourist-acco
+ mmodation-establishments-higher-rates-1-january-2026\nLast checked: 2026-1
+ 2-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
