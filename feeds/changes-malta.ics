@@ -8,4 +8,32 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Malt
  a that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:39f8a63bbfb78410@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Malta: Budget 2027 announced an eco-contribution of EUR 8 per night
+  (max EUR 64) in collective accommodation from 1 January 2027.
+DESCRIPTION:Budget 2027 announced that from 1 January 2027 guests in collec
+ tive accommodation pay EUR 8 a night\, up to EUR 64 per person.\n\nOfficia
+ l source: https://kpmg.com/mt/en/insights/2026/10/malta-budget-2027.html\n
+ Last checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:920c82d77d4d809a@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Malta: Budget 2027 announced an eco-contribution of EUR 10 per nigh
+ t (max EUR 80) in short-let apartments from 1 January 2027.
+DESCRIPTION:Budget 2027 announced that from 1 January 2027 guests in short-
+ let apartments pay EUR 10 a night\, up to EUR 80 per person.\n\nOfficial s
+ ource: https://kpmg.com/mt/en/insights/2026/10/malta-budget-2027.html\nLas
+ t checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

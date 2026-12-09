@@ -8,4 +8,35 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Port
  ugal that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5982dad569dbeef7@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Funchal: Funchal's municipal tourist tax is reported to rise from 
+ €2 to €4 per person per night\, as approved by the council\; final ado
+ ption not confirmed.
+DESCRIPTION:Funchal's tourist tax is reported to double from €2 to €4 p
+ er person per night from 1 January 2027\, with cruise passengers staying a
+ t €2.\n\nOfficial source: https://turisver.pt/funchal-vai-cobrar-4-euros
+ -de-taxa-turistica-por-pessoa-noite-a-partir-de-janeiro/\nLast checked: 20
+ 26-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0d44a588c2b22b@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Porto Moniz: Porto Moniz is reported to introduce a €2 per night 
+ municipal tourist tax from January 2027.
+DESCRIPTION:Porto Moniz\, until now the only Madeira council without a tour
+ ist tax\, is reported to start charging €2 per night from January 2027.\
+ n\nOfficial source: https://www.dnoticias.pt/2026/11/14/512942-que-taxas-r
+ elacionadas-com-o-turismo-aumentam-em-2027/\nLast checked: 2026-12-09\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

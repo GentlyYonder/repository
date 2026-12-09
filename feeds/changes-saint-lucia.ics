@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saint Lucia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Sain
+ t Lucia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a17d99e705857ba8@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:Saint Lucia: Tourism levy of US$3 or US$6 per person per night on r
+ egistered accommodation
+DESCRIPTION:Registered Saint Lucian accommodation in the lower class (avera
+ ge daily rate or nightly rate of US$120 and less) collects a tourism levy 
+ of US$3.00 per person each night.\n\nOfficial source: https://saintluciato
+ urismlevy.org/\nLast checked: 2026-12-09\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aafdd0a776cb5f37@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:Saint Lucia: VAT on tourism accommodation reduced from 10% to 7% pe
+ r the Government's 2020 announcement
+DESCRIPTION:From 1 December 2020 the Government of Saint Lucia reduced VAT 
+ on tourism accommodation from 10% to 7%.\n\nOfficial source: https://saint
+ luciatourismlevy.org/wp-content/uploads/2024/12/PRESS-RELEASE-THE-GOVERNME
+ NT-OF-SAINT-LUCIA-ENACTS-TOURISM-LEVY-FOR-TOURISM-MARKETING-AND-DEVELOPMEN
+ T-FINAL.pdf\nLast checked: 2026-12-09\nConfirm with the source before you 
+ travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

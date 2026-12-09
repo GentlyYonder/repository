@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-09).",
- "count": 53,
+ "count": 63,
  "changes": [
   {
    "date": "2027-01-01",
@@ -190,6 +190,34 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Malta",
+   "place": "Malta",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Budget 2027 announced an eco-contribution of EUR 8 per night (max EUR 64) in collective accommodation from 1 January 2027.",
+   "claim": "Budget 2027 announced that from 1 January 2027 guests in collective accommodation pay EUR 8 a night, up to EUR 64 per person.",
+   "source": "https://kpmg.com/mt/en/insights/2026/10/malta-budget-2027.html",
+   "source_kind": "news",
+   "checked": "2026-12-09",
+   "fact": "mt.stay.eco-2027-hotels"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Malta",
+   "place": "Malta",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Budget 2027 announced an eco-contribution of EUR 10 per night (max EUR 80) in short-let apartments from 1 January 2027.",
+   "claim": "Budget 2027 announced that from 1 January 2027 guests in short-let apartments pay EUR 10 a night, up to EUR 80 per person.",
+   "source": "https://kpmg.com/mt/en/insights/2026/10/malta-budget-2027.html",
+   "source_kind": "news",
+   "checked": "2026-12-09",
+   "fact": "mt.stay.eco-2027-shortlet"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Netherlands",
    "place": "Netherlands",
    "kind": "Departure tax",
@@ -232,6 +260,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Thailand",
+   "place": "Thailand",
+   "kind": "Tourist entry fee",
+   "status": "proposed",
+   "change": "A flat 450 baht entry fee for foreign visitors was proposed on 17 August 2026; it is not in force and has no Royal Gazette date.",
+   "claim": "Thailand's tourism entry fee is a proposal, not in force: the 17 August 2026 government notice proposed a flat 450 baht a person by air, land or sea, with air arrivals paying 180 days after Royal Gazette publication; no Gazette announcement was found by 9 December 2026.",
+   "source": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/532128",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "th.krabi.entry-fee-proposal"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "United States",
    "place": "Tulsa",
    "kind": "Tourist or accommodation tax",
@@ -260,6 +302,34 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Portugal",
+   "place": "Funchal",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Funchal's municipal tourist tax is reported to rise from €2 to €4 per person per night, as approved by the council; final adoption not confirmed.",
+   "claim": "Funchal's tourist tax is reported to double from €2 to €4 per person per night from 1 January 2027, with cruise passengers staying at €2.",
+   "source": "https://turisver.pt/funchal-vai-cobrar-4-euros-de-taxa-turistica-por-pessoa-noite-a-partir-de-janeiro/",
+   "source_kind": "news",
+   "checked": "2026-12-09",
+   "fact": "pt.madeira.funchal.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Portugal",
+   "place": "Porto Moniz",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Porto Moniz is reported to introduce a €2 per night municipal tourist tax from January 2027.",
+   "claim": "Porto Moniz, until now the only Madeira council without a tourist tax, is reported to start charging €2 per night from January 2027.",
+   "source": "https://www.dnoticias.pt/2026/11/14/512942-que-taxas-relacionadas-com-o-turismo-aumentam-em-2027/",
+   "source_kind": "news",
+   "checked": "2026-12-09",
+   "fact": "pt.madeira.porto-moniz.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "France",
    "place": "Marseille",
    "kind": "Tourist or accommodation tax",
@@ -284,6 +354,20 @@
    "source_kind": "official",
    "checked": "2026-12-08",
    "fact": "fr.paris.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Val d'Isère",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The commune's provisional poster for 1 January 2027 lists the same hotel rates as 2026.",
+   "claim": "The commune's portal publishes a provisional poster for 1 January 2027 with the same hotel rates as 2026 (palace EUR 5.39, four-star 2.86, one-star 0.88), subject to legislative or regulatory changes on 1 January.",
+   "source": "https://valdisere.taxesejour.fr/portail/333501/download",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "fr.val-d-isere.tourist-tax-2027"
   },
   {
    "date": "2027-01-18",
@@ -368,6 +452,20 @@
    "source_kind": "official",
    "checked": "2026-12-04",
    "fact": "jp.fujiq.priority-pass-paused"
+  },
+  {
+   "date": "2027-02-08",
+   "when": null,
+   "country": "Trinidad and Tobago",
+   "place": "Port of Spain",
+   "kind": "Event date",
+   "status": "scheduled",
+   "change": "Trinidad Carnival Monday and Tuesday fall on 8 and 9 February 2027.",
+   "claim": "Trinidad and Tobago Carnival Monday and Tuesday in 2027 are 8 and 9 February.",
+   "source": "https://visittrinbago.tt/things-to-do/carnival/",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "tt.carnival.2027-dates"
   },
   {
    "date": "2027-03-01",
@@ -610,6 +708,34 @@
   {
    "date": "2027-04-01",
    "when": null,
+   "country": "United Kingdom",
+   "place": "Cardiff",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Cardiff's Visitor Levy applies to new bookings for stays from 1 April 2027.",
+   "claim": "Cardiff Council's Visitor Levy applies to new bookings for stays from 1 April 2027, so it does not apply to the 20 February and 6 March 2027 Wales home matches.",
+   "source": "https://www.gov.wales/visitor-levy-wales",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "gb.cardiff.visitor-levy-start"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "United Kingdom",
+   "place": "Cardiff",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Cardiff Visitor Levy: £1.30 per person per night; 75p for hostels, dormitories and camping pitches.",
+   "claim": "The Cardiff Visitor Levy is £1.30 per person per night for most accommodation and 75p per person per night for hostels, dormitories and camping pitches.",
+   "source": "https://www.gov.wales/visitor-levy-wales",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "gb.cardiff.visitor-levy-rate"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
    "country": "Spain",
    "place": "Barcelona",
    "kind": "Tourist or accommodation tax",
@@ -620,6 +746,20 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "es.barcelona.tourist-surcharge-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Spain",
+   "place": "Barcelona",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Barcelona's city tourist-tax surcharge rises from 5 EUR to 6 EUR per person per night from 1 April 2027.",
+   "claim": "Barcelona's city surcharge is 5 EUR from 1 April 2026 to 31 March 2027 and 6 EUR from 1 April 2027 to 31 March 2028.",
+   "source": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2026-02/2.2-ordenanca-recarrec-turistic.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "es.barcelona.marathon-surcharge-2027"
   },
   {
    "date": "2027-04-14",

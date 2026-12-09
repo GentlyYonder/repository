@@ -9,8 +9,24 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Aust
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:7b4f4f141a985f0d@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Kitzbühel: Kitzbühel Tourismus Ortstaxe EUR 5.00 per person per n
+ ight\, whole area\, from 1 February 2026
+DESCRIPTION:Kitzbühel Tourismus charges a local stay tax of EUR 5.00 per p
+ erson per night for the whole area\, valid from 1 February 2026\, on the T
+ yrol provincial government's overview dated 29 October 2026.\n\nOfficial s
+ ource: https://www.tirol.gv.at/fileadmin/themen/tourismus/tourismusabteilu
+ ng/Aufenthaltsabgaben/Abgabenhoehe_aller_Verbaende_-_Stand_29.10.2026.pdf\
+ nLast checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c88b7385a61b2eb5@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Vienna: Ortstaxe rises to 5% of the stay price
@@ -23,8 +39,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:5f6bbb471afe67a2@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:St. Anton am Arlberg: Winter 2026/27 tourist tax of EUR 5.00 listed
+  by the St. Anton tourist board.
+DESCRIPTION:The St. Anton am Arlberg tourist board lists a tourist tax of E
+ UR 5.00 for winter 2026/2027 for St. Anton am Arlberg\, Pettneu\, Flirsch 
+ and Strengen.\n\nOfficial source: https://www.stantonamarlberg.com/en/acco
+ mmodation\nLast checked: 2026-12-09\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:365977499e9a07e3@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Vienna: Ortstaxe rises from 5% to 8% of the stay price

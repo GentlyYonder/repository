@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trinidad and Tobago: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Trin
+ idad and Tobago that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ab3c57b2f1dac93d@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Port of Spain: Trinidad Carnival Monday and Tuesday fall on 8 and 9
+  February 2027.
+DESCRIPTION:Trinidad and Tobago Carnival Monday and Tuesday in 2027 are 8 a
+ nd 9 February.\n\nOfficial source: https://visittrinbago.tt/things-to-do/c
+ arnival/\nLast checked: 2026-12-09\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

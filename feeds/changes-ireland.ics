@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1d19ebf3098f5d79@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Ireland: Restaurant and hotel meals move to the 9% VAT rate
@@ -22,6 +22,24 @@ DESCRIPTION:From 1 July 2026 restaurant and catering services\, including m
  onals/tdm/value-added-tax/part03-taxable-transactions-goods-ica-services/S
  ervices/services-guest-and-holiday-accommodation.pdf\nLast checked: 2026-1
  0-14\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4aeef6f000d29ecb@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Ireland: The 9% second reduced VAT rate applies to restaurant and c
+ atering services\, including hotel meals\, from 1 July 2026\; guest accomm
+ odation stays at the reduced rate.
+DESCRIPTION:From 1 July 2026 restaurant and catering services\, including m
+ eals in hotels and guesthouses\, are taxable at the second reduced rate of
+  9%\; a bed-and-breakfast price is split between room and food.\n\nOfficia
+ l source: https://www.revenue.ie/en/tax-professionals/tdm/value-added-tax/
+ part03-taxable-transactions-goods-ica-services/Services/services-guest-and
+ -holiday-accommodation.pdf\nLast checked: 2026-12-09\nConfirm with the sou
+ rce before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

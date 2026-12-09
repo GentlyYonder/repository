@@ -9,8 +9,22 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Unit
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:13427b27bf7a46d0@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20230101
+DTEND;VALUE=DATE:20230102
+SUMMARY:Summit County\, Colorado: Unincorporated Summit County charges a 2%
+  short-term lodging tax from 1 January 2023.
+DESCRIPTION:Unincorporated Summit County has a 2% short-term lodging tax ef
+ fective 1 January 2023\; it does not apply inside incorporated towns.\n\nO
+ fficial source: https://www.summitcountyco.gov/services/finance/sales_tax.
+ php\nLast checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3ea0099d2cd2d6d1@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hawaii: Transient accommodations tax rises from 10.25% to 11%
@@ -23,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48a9d440cca59718@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Boulder: Boulder accommodations total 12.835% (7.50% city\, 2.90% s
@@ -38,8 +52,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:79bb1c2040b04b89@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Hawaii: State transient accommodations tax raised from 10.25% to 11
+ %.
+DESCRIPTION:Hawaii's state transient accommodations tax rate is 11% from 1 
+ January 2026\, up from 10.25% under Act 96 (2025).\n\nOfficial source: htt
+ ps://files.hawaii.gov/tax/forms/current/ta2ins.pdf\nLast checked: 2026-12-
+ 09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:486d44ef10072cc6@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District charge at hotels of 10
@@ -60,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a368e98ad74839e@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District transaction charge app
@@ -76,8 +104,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbbd2d8be7866f5e@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Key West: Monroe County local tourist tax 5% plus 7.5% state and co
+ unty sales tax\, 12.5% in all by our arithmetic.
+DESCRIPTION:Our arithmetic: 6% state + 1.5% county surtaxes + 5% local tran
+ sient tax = 12.5% on a Key West room charge.\n\nOfficial source: https://w
+ ww.floridarevenue.com/Forms_library/current/dr15tdt.pdf\nLast checked: 202
+ 6-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:145d74656aae4c81@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Tulsa: Tulsa proposes lifting its hotel tax from 5% to 9.9% from 20
@@ -92,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30cf4f6dd854d7fc@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Boulder: The Sundance Film Festival is held in Boulder\, Colorado\,
@@ -108,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76b1b94c8a0386ac@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Savannah: The parade committee holds the celebration on 17 March\, 
@@ -122,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de7dd4f5c7dd6f10@gentlyyonder.com
-DTSTAMP:20261209T143540Z
+DTSTAMP:20261209T151559Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Washington\, DC: The 15.95% DC hotel sales tax rate is extended thr
@@ -132,6 +174,21 @@ DESCRIPTION:DC sales and use tax on hotel rooms is 15.95%\, extended throug
  .0% from 1 Oct 2026.\n\nOfficial source: https://otr.cfo.dc.gov/page/sales
  -and-use-tax-faqs\nLast checked: 2026-12-09\nConfirm with the source befor
  e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7157ff50e7b764fb@gentlyyonder.com
+DTSTAMP:20261209T151559Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:Hawaii County: County surcharge of 0.5% (pass-on up to 4.7120%) run
+ s to 31 December 2030.
+DESCRIPTION:The County of Hawaiʻi general excise tax surcharge is 0.5% fro
+ m 1 January 2020 to 31 December 2030\, for a maximum pass-on rate of 4.712
+ 0% over the same period.\n\nOfficial source: https://tax.hawaii.gov/geninf
+ o/get/\nLast checked: 2026-12-09\nConfirm with the source before you trave
+ l.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
