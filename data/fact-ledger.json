@@ -3,7 +3,7 @@
  "version": "2026-12-10",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 8377,
+ "count": 8517,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -5709,7 +5709,9 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-cairns.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairns.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
    ]
   },
   {
@@ -5910,6 +5912,796 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-cairns.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.no-tourist-tax",
+   "place": "Australia",
+   "topic": "tax",
+   "claim": "We found no per-night tourist tax in force in Queensland; in January 2025 the state's tourism minister said he would consider a visitor tax in a new 20-year tourism strategy, and we found no later law introducing one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2025-01-22/tourism-tax-on-the-cards-for-queensland/104844546",
+     "title": "ABC News: Queensland considers tourism tax",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.airtrain-time",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Brisbane Airport to Brisbane City by Airtrain takes about 20 minutes; trains run every 15 minutes at peak and every 30 minutes off-peak.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bne.com.au/passenger/to-and-from/transport-options",
+     "title": "Brisbane Airport: Transport options",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.airtrain-hours",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Airtrain hours are 5:04am to 10:04pm on weekdays and 6:04am to 10:04pm at weekends.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bne.com.au/passenger/to-and-from/transport-options",
+     "title": "Brisbane Airport: Transport options",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.airtrain-fare",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "The Airtrain adult fare between Brisbane Airport and Brisbane City stations is A$23.30; children aged 14 and under travel free (T&Cs apply).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bne.com.au/passenger/to-and-from/transport-options",
+     "title": "Brisbane Airport: Transport options",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.airtrain-stations",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Airtrain's City ticket is valid between the airport and South Brisbane, including Bowen Hills, Fortitude Valley, Central and Roma Street stations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.airtrain.com.au/catch-airtrain-to/brisbane-city/",
+     "title": "Airtrain: Brisbane City",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.airport-taxi",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "The airport's fare estimate for a taxi from Brisbane Airport to Brisbane City is A$67 to A$82 one way, with a A$4.86 fee on fares collected from the airport and tolls extra.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bne.com.au/passenger/to-and-from/transport-options",
+     "title": "Brisbane Airport: Transport options",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.ibis-styles-elizabeth",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "ibis Styles Brisbane Elizabeth Street is at 40 Elizabeth Street and offers city or river views with queen, king, twin and accessible rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ibisstylesbrisbaneelizabeth.com.au/",
+     "title": "ibis Styles Brisbane Elizabeth Street",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.sofitel-central",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Sofitel Brisbane Central is at 249 Turbot Street, has 416 rooms and suites and an outdoor pool and spa, and sits directly above Central Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sofitelbrisbane.com.au/",
+     "title": "Sofitel Brisbane Central",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.treasury-hotel",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Treasury Brisbane's own site says its casino has closed and the hotel is still welcoming guests; its address is 159 William Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.treasurybrisbane.com.au/",
+     "title": "Treasury Brisbane",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.emporium-south-bank",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Emporium Hotel South Bank is at 267 Grey Street, has 143 suites, a rooftop infinity pool, a gym, a sauna and steam room and a day spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.emporiumhotels.com.au/",
+     "title": "Emporium Hotel South Bank",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.novotel-south-bank",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Novotel Brisbane South Bank lists standard rooms, rooms with pool access, family suites and junior and executive suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.novotelbrisbanesouthbank.com.au/",
+     "title": "Novotel Brisbane South Bank",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.calile",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "The Calile Hotel is at 48 James Street, Fortitude Valley, and lists Essential, City Urban, Terrace, Poolside, Junior Suite, Deluxe, accessible and Calile Suite room types.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thecalilehotel.com/",
+     "title": "The Calile Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.ovolo-the-valley",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Ovolo The Valley is at 1000 Ann Street, with 27 m² Valley Queen rooms, 40 m² Valley King rooms, 48 m² top-floor suites with private balconies and a rooftop pool and bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ovolohotels.com.au/ovolothevalley/",
+     "title": "Ovolo Brisbane, Fortitude Valley",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.bunk",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Bunk Brisbane offers shared dorms and private rooms and a pool, and gives guests complimentary entry to events at The Beaumont.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bunkbrisbane.com.au/",
+     "title": "Bunk Brisbane",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.dockside",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Dockside Brisbane is at 44 Ferry Street, Kangaroo Point, with one- and two-bedroom apartments with private river-view balconies, full kitchens and a pool; cross-river ferries leave the Dockside terminal every 15 minutes to New Farm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://docksidebrisbane.com.au/",
+     "title": "Dockside Brisbane",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.point-hotel",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Point Hotel is at 21 Lambert Street, Kangaroo Point, with a pool, Kin Bar and Dining, Frank's Pantry and the AIRA Rooftop bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gettothepoint.com.au/",
+     "title": "Point Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.crystalbrook-vincent",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Crystalbrook Vincent at Howard Smith Wharves is a six-storey hotel carved into the cliff face with 166 rooms and suites and rooftop pool access.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://howardsmithwharves.com/hotel/",
+     "title": "Howard Smith Wharves: Crystalbrook Vincent",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.brisbane.edward-lodge",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Edward Lodge is a heritage lodge on Sydney Street in New Farm with nine individually designed rooms, breakfast included, and is completely child free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.edwardlodge.com.au/",
+     "title": "Edward Lodge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
+   ]
+  },
+  {
+   "id": "au.perth.transperth-go-anywhere",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "Transperth's Go Anywhere fare, effective 1 January 2026, is A$3.50 cash (the cash rate also applies to contactless) and A$3.15 with the SmartRider 10% discount.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.transperth.wa.gov.au/Tickets-Fares/Fares/Fare-Prices",
+     "title": "Transperth: fare prices",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.transperth-dayrider",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "A Transperth DayRider standard fare is A$7.00 (fares effective 1 January 2026, GST inclusive).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.transperth.wa.gov.au/Tickets-Fares/Fares/Fare-Prices",
+     "title": "Transperth: fare prices",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.transperth-2sections",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "A Transperth 2 Sections fare (a trip of 3.2 km or less) is A$2.40 cash.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.transperth.wa.gov.au/Tickets-Fares/Fares/Fare-Prices",
+     "title": "Transperth: fare prices",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.airport-central-train",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Perth Airport states Airport Central station is 18 minutes from Perth Station on the Airport Line.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.perthairport.com.au/to-and-from-the-airport/transport-options/public-transport",
+     "title": "Perth Airport: public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.redcliffe-train-bus292",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Redcliffe station is 15 minutes from Perth Station; it is not connected to Terminals 3 and 4, which are reached by Bus Route 292.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.perthairport.com.au/to-and-from-the-airport/transport-options/public-transport",
+     "title": "Perth Airport: public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.smartrider-airport",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "SmartRider cards are sold at Smarte Carte on the ground floor of Terminal 1 International and give a 10% discount off the cash fare.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.perthairport.com.au/to-and-from-the-airport/transport-options/public-transport",
+     "title": "Perth Airport: public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.admission-single-day-2026-27",
+   "place": "Australia",
+   "topic": "tax",
+   "claim": "Rottnest Island single-day admission 1 July 2026 to 30 June 2027: adult A$21.50, child (4-16) A$11, family group A$57; under-4s free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ria.wa.gov.au/permits-and-fees/fees-and-charges",
+     "title": "Rottnest Island Authority: fees and charges",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.admission-extended-stay-2026-27",
+   "place": "Australia",
+   "topic": "tax",
+   "claim": "Rottnest Island extended-stay admission (travel to and from the island on different days) 1 July 2026 to 30 June 2027: adult A$28.50, child A$14.50, family group A$75.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ria.wa.gov.au/permits-and-fees/fees-and-charges",
+     "title": "Rottnest Island Authority: fees and charges",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.sealink-fare-distance",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "SeaLink's Rottnest page lists fares from A$84 per adult and describes the island as 19 km off the coast of Fremantle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sealink.com.au/rottnest-island/",
+     "title": "SeaLink: Rottnest Island",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.three-ferry-operators",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Rottnest Island's tourism site says there are three ferry operators and multiple departure points.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rottnestisland.com/visit/getting-here/by-ferry",
+     "title": "Rottnest Island: getting here by ferry",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.ritz-carlton-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "The Ritz-Carlton, Perth is at 1 Barrack Street on Elizabeth Quay with 205 rooms and suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitperth.com/venues/the-ritz-carlton-perth/",
+     "title": "Visit Perth: The Ritz-Carlton, Perth",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.como-treasury-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "COMO The Treasury, 1 Cathedral Avenue, has 48 rooms in the mid 19th century State Buildings.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitperth.com/venues/como-the-treasury/",
+     "title": "Visit Perth: COMO The Treasury",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.melbourne-hotel-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "The Melbourne Hotel, 33 Milligan Street, has 73 rooms and has been part of Perth since 1897.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.melbournehotel.com.au/stay",
+     "title": "The Melbourne Hotel: stay",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.melbournehotel.com.au/",
+     "title": "The Melbourne Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.alex-hotel-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Alex Hotel, 50 James Street, Northbridge, is a 74-room boutique hotel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitperth.com/venues/the-alex-hotel/",
+     "title": "Visit Perth: The Alex Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.hotel-northbridge",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Hotel Northbridge, 210 Lake Street, was built in 1897; the hotel gives 20 minutes (1.6 km) on foot to the CBD and 17 minutes to Perth Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelnorthbridge.com.au/",
+     "title": "Hotel Northbridge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.hougoumont-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Hougoumont Hotel, 15 Bannister Street, Fremantle, offers rooms from the 15 sqm Superior Cabin to the 32 sqm State Room; the station is about a six-minute walk; cancellation 24 hours before arrival (2 pm).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hougoumonthotel.com/rooms",
+     "title": "Hougoumont Hotel: rooms",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.hougoumonthotel.com/your-stay",
+     "title": "Hougoumont Hotel: your stay",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.esplanade-fremantle-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Esplanade Hotel Fremantle by Rydges, 46-54 Marine Terrace, has 300 refurbished rooms across ten categories and a history dating to 1850.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rydges.com/accommodation/perth-wa/esplanade-hotel-fremantle-by-rydges/",
+     "title": "Esplanade Hotel Fremantle by Rydges",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.perth.cottesloe-beach-hotel-room",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Cottesloe Beach Hotel, 104 Marine Parade, lists a King Ocean View room with a corner balcony, air-conditioning and unlimited Wi-Fi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cottesloebeachhotel.com.au/room/king-ocean-view/",
+     "title": "Cottesloe Beach Hotel: King Ocean View",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.samphire-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Samphire Rottnest, 1 Bedford Avenue, Thomson Bay, has 80 rooms, each with a private balcony or deck.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rottnestisland.com/stay/accommodation/samphire-rottnest",
+     "title": "Rottnest Island: Samphire Rottnest",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.lodge-wadjemup-rooms",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "The Lodge Wadjemup, Boreham Way, offers Courtyard Rooms in the historic reformatory building, Lake Rooms and Poolhouse Rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rottnestisland.com/stay/accommodation/the-lodge-wadjemup",
+     "title": "Rottnest Island: The Lodge Wadjemup",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
+   ]
+  },
+  {
+   "id": "au.rottnest.discovery-eco-tents",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Discovery Resorts - Rottnest Island, Strue Road, has 83 eco-tents and is a 1 km walk or cycle from the ferry jetty.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rottnestisland.com/stay/accommodation/discovery-rottnest-island",
+     "title": "Rottnest Island: Discovery Resorts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-perth.html"
    ]
   },
   {
@@ -50081,6 +50873,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-jaipur-holi.html"
    ]
   },
@@ -50101,6 +50894,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-jaipur-holi.html"
    ]
   },
@@ -50161,6 +50955,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-jaipur-holi.html"
    ]
   },
@@ -50181,6 +50976,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-jaipur-holi.html"
    ]
   },
@@ -50382,6 +51178,266 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-jaipur-holi.html"
+   ]
+  },
+  {
+   "id": "in.goa.monsoon",
+   "place": "India",
+   "topic": "place",
+   "claim": "The Airports Authority of India says Goa's monsoon occurs between June and the end of September, with average temperatures of 25 to 30 degrees C.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aai.aero/en/airports/goa",
+     "title": "Airports Authority of India: Goa (Dabolim) airport page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.novotel-candolim",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "Novotel Goa Candolim says it has 149 contemporary rooms and suites with bathtubs and is a 40 to 60 minute drive from both Goa airports.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/8855/index.en.shtml",
+     "title": "Accor: Novotel Goa Candolim",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.ibis-styles-calangute",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "ibis Styles Goa Calangute says it is 45 minutes from Mopa Airport and 1 hour from Dabolim, 750 m from Tivai Beach, with three outdoor pools including a kids' pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/a/en/destination/city/hotels-calangute-v192232.html",
+     "title": "Accor: Calangute hotels",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.marbella",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "Marbella Guest House at Sinquerim houses three suites and three rooms, stays open in the monsoon and is not suitable for children under 12.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marbellagoa.com",
+     "title": "Marbella Guest House",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.grand-mercure-candolim",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "Grand Mercure Goa Candolim overlooks the Nerul River and lists Premium rooms of 56 m2 with balcony and bathtub.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/C2A7/index.en.shtml",
+     "title": "Accor: Grand Mercure Goa Candolim",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.lemon-tree-anjuna",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "Lemon Tree Hotel Anjuna lists Superior Double and Deluxe Double rooms of 21 sq m and a Deluxe Double with balcony of 23 sq m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lemontreehotels.com/lemon-tree-hotel/goa/anjuna-beach-hotels-goa/rooms-overview",
+     "title": "Lemon Tree Hotel Anjuna: rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.earth-maison-ocean",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "The Earth Maison Ocean on Ashwem Beach lists 32 stay options: three villas, seven cottages and 22 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://earthresorts.in/blog/oceanfront-living-in-ashwem-inside-the-earth-maison-ocean-goa/",
+     "title": "The Earth Resorts: The Earth Maison Ocean",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.larisa-ashwem",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "LaRiSa Resort & Spa Ashwem says it is a 15-minute walk from the beach and 10 minutes from nightlife.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://larisaresort.com/resorts/ashwem",
+     "title": "LaRiSa Resort & Spa, Ashwem",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.itc-grand-goa",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "ITC Grand Goa at Arossim Beach, Cansaulim has 246 rooms across 45 acres and says it is 20 minutes from Dabolim airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.itchotels.com/in/en/itcgrandgoa-goa",
+     "title": "ITC Hotels: ITC Grand Goa",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.bhakti-kutir",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "Bhakti Kutir, Colomb, Palolem is an eco-retreat in a two-acre coconut grove, lodging guests since 1996 in bamboo cabanas without air conditioning.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bhaktikutir.com",
+     "title": "Bhakti Kutir",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.coastal-agonda",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "The Coastal Agonda lists a Double Room with Balcony (lower sea view) at Rs 4,499 a night and a Deluxe Double at Rs 4,899, with direct beachfront access.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thecoastalagonda.com",
+     "title": "The Coastal Agonda",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.panjim-inn",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "WelcomHeritage Panjim Inn lists its address in the Fontainhas quarter, Altinho, Panaji, Goa 403001.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://welcomheritagehotels.in/hotel-details/panjim-inn-goa",
+     "title": "WelcomHeritage Hotels: Panjim Inn",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
+   ]
+  },
+  {
+   "id": "in.goa.mercure-devaaya",
+   "place": "India",
+   "topic": "hotel",
+   "claim": "Mercure Goa Devaaya Resort on Divar Island says it has 70 rooms, suites and villas, is 5 minutes from the churches of Old Goa and 45 minutes' drive from Goa airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/B4F9/index.en.shtml",
+     "title": "Accor: Mercure Goa Devaaya Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-goa.html"
    ]
   },
   {
@@ -83275,6 +84331,396 @@
    ]
   },
   {
+   "id": "jp.kyoto.ryokan.tax-bands-2026",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "From 1 March 2026 Kyoto City's accommodation tax is ¥200, ¥400, ¥1,000, ¥4,000 or ¥10,000 per guest per night for room-only charges under ¥6,000, ¥6,000-19,999, ¥20,000-49,999, ¥50,000-99,999 and ¥100,000+.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kyoto.travel/en/news/tax-change/",
+     "title": "Kyoto City Official Travel Guide: accommodation tax change",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.tax-base-excludes-meals",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Kyoto sets the band on the room-only price (room and service charge), excluding meals and consumption tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000236942.html",
+     "title": "Kyoto City: accommodation tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.tax-before-march-2026",
+   "place": "Japan",
+   "topic": "tax",
+   "claim": "Before 1 March 2026 Kyoto's tax was ¥200 under ¥20,000, ¥500 from ¥20,000 to ¥49,999 and ¥1,000 from ¥50,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kyoto.travel/en/news/tax-change/",
+     "title": "Kyoto City Official Travel Guide: accommodation tax change",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.bus-subway-pass",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "The Kyoto City Subway & Bus 1-Day Pass is ¥1,100 for an adult and ¥550 for a child, used on the day of activation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/regular_1day_card_comm.html",
+     "title": "Kyoto City Bus & Subway: Subway & Bus 1-Day Pass",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.karaku",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Gion Ryokan Karaku (499 Gion-machi Minamigawa) lists winter kaiseki courses at ¥12,100, ¥14,520 and ¥18,150 incl. tax and service from 1 Dec 2026 to 28 Feb 2027; check-in 15:00, check-out 11:00; top-floor 40 m2 room with view bath.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gion-karaku.com/en/en-top",
+     "title": "Ryokan Karaku, Gion Kyoto",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.yoshiima",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Gion Yoshiima (Shinmonzen 229, Gion) says its history began in 1747; each guest room has a bath, toilet and yukata and a public bath can be used privately or by a family.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.yoshi-ima.net/",
+     "title": "Gion Yoshiima",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.yuzuya",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Yuzuya Ryokan (545 Gion-machi, beside Yasaka Shrine) has 8 guest rooms and does not accept children as guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://yuzuyaryokan.com/",
+     "title": "Yuzuya Ryokan Gion",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.hoshinoya",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "HOSHINOYA Kyoto (11-2 Arashiyama, Genrokuzan-cho) has 25 rooms for 1-3 guests, check-in 3:00 PM and check-out 12:00 PM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/",
+     "title": "HOSHINOYA Kyoto",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.hoshinoya-access",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "HOSHINOYA Kyoto: Kyoto Station to Saga-Arashiyama is 15-20 min on the JR San-in Line; Hankyu Arashiyama Station to the boat waiting area is 6 min on foot or 2 by taxi; boats may be cancelled for weather or river conditions, with a private car instead; last shuttle boat 5:45 PM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/access/",
+     "title": "HOSHINOYA Kyoto: directions",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.hanaikada",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hanaikada (57 Arashiyama Nakaoshitacho) lists check-in 15:00 and check-out 10:00, kaiseki meals, a panoramic open-air bath over Arashiyama and Togetsu Bridge, and private and in-room open-air baths with natural hot-spring water.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hanaikada.co.jp/english/facility.html",
+     "title": "Hanaikada (Japanese facility page)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.togetsutei-baths",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Togetsutei's reservable private bath in the Shuzankaku Annex is ¥4,400 for 45 minutes or ¥8,800 for 105 minutes; guests with tattoos cannot use the public bath; only Arashiyama-no-Ma has natural hot-spring water in the room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.togetsutei.co.jp/lg_en/contents/",
+     "title": "Togetsutei: cuisine, onsen, rooms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.yachiyo",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Kyoto Nanzenji Garden Ryokan Yachiyo (est. 1915) has 16 rooms (7 in the 1890 Honkan, 9 in the Bekkan); Luxury Kyoto Kaiseki dinner ¥22,770, in-room dining +¥3,300 per person; Nanzen private bath closed 12 Jan-19 Mar 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kyoto-ryokan.co.jp/",
+     "title": "Kyoto Nanzenji Garden Ryokan Yachiyo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.yachiyo-keage",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Yachiyo: ride the subway to Karasuma Oike, change to the Tozai line and get off at Keage Station, about a 5-minute walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kyoto-ryokan.co.jp/",
+     "title": "Kyoto Nanzenji Garden Ryokan Yachiyo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.kanade",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Ryokan Kanade (1-2 Okazaki Hoshojicho) has 20 rooms, check-in 15:00 and check-out 11:00, and three open-air baths available for reservation; about 10 min walk from Keage Station exit 2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kanade-kyoto.com/en/",
+     "title": "The inn of the ancient capital Heian, KANADE",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.hiiragiya",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hiiragiya (Fuyacho Anekoji-agaru, Nakagyo) says more than 200 years have passed since its founding, was recognised in the 2026 Michelin Key selection and has two reservable family-size baths open 3:00 pm to 9:00 am but no large bath for all guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hiiragiya.co.jp/en/",
+     "title": "Hiiragiya",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hiiragiya.co.jp/en/faq/",
+     "title": "Hiiragiya FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.hiiragiya-access",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Hiiragiya is 7 minutes' walk from Karasuma-Oike Station (Karasuma Line) and 5 from Kyoto Shiyakusho-mae (Tozai Line).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hiiragiya.co.jp/en/access/",
+     "title": "Hiiragiya: access",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.tawaraya",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Tawaraya (Fuyacho Aneyakoji-agaru) describes itself as Kyoto's oldest standing inn, founded in the Hōei era (1704-1711); 5 min walk from Kyoto Shiyakusho-mae and 10 from Karasuma Oike; phone for stays starting within 2 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://the-tawaraya.jp/about",
+     "title": "Tawaraya: about",
+     "kind": "official"
+    },
+    {
+     "url": "https://the-tawaraya.jp/access",
+     "title": "Tawaraya: access",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.hifumi",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Hifumi Ryokan (711 Higashi-Shiokoji-cho), founded 1956, is a 3-minute walk from the Karasuma Exit of Kyoto Station; 10-tatami room 18 m2 sleeps 5 with private bath; check-in 15:00, check-out 10:00; kaiseki course from ¥12,000 per person; a room for wheelchair users opens from February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kyoto-hifumi.co.jp/en/",
+     "title": "Hifumi Ryokan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.ryokan.satomo",
+   "place": "Japan",
+   "topic": "hotel",
+   "claim": "Satomo Ryokan (579 Higashi Shiokoji) is 3 minutes' walk from the central ticket gate (Kyoto Tower side); rooms 11-22 m2 with own bath; dinner served in your room; large communal baths on the 2nd and 5th floors.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.satomo.co.jp/en/",
+     "title": "Satomo Ryokan",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kyoto-ryokan.html"
+   ]
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -87438,6 +88884,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
    ]
   },
@@ -87458,6 +88905,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
    ]
   },
@@ -87478,6 +88926,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
    ]
   },
@@ -87498,6 +88947,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
    ]
   },
@@ -87543,6 +88993,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
    ]
   },
@@ -87563,6 +89014,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
    ]
   },
@@ -87809,6 +89261,186 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-penang.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.four-seasons.rooms",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "Four Seasons Resort Langkawi has 92 rooms: 68 pavilions and 24 villas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/langkawi/hotel-facts/",
+     "title": "Four Seasons Langkawi resort facts",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.four-seasons.opened",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "Four Seasons Resort Langkawi opened in May 2005.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/langkawi/hotel-facts/",
+     "title": "Four Seasons Langkawi resort facts",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.four-seasons.location",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "Four Seasons Resort Langkawi sits on the north-eastern cape of Tanjung Rhu on the Andaman Sea.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/langkawi/hotel-facts/",
+     "title": "Four Seasons Langkawi resort facts",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.four-seasons.spa",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "The Geo Spa at Four Seasons Resort Langkawi has six treatment rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/langkawi/hotel-facts/",
+     "title": "Four Seasons Langkawi resort facts",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.datai.rooms",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "The Datai Langkawi has 121 rooms, suites and villas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thedatai.com/",
+     "title": "The Datai Langkawi",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.datai.villas",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "The Datai has 13 One-Bedroom Beach Villas and 1 Two-Bedroom Beach Villa, each with a private pool, and 35 Canopy Deluxe rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thedatai.com/accommodation",
+     "title": "The Datai Langkawi: accommodation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.datai.beach",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "The Datai's private footpath leads to Datai Bay's white-sand beach, which it says National Geographic ranks among the top 10 beaches worldwide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thedatai.com/",
+     "title": "The Datai Langkawi",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.parkroyal.rooms",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "PARKROYAL Langkawi Resort has 300 modern rooms and suites and 7 villas with direct beach access.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.panpacific.com/en/hotels-and-resorts/pr-langkawi.html",
+     "title": "PARKROYAL Langkawi Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
+   ]
+  },
+  {
+   "id": "my.langkawi.holiday-villa.rooms",
+   "place": "Malaysia",
+   "topic": "hotel",
+   "claim": "Holiday Villa Resort & Beachclub Langkawi has 237 rooms, at Jalan Teluk Baru, Pantai Tengah.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.holidayvillahotels.com/holiday-villa-beach-resort-spa-langkawi/rooms/",
+     "title": "Holiday Villa Resort & Beachclub Langkawi: rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-langkawi.html"
    ]
   },
   {
@@ -92158,6 +93790,231 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-isla-mujeres-catamaran.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.embrace-it",
+   "place": "Mexico",
+   "topic": "tax",
+   "claim": "Baja California Sur's Embrace It fee is MXN 488 a person in 2026, one-time per stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://embraceit.bcs.gob.mx/",
+     "title": "Embrace It portal",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.dnr",
+   "place": "Mexico",
+   "topic": "tax",
+   "claim": "Mexico's non-resident fee (DNR) is MXN 983 in 2026; MXN 1,158 for 2027 was backed by a committee (proposal).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gob.mx/sectur/articulos/sectur-destaca-actualizacion-del-dnr-atiende-planteamientos-del-sector-y-mantiene-la-competitividad-de-mexico",
+     "title": "Sectur: DNR update",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.airport",
+   "place": "Mexico",
+   "topic": "transport",
+   "claim": "SJD is operated by GAP, 11 km from San José del Cabo; Terminal 1 domestic and some international, Terminal 2 international only; the tourism board gives 23 miles to Cabo San Lucas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aeropuertosgap.com.mx/en/los-cabos-3.html",
+     "title": "GAP Los Cabos",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.visitloscabos.travel/plan/los-cabos-airports/",
+     "title": "Visit Los Cabos: getting here",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.swimming",
+   "place": "Mexico",
+   "topic": "place",
+   "claim": "The tourism board says parts of the Pacific side are unsuitable for swimming because of rough surf and recommends protected bays and coves.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitloscabos.travel/things-to-do/beaches/swimming-and-safety/",
+     "title": "Visit Los Cabos: swimming and safety",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.esperanza",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Esperanza describes itself as the only private beach resort in Los Cabos, on Punta Ballena, approximately 30 minutes from the airport; Forbes Travel Guide 5-Star 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://auberge.com/esperanza/",
+     "title": "Esperanza, Auberge Collection",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.chileno-bay",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Chileno Bay is a resort on a protected cove, nine miles from Cabo San Lucas and 13 from San José del Cabo, with a three-tiered pool, Tom Fazio-designed golf and the Sol spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://auberge.com/chileno-bay/",
+     "title": "Chileno Bay Resort & Residences",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.las-ventanas",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Las Ventanas al Paraíso (Rosewood) lists villas of 3,900 to 7,800 sq ft with infinity pool and Jacuzzi bathtub, residences of 5,200 to 9,200 sq ft, a 28,000 sq ft mansion and eight pools, at Km 19.5.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rosewoodhotels.com/en/las-ventanas-los-cabos",
+     "title": "Las Ventanas al Paraíso",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.zadun",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Zadún Los Cabos, a Ritz-Carlton Reserve, has 113 rooms, suites and villas and a minimum check-in age of 18; pets under 18 kilos accepted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/sjdzr-zadun-los-cabos-a-ritz-carlton-reserve/overview/",
+     "title": "Zadún Los Cabos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.nobu",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Nobu Hotel Los Cabos lists 10 room and suite types and six residence types, private pools in three listings, nine dining venues and the Esencia Wellness Spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nobuhotels.com/los-cabos/",
+     "title": "Nobu Hotel Los Cabos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.grand-velas",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Grand Velas Los Cabos is described as all-inclusive, at Km 15.5 on the Tourist Corridor, all suites have private terraces and there is a kids' club with supervised activities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.grandvelas.com/resorts/grand-velas-los-cabos",
+     "title": "Grand Velas Los Cabos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
+   ]
+  },
+  {
+   "id": "mx.los-cabos-luxury.viceroy",
+   "place": "Mexico",
+   "topic": "hotel",
+   "claim": "Viceroy Los Cabos is at Paseo Malecón San José Lote 8, with guestrooms, junior suites, suites, and casitas and villas; guestrooms described with private plunge pools.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viceroyhotelsandresorts.com/en/loscabos",
+     "title": "Viceroy Los Cabos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-los-cabos-luxury.html"
    ]
   },
   {
@@ -126675,6 +128532,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
   },
@@ -126730,6 +128588,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
@@ -126753,6 +128612,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
@@ -128666,6 +130526,7 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-krabi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html"
    ]
@@ -128692,6 +130553,7 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-krabi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html"
    ]
@@ -130150,6 +132012,171 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.airport.taxi",
+   "place": "Thailand",
+   "topic": "transport",
+   "claim": "Airports of Thailand lists a Chiang Rai Taxi counter at Entrance 3 of the Main Terminal, floor 1, with a starting meter fare of 40 THB, a choice between metered fare or fixed rate, and charter services within the city and to other provinces.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://chiangrai.airportthai.co.th/service/transportation/detail/121",
+     "title": "Airports of Thailand, Chiang Rai: Chiang Rai Taxi",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.riverie",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "The Riverie by Katathani, Chiang Rai, has 271 rooms and suites, 80 Deluxe River rooms of 36 sq m with Kok River and mountain views, and 18 Family Suites of 62-75 sq m, plus a River Splash mini water park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.theriverie.com/",
+     "title": "The Riverie by Katathani",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.theriverie.com/rooms/",
+     "title": "The Riverie: rooms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.le-meridien",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "Le Méridien Chiang Rai Resort has 159 rooms and suites, standard rooms of 53 sqm and a top-floor 1 Bedroom Suite of 132 square meters with Kok River views and two private balconies.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/ceimd-le-meridien-chiang-rai-resort-thailand/rooms/",
+     "title": "Le Méridien Chiang Rai: rooms and suites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.legend",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "The Legend Chiang Rai Boutique River Resort & Spa, 124/15 Moo 21 Kohloy Road, has 76 rooms and pool villas, an infinity-edged pool beside the Kok River; studios are 52 and 63 sqm and pool villas 80, 160 and 185 sqm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thelegend-chiangrai.com/",
+     "title": "The Legend Chiang Rai",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.wiang-inn",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "Wiang Inn Hotel, 893 Phaholyothin Road, offers 260 guest rooms in a northern motif and convention rooms for up to 500 persons.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wianginnchiangrai.com/",
+     "title": "Wiang Inn Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.baan-mai-kradan",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "Baan Mai Kradan Hostel, Srikerd Road, is a modern loft-style wooden house near the Saturday Walking Street, with private rooms with or without a bathroom and mixed and female dormitories.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.baanmaikradan.com/",
+     "title": "Baan Mai Kradan Hostel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.katiliya",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "Katiliya Mountain Resort & Spa sits on 28 hectares of private mountain parkland in the hills of Mae Chan, 45 minutes from Chiang Rai Airport, with suites from THB 3,200 a night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.katiliya.com/",
+     "title": "Katiliya Mountain Resort & Spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
+   ]
+  },
+  {
+   "id": "th.chiangrai.hotel.phowadol",
+   "place": "Thailand",
+   "topic": "hotel",
+   "claim": "Phowadol Resort and Spa, 183 Moo 3 Rimkok, says it is 4 kms to the heart of the city and 10 minutes to the airport; rooms are 28 sq m (Superior) and 34-36 sq m (cottages); its suites and Bodhi Tree Spa are marked closed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.phowadol.com/",
+     "title": "Phowadol Resort and Spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-rai.html"
    ]
   },
   {
@@ -149838,7 +151865,7 @@
    "id": "us.miami.hotel-arlo",
    "place": "United States",
    "topic": "hotel",
-   "claim": "Arlo Wynwood (2217 NW Miami Court): rooftop pool and bar, 24-hour fitness centre, complimentary bikes; MIA 7.2 miles (15 to 20 minutes) and FLL 30 to 45 minutes by car per the hotel; urban fee $35 plus tax per room per night; valet only from $45 a night; minimum check-in age 21; does not accept tap-to-pay wallets.",
+   "claim": "Mia Wynwood (formerly Arlo Wynwood) (2217 NW Miami Court): rooftop pool and bar, 24-hour fitness centre, complimentary bikes; MIA 7.2 miles (15 to 20 minutes) and FLL 30 to 45 minutes by car per the hotel; urban fee $35 plus tax per room per night; valet only from $45 a night; minimum check-in age 21; does not accept tap-to-pay wallets.",
    "value": null,
    "sources": [
     {
@@ -155616,6 +157643,7 @@
    "recheck_days": null,
    "note": "mauicounty.gov blocks curl/WebFetch (403): read in a browser tab; facts_watch may need a browser fetch. FAQ text is in collapsed accordions (in page textContent).",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-maui.html"
    ]
   },
@@ -155636,6 +157664,7 @@
    "recheck_days": null,
    "note": "Table row read via Ghostscript text: 'Maui 0.50% January 1, 2024 - December 31, 2030 4.7120%'; evidence quote is the footnote because the row is table text.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-maui.html"
    ]
   },
@@ -155676,6 +157705,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-maui.html"
    ]
   },
@@ -168499,6 +170529,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html",
     "https://gentlyyonder.com/articles/where-to-stay-on-the-big-island-hawaii.html"
    ]
   },
@@ -168519,6 +170550,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html",
     "https://gentlyyonder.com/articles/where-to-stay-on-the-big-island-hawaii.html"
    ]
   },
@@ -171900,6 +173932,831 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-edc-las-vegas.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.four-seasons-wailea.rooms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Four Seasons Resort Maui at Wailea has 383 rooms (312 guest rooms and 71 suites) over eight storeys.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/maui/hotel-facts/",
+     "title": "Four Seasons: Maui resort facts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.four-seasons-wailea.site",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Four Seasons Maui sits on 15 oceanfront acres in Wailea.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/maui/hotel-facts/",
+     "title": "Four Seasons: Maui resort facts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.four-seasons-wailea.pools",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Four Seasons Maui lists three pools.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/maui/hotel-facts/",
+     "title": "Four Seasons: Maui resort facts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.four-seasons-wailea.spa",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Four Seasons Maui spa has 13 indoor treatment rooms and 3 oceanfront hales.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/maui/hotel-facts/",
+     "title": "Four Seasons: Maui resort facts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.four-seasons-wailea.kids",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Four Seasons Maui runs Kids for All Seasons, a supervised children's programme in a dedicated facility.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.fourseasons.com/maui/hotel-facts/",
+     "title": "Four Seasons: Maui resort facts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.kea-lani.suites-villas",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Fairmont Kea Lani describes itself as Hawaii's only all-suite and villa oceanfront resort, beside Polo Beach in Wailea.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fairmont.com/kea-lani-maui/",
+     "title": "Fairmont Kea Lani, Maui",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.kea-lani.pools",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Fairmont Kea Lani has three pools: an adults-only tranquility pool and two family pools connected by a 140-foot water slide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fairmont.com/kea-lani-maui/",
+     "title": "Fairmont Kea Lani, Maui",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.kea-lani.spa",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Fairmont Spa at Kea Lani has 13 treatment rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fairmont.com/kea-lani-maui/",
+     "title": "Fairmont Kea Lani, Maui",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.kea-lani.villas",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Kea Lani's two-storey villas have a gated courtyard with a private plunge pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fairmont.com/kea-lani-maui/",
+     "title": "Fairmont Kea Lani, Maui",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.kea-lani.legacy",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Kea Lani's Legacy Villa Experience (five nights, offer available through 31 December 2026) includes an oceanfront villa, private airport transportation, a private helicopter flight and a private ocean charter.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fairmont.com/kea-lani-maui/",
+     "title": "Fairmont Kea Lani, Maui",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.hotel-wailea.suites",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Wailea: 72 suites on 15 acres; Hawaii's only Relais & Chateaux hotel and sole adults-only one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelwailea.com/",
+     "title": "Hotel Wailea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.hotel-wailea.age",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Guests must be at least 18 years old to check in at Hotel Wailea.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelwailea.com/suites",
+     "title": "Hotel Wailea: suites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.hotel-wailea.suite-size",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Wailea's suites are 750 sq ft one-bedroom suites with a separate living area, kitchenette and private lanai.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelwailea.com/suites",
+     "title": "Hotel Wailea: suites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.grand-wailea.napua",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Grand Wailea's Napua is a collection of club-level rooms and suites on the resort's private upper floors; wellness rooms launched in June 2024; Hoolei Villas sit on the hillside.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.grandwailea.com/stay/napua",
+     "title": "Grand Wailea: Napua",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.grand-wailea.fees",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Grand Wailea's booking pages say the rate does not include taxes, gratuities, a daily resort fee, valet parking or incidentals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.grandwailea.com/",
+     "title": "Grand Wailea",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.ritz-kapalua.spa",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Ritz-Carlton Maui, Kapalua's spa is 17,500 sq ft with 15 treatment rooms, over half opening onto private outdoor shower gardens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/jhmrz-the-ritz-carlton-maui-kapalua/spa/",
+     "title": "The Ritz-Carlton Maui, Kapalua: spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.ritz-kapalua.rooms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Ritz-Carlton Maui, Kapalua lists 468 hotel rooms and suites; the 2,550 sq ft Royal Pacific Suite is its largest residence.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/jhmrz-the-ritz-carlton-maui-kapalua/overview/",
+     "title": "The Ritz-Carlton Maui, Kapalua",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/jhmrz-the-ritz-carlton-maui-kapalua/rooms/",
+     "title": "The Ritz-Carlton Maui, Kapalua: rooms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.ritz-kapalua.minors",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "At the Ritz-Carlton Kapalua spa, minors under 18 may not receive body treatments, massages or facials.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ritzcarlton.com/en/hotels/jhmrz-the-ritz-carlton-maui-kapalua/spa/",
+     "title": "The Ritz-Carlton Maui, Kapalua: spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.hotel.montage-kapalua-bay.units",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "A March 2018 Montage release describes 50 re-designed residential-style accommodations across the 24-acre Kapalua Bay resort.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://uploads.montage.com/p/sites/5/2018/03/Montage-Kapalua-Bay-Unveils-Redesigned-Guest-Accommodations.pdf",
+     "title": "Montage Kapalua Bay: redesigned guest accommodations (2018 release)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.maui.luxury-tax-example",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Our arithmetic, not an official figure: on a $1,000 night with 11% state TAT, 3% Maui County TAT and 4.712% GET all passed on, tax is $110.00 + $30.00 + $47.12 = $187.12 (18.712%), a total of $1,187.12 a night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://files.hawaii.gov/tax/news/announce/ann26-01.pdf",
+     "title": "Hawaii Department of Taxation: Announcement 2026-01",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-maui-luxury.html"
+   ]
+  },
+  {
+   "id": "us.sc.state-accommodations-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "South Carolina subjects accommodations to a 5% sales tax and a 2% accommodations tax, plus any local sales and use tax the Department of Revenue collects for counties.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.sc.gov/sales-use-tax-index/accommodations",
+     "title": "SC Department of Revenue: Accommodations tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.local-accommodations-up-to-3",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "South Carolina local governments can charge up to an additional 3% in accommodations tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.sc.gov/sales-use-tax-index/accommodations",
+     "title": "SC Department of Revenue: Accommodations tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.accommodations-90-days",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The South Carolina accommodations tax does not apply to a rental supplied to the same person for a period of 90 continuous days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.sc.gov/sales-use-tax-index/accommodations",
+     "title": "SC Department of Revenue: Accommodations tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.accommodations-stack-14",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Charleston lists total taxes on accommodations of 14.0% for short-term rentals in the city in Charleston County: state sales 5%, state accommodations 2%, local option sales 1%, county transportation 1%, school district 1%, county accommodations 2%, city accommodations 2%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.charleston-sc.gov/2339",
+     "title": "City of Charleston: Accommodations Tax for Short Term Residential Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.accommodations-berkeley-12",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Charleston lists total taxes on accommodations of 12.0% for properties in the city that lie in Berkeley County.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.charleston-sc.gov/2339",
+     "title": "City of Charleston: Accommodations Tax for Short Term Residential Rentals",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston-county.accommodations-fee-2",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Charleston County's Ordinance 910 sets an Accommodations Fee of 2% on renters of transient room accommodations occupied less than 30 days, including hotels and motels, across the county and its municipalities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.charlestoncounty.gov/departments/revenue-collections/files/ATAX%20Information.pdf?v=8",
+     "title": "Charleston County: Accommodations Fee Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.mount-pleasant.accommodations-fee-1",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Charleston County lists the Town of Mount Pleasant's local accommodations fee at 1%, paid in addition to the county's 2%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.charlestoncounty.gov/departments/revenue-collections/files/ATAX%20Information.pdf?v=8",
+     "title": "Charleston County: Accommodations Fee Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.folly-beach.accommodations-fee-2",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Charleston County lists the City of Folly Beach's local accommodations fee at 2%, paid in addition to the county's 2%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.charlestoncounty.gov/departments/revenue-collections/files/ATAX%20Information.pdf?v=8",
+     "title": "Charleston County: Accommodations Fee Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston-water-taxi.all-day-pass",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Charleston Water Taxi lists a $17 all-day pass for its Waterfront Park, Aquarium Wharf, Patriots Point and Charleston Harbor Resort routes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://charlestonwatertaxi.com/rides/ferry-service/",
+     "title": "Charleston Water Taxi: Ferry Service",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston-water-taxi.patriots-point-hourly",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Charleston Water Taxi's schedule has boats leaving Patriots Point every hour at 45 minutes past the hour, starting at 9:45 am, from behind the USS Yorktown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://charlestonwatertaxi.com/schedule/",
+     "title": "Charleston Water Taxi: Schedule",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston-water-taxi.dash-free",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Charleston Water Taxi's ferry page describes DASH bus routes near its Maritime Center landing as free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://charlestonwatertaxi.com/rides/ferry-service/",
+     "title": "Charleston Water Taxi: Ferry Service",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.indigo-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Indigo Inn, in the Ansonborough neighbourhood, lists 40 guest rooms around an atrium and on-site parking at $28 per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.indigoinn.com/",
+     "title": "Indigo Inn official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.francis-marion-rooms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Francis Marion Hotel, at 387 King Street on Marion Square, lists 235 guestrooms and suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://francismarioncharleston.com/",
+     "title": "Francis Marion Hotel official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.hotel-bennett-pool",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Bennett, 404 King Street, lists a rooftop pool heated year round with private cabanas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelbennett.com/",
+     "title": "Hotel Bennett official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.vendue-breakfast",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Vendue, 19 Vendue Range, includes a French-style breakfast bag delivered to the room between 8:00 and 10:00 am.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thevendue.com/",
+     "title": "The Vendue official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.20-south-battery",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "20 South Battery describes itself as a historic 1843 Charleston mansion on the Battery, with an attached Carriage House and private gardens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://20southbattery.com/",
+     "title": "20 South Battery official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.harbor-resort-pool-deck",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Charleston Harbor Resort & Marina, 20 Patriots Point Road, lists a 30,000-square-foot tropical pool deck and five waterfront dining options.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.charlestonharborresort.com/",
+     "title": "Charleston Harbor Resort & Marina official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.tides-folly-beach",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Tides Folly Beach, 1 Center Street, lists a private Juliet balcony and ocean view in every room and a heated oceanfront pool; parking is for guests, for a fee, one vehicle per reservation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tidesfollybeach.com/",
+     "title": "Tides Folly Beach official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.shem-creek-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Shem Creek Inn, 1401 Shrimp Boat Lane, Mount Pleasant, says it is the only hotel on Shem Creek's waterfront and lists on-site bike rentals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.shemcreekinn.com/",
+     "title": "Shem Creek Inn official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.planters-inn-renovation",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Planters Inn, 112 North Market Street, states on its own site that it has joined Marriott's Luxury Collection and is renovating, with a reopening date to come.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.plantersinn.com/",
+     "title": "Planters Inn official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
+   ]
+  },
+  {
+   "id": "us.sc.charleston.john-rutledge-house",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "John Rutledge House Inn, 116 Broad Street, lists 19 guest rooms and suites and says it was built in 1763 (read via a page summary; the site refused direct fetches).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.johnrutledgehouseinn.com/",
+     "title": "John Rutledge House Inn official site",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-10",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-charleston.html"
    ]
   },
   {

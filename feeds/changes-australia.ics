@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Aust
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:61e636d28844780b@gentlyyonder.com
+DTSTAMP:20261209T232453Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Rottnest Island: Single-day admission is A$21.50 per adult\, A$11 p
+ er child aged 4 to 16 and A$57 for a family group\, valid 1 July 2026 to 3
+ 0 June 2027.
+DESCRIPTION:Rottnest Island single-day admission 1 July 2026 to 30 June 202
+ 7: adult A$21.50\, child (4-16) A$11\, family group A$57\; under-4s free.\
+ n\nOfficial source: https://www.ria.wa.gov.au/permits-and-fees/fees-and-ch
+ arges\nLast checked: 2026-12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:173bda95ead31a76@gentlyyonder.com
-DTSTAMP:20261209T225110Z
+DTSTAMP:20261209T232453Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Gold Coast: G:link trams run between Helensvale and Burleigh Heads 
@@ -24,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e80c9d177a38939@gentlyyonder.com
-DTSTAMP:20261209T225110Z
+DTSTAMP:20261209T232453Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Victoria\, Australia: Half-price public transport across Victoria e
@@ -39,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ec21c84588a037c4@gentlyyonder.com
-DTSTAMP:20261209T225110Z
+DTSTAMP:20261209T232453Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Australia: Passenger Movement Charge to rise from $70 to $80 (the b
