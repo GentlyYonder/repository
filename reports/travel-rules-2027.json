@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-09).",
- "count": 52,
+ "count": 53,
  "changes": [
   {
    "date": "2027-01-01",
@@ -396,6 +396,20 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "jp.wakkanai.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-03-17",
+   "when": null,
+   "country": "United States",
+   "place": "Savannah",
+   "kind": "Event date",
+   "status": "scheduled",
+   "change": "The parade committee holds the celebration on 17 March, a Wednesday in 2027; no 2027 route or time published.",
+   "claim": "The Savannah St. Patrick's Day Parade Committee says its celebration of the Feast of Saint Patrick is on 17 March; 17 March 2027 is a Wednesday.",
+   "source": "https://www.savannahsaintpatricksday.com/",
+   "source_kind": "official",
+   "checked": "2026-12-09",
+   "fact": "us.ga.savannah.parade.date"
   },
   {
    "date": "2027-03-26",

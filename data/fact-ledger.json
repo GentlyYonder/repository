@@ -3,7 +3,7 @@
  "version": "2026-12-09",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 6500,
+ "count": 6679,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -95216,6 +95216,506 @@
    ]
   },
   {
+   "id": "es.malaga.holy-week-2027-thursday-friday",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Jueves Santo is 25 March 2027 and Viernes Santo is 26 March 2027 in the Andalusian 2027 holiday calendar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.juntadeandalucia.es/boja/2026/84/1",
+     "title": "BOJA: Decreto 84/2026, fiestas laborales 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.boe.holidays-2027-holy-week",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The BOE resolution of 8 October 2026 lists Jueves Santo (25 March) and Viernes Santo (26 March) in the 2027 national holiday table.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+     "title": "BOE-A-2026-21254: fiestas laborales 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.agrupacion-2027-timetables-approved",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "On 30 November 2026 the Agrupación de Cofradías de Málaga approved the common timetables for Semana Santa 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://agrupaciondecofradias.com/horarios-comunes-semana-santa-malaga-2027/",
+     "title": "Agrupación de Cofradías: horarios comunes 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.agrupacion-2027-pending-routes",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The 2027 common timetables await approval by the competent authorities and each brotherhood's own itinerary is still to be defined (30 Nov 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://agrupaciondecofradias.com/horarios-comunes-semana-santa-malaga-2027/",
+     "title": "Agrupación de Cofradías: horarios comunes 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.palm-sunday-2027-start-time",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The Domingo de Ramos afternoon in 2027 starts 45 minutes earlier than in 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://agrupaciondecofradias.com/horarios-comunes-semana-santa-malaga-2027/",
+     "title": "Agrupación de Cofradías: horarios comunes 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.carrera-oficial-streets-2026",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The city's 2026 mobility plan lists itineraries passing Plaza de la Constitución, the Tribuna Principal, Marqués de Larios, Martínez, Atarazanas, Torregorda, Alameda Principal, Plaza de la Marina and Molina Lario to the cathedral.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movilidad.malaga.eu/opencms/export/sites/movilidad/.content/galerias/Documentos-del-site/PLAN-DE-MOVILIDAD-SEMANA-SANTA-2026.pdf",
+     "title": "Ayuntamiento de Málaga: Plan de Movilidad Semana Santa 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.traffic-cuts-streets-2026",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "In 2026 the city cut Calle Boquete del Muelle, Paseo del Parque, Plaza de la Marina, Alameda Principal and Calle Córdoba to traffic.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movilidad.malaga.eu/opencms/export/sites/movilidad/.content/galerias/Documentos-del-site/PLAN-DE-MOVILIDAD-SEMANA-SANTA-2026.pdf",
+     "title": "Ayuntamiento de Málaga: Plan de Movilidad Semana Santa 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.traffic-cuts-start-2026",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "In 2026 traffic cuts began at 15:00 on the Saturday before Palm Sunday and lasted until the processions ended.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movilidad.malaga.eu/opencms/export/sites/movilidad/.content/galerias/Documentos-del-site/PLAN-DE-MOVILIDAD-SEMANA-SANTA-2026.pdf",
+     "title": "Ayuntamiento de Málaga: Plan de Movilidad Semana Santa 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.access-control-off-2026",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "The Centro Histórico access control on Carretería-Álamos and calle Cisneros was disabled from Friday 27 March to Monday 6 April 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movilidad.malaga.eu/opencms/export/sites/movilidad/.content/galerias/Documentos-del-site/PLAN-DE-MOVILIDAD-SEMANA-SANTA-2026.pdf",
+     "title": "Ayuntamiento de Málaga: Plan de Movilidad Semana Santa 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.bus-stops-moved-2026",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "In 2026 the Paseo del Parque and Alameda Principal bus stops moved to Paseo Los Curas and Avenida Manuel Agustín Heredia during procession hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movilidad.malaga.eu/opencms/export/sites/movilidad/.content/galerias/Documentos-del-site/PLAN-DE-MOVILIDAD-SEMANA-SANTA-2026.pdf",
+     "title": "Ayuntamiento de Málaga: Plan de Movilidad Semana Santa 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.bus-last-departures-2026",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "The 2026 plan gave planned last bus departures of 00:30 on Domingo de Ramos, 02:30 Lunes to Miércoles Santo and 03:00 Jueves and Viernes Santo, subject to procession timetables.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movilidad.malaga.eu/opencms/export/sites/movilidad/.content/galerias/Documentos-del-site/PLAN-DE-MOVILIDAD-SEMANA-SANTA-2026.pdf",
+     "title": "Ayuntamiento de Málaga: Plan de Movilidad Semana Santa 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.emt-line-a-airport",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "EMT line A joins the centre of Málaga with Málaga Airport (City Council press release, May 2024).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.malaga.eu/visorcontenido/ANUDocumentDisplayer/173247/NOTAINFORMATIVA.pdf",
+     "title": "Ayuntamiento de Málaga: línea A y línea 20 Exprés",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.vat.hostelry-reduced-rate",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Spanish IVA lists hostelería services at the reduced 10% rate.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2025/capitulo-04-sujetos-pasivos-repercusion-impositivo/tipo-impositivo/tipo-impositivo-reducido-10-ciento.html",
+     "title": "Agencia Tributaria: manual IVA 2025, tipo reducido 10%",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.molina-lario",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Catalonia Molina Lario is at Molina Lario 20, Málaga, and its page places it next to the cathedral.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cataloniahotels.com/es/hotel/catalonia-molina-lario",
+     "title": "Hotel Catalonia Molina Lario",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.palacio-solecio",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Palacio Solecio is at Calle Granada 61 and describes itself as an 18th-century Andalusian palace.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://palaciosolecio.com/",
+     "title": "Palacio Solecio",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.posada-del-patio",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Vincci Selección Posada del Patio, at Pasillo de Santa Isabel 7, has a plunge pool on the roof.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vincciposadadelpatio.com/es/",
+     "title": "Vincci Selección Posada del Patio",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.only-you",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Only YOU Hotel Málaga is a five-star hotel at Alameda Principal 1 with 93 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palladiumhotelgroup.com/es/hoteles/espana/malaga/only-you-malaga",
+     "title": "Only YOU Hotel Málaga",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.gran-miramar",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Gran Hotel Miramar, at Paseo de Reding 22-24, has 190 rooms and suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.granhotelmiramarmalaga.com/",
+     "title": "Gran Hotel Miramar",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.zenit",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Zenit Málaga, at Calle Cuba 1-3, has 62 rooms and three stars.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://malaga.zenithoteles.com/en",
+     "title": "Hotel Zenit Málaga",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.atarazanas",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Atarazanas Málaga Boutique Hotel is a three-star at Calle Atarazanas 19 facing the Atarazanas market.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotel-atarazanas-malaga.com/en/the-hotel/",
+     "title": "Atarazanas Málaga Boutique Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.don-paco",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Don Paco, at Calle Salitre 53, is in a 19th-century building renovated in April 2017.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-donpaco.com/en/",
+     "title": "Hotel Don Paco",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.malaga-premium",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Málaga Premium Hotel, at Calle San Juan 11, has a rooftop bar on its fifth and top floor.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmalagapremium.com/en/",
+     "title": "Málaga Premium Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.ibis-centro",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "ibis Málaga Centro Ciudad is a two-star at Cerrojo 1, 29007 Málaga.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/5585/index.es.shtml",
+     "title": "ibis Málaga Centro Ciudad (Accor)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.ilunion",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "ILUNION Málaga is a four-star at Paseo Marítimo Antonio Machado 10.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ilunionhotels.com/en/hotels/ilunion-malaga",
+     "title": "ILUNION Málaga",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
+   "id": "es.malaga.hotel.eurostars-astoria",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Eurostars Astoria is at Avenida Comandante Benítez 5, 50 m from the Center of Contemporary Arts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eurostarshotels.co.uk/eurostars-astoria.html",
+     "title": "Eurostars Astoria",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-malaga-holy-week.html"
+   ]
+  },
+  {
    "id": "lk.vat.standard-rate",
    "place": "Sri Lanka",
    "topic": "tax",
@@ -98175,6 +98675,791 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.watches-wonders-2027-dates",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "Watches and Wonders Geneva 2027 runs 5 to 11 April 2027, with an expanded seven-day In The City programme.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.watchesandwonders.com/",
+     "title": "Watches and Wonders Geneva",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.watches-wonders-2027-venue-public-days",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "Geneva Tourism's listing puts Watches and Wonders 2027 at Palexpo, Route François-Peyrot 30, 1218 Le Grand-Saconnex, with public opening days 9-11 April 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.geneve.com/en/events/watches-and-wonders-2027",
+     "title": "Geneva Tourism: Watches and Wonders Geneva 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.watches-wonders-2027-tickets",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "Geneva Tourism lists Watches and Wonders 2027 tickets at CHF 70 per day (adult) and CHF 40 per day (student), on sale 9 February 2027 on watchesandwonders.com only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.geneve.com/en/events/watches-and-wonders-2027",
+     "title": "Geneva Tourism: Watches and Wonders Geneva 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.watches-wonders-2027-hours",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "Geneva Tourism's listing gives hours of 8:30 to 19:00 from Monday 5 to Saturday 10 April 2027 and 8:30 to 17:00 on Sunday 11 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.geneve.com/en/events/watches-and-wonders-2027",
+     "title": "Geneva Tourism: Watches and Wonders Geneva 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.tourist-tax-rate-2026",
+   "place": "Switzerland",
+   "topic": "tax",
+   "claim": "The canton of Geneva charges CHF 4.25 per person per night whatever the establishment category, and CHF 2.50 at campsites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ge.ch/taxes-touristiques/taxe-sejour",
+     "title": "Canton of Geneva: taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.tourist-tax-who-pays",
+   "place": "Switzerland",
+   "topic": "tax",
+   "claim": "Geneva's tourist tax applies to adults and minors alike and is collected from guests by the accommodation provider.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ge.ch/taxes-touristiques/taxe-sejour",
+     "title": "Canton of Geneva: taxe de séjour",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.transport-card-entitlement",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "Anyone staying in approved accommodation in Geneva is entitled to a free transport card, valid on the zone 10 Unireso network (canton of Geneva excluding Céligny) and unlimited for the whole stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.geneve.com/en/plan-stay/getting-around/free-geneva-transport-card",
+     "title": "Geneva Tourism: free Geneva Transport Card",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.transport-card-delivery",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "Three days before arrival the accommodation emails an online form for the card; without email the card is handed over at check-in; Booking.com guests receive the form on their Booking alias.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.geneve.com/en/plan-stay/getting-around/free-geneva-transport-card",
+     "title": "Geneva Tourism: free Geneva Transport Card",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.palexpo-airport-station",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "Palexpo says it is a ten-minute walk from Geneva Airport's railway station, and gives Geneva city centre in 10 minutes as the train time from that station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palexpo.ch/en/visit/access/",
+     "title": "Palexpo: access",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.palexpo-bus-lines",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "Palexpo lists bus lines 5, 8, 50, 55, 58 and 59 to the Palexpo stop, lines 28, 54 and 66 to Palexpo-Halle 7, and lines 10, 23 and 57 to Genève-Aéroport followed by a 10-minute walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.palexpo.ch/en/visit/access/",
+     "title": "Palexpo: access",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.hotel-cornavin-rooms",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Hôtel Cornavin, 23 Boulevard James-Fazy, has 164 rooms, four stars, a fitness area with sauna and a 24-hour reception.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fassbindhotels.ch/hotel/cornavin/",
+     "title": "Fassbind: Hôtel Cornavin",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.hotel-montbrillant-rooms",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Le Montbrillant, 2 rue Montbrillant, has 82 air-conditioned rooms and 24 studios with kitchenettes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.montbrillant.ch/en/hotel-geneva.html",
+     "title": "Le Montbrillant",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.hotel-ibis-styles-palexpo",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "ibis Styles Genève Palexpo Aéroport, Route François Peyrot 28, is a three-star hotel with 15 m² standard rooms, described as in front of the Palexpo exhibition centre and a 10-minute walk from the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/A8F2/index.en.shtml",
+     "title": "Accor: ibis Styles Genève Palexpo Aéroport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.hotel-ibis-budget-palexpo",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "ibis budget Genève Palexpo Aéroport, Route Francois Peyrot 28, is a one-star hotel with two room types of 11 m², described as in front of the Palexpo exhibition centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/A8F3/index.en.shtml",
+     "title": "Accor: ibis budget Genève Palexpo Aéroport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.hotel-ibis-budget-airport",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "ibis budget Genève Aéroport, Avenue Louis-Casai 26, lists Palexpo at 2 km, bus no. 10 to the airport from a stop about 100 m away, and a 22-minute walk to the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/5653/index.en.shtml",
+     "title": "Accor: ibis budget Genève Aéroport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.geneva.hotel-beau-rivage",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Beau-Rivage, 13 Quai du Mont-Blanc, shows \"Since 1865\" on its site and lists Rivage Café and the Le Chat-Botté restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.beau-rivage.com/en/geneva.html",
+     "title": "Beau-Rivage Genève",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-watches-and-wonders-geneva.html"
+   ]
+  },
+  {
+   "id": "ch.basel.fasnacht-2027-dates",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "Basler Fasnacht 2027 runs 15 to 17 February 2027, starting at 04:00, per the Fasnachts-Comité calendar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/kalender",
+     "title": "Fasnachts-Comité: Kalender",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.fasnachts-comite.ch/",
+     "title": "Fasnachts-Comité: home",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.fasnacht-drummeli-2027",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "The Drummeli 2027 runs 31 January to 6 February 2027 in the Event Halle of Messe Basel.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/",
+     "title": "Fasnachts-Comité: home",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.fasnacht-bummelsonntag-2027",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "The committee calendar lists Bummelsonntag on 21 February, 28 February and 7 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/kalender",
+     "title": "Fasnachts-Comité: Kalender",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.fasnacht-cortege",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "The Cortège takes place on Monday and Wednesday afternoon with around 11,000 participants in costume and mask.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/besuchende/wissenswertes",
+     "title": "Fasnachts-Comité: Wissenswertes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.morgestraich-rules",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "The committee's Morgestraich rules: darkness first, no flash photography, arrive early because it is crowded at four o'clock.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/besuchende/",
+     "title": "Fasnachts-Comité: Besuchende",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.plakette-prices",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "The Fasnacht Plakette is sold as Kupfer CHF 10, Silber CHF 20, Gold CHF 50 and Bijou CHF 100.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/basler-fasnacht/plakette",
+     "title": "Fasnachts-Comité: Plakette",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.unesco-fasnacht",
+   "place": "Switzerland",
+   "topic": "history",
+   "claim": "The committee says Basler Fasnacht is the largest in Switzerland and has belonged to the UNESCO world cultural heritage since 2017.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fasnachts-comite.ch/basler-fasnacht/",
+     "title": "Fasnachts-Comité: Basler Fasnacht",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.gasttaxe",
+   "place": "Switzerland",
+   "topic": "tax",
+   "claim": "Basel-Stadt charges a Gasttaxe of CHF 4.20 per person per night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bs.ch/wsu/awa/standort-und-tourismusfoerderung/tourismusfoerderung-gasttaxe",
+     "title": "Kanton Basel-Stadt: Gasttaxe & BaselCard",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.gasttaxe-exemptions",
+   "place": "Switzerland",
+   "topic": "tax",
+   "claim": "Children under 12 and guests resident in Basel-Stadt do not pay the Gasttaxe.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bs.ch/wsu/awa/standort-und-tourismusfoerderung/tourismusfoerderung-gasttaxe",
+     "title": "Kanton Basel-Stadt: Gasttaxe & BaselCard",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.baselcard",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "The Gasttaxe finances the BaselCard, which lets guests use public transport in Basel and the region free of charge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bs.ch/wsu/awa/standort-und-tourismusfoerderung/tourismusfoerderung-gasttaxe",
+     "title": "Kanton Basel-Stadt: Gasttaxe & BaselCard",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.euroairport-bus-50",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "EuroAirport Bus 50 (BVB) runs direct to Basel SBB every 7 to 10 minutes from 04:30 to midnight, approx. 20 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.euroairport.com/en/transport",
+     "title": "EuroAirport: Transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.bvb-fasnacht-2026",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "BVB's 2026 Fasnacht advice from Messeplatz named Tramlinie 1 via Dreirosenbrücke and Tramlinien 6, 8 or 14 via Wettsteinplatz.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bvb.ch/wp-content/bvb/dokumente/fahrplaene/fasnacht/2026/BVB_Fasnacht_Empfehlungen_Messeplatz.pdf",
+     "title": "BVB: Mit Tram und Bus an die Fasnacht (2026)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-euler",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Hotel Euler Basel offers 66 individual rooms and has stood opposite the SBB central station since a family tradition from 1867.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hoteleuler.ch/en/",
+     "title": "Hotel Euler Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-schweizerhof",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Hotel Schweizerhof Basel opened in 1864 and has 89 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.schweizerhof-basel.ch/en/",
+     "title": "Hotel Schweizerhof Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-east-west",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "East West Hotel Basel has a total of 44 rooms at Rheingasse 8.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelbasel.ch/en/",
+     "title": "East West Hotel Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-maerthof",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Hotel Märthof Basel has 68 rooms and junior suites at Marktgasse 19.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-maerthof-basel.ch/en/sleep.html",
+     "title": "Hotel Märthof Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-spalentor",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Hotel Spalentor has 40 air conditioned rooms and gives guests a personal BaselCard on arrival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelspalentor.ch/",
+     "title": "Hotel Spalentor",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-city-inn",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "City Inn Basel is at Elisabethenanlage 5 with 30 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotel-central-basel.ch/",
+     "title": "City Inn Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-rheinfelderhof",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Hotel Rheinfelderhof is at Hammerstrasse 61 with 48 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rheinfelderhof.ch/en/",
+     "title": "Hotel Rheinfelderhof",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hostel-baselcard",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Basel Youth Hostel at Maja Sacher-Platz 10 lists the BaselCard as included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.youthhostel.ch/en/hostels/basel",
+     "title": "Basel Youth Hostel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-krafft",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Krafft Basel is at Rheingasse 12 on the Kleinbasel riverbank, with its page dating the house from 1873.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.krafftbasel.ch/",
+     "title": "Krafft Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-teufelhof",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "The Teufelhof Basel is at Leonhardsgraben 47-49 in two joined 18th-century town houses in the Old Town.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.teufelhof.com/en/",
+     "title": "The Teufelhof Basel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
+   ]
+  },
+  {
+   "id": "ch.basel.hotel-trois-rois",
+   "place": "Switzerland",
+   "topic": "hotel",
+   "claim": "Les Trois Rois is at Blumenrain 8 with a second building at Blumenrain 2.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lestroisrois.com/en/rooms-suites/",
+     "title": "Les Trois Rois",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html"
    ]
   },
   {
@@ -126976,13 +128261,19 @@
      "url": "https://dor.georgia.gov/node/59166",
      "title": "Georgia DOR: state hotel-motel fee FAQ",
      "kind": "official"
+    },
+    {
+     "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+     "title": "Georgia Department of Revenue, State Hotel-Motel FAQ",
+     "kind": "official"
     }
    ],
    "checked": "2026-11-04",
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-the-masters.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-the-masters.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
    ]
   },
   {
@@ -134785,6 +136076,2336 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-final-four-detroit.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.date-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Chicago St. Patrick's Day Parade Committee's website shows Saturday 13 March 2027 for the parade and the annual river dyeing, with start times listed as TBD.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://chicagostpatricksdayparade.org/",
+     "title": "Chicago St. Patrick's Day Parade Committee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.river-dyeing-wacker",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The committee lists the annual river dyeing as along Wacker Drive, carried forward by Plumbers Local 130, and says the green river marks the start of parade day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://chicagostpatricksdayparade.org/",
+     "title": "Chicago St. Patrick's Day Parade Committee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.route-columbus",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Choose Chicago describes the parade on Columbus Drive between Balbo Drive and Monroe Drive and the river dyeing best watched between State and Columbus; the page also carries a 14 March 2026 date, so its times are not 2027 times.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choosechicago.com/articles/holidays/st-patricks-day-chicago/",
+     "title": "Choose Chicago: St. Patrick's Day in Chicago",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-city-tid",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Chicago lists the Hotel Accommodations Tax at 4.5% of the gross rental charge and a 1.5% Tourism Improvement District transaction charge for licensed hotels of 100 rooms or more in listed downtown ZIP codes, effective 1 May 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/hotel_accommodationstax.html",
+     "title": "City of Chicago: Hotel Accommodations Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-hoot",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Illinois Department of Revenue lists the Hotel Operators' Occupation Tax at 6 percent of 94 percent of gross receipts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.illinois.gov/research/taxrates/excise.html",
+     "title": "Illinois Department of Revenue: Excise tax rates and fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-isfa",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Illinois Department of Revenue lists the Illinois Sports Facilities Authority hotel tax at 2 percent of 98 percent of gross receipts in the city of Chicago.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.illinois.gov/research/taxrates/excise.html",
+     "title": "Illinois Department of Revenue: Excise tax rates and fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-mpea",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Illinois Department of Revenue lists the Metropolitan Pier and Exposition Authority hotel tax at 2.5 percent of gross charges from hotel operators in the city of Chicago.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.illinois.gov/research/taxrates/excise.html",
+     "title": "Illinois Department of Revenue: Excise tax rates and fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-municipal",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Illinois Department of Revenue lists the Chicago Municipal Hotel Tax at 1 percent of 99 percent of gross receipts from hotel operators in the city of Chicago.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.illinois.gov/research/taxrates/excise.html",
+     "title": "Illinois Department of Revenue: Excise tax rates and fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-county",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Cook County's Hotel Accommodations Tax Regulation 2016-1 says the ordinance imposes a 1% tax on the use of any hotel accommodations in Cook County.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/service/hotel-accommodations-tax-regulation-2016-1-subject-definition-permanent-resident.pdf",
+     "title": "Cook County Department of Revenue: Regulation 2016-1",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.tax-combined",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Illinois Department of Revenue's general information letter ST 23-0028-GIL (30 August 2023, non-binding) says Chicago hotels are advised to collect a total tax rate of 17.4%, of which the Department administers 11.9% and Chicago 4.5%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/taxarchive/research/legal/letter-rulings/sales-tax/2023/st23-0028-gil.pdf",
+     "title": "Illinois Department of Revenue: ST 23-0028-GIL",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.transport-ohare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The CTA says the Blue Line serves O'Hare from the lower-level concourse linked to Terminals 1, 2 and 3, Terminal 5 is reached by a free airport shuttle train, the normal travel time to downtown is 40-45 minutes, and Blue Line trains run 24 hours a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.transitchicago.com/airports/",
+     "title": "Chicago Transit Authority: Trains to Chicago airports",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.transport-midway",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The CTA says all Orange Line trains from Midway go to the downtown Loop and the normal travel time to downtown is 20-25 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.transitchicago.com/airports/",
+     "title": "Chicago Transit Authority: Trains to Chicago airports",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.fare-cta",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "The CTA fare chart lists an 'L' train fare of $2.50, a bus fare of $2.25, a $3 single-trip Ventra ticket and a $5 'L' fare from O'Hare deducted on entry at O'Hare station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.transitchicago.com/fares/",
+     "title": "Chicago Transit Authority: Fare information",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.hotel-drake",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Drake Hotel's own site gives 140 East Walton Place, 'Since 1920' and direct access to Oak Street Beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thedrakehotel.com/",
+     "title": "The Drake Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.hotel-whitehall",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Whitehall Hotel's own site gives 105 E. Delaware Place and lists the Kirei restaurant, bar and Whitehall Lounge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thewhitehallhotel.com/",
+     "title": "The Whitehall Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.hotel-langham",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Langham, Chicago's own site says it resides in the last office building designed by Mies van der Rohe and lists a swimming pool and the Chuan Spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.langhamhotels.com/en/the-langham/chicago/",
+     "title": "The Langham, Chicago",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.chicago-stpatricks.hotel-ohio-house",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Ohio House Motel's own site gives 600 North LaSalle Drive, 'serving guests since 1960', high-speed internet in every room and a 04:00 PM check-in.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ohiohousemotel.com/",
+     "title": "Ohio House Motel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 2027 WM Phoenix Open is February 8-14, 2027 at TPC Scottsdale; the 72-hole PGA TOUR event runs Thursday, Feb. 11 to Sunday, Feb. 14.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/",
+     "title": "WM Phoenix Open: home page",
+     "kind": "official"
+    },
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-course",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The venue is the TPC Stadium Course at TPC Scottsdale, designed by Jay Morrish and Tom Weiskopf (1986), par 71, 7,261 yards.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-tickets",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Daily general admission is free on Monday and Tuesday, $75 on Wednesday, Thursday and Sunday and $125 on Friday and Saturday; children 15 and under are free with an adult.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-first-round",
+   "place": "United States",
+   "topic": "place",
+   "claim": "First-round play begins at 7:30 a.m. on Thursday, February 11, 2027, and the Annexus Pro-Am is Wednesday, February 10.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/event-schedule/",
+     "title": "WM Phoenix Open: event schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-free-days",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "Monday February 8 and Tuesday February 9 are practice days for PGA TOUR pros only, with all fans admitted free through Ford Free Days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "General public parking with shuttle access to the tournament gates is free; Lot A (WestWorld) shuttles run Mon-Sat 7 a.m.-11 p.m. and Sunday 7 a.m.-6:30 p.m.; Lot B is Salt River Fields; Lot C (WestWorld) is open Thursday-Sunday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-rideshare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Rideshare drop-off and pick-up for the tournament is at the Bell94 Sports Complex (Lot R).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-birds-nest",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Coors Light Birds Nest is across from the tournament entrance at the corner of 82nd St and Bell Road; the 2027 four-night series runs Feb. 10-13, with Calvin Harris on Saturday, Feb. 13.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/tournament-fact-sheet/",
+     "title": "WM Phoenix Open: tournament fact sheet",
+     "kind": "official"
+    },
+    {
+     "url": "https://wmphoenixopen.com/featured/calvin-harris-to-headline-saturday-night-of-2027-coors-light-birds-nest/",
+     "title": "WM Phoenix Open: Calvin Harris to headline the Birds Nest",
+     "kind": "official"
+    },
+    {
+     "url": "https://wmphoenixopen.com/",
+     "title": "WM Phoenix Open: home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.wm-phoenix-open-1937-club",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The tournament's spectator map lists a hospitality venue, the 1937 Club, curated by the Fairmont Scottsdale Princess.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://wmphoenixopen.com/spectator-info/",
+     "title": "WM Phoenix Open: spectator info",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Scottsdale charges a 5.0% transient lodging tax on stays of 29 days or less, plus a 1.7% city transaction privilege tax (from July 1, 2025).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.scottsdaleaz.gov/taxes",
+     "title": "City of Scottsdale: taxes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.lodging-total-rate",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The July 2026 Arizona lodging-rate compilation gives Scottsdale a total of 13.97% (5.0% city additional, 1.7% city, 1.77% county, 5.5% state).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://in.nau.edu/wp-content/uploads/sites/212/NAUBedTaxRatesAtoZJuly2026-1.pdf",
+     "title": "Northern Arizona University: transient lodging tax rates, July 2026 (compiled from state and city rates)",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.lodging-total-rate",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The July 2026 Arizona lodging-rate compilation gives Phoenix a total of 13.07% (3.0% city additional, 2.8% city, 1.77% county, 5.5% state).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://in.nau.edu/wp-content/uploads/sites/212/NAUBedTaxRatesAtoZJuly2026-1.pdf",
+     "title": "Northern Arizona University: transient lodging tax rates, July 2026 (compiled from state and city rates)",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.paradise-valley.lodging-total-rate",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The July 2026 Arizona lodging-rate compilation gives Paradise Valley a total of 13.17% (3.4% city additional, 2.5% city, 1.77% county, 5.5% state).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://in.nau.edu/wp-content/uploads/sites/212/NAUBedTaxRatesAtoZJuly2026-1.pdf",
+     "title": "Northern Arizona University: transient lodging tax rates, July 2026 (compiled from state and city rates)",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.sky-train",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The PHX Sky Train at Phoenix Sky Harbor is free to the public and operates 24 hours a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/",
+     "title": "Phoenix Sky Harbor: PHX Sky Train",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.valley-metro-rail-link",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The 44th Street PHX Sky Train station connects directly to Valley Metro Rail, which offers access into Phoenix, Tempe and Mesa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.skyharbor.com/ground-transportation/public-transportation/",
+     "title": "Phoenix Sky Harbor: public transportation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.trolley",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Scottsdale Trolley is free, runs on a 20-minute frequency, Monday to Friday 5:45 a.m. to 7:45 p.m.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.scottsdaleaz.gov/trolley",
+     "title": "City of Scottsdale: trolley",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.hotel-adeline",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Adeline, a Tribute Portfolio hotel at 5101 North Scottsdale Road, has 213 guestrooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hoteladeline.com/",
+     "title": "Hotel Adeline",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.hotel-valley-ho",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Valley Ho, 6850 East Main St in Old Town Scottsdale, has operated since 1956.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelvalleyho.com/",
+     "title": "Hotel Valley Ho",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.hotel-san-carlos",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel San Carlos, 202 N. Central Avenue, was built in 1928 and has 128 rooms and five signature suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelsancarlos.com/",
+     "title": "Hotel San Carlos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.sonesta-gainey-ranch",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sonesta Suites Scottsdale Gainey Ranch, 7300 E Gainey Suites Drive, is all-suite with a complimentary hot breakfast buffet.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sonesta.com/us/arizona/scottsdale/sonesta-suites-scottsdale-gainey-ranch",
+     "title": "Sonesta Suites Scottsdale Gainey Ranch",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.bw-thunderbird-suites",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Best Western Plus Scottsdale Thunderbird Suites, 7515 E Butherus Drive, lists free hot breakfast and free parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bestwestern.com/en_US/book/hotels-in-scottsdale/best-western-plus-scottsdale-thunderbird-suites/propertyCode.03156.html",
+     "title": "Best Western Plus Scottsdale Thunderbird Suites",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.royal-palms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Royal Palms Resort and Spa, 5200 E Camelback Rd, Phoenix, stands on nine acres.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.royalpalmsresortandspa.com/",
+     "title": "Royal Palms Resort and Spa",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.the-camby",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Camby is at 2401 E Camelback Rd, Phoenix.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thecamby.com/",
+     "title": "The Camby",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.arizona-biltmore",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Arizona Biltmore is at 2400 E. Missouri Ave, Phoenix, and its site lists seven pools.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.arizonabiltmore.com/",
+     "title": "Arizona Biltmore",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.scottsdale.the-phoenician",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Phoenician, A Luxury Collection Resort, Scottsdale, is at 6000 East Camelback Road.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thephoenician.com/",
+     "title": "The Phoenician",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.paradise-valley.mountain-shadows",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Mountain Shadows Resort is at 5445 E. Lincoln Dr., Paradise Valley, AZ 85253.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mountainshadows.com/",
+     "title": "Mountain Shadows Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.phoenix.palomar",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Kimpton Hotel Palomar Phoenix is at 2 East Jefferson Street, Phoenix.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kimptonhotels.com/hotel-palomar-phoenix",
+     "title": "Kimpton Hotel Palomar Phoenix",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-wm-phoenix-open.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel-motel-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The City of Savannah's hotel/motel tax rate is eight percent of taxable charges for lodging within the city.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://agenda.savannahga.gov/content/files/article-e-hotel-motel-tax_1.pdf",
+     "title": "City of Savannah, Article E Hotel/Motel Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.hotel-motel-fee.extended-stay",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Georgia hotel-motel fee is no longer collected from the 31st day of continuous occupancy; an extended stay is 31 or more consecutive days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+     "title": "Georgia Department of Revenue, State Hotel-Motel FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.hotel-motel-fee.rule",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Georgia DOR Rule 560-13-2-.01 requires all innkeepers in Georgia to collect the $5.00 per night State Hotel-Motel Fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.georgia.gov/state-hotel-motel-faq",
+     "title": "Georgia Department of Revenue, State Hotel-Motel FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.parade.date",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Savannah St. Patrick's Day Parade Committee says its celebration of the Feast of Saint Patrick is on 17 March; 17 March 2027 is a Wednesday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.savannahsaintpatricksday.com/",
+     "title": "Savannah St. Patrick's Day Parade Committee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.parade.since-1824",
+   "place": "United States",
+   "topic": "history",
+   "claim": "The parade committee's page says Savannah's community has celebrated the Feast of Saint Patrick since 1824.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.savannahsaintpatricksday.com/",
+     "title": "Savannah St. Patrick's Day Parade Committee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.parade.mass",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The committee's page describes a morning Mass at the Basilica Cathedral of Saint John the Baptist on 17 March, without naming a year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.savannahsaintpatricksday.com/",
+     "title": "Savannah St. Patrick's Day Parade Committee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.visit-savannah.2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Visit Savannah's St. Patrick's Day page says to check back for 2027 updates and gave no route or time when read.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://visitsavannah.com/article/st-patricks-day-savannah",
+     "title": "Visit Savannah, St. Patrick's Day in Savannah",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.airport.taxi-fare",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "The airport says a one-way taxi fare between Savannah/Hilton Head International Airport and downtown Savannah should be less than $30, depending on location.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hiltonheadinternationalairport.com/savannah-hilton-head-airport-transfers/",
+     "title": "Savannah/Hilton Head International Airport transfers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.airport.gtc",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Airport rental cars, taxis, rideshares, shuttles and buses are available at the Ground Transportation Center.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hiltonheadinternationalairport.com/savannah-hilton-head-airport-transfers/",
+     "title": "Savannah/Hilton Head International Airport transfers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.airport.rideshare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Rideshares pick up and drop off at a designated area in front of the terminal building.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hiltonheadinternationalairport.com/savannah-hilton-head-airport-transfers/",
+     "title": "Savannah/Hilton Head International Airport transfers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.marshall-house",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Marshall House lists 3 suites and 65 guest rooms at 123 East Broughton Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marshallhouse.com/",
+     "title": "The Marshall House",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.foley-house",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Foley House Inn is a 19-guestroom historic inn at 14 West Hull Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://foleyinn.com/",
+     "title": "Foley House Inn",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.desoto",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The DeSoto Savannah is at 15 East Liberty Street and has a rooftop pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thedesotosavannah.com/",
+     "title": "The DeSoto Savannah",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.hotel-bardo",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Bardo Savannah is at 700 Drayton Street with an outdoor pool, spa and cooking school.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.staybardo.com/",
+     "title": "Hotel Bardo Savannah",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.thunderbird",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Thunderbird Inn is at 611 West Oglethorpe Avenue.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thethunderbirdinn.com/",
+     "title": "The Thunderbird Inn",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.planters-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Planters Inn's rooms page says guest rooms are not pet-friendly.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.plantersinnsavannah.com/hotel-rooms-savannah-georgia",
+     "title": "Planters Inn rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.ga.savannah.hotel.perry-lane",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Perry Lane Hotel describes 167 guest rooms including 12 suites at 256 East Perry Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.perrylanehotel.com/our-hotel",
+     "title": "Perry Lane Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-savannah-st-patricks-day.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.daytona-500-2027-date",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 69th running of the Daytona 500 takes place on Sunday 21 February 2027 at Daytona International Speedway.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2025/10/22/daytona-international-speedway-announces-2027-daytona-500-date/",
+     "title": "Daytona International Speedway Announces 2027 DAYTONA 500 Date",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.speedweeks-2027-span",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Speedweeks Presented by AdventHealth 2027 runs from Saturday 13 February through the Daytona 500 on Sunday 21 February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2026/08/04/the-clash-preseason-nascar-cup-series-race-returns-to-world-center-of-racing-for-2027/",
+     "title": "The Clash returns to Daytona for 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.clash-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Wheatley Vodka Clash opens 2027 Speedweeks on Saturday 13 February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2026/08/04/the-clash-preseason-nascar-cup-series-race-returns-to-world-center-of-racing-for-2027/",
+     "title": "The Clash returns to Daytona for 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.qualifying-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Daytona 500 qualifying is on Wednesday 17 February 2027, and the Duel at Daytona on Thursday 18 February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2026/08/04/the-clash-preseason-nascar-cup-series-race-returns-to-world-center-of-racing-for-2027/",
+     "title": "The Clash returns to Daytona for 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.truck-series-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NASCAR CRAFTSMAN Truck Series race is on Friday 19 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2026/08/04/the-clash-preseason-nascar-cup-series-race-returns-to-world-center-of-racing-for-2027/",
+     "title": "The Clash returns to Daytona for 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.saturday-20-feb-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NASCAR O'Reilly Auto Parts Series and ARCA Menards Series races are on Saturday 20 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2026/08/04/the-clash-preseason-nascar-cup-series-race-returns-to-world-center-of-racing-for-2027/",
+     "title": "The Clash returns to Daytona for 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.full-throttle-festival-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "A Full Throttle Festival is scheduled at the Ocean Center Convention Center on Saturday 20 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/2026/08/04/the-clash-preseason-nascar-cup-series-race-returns-to-world-center-of-racing-for-2027/",
+     "title": "The Clash returns to Daytona for 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.reserved-seat-rule",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Speedway's Daytona 500 page says all guests, regardless of age, are required to have a reserved seat.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/events/daytona-500/",
+     "title": "2027 Daytona 500",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.rideshare-lot-1",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Official rideshare pick-up and drop-off is near Lot 1, off the frontage street near Cracker Barrel on International Speedway Blvd (eastbound).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/directions-and-parking/",
+     "title": "Directions and parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.parking-paid-lots",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Paid parking is in Lots 1, 4, 3 and 8, with advance purchase for select events and day-of parking until full; availability and pricing vary by event.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/directions-and-parking/",
+     "title": "Directions and parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.parking-lot-7-shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Lots 7 and 8 are listed as free options, with shuttles to ONE DAYTONA from Lot 7 at Clyde Morris and Jimmy Ann Drive.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/directions-and-parking/",
+     "title": "Directions and parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.bus-parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Bus parking is in Lot 1, first come first served; when full, buses are redirected to Lot 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.daytonainternationalspeedway.com/directions-and-parking/",
+     "title": "Directions and parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.volusia.tdt-12-5",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Volusia County: an operator is responsible for collecting a total of 12.5% tax on lodging, of which 6% goes to the county and 6.5% to the Florida Department of Revenue.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.volusia.org/_deleted/revenue-services-old/tourist-and-convention-development-tax/frequently-asked-questions.stml",
+     "title": "Volusia County TCDT frequently asked questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.volusia.tdt-6-month",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Volusia County's tourist and convention development tax applies to rentals of living quarters for a term of 6 months or less.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.volusia.org/services/financial-and-administrative-services/revenue-services/tourist-and-convention-development-tax/",
+     "title": "Tourist and Convention Development Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.volusia.tdt-6pct-county",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "6% of the 12.5% collected on Volusia lodging is remitted to the County of Volusia Tourist Development Treasury & Billing office.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.volusia.org/_deleted/revenue-services-old/tourist-and-convention-development-tax/frequently-asked-questions.stml",
+     "title": "Volusia County TCDT frequently asked questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.the-daytona-autograph-location",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Daytona, Autograph Collection is described by Marriott as a sophisticated hotel across from Daytona Speedway, with complimentary on-site parking and a minimum check-in age of 21.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/dabak-the-daytona-autograph-collection/overview/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.hampton-speedway-location",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn Daytona Speedway-Airport, 1715 W International Speedway Blvd, is across from Daytona International Speedway and offers a free airport shuttle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabvlhx-hampton-daytona-speedway-airport/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.hampton-speedway-parking",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn Daytona Speedway-Airport lists on-site self-parking at $5.00 per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabvlhx-hampton-daytona-speedway-airport/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.home2-speedway-location",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Home2 Suites by Hilton Daytona Beach Speedway calls itself the closest hotel to Daytona International Speedway and puts the airport two miles away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabgght-home2-suites-daytona-beach-speedway/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.home2-speedway-parking",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Home2 Suites Daytona Beach Speedway lists self-parking at $5.00 per day, one parking space per room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabgght-home2-suites-daytona-beach-speedway/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.hgi-airport-location",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Daytona Beach Airport says it is next door to Daytona International Speedway and a 10-minute drive from the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabahgi-hilton-garden-inn-daytona-beach-airport/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.hgi-airport-parking",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Daytona Beach Airport lists on-site self-parking at $5.00 per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabahgi-hilton-garden-inn-daytona-beach-airport/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.ormond.hampton-i95-location",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn Daytona/Ormond Beach, 155 Interchange Boulevard, says it is eight miles from Daytona Beach International Airport and the International Speedway and offers free parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabobhx-hampton-daytona-ormond-beach/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.hard-rock-rooms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hard Rock Hotel Daytona Beach, 918 N Atlantic Ave, describes a 200-room hotel with an oceanfront pool and Sessions Restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotel.hardrock.com/daytona-beach/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.holiday-inn-ocean",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Holiday Inn & Suites Daytona Beach on the Ocean, 930 North Atlantic Avenue, calls itself the closest IHG hotel to the Boardwalk and downtown, lists parking at 15 USD per day and a minimum check-in age of 21.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/daytona-beach/dabfl/hoteldetail",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.aku-tiki-rooms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Best Western Aku Tiki Inn, 2225 S Atlantic Avenue, lists 132 guest rooms directly on the Atlantic Ocean and an oversized heated outdoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bestwestern.com/en_US/book/hotels-in-daytona-beach/best-western-aku-tiki-inn/propertyCode.10038.html",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.daytona.hampton-shores-location",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn Daytona Shores-Oceanfront, 3135 South Atlantic Avenue, puts the Ocean Center about five miles away and the Speedway less than 20 minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabflhx-hampton-daytona-shores-oceanfront/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.ormond.home2-oceanfront-parking",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Home2 Suites by Hilton Ormond Beach Oceanfront, 711 S. Atlantic Ave., is an all-suite beachfront hotel with self-parking at $15.00 per day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabhtht-home2-suites-ormond-beach-oceanfront/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.ormond.spark-speedway-drive",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Spark by Hilton Ormond Beach Oceanfront, 205 South Atlantic Avenue, says Daytona International Speedway is a 20-minute drive away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabotpe-spark-ormond-beach-oceanfront/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.fl.nsb.hampton-flagler",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn New Smyrna Beach, 214 Flagler Avenue, is two blocks from the beach and boardwalk, and its page says Dixie Highway is a mile away, taking you to Daytona Beach in 30 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/dabnshx-hampton-new-smyrna-beach/",
+     "title": "Hotel official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.sales-tax-total",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Town of Vail's published combined sales tax is 9.4% (state 2.9, Eagle County 1.0, county transportation 0.5, RTA 0.5, town 4.5), effective 1 January 2023 on the town's page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/finance/sales-tax",
+     "title": "Town of Vail: Sales Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.lodging-tax-marketing-district",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Vail Local Marketing District lodging tax is 1.4%, charged in addition to the 9.4% sales tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/finance/sales-tax",
+     "title": "Town of Vail: Sales Tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.vail.gov/government/departments/finance/lodging-tax",
+     "title": "Town of Vail: Lodging Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.town-rate-45",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Town of Vail's own sales tax rate is 4.5%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/finance/sales-tax",
+     "title": "Town of Vail: Sales Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.state-rate-29",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Colorado's state sales tax component on Vail's rate table is 2.9%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/finance/sales-tax",
+     "title": "Town of Vail: Sales Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.lodging-tax-history",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The 1.4% lodging tax was established by a general election on 2 November 1999, collections starting 1 January 2000; proceeds fund events, business recruitment and tourism promotion.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/finance/lodging-tax",
+     "title": "Town of Vail: Lodging Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.free-bus",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Town of Vail Transit Department provides free year-round bus service throughout Vail.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/transportation-services/bus-information",
+     "title": "Town of Vail: Bus Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.bus-winter-schedule",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The town's winter bus schedule operates 7 December through mid-April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/transportation-services/bus-information",
+     "title": "Town of Vail: Bus Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.core-transit",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Town of Vail describes Core Transit as regional bus service to Vail, with free or modest fares.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vail.gov/government/departments/transportation-services/bus-information",
+     "title": "Town of Vail: Bus Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.ege-shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Epic Mountain Express lists the shared shuttle from Eagle County Airport to Vail at around 50 minutes each way, with fares from $49 per person.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.epicmountainexpress.com/vail-shuttles",
+     "title": "Epic Mountain Express: Vail shuttles",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.den-shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Epic Mountain Express lists Denver International Airport to Vail at around 3 to 3.5 hours each way, with winter fares of $79 to $139 per person.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.epicmountainexpress.com/vail-shuttles",
+     "title": "Epic Mountain Express: Vail shuttles",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.mountain-opening-2026-27",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Vail Resorts' target opening date for Vail Mountain in 2026-27 is 13 November 2026, subject to change with weather and conditions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://news.vailresorts.com/2026-08-18-Is-Winter-About-to-Show-Off-Vail-Resorts-Announces-2026-27-Opening-Dates-as-Super-El-Nino-Builds-Anticipation-for-Great-Powder",
+     "title": "Vail Resorts: 2026-27 opening dates",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.vaildaily.com/news/vail-mountain-beaver-creek-announce-opening-day-dates-for-2026-2027-season/",
+     "title": "Vail Daily: opening day dates",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.beaver-creek-opening-2026-27",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Vail Resorts' target opening date for Beaver Creek in 2026-27 is 25 November 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://news.vailresorts.com/2026-08-18-Is-Winter-About-to-Show-Off-Vail-Resorts-Announces-2026-27-Opening-Dates-as-Super-El-Nino-Builds-Anticipation-for-Great-Powder",
+     "title": "Vail Resorts: 2026-27 opening dates",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.vaildaily.com/news/vail-mountain-beaver-creek-announce-opening-day-dates-for-2026-2027-season/",
+     "title": "Vail Daily: opening day dates",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.austria-haus",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Austria Haus Hotel, 242 East Meadow Drive, is a 25-room boutique hotel plus 18 private club condominium residences, in Vail Village near Gondola One.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.austriahaus.com/",
+     "title": "Austria Haus Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.sitzmark",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sitzmark Lodge, 183 Gore Creek Drive, has 36 rooms, a rooftop pool and private balconies in Vail Village, steps from Gondola One.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://sitzmarkvail.com/",
+     "title": "Sitzmark Vail",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.tivoli",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Tivoli Lodge, 386 Hanson Ranch Road, has 65 rooms and suites and is within one block of Gondola One.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tivolilodge.com/",
+     "title": "Tivoli Lodge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.antlers",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Antlers at Vail, 680 Lionshead Place, has eighty-seven condominiums, about 150 yards from the Eagle Bahn Gondola.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.antlersvail.com/",
+     "title": "Antlers at Vail",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.lion-square",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Lion Square Lodge, 660 Lionshead Place, sits beside the Eagle Bahn Gondola and describes itself as ski-in, ski-out with rooms and condos.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lionsquarelodge.com/",
+     "title": "Lion Square Lodge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.evergreen",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Evergreen Lodge at Vail, 250 South Frontage Road West, is between Vail and Lionshead Villages with a complimentary town shuttle and an outdoor heated pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://evergreenvail.com/",
+     "title": "The Evergreen Lodge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.manor-vail",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Manor Vail Lodge offers studio to three-bedroom condominiums and penthouses within easy walking distance of Vail Village and Golden Peak Ski Area.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.manorvail.com/",
+     "title": "Manor Vail Lodge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.highline",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Highline Vail, a DoubleTree by Hilton, 2211 North Frontage Road West, runs a door-to-lift shuttle and offers a heated pool and hot tub.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://highlinevail.com/amenities-overview/",
+     "title": "Highline Vail amenities",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.racquet-club",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Vail Racquet Club Mountain Resort, 4695 Vail Racquet Club Drive, is in East Vail on 22 acres with condos and a heated year-round pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://vailracquetclub.com/",
+     "title": "Vail Racquet Club Mountain Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.christie-lodge",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Christie Lodge, 47 East Beaver Creek Boulevard, Avon, has a free Town of Avon shuttle running 6:30am to 10:00pm daily.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.christielodge.com/",
+     "title": "The Christie Lodge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.creekside",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Creekside at Beaver Creek, 1156 Village Road, Avon, offers two- to four-bedroom residences with a ski-in, ski-out location within Beaver Creek Village.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://creeksidebeavercreek.com/",
+     "title": "Creekside at Beaver Creek",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
+   ]
+  },
+  {
+   "id": "us.co.vail.sonnenalp",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sonnenalp Vail is at 20 Vail Road in Vail Village, with a spa, indoor and outdoor pools and a fitness centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sonnenalp.com/vail/",
+     "title": "Sonnenalp Vail",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-09",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-vail.html"
    ]
   },
   {

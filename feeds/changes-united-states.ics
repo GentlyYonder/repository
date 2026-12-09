@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:3ea0099d2cd2d6d1@gentlyyonder.com
-DTSTAMP:20261209T130751Z
+DTSTAMP:20261209T143540Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hawaii: Transient accommodations tax rises from 10.25% to 11%
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48a9d440cca59718@gentlyyonder.com
-DTSTAMP:20261209T130751Z
+DTSTAMP:20261209T143540Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Boulder: Boulder accommodations total 12.835% (7.50% city\, 2.90% s
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:486d44ef10072cc6@gentlyyonder.com
-DTSTAMP:20261209T130751Z
+DTSTAMP:20261209T143540Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District charge at hotels of 10
@@ -59,8 +59,25 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8a368e98ad74839e@gentlyyonder.com
+DTSTAMP:20261209T143540Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Chicago: A 1.5% Tourism Improvement District transaction charge app
+ lies to Chicago hotels of 100 rooms or more in listed downtown ZIP codes\,
+  on top of the 4.5% city tax.
+DESCRIPTION:The City of Chicago lists the Hotel Accommodations Tax at 4.5% 
+ of the gross rental charge and a 1.5% Tourism Improvement District transac
+ tion charge for licensed hotels of 100 rooms or more in listed downtown ZI
+ P codes\, effective 1 May 2026.\n\nOfficial source: https://www.chicago.go
+ v/city/en/depts/fin/supp_info/revenue/tax_list/hotel_accommodationstax.htm
+ l\nLast checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:145d74656aae4c81@gentlyyonder.com
-DTSTAMP:20261209T130751Z
+DTSTAMP:20261209T143540Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Tulsa: Tulsa proposes lifting its hotel tax from 5% to 9.9% from 20
@@ -75,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30cf4f6dd854d7fc@gentlyyonder.com
-DTSTAMP:20261209T130751Z
+DTSTAMP:20261209T143540Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Boulder: The Sundance Film Festival is held in Boulder\, Colorado\,
@@ -90,8 +107,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:76b1b94c8a0386ac@gentlyyonder.com
+DTSTAMP:20261209T143540Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Savannah: The parade committee holds the celebration on 17 March\, 
+ a Wednesday in 2027\; no 2027 route or time published.
+DESCRIPTION:The Savannah St. Patrick's Day Parade Committee says its celebr
+ ation of the Feast of Saint Patrick is on 17 March\; 17 March 2027 is a We
+ dnesday.\n\nOfficial source: https://www.savannahsaintpatricksday.com/\nLa
+ st checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:de7dd4f5c7dd6f10@gentlyyonder.com
-DTSTAMP:20261209T130751Z
+DTSTAMP:20261209T143540Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Washington\, DC: The 15.95% DC hotel sales tax rate is extended thr
