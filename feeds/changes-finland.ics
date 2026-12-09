@@ -8,4 +8,36 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Finl
  and that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bee2ee54089d5021@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Helsinki: Finland's VAT on accommodation is 13.5% from 1 January 20
+ 26\, down from 14%.
+DESCRIPTION:Finland's reduced VAT rate of 13.5% covers accommodation (hotel
+ s\, motels\, hostels\, farm stays\, camping sites\, cottage rental)\; it i
+ s included in quoted room prices and was 14% in 2025.\n\nOfficial source: 
+ https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/r
+ ates-of-vat/\nLast checked: 2026-12-10\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ae2f2603aec1666@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Helsinki: HSL's adult AB single ticket (app or HSL card) rises from
+  EUR 3.30 to EUR 3.35 from 1 January 2027.
+DESCRIPTION:HSL's board approved a 1.8% average fare increase for 2027: the
+  adult AB single bought in the HSL app or with an HSL card rises from EUR 
+ 3.30 to EUR 3.35 from 1 January 2027.\n\nOfficial source: https://www.hels
+ inkitimes.com/finland/finland-news/domestic/29430-hsl-approves-1-8-fare-in
+ crease-for-2027.html\nLast checked: 2026-12-10\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

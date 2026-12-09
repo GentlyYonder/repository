@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6f11b44db66dfc15@gentlyyonder.com
-DTSTAMP:20261209T192734Z
+DTSTAMP:20261209T225110Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Brussels: The regional tax on tourist accommodation rose to EUR 5 p
@@ -21,6 +21,36 @@ DESCRIPTION:From 1 January 2026 the Brussels-Capital Region's tax on touris
  n\nOfficial source: https://be.brussels/en/taxes-finances/tax-tourist-acco
  mmodation-establishments-higher-rates-1-january-2026\nLast checked: 2026-1
  2-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58936d4e15d434d3@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Bruges: Bruges's holiday-rental tax rises from €3.75 to €5 per 
+ person per night for 2028 to 2031 (not hotels).
+DESCRIPTION:For holiday rentals\, a council regulation of 26 November 2025 
+ sets €3.75 per person per night for 2026 and 2027 and €5 for 2028 to 2
+ 031.\n\nOfficial source: https://www.brugge.be/stad-bestuur/belastingen/aa
+ ngifteplicht\nLast checked: 2026-12-09\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5b7cf454371a8585@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Bruges: VRT reported on 24 November 2026 that Bruges's per-night ta
+ x rises from €3.75 to €6.72 by 2029\; no council text found.
+DESCRIPTION:VRT reported on 24 November 2026 that the tax per tourist per n
+ ight\, now €3.75\, rises to €6.72 by 2029\; not confirmed in a council
+  text we could read.\n\nOfficial source: https://www.vrt.be/vrtnws/nl/2026
+ /11/24/oppositie-brugge-en-logiessector-niet-te-spreken-over-besparinge/\n
+ Last checked: 2026-12-09\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

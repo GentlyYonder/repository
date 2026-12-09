@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-10).",
- "count": 71,
+ "count": 76,
  "changes": [
   {
    "date": "2027-01-01",
@@ -190,6 +190,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Finland",
+   "place": "Helsinki",
+   "kind": "Transport fare",
+   "status": "scheduled",
+   "change": "HSL's adult AB single ticket (app or HSL card) rises from EUR 3.30 to EUR 3.35 from 1 January 2027.",
+   "claim": "HSL's board approved a 1.8% average fare increase for 2027: the adult AB single bought in the HSL app or with an HSL card rises from EUR 3.30 to EUR 3.35 from 1 January 2027.",
+   "source": "https://www.helsinkitimes.com/finland/finland-news/domestic/29430-hsl-approves-1-8-fare-increase-for-2027.html",
+   "source_kind": "news",
+   "checked": "2026-12-10",
+   "fact": "fi.helsinki.hsl-ab-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Japan",
    "place": "Taito Ward",
    "kind": "Short-term rental rule",
@@ -330,6 +344,34 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Vietnam",
+   "place": "Vietnam",
+   "kind": "VAT",
+   "status": "scheduled",
+   "change": "Vietnam's 2% VAT cut (8% instead of 10% on many goods and services) is set to end on 31 December 2026, and rates revert on 1 January 2027 if no extension is provided.",
+   "claim": "Under Resolution 204/2025/QH15 the National Assembly reduces the VAT rate by 2% (to 8%) for listed goods and services, applying only through 31 December 2026; from 1 January 2027, if no extension is provided, they revert to the rates in the VAT law. Whether hotel rooms are covered is not stated in the reports read.",
+   "source": "https://english.luatvietnam.vn/legal-news/2-tax-reduction-policies-expire-on-january-1-2027-4729-116649-article.html",
+   "source_kind": "official",
+   "checked": "2026-12-10",
+   "fact": "vn.vat-8pct-to-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Vietnam",
+   "place": "Phu Quoc",
+   "kind": "Hotel check-in time",
+   "status": "scheduled",
+   "change": "Famiana Resort & Spa moves its check-in time from 14:00 to 15:00 from 1 January 2027.",
+   "claim": "Famiana Resort & Spa, in Cua Lap Duong To Quarter, announces a new check-in time of 15:00 (previously 14:00) effective 1 January 2027, and lists Beachfront Villa and Garden Villa room types.",
+   "source": "https://www.famianaresort.com",
+   "source_kind": "operator",
+   "checked": "2026-12-10",
+   "fact": "vn.phuquoc.hotel.famiana"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Portugal",
    "place": "Funchal",
    "kind": "Tourist or accommodation tax",
@@ -368,6 +410,34 @@
    "source_kind": "operator",
    "checked": "2026-12-10",
    "fact": "za.tandatula.levy"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Machu Picchu",
+   "kind": "Entry fee",
+   "status": "scheduled",
+   "change": "Foreign adult regular-route ticket rises from S/152 to S/163.",
+   "claim": "From 1 January 2027 a foreign adult's regular-route Machu Picchu ticket rises from S/152 to S/163, per state radio.",
+   "source": "https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-tarifas-aumentaran-desde-el-1-de-enero-del-2027",
+   "source_kind": "news",
+   "checked": "2026-12-10",
+   "fact": "pe.machu-picchu.fare-2027-regular"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Machu Picchu",
+   "kind": "Entry fee",
+   "status": "scheduled",
+   "change": "Foreign adult mountain-circuit ticket rises from S/200 to S/221.",
+   "claim": "From 1 January 2027 a foreign adult's ticket for circuits including a mountain rises from S/200 to S/221, per state radio.",
+   "source": "https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-tarifas-aumentaran-desde-el-1-de-enero-del-2027",
+   "source_kind": "news",
+   "checked": "2026-12-10",
+   "fact": "pe.machu-picchu.fare-2027-mountain"
   },
   {
    "date": "2027-01-01",

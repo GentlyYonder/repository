@@ -8,4 +8,18 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for New
  Zealand that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5d3087ab8178bd06@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:Rotorua: Baybus adult fare within Rotorua rose to $2.60 with a Bee 
+ Card and $3.20 cash from 20 July 2026.
+DESCRIPTION:Baybus adult fares from 20 July 2026: $2.60 within Rotorua on a
+  Bee Card\, $3.20 cash.\n\nOfficial source: https://www.baybus.co.nz/news/
+ new-bus-fares-july-2026\nLast checked: 2026-12-10\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

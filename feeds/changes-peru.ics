@@ -8,4 +8,50 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Peru
   that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0d02b73cb5054768@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Machu Picchu: Ministry of Culture starts continuous sale of 2027 Ma
+ chu Picchu and Inca Trail tickets\, up to 365 days ahead.
+DESCRIPTION:From 15 December 2026 the Ministry of Culture starts selling 20
+ 27 Machu Picchu and Inca Trail tickets in a continuous system\, up to 365 
+ calendar days ahead.\n\nOfficial source: https://www.gob.pe/institucion/cu
+ ltura/noticias/1484987-ministerio-de-cultura-anuncia-nuevo-sistema-de-vent
+ a-de-boletos-a-machupicchu-con-hasta-un-ano-de-anticipacion\nLast checked:
+  2026-12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd18ca69392bced5@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: Foreign adult regular-route ticket rises from S/152 t
+ o S/163.
+DESCRIPTION:From 1 January 2027 a foreign adult's regular-route Machu Picch
+ u ticket rises from S/152 to S/163\, per state radio.\n\nOfficial source: 
+ https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-tarifas-
+ aumentaran-desde-el-1-de-enero-del-2027\nLast checked: 2026-12-10\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20f899a2f68d1842@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: Foreign adult mountain-circuit ticket rises from S/20
+ 0 to S/221.
+DESCRIPTION:From 1 January 2027 a foreign adult's ticket for circuits inclu
+ ding a mountain rises from S/200 to S/221\, per state radio.\n\nOfficial s
+ ource: https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-t
+ arifas-aumentaran-desde-el-1-de-enero-del-2027\nLast checked: 2026-12-10\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

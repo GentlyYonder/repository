@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ad88e663e3dc88b9@gentlyyonder.com
-DTSTAMP:20261209T192734Z
+DTSTAMP:20261209T225110Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Vietnam: The reduced 8% VAT rate on most goods and services runs un
@@ -24,6 +24,40 @@ DESCRIPTION:Vietnam's VAT is normally 10%\; under Resolution 204/2025/QH15
  eadable.\n\nOfficial source: https://en.vietnamplus.vn/2-vat-reduction-ext
  ends-to-end-of-2026-post321798.vnp\nLast checked: 2026-10-17\nConfirm with
   the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38b68e3806c0d7ef@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Vietnam: Vietnam's 2% VAT cut (8% instead of 10% on many goods and 
+ services) is set to end on 31 December 2026\, and rates revert on 1 Januar
+ y 2027 if no extension is provided.
+DESCRIPTION:Under Resolution 204/2025/QH15 the National Assembly reduces th
+ e VAT rate by 2% (to 8%) for listed goods and services\, applying only thr
+ ough 31 December 2026\; from 1 January 2027\, if no extension is provided\
+ , they revert to the rates in the VAT law. Whether hotel rooms are covered
+  is not stated in the reports read.\n\nOfficial source: https://english.lu
+ atvietnam.vn/legal-news/2-tax-reduction-policies-expire-on-january-1-2027-
+ 4729-116649-article.html\nLast checked: 2026-12-10\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7627724bf2f392f@gentlyyonder.com
+DTSTAMP:20261209T225110Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Phu Quoc: Famiana Resort & Spa moves its check-in time from 14:00 t
+ o 15:00 from 1 January 2027.
+DESCRIPTION:Famiana Resort & Spa\, in Cua Lap Duong To Quarter\, announces 
+ a new check-in time of 15:00 (previously 14:00) effective 1 January 2027\,
+  and lists Beachfront Villa and Garden Villa room types.\n\nOfficial sourc
+ e: https://www.famianaresort.com\nLast checked: 2026-12-10\nConfirm with t
+ he source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
