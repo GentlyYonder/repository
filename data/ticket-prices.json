@@ -3,7 +3,7 @@
  "version": "2026-12-10",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 746,
+ "count": 749,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -9748,6 +9748,48 @@
    "slot": "",
    "checked": "2026-11-25",
    "link": "https://viator.tpx.lu/kkiRc5A1"
+  },
+  {
+   "attraction": "Uffizi",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-buy-uffizi-tickets.html",
+   "product": "Timed entry with audio guide",
+   "seller": "GetYourGuide",
+   "price": "€26.00",
+   "currency": "EUR",
+   "amount": 26.0,
+   "visit_date": "2027-01-12",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://getyourguide.tpx.lu/GhbZ2Wg1"
+  },
+  {
+   "attraction": "Uffizi",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-buy-uffizi-tickets.html",
+   "product": "Timed entry with audio guide",
+   "seller": "Tiqets",
+   "price": "€29.71",
+   "currency": "EUR",
+   "amount": 29.71,
+   "visit_date": "2027-01-12",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://tiqets.tpx.lu/U7XuxG1t"
+  },
+  {
+   "attraction": "Uffizi",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-buy-uffizi-tickets.html",
+   "product": "Entry with a host at the meeting point, no audio guide",
+   "seller": "Tiqets",
+   "price": "€36.00",
+   "currency": "EUR",
+   "amount": 36.0,
+   "visit_date": "2027-01-12",
+   "slot": "",
+   "checked": "2026-12-10",
+   "link": "https://tiqets.tpx.lu/U7XuxG1t"
   },
   {
    "attraction": "Universal Orlando",

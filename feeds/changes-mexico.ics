@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2d8faad5a534aa5e@gentlyyonder.com
-DTSTAMP:20261209T232453Z
+DTSTAMP:20261210T031941Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Puerto Vallarta: Jalisco's 2026 revenue law sets the state lodging 
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6773e3a5d8e5370e@gentlyyonder.com
-DTSTAMP:20261209T232453Z
+DTSTAMP:20261210T031941Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Nuevo Vallarta: Nayarit's 2026 revenue law sets the state lodging t
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5dcfb6a8557a1161@gentlyyonder.com
-DTSTAMP:20261209T232453Z
+DTSTAMP:20261210T031941Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:Tulum: Foreign visitors pay a unified 265 pesos at the archaeologic
@@ -55,6 +55,22 @@ DESCRIPTION:From 20 July 2026 a foreign visitor to the Tulum archaeological
  \; we did not find the decree text and do not print the split.)\n\nOfficia
  l source: https://inah.gob.mx/zonas/99-zona-arqueologica-de-tulum\nLast ch
  ecked: 2026-10-21\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:079ab61d87f4a71b@gentlyyonder.com
+DTSTAMP:20261210T031941Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Mexico: Last staged deadline (numbers ending in 9) to link mobile l
+ ines to a holder in Mexico.
+DESCRIPTION:The CRT's calendar by last digit of the number ended with 15 De
+ cember 2026 for numbers ending in 8 and 31 December 2026 for numbers endin
+ g in 9\; linking can be done earlier.\n\nOfficial source: https://www.gob.
+ mx/crt/prensa/mexico-supera-los-107-8-millones-de-lineas-celulares-vincula
+ das-gracias-a-la-participacion-ciudadana\nLast checked: 2026-12-10\nConfir
+ m with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
