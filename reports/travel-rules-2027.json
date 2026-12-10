@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-11).",
- "count": 77,
+ "count": 82,
  "changes": [
   {
    "date": "2027-01-01",
@@ -566,6 +566,34 @@
    "fact": "jp.okinawa.municipal-tax-2027"
   },
   {
+   "date": "2027-02-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Miyakojima",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Miyakojima City accommodation tax of 2% of the room-only price per person per night (city 1.2% plus prefecture 0.8%), capped at ¥2,000, starts on 1 February 2027.",
+   "claim": "Miyakojima City's accommodation tax starts on 1 February 2027: 2% of the room-only price per person per night (1.2% city plus 0.8% prefecture), capped at ¥2,000; room-only price rounded down to ¥1,000 and capped at ¥100,000; guests of hotels, ryokan, simple lodgings and registered minpaku pay it; exempt are school-activity stays, school sports and cultural tournaments and foreign ambassadors on duty; review planned around FY2029.",
+   "source": "https://www.city.miyakojima.lg.jp/soshiki/shityo/soumubu/zeimu/oshirase/2026-0310-2107-48.html",
+   "source_kind": "official",
+   "checked": "2026-12-11",
+   "fact": "jp.miyakojima.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-02-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Ishigaki",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Ishigaki City's accommodation tax of 2% of the room-only price, capped at ¥2,000 per person per night, starts.",
+   "claim": "Ishigaki City's accommodation tax (2.0%, capped at ¥2,000 per person per night) applies to stays from 1 February 2027; the city says it applies to every lodging in Okinawa Prefecture from that date.",
+   "source": "https://www.city.ishigaki.okinawa.jp/soshiki/kanko_bunka/ishigakicityaccommodationtax/11996.html",
+   "source_kind": "official",
+   "checked": "2026-12-11",
+   "fact": "jp.ishigaki.accommodation-tax-2027"
+  },
+  {
    "date": "2027-02-02",
    "when": null,
    "country": "Ireland",
@@ -816,6 +844,34 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "jp.tomakomai.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Nagasaki",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "From stays on 1 April 2027 Nagasaki City's accommodation tax is ¥100 under ¥6,000, ¥300 from ¥6,000 to under ¥20,000 per person per night.",
+   "claim": "From stays on 1 April 2027 Nagasaki City's accommodation tax changes to ¥100 per person per night for a room charge under ¥6,000, ¥300 from ¥6,000 to under ¥20,000.",
+   "source": "https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html",
+   "source_kind": "official",
+   "checked": "2026-12-07",
+   "fact": "jp.nagasaki.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Kurashiki",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Kurashiki's ¥200 per person per night accommodation tax was passed in August 2026 for enforcement in fiscal 2027 (from April 2027); exact start day not yet published.",
+   "claim": "Kurashiki City's council passed the accommodation tax ordinance at the August 2026 session, with preparations for enforcement in fiscal 2027 (April 2027 to March 2028); the start day is set by city rule and was not published on the pages we read.",
+   "source": "https://www.city.kurashiki.okayama.jp/kurashi/tax/1012518/1027546.html",
+   "source_kind": "official",
+   "checked": "2026-12-11",
+   "fact": "jp.kurashiki.accommodation-tax-2027"
   },
   {
    "date": "2027-04-01",
@@ -1082,6 +1138,20 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "jp.kitahiroshima.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-10-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Kamakura",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Kamakura plans a ¥300 per person per night accommodation tax from 1 October 2027, subject to ministerial consent.",
+   "claim": "Kamakura City Assembly passed the Kamakura accommodation tax ordinance by majority on 30 September 2026; the city's 8 June 2026 proposal was a flat ¥300 per person per night with the tax starting in October 2027.",
+   "source": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html",
+   "source_kind": "official",
+   "checked": "2026-12-07",
+   "fact": "jp.kamakura.accommodation-tax-2027"
   }
  ]
 }
