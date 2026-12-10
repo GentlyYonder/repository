@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-10).",
- "count": 76,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-11).",
+ "count": 77,
  "changes": [
   {
    "date": "2027-01-01",
@@ -1026,6 +1026,20 @@
    "source_kind": "official",
    "checked": "2026-12-04",
    "fact": "gb.west-dunbartonshire.visitor-levy-2027"
+  },
+  {
+   "date": "2027-08-01",
+   "when": null,
+   "country": "France",
+   "place": "Normandy",
+   "kind": "Site restoration",
+   "status": "in-force",
+   "change": "ABMC: Pointe du Hoc Ranger Monument under major restoration until mid-2027.",
+   "claim": "The Pointe du Hoc Ranger Monument is in a major restoration project lasting until mid-2027.",
+   "source": "https://www.abmc.gov/Pointe-du-Hoc",
+   "source_kind": "official",
+   "checked": "2026-12-11",
+   "fact": "fr.normandy.abmc.pointe-du-hoc-restoration"
   },
   {
    "date": "2027-09-30",
