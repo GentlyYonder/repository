@@ -3,7 +3,7 @@
  "version": "2026-12-11",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 10168,
+ "count": 10178,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -21942,9 +21942,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "cn.shanghai-disney.date-change",
@@ -51628,9 +51626,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-hong-kong-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "hk.disneyland.gyg-wed",
@@ -51648,9 +51644,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-hong-kong-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "hk.disneyland.viator-dated",
@@ -101719,6 +101713,196 @@
    "checked": "2026-12-11",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.chiyoda.str-amend-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Chiyoda ward amended its minpaku ordinance on 23 March 2026 (Ordinance No. 8 of 2026); the amendment takes effect on 1 July 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.chiyoda.lg.jp/documents/17404/jorei-2_1.pdf",
+     "title": "Chiyoda ward: minpaku ordinance (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Chiyoda",
+   "pages": []
+  },
+  {
+   "id": "jp.bunkyo.str-amend-2027",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Bunkyo ward is widening its minpaku restricted zone to the whole ward, with the change taking effect on 7 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.bunkyo.lg.jp/documents/3037/kaiseigaiyou2.pdf",
+     "title": "Bunkyo ward: outline of the minpaku ordinance revision (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Bunkyo",
+   "pages": []
+  },
+  {
+   "id": "jp.ota.str-amend-2021",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Ota ward amended its minpaku ordinance on 14 December 2021 (Ordinance No. 45), effective 1 January 2022.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.files/jorei20220101.pdf",
+     "title": "Ota ward: minpaku ordinance (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 365,
+   "note": "",
+   "city": "Ota",
+   "pages": []
+  },
+  {
+   "id": "jp.ota.str-process-pubcomment-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Ota ward held a public comment on draft amendments to its minpaku ordinance from 15 August to 4 September 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/minpaku/minpakujoreikaisei_kekka.html",
+     "title": "Ota ward: results of the public comment on the minpaku ordinance revision",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Ota",
+   "pages": []
+  },
+  {
+   "id": "jp.nakano.str-amend-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Nakano ward promulgated an amended minpaku ordinance on 29 October 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/kankyoueisei/ryokan-syukuhaku/kaisei_kangaekata_matome.html",
+     "title": "Nakano ward: minpaku ordinance revision",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Nakano",
+   "pages": []
+  },
+  {
+   "id": "jp.kita.minpaku-ordinance",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Kita ward's own minpaku ordinance (Kita Ward Ordinance No. 39) was promulgated on 7 October 2026 and takes effect on 7 November 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/008/990/r8zyuutakushukuhaku.zyourei.pdf",
+     "title": "Kita ward: minpaku ordinance (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Kita",
+   "pages": []
+  },
+  {
+   "id": "jp.itabashi.str-process-bill-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "A bill before Itabashi ward's assembly would fully revise its minpaku ordinance and make the whole ward a restricted area, taking effect on 1 April 2027 if passed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/066/964/r81126_gian_89.pdf",
+     "title": "Itabashi ward assembly: bill to revise the minpaku ordinance (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Itabashi",
+   "pages": []
+  },
+  {
+   "id": "jp.sumida.str-amend-2025",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Sumida ward's new minpaku ordinance (Ordinance No. 53 of 2025) was promulgated on 10 December 2025 and takes effect on 1 April 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/eisei/juutaku_syukuhaku/kunotorikumi/kiseikentou.files/07jourei53.pdf",
+     "title": "Sumida ward: minpaku ordinance (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 365,
+   "note": "",
+   "city": "Sumida",
+   "pages": []
+  },
+  {
+   "id": "jp.shibuya.str-amend-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Shibuya ward amended its minpaku ordinance (Shibuya Ward Ordinance No. 15), effective 1 July 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/7832ce30825e47ba94e88bb7b38c09d4/kouhou20260420.pdf",
+     "title": "Shibuya ward: minpaku ordinance amendment (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 365,
+   "note": "",
+   "city": "Shibuya",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.str-process-pubcomment-2026",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Kyoto City is collecting public comments from 24 November to 23 December 2026 on tightening its minpaku regulation, towards amendments of the related ordinances.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000360152.html",
+     "title": "Kyoto City: public comment on minpaku regulation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 30,
+   "note": "",
+   "city": "Kyoto",
    "pages": []
   },
   {
@@ -185210,9 +185394,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.orlando.universal.tiqets",
@@ -185230,9 +185412,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.orlando.universal.viator",
@@ -185250,9 +185430,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.christmas.tree",

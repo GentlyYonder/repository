@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-11).",
- "count": 82,
+ "count": 83,
  "changes": [
   {
    "date": "2027-01-01",
@@ -508,6 +508,20 @@
    "source_kind": "official",
    "checked": "2026-12-10",
    "fact": "fr.nca.tourist-tax-2026-2027"
+  },
+  {
+   "date": "2027-01-07",
+   "when": null,
+   "country": "Japan",
+   "place": "Bunkyo",
+   "kind": "Short-term rental rule",
+   "status": "scheduled",
+   "change": "Restricted zone widened to the whole ward",
+   "claim": "Bunkyo ward is widening its minpaku restricted zone to the whole ward, with the change taking effect on 7 January 2027.",
+   "source": "https://www.city.bunkyo.lg.jp/documents/3037/kaiseigaiyou2.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-11",
+   "fact": "jp.bunkyo.str-amend-2027"
   },
   {
    "date": "2027-01-18",
