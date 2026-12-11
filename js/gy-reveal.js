@@ -134,7 +134,8 @@ window.gySaveTrip = function (box, dep) {
        * under a partner heading, a widget, or ordinary prose. Tells us whether
        * the answer-first layout (add_aeo.py) converts better than the old
        * end-of-article links. */
-      var placement = a.closest('.gy-verdict') ? 'verdict'
+      var placement = a.getAttribute('data-pl') ? a.getAttribute('data-pl')
+        : a.closest('.gy-verdict') ? 'verdict'
         : a.classList.contains('gy-hotel-name') ? 'hotelname'
         : a.closest('.gy-sbtn') ? 'photobtn'
         : a.closest('.gy-esim-plans') ? 'plans'
@@ -1037,4 +1038,45 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     if (window.gtag) gtag('event', 'stay_router', { page: location.pathname, city: v });
     location.href = '../articles/' + v + '.html';
   });
+})();
+
+/* Booking hold (ops/booking_hold.py): the dates box in a stay guide's verdict. The form is also a
+   .gy-map-dates form, so the code above fills it (the reader's dates this visit, else the event's
+   nights) and saves it; this part repeats the dates on every hotel map on the page and says, under
+   the buttons, which stay the hotel links will open on (gy-reveal's click handler adds the dates). */
+(function () {
+  var form = document.querySelector('form.gy-hold-dates');
+  if (!form) return;
+  var when = form.parentNode.querySelector('.gy-hold-when');
+  var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function nice(d) { var p = d.split('-'); return (+p[2]) + ' ' + M[+p[1] - 1]; }
+  function say() {
+    var st = window.gyStayDates && gyStayDates();
+    if (!st || !when) return;
+    when.textContent = 'Hotel links open on ' + nice(st.in) + ' to ' + nice(st.out) + (st.a ? ', ' + st.a + (st.a === '1' ? ' guest' : ' guests') : '') + ', with live prices for that stay.';
+    when.hidden = false;
+  }
+  form.addEventListener('submit', function () {
+    setTimeout(function () {
+      var t = { in: form.elements['in'].value, n: form.elements['n'].value, a: form.elements['a'].value };
+      if (!t.in) return;
+      document.querySelectorAll('form.gy-map-dates').forEach(function (f) {
+        if (f === form) return;
+        f.elements['in'].value = t.in; f.elements['n'].value = t.n; f.elements['a'].value = t.a;
+        var fr = f.parentNode.querySelector('iframe');
+        if (fr && fr.src) {
+          try {
+            var u = new URL(fr.src), p = t.in.split('-'), o = new Date(+p[0], +p[1] - 1, +p[2] + (+t.n));
+            u.searchParams.set('checkin', t.in);
+            u.searchParams.set('checkout', o.getFullYear() + '-' + ('0' + (o.getMonth() + 1)).slice(-2) + '-' + ('0' + o.getDate()).slice(-2));
+            u.searchParams.set('adults', t.a);
+            if (fr.src !== u.toString()) fr.src = u.toString();
+          } catch (e) {}
+        }
+      });
+      say();
+      if (window.gtag) gtag('event', 'hold_dates', { page: location.pathname });
+    }, 0);
+  });
+  say();
 })();

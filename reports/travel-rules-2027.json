@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-11).",
- "count": 83,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-12).",
+ "count": 84,
  "changes": [
   {
    "date": "2027-01-01",
@@ -86,7 +86,7 @@
    "claim": "Public transport across Victoria is half price for everyone from 1 June 2026 until 1 January 2027: the full-fare daily cap falls from $11.40 to $5.70. The discount covers trains, trams and buses but excludes SkyBus.",
    "source": "https://www.vic.gov.au/half-price-travel",
    "source_kind": "official",
-   "checked": "2026-11-20",
+   "checked": "2026-12-12",
    "fact": "mel.half-price-fares-2026"
   },
   {
@@ -632,7 +632,7 @@
    "claim": "The one-day pass with priority admission is not on sale between December 2026 and 5 February 2027.",
    "source": "https://www.fujiq.jp/en/ticket/index.html",
    "source_kind": "official",
-   "checked": "2026-12-04",
+   "checked": "2026-12-12",
    "fact": "jp.fujiq.priority-pass-paused"
   },
   {
@@ -886,6 +886,20 @@
    "source_kind": "official",
    "checked": "2026-12-11",
    "fact": "jp.kurashiki.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Tokyo",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tokyo's accommodation tax becomes 3% of the room charge on stays of 13,000 yen or more per person per night.",
+   "claim": "From 1 April 2027 Tokyo's accommodation tax becomes 3% of the room charge on stays of ¥13,000 or more per person per night, with cheaper stays exempt and licensed private lodging (minpaku) included.",
+   "source": "https://www.tax.metro.tokyo.lg.jp/kazei/leisure/shuk/shuk_minaoshi",
+   "source_kind": "official",
+   "checked": "2026-11-03",
+   "fact": "jp.tokyo.golden-week.accommodation-tax-2027"
   },
   {
    "date": "2027-04-01",

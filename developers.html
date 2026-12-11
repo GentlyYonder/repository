@@ -7,7 +7,7 @@
 <meta name="description" content="Free, dated data on tourist taxes, fees and entry rules: a one-line embed for your site and static JSON files, each fact with its official source and checked date. CC BY 4.0." />
 <link rel="canonical" href="https://gentlyyonder.com/developers.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css?v=768086a6" />
+<link rel="stylesheet" href="style-v2.css?v=86f83e6e" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -32,7 +32,7 @@
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
 <h1>Travel tax and entry rule data, free to embed or read as JSON</h1>
-<p class="subtitle">184 dated changes and 10,178 checked facts for 105 places, each with its official source and the day we checked it.</p>
+<p class="subtitle">185 dated changes and 16,796 checked facts for 111 places, each with its official source and the day we checked it.</p>
 </header>
 <main id="main">
 <section class="article">
@@ -71,7 +71,7 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
 <li><a href="api/v1/jp/index.json"><code>/api/v1/jp/index.json</code></a>: the <a href="japan-rules-api.html">Gently Yonder Japan Rules API</a>, one rules file per place in Japan, with a change log (<a href="api/v1/jp/changes.json">changes.json</a>, <a href="feeds/japan-rules.xml">RSS</a>).</li>
 <li><a href="data/japan-minpaku-index.json"><code>/data/japan-minpaku-index.json</code></a>: the <a href="tools/japan-minpaku-market.html">Gently Yonder Japan Minpaku Index</a>, from the Japan Tourism Agency's figures.</li>
 <li><a href="api/v1/changes.json"><code>/api/v1/changes.json</code></a>: every dated change, oldest first.</li>
-<li><code>/api/v1/places/&lt;place&gt;.json</code>: every checked fact for one of 105 places (taxes, fares, transport, entry, prices, hotels), for example
+<li><code>/api/v1/places/&lt;place&gt;.json</code>: every checked fact for one of 111 places (taxes, fares, transport, entry, prices, hotels), for example
 <a href="api/v1/places/japan.json"><code>japan.json</code></a>.</li>
 <li><a href="api/v1/ticket-prices.json"><code>/api/v1/ticket-prices.json</code></a>: dated ticket prices for major attractions, also shown on our <a href="tools/ticket-prices.html">price index</a>.</li>
 <li><code>/api/v1/topics/&lt;topic&gt;.json</code>: every checked rule for one table: <code>customs</code>, <code>driving</code>, <code>pets</code>, <code>visa-long</code>, <code>str</code>, <code>railpass</code>, <code>reserve</code> or <code>tax</code>, for example
@@ -117,7 +117,7 @@ Ask your assistant "What travel rule changes are coming in Kyoto?" to check it w
 <li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Credit "Gently Yonder" with a link to <a href="open-data.html">gentlyyonder.com/open-data.html</a> or the tracker.</li>
 <li>Every fact is rechecked against its source on a schedule; the <code>checked</code> date tells you when. Fixes are logged in public on our <a href="corrections.html">corrections page</a>.</li>
 <li>Rules change. Show the source next to anything that decides an entry or a payment. This is preparation guidance, not legal advice.</li>
-<li>Current data version: <code>2026-12-11</code>.</li>
+<li>Current data version: <code>2026-12-12</code>.</li>
 </ul>
 <h2 id="contact">Need something else?</h2>
 <p>A feed for one region, a field we do not publish yet, or a place we do not cover: write to <a href="mailto:gentlyyonder@gmail.com">gentlyyonder@gmail.com</a>
@@ -138,6 +138,6 @@ function upd(){var v=c.value,k=Math.max(1,Math.min(20,parseInt(n.value||'6',10))
 code.textContent=s;prev.innerHTML='<div data-gy-changes="'+v+'" data-gy-limit="'+k+'"></div>';var e=document.createElement('script');e.src='embed/changes.js?'+Date.now();document.body.appendChild(e);}
 c.onchange=upd;n.onchange=upd;upd();document.getElementById('gy-copy').onclick=function(){try{navigator.clipboard.writeText(code.textContent);document.getElementById('gy-ok').textContent='Copied.';
 if(window.gtag)gtag('event','embed_code_copy',{place:c.value});}catch(e){}};})();</script>
-<script defer src="js/gy-reveal.js?v=6cce51bd"></script>
+<script defer src="js/gy-reveal.js?v=4d25bec6"></script>
 </body>
 </html>
