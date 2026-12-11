@@ -7,7 +7,7 @@
 <meta name="description" content="Free, dated data on tourist taxes, fees and entry rules: a one-line embed for your site and static JSON files, each fact with its official source and checked date. CC BY 4.0." />
 <link rel="canonical" href="https://gentlyyonder.com/developers.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css?v=86f83e6e" />
+<link rel="stylesheet" href="style-v2.css?v=542916ea" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -32,7 +32,7 @@
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
 <h1>Travel tax and entry rule data, free to embed or read as JSON</h1>
-<p class="subtitle">185 dated changes and 16,796 checked facts for 111 places, each with its official source and the day we checked it.</p>
+<p class="subtitle">194 dated changes and 29,198 checked facts for 112 places, each with its official source and the day we checked it.</p>
 </header>
 <main id="main">
 <section class="article">
@@ -40,7 +40,7 @@
 before they travel. Our tracker lists those changes with the official page each one rests on. You can show it on your
 site with one line of code, or read the same data as static JSON. It is free under CC BY 4.0: link back to us when you use it.</p>
 <h2 id="embed">1. Embed the changes for a country</h2>
-<p><label for="gy-c"><b>Country:</b></label> <select id="gy-c" style="font:inherit;padding:4px 6px"><option value="all">All places</option><option value="Anguilla">Anguilla</option><option value="Australia">Australia</option><option value="Austria">Austria</option><option value="Belgium">Belgium</option><option value="Bhutan">Bhutan</option><option value="Cambodia">Cambodia</option><option value="Canada">Canada</option><option value="China">China</option><option value="Croatia">Croatia</option><option value="Finland">Finland</option><option value="France">France</option><option value="French Polynesia">French Polynesia</option><option value="Germany">Germany</option><option value="Ireland">Ireland</option><option value="Italy">Italy</option><option value="Jamaica">Jamaica</option><option value="Japan">Japan</option><option value="Latvia">Latvia</option><option value="Malta">Malta</option><option value="Mexico">Mexico</option><option value="Netherlands">Netherlands</option><option value="New Zealand">New Zealand</option><option value="Norway">Norway</option><option value="Peru">Peru</option><option value="Poland">Poland</option><option value="Portugal">Portugal</option><option value="Saint Lucia">Saint Lucia</option><option value="Seychelles">Seychelles</option><option value="Singapore">Singapore</option><option value="South Africa">South Africa</option><option value="South Korea">South Korea</option><option value="Spain">Spain</option><option value="Sri Lanka">Sri Lanka</option><option value="Switzerland">Switzerland</option><option value="Thailand">Thailand</option><option value="Trinidad and Tobago">Trinidad and Tobago</option><option value="United Kingdom">United Kingdom</option><option value="United States">United States</option><option value="Uruguay">Uruguay</option><option value="Vietnam">Vietnam</option></select>
+<p><label for="gy-c"><b>Country:</b></label> <select id="gy-c" style="font:inherit;padding:4px 6px"><option value="all">All places</option><option value="Anguilla">Anguilla</option><option value="Australia">Australia</option><option value="Austria">Austria</option><option value="Belgium">Belgium</option><option value="Bhutan">Bhutan</option><option value="Cambodia">Cambodia</option><option value="Canada">Canada</option><option value="China">China</option><option value="Croatia">Croatia</option><option value="Finland">Finland</option><option value="France">France</option><option value="French Polynesia">French Polynesia</option><option value="Germany">Germany</option><option value="Hungary">Hungary</option><option value="Ireland">Ireland</option><option value="Italy">Italy</option><option value="Jamaica">Jamaica</option><option value="Japan">Japan</option><option value="Latvia">Latvia</option><option value="Malta">Malta</option><option value="Mexico">Mexico</option><option value="Netherlands">Netherlands</option><option value="New Zealand">New Zealand</option><option value="Norway">Norway</option><option value="Peru">Peru</option><option value="Poland">Poland</option><option value="Portugal">Portugal</option><option value="Saint Lucia">Saint Lucia</option><option value="Seychelles">Seychelles</option><option value="Singapore">Singapore</option><option value="South Africa">South Africa</option><option value="South Korea">South Korea</option><option value="Spain">Spain</option><option value="Sri Lanka">Sri Lanka</option><option value="Switzerland">Switzerland</option><option value="Thailand">Thailand</option><option value="Trinidad and Tobago">Trinidad and Tobago</option><option value="United Kingdom">United Kingdom</option><option value="United States">United States</option><option value="Uruguay">Uruguay</option><option value="Vietnam">Vietnam</option></select>
 <label for="gy-n" style="margin-left:12px"><b>Rows:</b></label> <input id="gy-n" type="number" min="1" max="20" value="6" style="width:4em;font:inherit;padding:4px 6px"></p>
 <pre style="white-space:pre-wrap;background:#fff;border:1px solid rgba(23,32,51,.15);padding:12px"><code id="gy-code"></code></pre>
 <p><button id="gy-copy" type="button" style="padding:6px 14px;border:1px solid #172033;background:#fff;border-radius:3px;cursor:pointer;font:inherit">Copy the code</button> <span id="gy-ok" aria-live="polite"></span></p>
@@ -71,7 +71,7 @@ if(window.gtag)gtag('event','embed_code_copy',{place:t.value+':'+p.value});}catc
 <li><a href="api/v1/jp/index.json"><code>/api/v1/jp/index.json</code></a>: the <a href="japan-rules-api.html">Gently Yonder Japan Rules API</a>, one rules file per place in Japan, with a change log (<a href="api/v1/jp/changes.json">changes.json</a>, <a href="feeds/japan-rules.xml">RSS</a>).</li>
 <li><a href="data/japan-minpaku-index.json"><code>/data/japan-minpaku-index.json</code></a>: the <a href="tools/japan-minpaku-market.html">Gently Yonder Japan Minpaku Index</a>, from the Japan Tourism Agency's figures.</li>
 <li><a href="api/v1/changes.json"><code>/api/v1/changes.json</code></a>: every dated change, oldest first.</li>
-<li><code>/api/v1/places/&lt;place&gt;.json</code>: every checked fact for one of 111 places (taxes, fares, transport, entry, prices, hotels), for example
+<li><code>/api/v1/places/&lt;place&gt;.json</code>: every checked fact for one of 112 places (taxes, fares, transport, entry, prices, hotels), for example
 <a href="api/v1/places/japan.json"><code>japan.json</code></a>.</li>
 <li><a href="api/v1/ticket-prices.json"><code>/api/v1/ticket-prices.json</code></a>: dated ticket prices for major attractions, also shown on our <a href="tools/ticket-prices.html">price index</a>.</li>
 <li><code>/api/v1/topics/&lt;topic&gt;.json</code>: every checked rule for one table: <code>customs</code>, <code>driving</code>, <code>pets</code>, <code>visa-long</code>, <code>str</code>, <code>railpass</code>, <code>reserve</code> or <code>tax</code>, for example
@@ -119,6 +119,16 @@ Ask your assistant "What travel rule changes are coming in Kyoto?" to check it w
 <li>Rules change. Show the source next to anything that decides an entry or a payment. This is preparation guidance, not legal advice.</li>
 <li>Current data version: <code>2026-12-12</code>.</li>
 </ul>
+<h2 id="plans">6. Change alerts and the tax calculator: early access</h2>
+<p>Everything above stays free. For teams that need to know the day a tourist tax or an entry rule changes, we are
+building paid plans, launching in spring 2027 to the early-access list first:</p>
+<div class="table-scroll"><table class="gy-stack"><thead><tr><th>Plan</th><th>What you get</th><th>Planned price</th></tr></thead><tbody>
+<tr><td data-label="Plan">Free</td><td data-label="What you get">The JSON files, embeds and MCP server on this page, updated every Monday (corrections at once); CC BY 4.0</td><td data-label="Planned price">Free</td></tr>
+<tr><td data-label="Plan">Pro</td><td data-label="What you get">Changes as soon as we confirm them, alerts by webhook or email when a tax or rule you follow changes, the dated history of every rule, and a tax calculator for any stay (248 cities and growing)</td><td data-label="Planned price">US$49 a month</td></tr>
+<tr><td data-label="Plan">Business</td><td data-label="What you get">Pro, plus bulk export, an uptime commitment, places added on request and invoicing</td><td data-label="Planned price">US$299 a month</td></tr>
+</tbody></table></div>
+<p>To join the early-access list, write to <a href="mailto:gentlyyonder@gmail.com?subject=API%20early%20access">gentlyyonder@gmail.com</a> with what you
+are building and the places you need. We read every message and will tell you when your plan opens.</p>
 <h2 id="contact">Need something else?</h2>
 <p>A feed for one region, a field we do not publish yet, or a place we do not cover: write to <a href="mailto:gentlyyonder@gmail.com">gentlyyonder@gmail.com</a>
 and tell us what you are building. If you put the embed or the data on your site, we would like to hear about it.</p>

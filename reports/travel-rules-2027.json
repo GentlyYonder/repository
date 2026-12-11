@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-12).",
- "count": 84,
+ "count": 91,
  "changes": [
   {
    "date": "2027-01-01",
@@ -510,6 +510,20 @@
    "fact": "fr.nca.tourist-tax-2026-2027"
   },
   {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Avignon",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Avignon's tourist tax rises on 1 January 2027 to €2.86 a night at a four-star and €1.87 at a three-star, including the department's 10%.",
+   "claim": "Avignon's tourist tax from 1 January 2027 is, per person per night including the 10% departmental surcharge, €3.96 at five stars, €2.86 at four, €1.87 at three, €1.10 at two and €0.88 at one star; minors are exempt.",
+   "source": "https://www.avignon.fr/fileadmin/actualites/Documents/2026/12_Decembre/Docs_taxe_sejour/TARIFS_2027_-_Annexe_validee_PREF.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "fr.avignon.tourist-tax-2027"
+  },
+  {
    "date": "2027-01-07",
    "when": null,
    "country": "Japan",
@@ -716,7 +730,7 @@
    "claim": "The City of Venice's council (giunta) approved the 2027 access-fee (contributo di accesso) calendar on 15 October 2026: 72 days from Good Friday 26 March to 15 August 2027, 8.30am-4.30pm, maximum fee EUR 10, with none in January or February; exclusions/exemptions, booking and payment rules still to be set.",
    "source": "https://cda.ve.it/en/",
    "source_kind": "official",
-   "checked": "2026-12-02",
+   "checked": "2026-12-12",
    "fact": "it.venice-carnival.access-fee-2027"
   },
   {
@@ -732,6 +746,20 @@
    "source_kind": "official",
    "checked": "2026-12-08",
    "fact": "it.venice-biennale.access-fee-2027"
+  },
+  {
+   "date": "2027-03-26",
+   "when": null,
+   "country": "Italy",
+   "place": "Venice",
+   "kind": "Access fee",
+   "status": "scheduled",
+   "change": "The City of Venice's council approved 72 access-fee days from 26 March to 15 August 2027, at a maximum of EUR 10.",
+   "claim": "The City of Venice's council approved on 15 October 2026 the 2027 access-fee calendar: 72 days from 26 March to 15 August 2027, 8:30-16:30, maximum EUR 10, with exclusions, exemptions and payment rules still to be set; the window ends before the festival opens on 1 September 2027.",
+   "source": "https://live.comune.venezia.it/it/2026/10/contributo-di-accesso-la-giunta-approva-il-calendario-2027-72-giornate-da-venerdi-santo",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "it.venice-film.access-fee-2027"
   },
   {
    "date": "2027-04-01",
@@ -904,6 +932,34 @@
   {
    "date": "2027-04-01",
    "when": null,
+   "country": "Japan",
+   "place": "Fujikawaguchiko",
+   "kind": "Lodging tax",
+   "status": "planned",
+   "change": "Fujikawaguchiko plans a ¥200 per person per night lodging tax from 1 April 2027.",
+   "claim": "Fujikawaguchiko town's lodging tax is planned from 1 April 2027 at ¥200 per person per night; none in 2026.",
+   "source": "https://www.town.fujikawaguchiko.lg.jp/ka/list.php?ka_id=11",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "jp.fujikawaguchiko.lodging-tax-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Tokyo",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tokyo's accommodation tax becomes 3% of the room charge on stays of 13,000 yen or more per person per night.",
+   "claim": "From 1 April 2027 Tokyo's accommodation tax becomes 3% of the room charge per person per night, with stays under ¥13,000 per person per night exempt and minpaku included.",
+   "source": "https://www.tax.metro.tokyo.lg.jp/kazei/leisure/shuk/shuk_minaoshi",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "jp.tokyo.sumida-fireworks.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
    "country": "Singapore",
    "place": "Singapore",
    "kind": "Departure tax",
@@ -1030,6 +1086,20 @@
   {
    "date": "2027-05-01",
    "when": null,
+   "country": "Austria",
+   "place": "Salzburg",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Salzburg's mobility levy rises from EUR 0.50 to EUR 1.10 per overnight stay, bringing the total with the general rate and fund levy to EUR 4.65.",
+   "claim": "From 1 May 2027 Salzburg's overnight charges are EUR 3.50 general rate, EUR 1.10 mobility levy and EUR 0.05 fund levy per overnight stay: EUR 4.65 in total (our arithmetic); the host collects it; persons up to the completed 15th year of life are exempt.",
+   "source": "https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "at.salzburg.tax-2027-05-festival"
+  },
+  {
+   "date": "2027-05-01",
+   "when": null,
    "country": "Spain",
    "place": "Ibiza and the Balearic Islands",
    "kind": "Tourist or accommodation tax",
@@ -1124,6 +1194,34 @@
    "source_kind": "official",
    "checked": "2026-12-11",
    "fact": "fr.normandy.abmc.pointe-du-hoc-restoration"
+  },
+  {
+   "date": "2027-08-10",
+   "when": null,
+   "country": "Hungary",
+   "place": "Budapest",
+   "kind": "Event",
+   "status": "scheduled",
+   "change": "Sziget Festival 2027 runs 10 to 14 August on Óbuda Island.",
+   "claim": "Sziget Festival 2027 runs 10-14 August 2027 on Óbuda Island, Budapest, Tuesday to Saturday, with the party ending on Sunday morning.",
+   "source": "https://szigetfestival.com/en/ultimate-festival-guide",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "hu.sziget.2027.dates"
+  },
+  {
+   "date": "2027-09-01",
+   "when": null,
+   "country": "Italy",
+   "place": "Venice",
+   "kind": "Event dates",
+   "status": "scheduled",
+   "change": "The 84th Venice International Film Festival runs on the Lido from 1 to 11 September 2027.",
+   "claim": "La Biennale's Cinema 2027 pages give the 84th Venice International Film Festival as 1-11 September 2027 on the Lido di Venezia; the Lido's visitor site gives Wednesday 1 to Saturday 11 September 2027.",
+   "source": "https://www.labiennale.org/en/cinema/2027/information",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "it.venice-film.dates-2027"
   },
   {
    "date": "2027-09-30",

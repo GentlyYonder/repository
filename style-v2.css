@@ -6058,3 +6058,6 @@ li.gy-has-photo { overflow: hidden; }
 .gy-occ-chart figcaption { margin-top: 8px; font: 500 .88rem/1.4 var(--sans); color: var(--ts-mute, #5B6576); }
 .gy-embed-code { white-space: pre-wrap; word-break: break-all; padding: 12px 14px; border-radius: 12px; background: #F3F4F6;
   font: .8rem/1.5 ui-monospace, Menlo, monospace; color: var(--ts-ink); }
+.article .gy-verdict .gy-hold-tax { margin: 12px 0 0; font: 500 .88rem/1.45 var(--sans); color: rgba(255,255,255,.9); }
+.article .gy-verdict .gy-hold-tax strong { color: var(--gold-lit); }
+.article .gy-verdict .gy-hold-tax a { color: #fff; }

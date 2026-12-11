@@ -8,4 +8,18 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Hung
  ary that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bb264c3abba6d99c@gentlyyonder.com
+DTSTAMP:20261211T210343Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Budapest: Sziget Festival 2027 runs 10 to 14 August on Óbuda Islan
+ d.
+DESCRIPTION:Sziget Festival 2027 runs 10-14 August 2027 on Óbuda Island\, 
+ Budapest\, Tuesday to Saturday\, with the party ending on Sunday morning.\
+ n\nOfficial source: https://szigetfestival.com/en/ultimate-festival-guide\
+ nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

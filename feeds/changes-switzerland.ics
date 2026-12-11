@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Swit
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:88bef6f8a5eabc2f@gentlyyonder.com
+DTSTAMP:20261211T210343Z
+DTSTART;VALUE=DATE:20200101
+DTEND;VALUE=DATE:20200102
+SUMMARY:Montreux: Montreux municipal tourist tax of CHF 3 per person per ni
+ ght\, on top of the intercommunal tax
+DESCRIPTION:Montreux's municipal tourist tax is CHF 3 per person per night\
+ ; minors under 16 with an adult are exempt.\n\nOfficial source: https://ww
+ w.montreux.ch/fileadmin/documents/commune-de-montreux.ch/pdf/Reglements/Re
+ glement_Taxe_communale_sejour.pdf\nLast checked: 2026-12-12\nConfirm with 
+ the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:973a051e33010d8d@gentlyyonder.com
-DTSTAMP:20261211T163135Z
+DTSTAMP:20261211T210343Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Lucerne: Canton of Lucerne accommodation levy of CHF 1.10 per perso
@@ -25,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb0d02ce945d7ad@gentlyyonder.com
-DTSTAMP:20261211T163135Z
+DTSTAMP:20261211T210343Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Gstaad: Saanen visitor's tax is CHF 5.80 per person per night for h
@@ -41,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b64bbda75932abe7@gentlyyonder.com
-DTSTAMP:20261211T163135Z
+DTSTAMP:20261211T210343Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Interlaken: The Interlaken West to Interlaken Ost line is listed as
