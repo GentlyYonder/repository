@@ -3,7 +3,7 @@
  "version": "2026-12-11",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 10111,
+ "count": 10168,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -100584,6 +100584,1142 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-naoshima.html"
    ]
+  },
+  {
+   "id": "jp.national.str-act-in-force",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The Private Lodging Business Act (Act No. 65 of 2017) was promulgated on 16 June 2017, and its Enforcement Order states that the Act's date of entry into force was 15 June 2018.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/regulation.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Act and related laws",
+     "kind": "official"
+    },
+    {
+     "url": "https://laws.e-gov.go.jp/law/429CO0000000273",
+     "title": "e-Gov: Enforcement Order of the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-180-day-cap",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Article 2(3) of the Private Lodging Business Act defines private lodging business as lodging for no more than 180 days in a year, counted as set by MLIT and MHLW ministerial ordinance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/429AC0000000065",
+     "title": "Cabinet Office/e-Gov: Private Lodging Business Act (Act No. 65 of 2017)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/content/001388610.pdf",
+     "title": "Japan Tourism Agency: Notice on preventing brokering of listings over the operating-day limit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-article-18",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Article 18 of the Act lets a prefecture, or a health-centre city or special ward that has taken over the work, limit by ordinance the period of private lodging business in defined areas, where needed to prevent a worsening living environment, only as far as reasonably necessary and following criteria set by Cabinet Order.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/429AC0000000065",
+     "title": "Cabinet Office/e-Gov: Private Lodging Business Act (Act No. 65 of 2017)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-order-article-1",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Article 1 of the Enforcement Order says an Article 18 ordinance must restrict by area and designate the periods when private lodging may not be run, limit areas to those where preventing a worsening living environment is particularly necessary, and limit periods to those where it is particularly necessary.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/429CO0000000273",
+     "title": "e-Gov: Enforcement Order of the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-health-centre-cities",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Under Article 68 of the Act, a health-centre city or special ward and its mayor may take over the prefecture's private lodging administration within its area, and its mayor must first consult the governor and publish this at least 30 days before starting.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/429AC0000000065",
+     "title": "Cabinet Office/e-Gov: Private Lodging Business Act (Act No. 65 of 2017)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-review-clause",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Supplementary Provision Article 4 of the Act requires the government to review the Act's implementation three years after it entered into force and take necessary measures if it finds them necessary.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/429AC0000000065",
+     "title": "Cabinet Office/e-Gov: Private Lodging Business Act (Act No. 65 of 2017)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-guideline-no-blanket-ban",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The national enforcement guidelines say an Article 18 ordinance that restricts private lodging throughout the whole year, or across a whole prefecture-level area as one, goes beyond the Act's purpose and is not appropriate.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/content/001622384.pdf",
+     "title": "MHLW/MLIT/JTA: Private Lodging Business Act Enforcement Guidelines (revised 24 December 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-guideline-reasonable-limit",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The national enforcement guidelines say restrictions under Article 18 should fit each area's conditions, and that an ordinance covering most of the year or a very broad area needs particularly thorough verification that it stays within what is reasonably necessary.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/content/001622384.pdf",
+     "title": "MHLW/MLIT/JTA: Private Lodging Business Act Enforcement Guidelines (revised 24 December 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-prefecture-hears-municipalities",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The guidelines state that under the MLIT and MHLW ministerial ordinance (Article 14) a prefecture drafting an Article 18 ordinance is to endeavour to seek the opinions of municipalities in its area.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/content/001622384.pdf",
+     "title": "MHLW/MLIT/JTA: Private Lodging Business Act Enforcement Guidelines (revised 24 December 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-who-registers",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Hosts file a notification with the prefectural governor (Article 3), managers register with the MLIT minister (Article 22), and booking intermediaries register with the Commissioner of the Japan Tourism Agency (Article 46).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/429AC0000000065",
+     "title": "Cabinet Office/e-Gov: Private Lodging Business Act (Act No. 65 of 2017)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-ministries",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The Act is run across ministries: the JTA portal lists enforcement rules issued separately by MLIT and by MHLW, and the joint guidelines name an MHLW bureau on their cover alongside MLIT bureaus.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/regulation.html",
+     "title": "Japan Tourism Agency: Private Lodging Business Act and related laws",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/content/001622384.pdf",
+     "title": "MHLW/MLIT/JTA: Private Lodging Business Act Enforcement Guidelines (revised 24 December 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.str-2018-06-01-illegal-listings-notice",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "On 1 June 2018 the JTA Tourism Industry Division director sent intermediaries applying for registration notice No. 152, asking them to cancel or change reservations for listings with no Hotel Business Act permit or Act notification after the Act took effect and to stop new bookings for them.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/content/001236987.pdf",
+     "title": "Japan Tourism Agency: Handling of reservations for illegal listings after the Act takes effect (notice)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 365,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.sz-act-2013",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The National Strategic Special Zones Act (Act No. 107 of 2013) was promulgated on 13 December 2013, with a special case under the Hotels and Inns Act as one of its initial measures; the Act came into force on 1 April 2014.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/tokyoken/tokyotoshisaisei/dai8/shiryou1.pdf",
+     "title": "Cabinet Office: History of Ota ward's special-zone lodging business (Hotels and Inns Act exception)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.sz-order-2014",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Order for Enforcement of the National Strategic Special Zones Act was promulgated on 28 March 2014 and set a lower limit on the length of stay, 7 to 10 days, to be fixed by local ordinance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/tokyoken/tokyotoshisaisei/dai8/shiryou1.pdf",
+     "title": "Cabinet Office: History of Ota ward's special-zone lodging business (Hotels and Inns Act exception)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.tokku-act-article-13",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Article 13 of the National Strategic Special Zones Act defines the foreign-visitor lodging business: a facility suited to foreign visitors is let for at least a set period under a lease, and a person who plans the business may be certified by the prefectural governor, or the mayor or ward head of a city or special ward with a health centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/425AC0000000107",
+     "title": "e-Gov: National Strategic Special Zones Act, Article 13",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.national.tokku-min-stay",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Article 13, item 2 of the Order for Enforcement of the National Strategic Special Zones Act sets the minimum period of use within a range of 3 to 10 days, to be fixed by the ordinance of the prefecture or the health-centre city or special ward.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://laws.e-gov.go.jp/law/426CO0000000099",
+     "title": "e-Gov: Order for Enforcement of the National Strategic Special Zones Act, Article 13",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.history.tokku-min-stay-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "A Cabinet Order amending the Order for Enforcement of the National Strategic Special Zones Act, approved on 25 October 2016, promulgated on 28 October and in force from 31 October 2016, shortened the lower limit of the period of use from 7 days (6 nights) to 3 days (2 nights).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/kettei/h281025.html",
+     "title": "Cabinet Office: Cabinet decision on the amending Order, 25 October 2016",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/kettei/h281031.html",
+     "title": "Cabinet Office: Entry into force of the amending Order, 31 October 2016",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/dai25/shiryou2.pdf",
+     "title": "Cabinet Office: Explanation of the amending Order, 9 November 2016",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 365,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.ota-plan-2015",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Cabinet Office's account of Ota ward's special-zone lodging business records that the Tokyo-area zone plan was certified on 20 October 2015 and the Ota ward assembly passed the related ordinance on 7 December 2015.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/tokyoken/tokyotoshisaisei/dai8/shiryou1.pdf",
+     "title": "Cabinet Office: History of Ota ward's special-zone lodging business (Hotels and Inns Act exception)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "city": "Ota",
+   "pages": []
+  },
+  {
+   "id": "jp.history.ota-ordinance-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Ota ward ordinance on the foreign-visitor lodging business was promulgated on 14 December 2015 as Ordinance No. 75 and came into force on 29 January 2016.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.ota.tokyo.jp/kuseijoho/kokkasenryakutokku/ota_tokkuminpaku.files/jorei20200930.pdf",
+     "title": "Ota ward: Ordinance on the special-zone foreign-visitor lodging business",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 365,
+   "note": "",
+   "city": "Ota",
+   "pages": []
+  },
+  {
+   "id": "jp.history.tokku-first-ota-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Cabinet Office states that Ota ward in Tokyo was the first in Japan to start the special-zone lodging business (the 'tokku minpaku'), in January 2016.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/tocminpaku.html",
+     "title": "Cabinet Office: Hotels and Inns Act exception (special-zone lodging)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "city": "Ota",
+   "pages": []
+  },
+  {
+   "id": "jp.history.osaka-tokku-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Osaka City received certification of its zone plan in April 2016, and its ordinance on the foreign-visitor lodging business came into force in October 2016.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r7/pdf/251211_shiryou_2_2.pdf",
+     "title": "Osaka City submission to the Cabinet Office working group, 11 December 2025",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.tokku-min-stay",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Osaka City Ordinance No. 3 sets the minimum period of use for the special-zone lodging business at 3 days (2 nights).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000671598.html",
+     "title": "Osaka City: Minimum stay for special-zone lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.history.study-group-2015",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Ministry of Health, Labour and Welfare held the first meeting of its study group on the form of 'minpaku' services on 27 November 2015; the Japan Tourism Agency records the group's establishment in November 2015.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/stf/shingi/other-syokuhin_312986.html",
+     "title": "MHLW: Study group on the form of 'minpaku' services",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/background/index.html",
+     "title": "Japan Tourism Agency: Background to the minpaku legislation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.study-group-report-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The study group's final report, dated 20 June 2016 after 13 meetings, said an annual cap on days of provision should be the basic approach, set at an appropriate number within a range under half a year (180 days or fewer).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/file/05-Shingikai-11121000-Iyakushokuhinkyoku-Soumuka/0000128393.pdf",
+     "title": "MHLW: Final report of the study group on the form of 'minpaku' services",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/background/index.html",
+     "title": "Japan Tourism Agency: Background to the minpaku legislation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.reform-plan-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Regulatory Reform Implementation Plan approved by the Cabinet on 2 June 2016 set an annual cap on days of provision, within a range under half a year (180 days or fewer), for both owner-occupied and owner-absent minpaku, and the Japan Tourism Agency notes it called for a bill within fiscal 2016.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www8.cao.go.jp/kisei-kaikaku/suishin/publication/160602/item1.pdf",
+     "title": "Cabinet Office: Regulatory Reform Implementation Plan, 2 June 2016",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/background/index.html",
+     "title": "Japan Tourism Agency: Background to the minpaku legislation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.simple-lodging-2016",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Order No. 98 of 2016, promulgated on 30 March 2016 and in force from 1 April 2016, amended the Hotels and Inns Act Enforcement Order so that a simple-lodging room under 33 square metres can be licensed for fewer than 10 guests at 3.3 square metres per guest.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc1851&dataType=1&pageNo=1",
+     "title": "MHLW: Notice on the amended Hotels and Inns Act Enforcement Order, 30 March 2016",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.minpaku-bill-2017",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Japan Tourism Agency records that the Private Lodging Business Bill was approved by the Cabinet and submitted to the Diet in March 2017; the House of Representatives' bill page shows it received on 10 March 2017.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/overview/background/index.html",
+     "title": "Japan Tourism Agency: Background to the minpaku legislation",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DC3CDE.htm",
+     "title": "House of Representatives: 193rd Diet, Cabinet bill No. 61, Private Lodging Business Bill",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.history.minpaku-act-passage-2017",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Private Lodging Business Bill passed the House of Representatives on 1 June 2017 and the House of Councillors on 9 June 2017, and the Act was promulgated on 16 June 2017 as Act No. 65.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DC3CDE.htm",
+     "title": "House of Representatives: 193rd Diet, Cabinet bill No. 61, Private Lodging Business Bill",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": []
+  },
+  {
+   "id": "jp.history.inns-act-amendment-2017",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Act No. 84 of 2017 amending the Hotels and Inns Act was passed on 8 December 2017 and promulgated on 15 December 2017; it raised the maximum fine for unlicensed operators from 30,000 yen to 1,000,000 yen and for other violators from 20,000 yen to 500,000 yen.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3520&dataType=1",
+     "title": "MHLW: Notice on the promulgation of the Act amending the Hotels and Inns Act, 15 December 2017",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.inns-act-amendment-in-force-2018",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Act amending the Hotels and Inns Act (Act No. 84 of 2017) came into force on 15 June 2018.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3538&dataType=1&pageNo=1",
+     "title": "MHLW: Notice on the Order setting the entry-into-force date of the Hotels and Inns Act amendment, 31 January 2018",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.history.jta-notifications-2018",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Japan Tourism Agency records 2,210 private lodging business notifications as of 15 June 2018, the day the Private Lodging Business Act came into force.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/minpaku/business/host/construction_situation.html",
+     "title": "Japan Tourism Agency: Enforcement status of the Private Lodging Business Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 3650,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-complaints",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "In a press-conference summary dated 5 November 2025, Toshima ward said that since the minpaku system began in June 2018 the number of notified properties had exceeded 1,800, and that residents had sent many complaints about noise and rule-breaking waste disposal, so it treated its minpaku rules as urgent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54619/jigyougaiyou.pdf",
+     "title": "Toshima ward: Mayor press conference summary, 5 November 2025 (minpaku ordinance amendment)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-study-group",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Toshima ward held its study group on the minpaku ordinance revision on 9 September 2025 (first meeting, where the draft revision was shared), 23 October 2025, 8 June 2026 and 1 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54619/jigyougaiyou.pdf",
+     "title": "Toshima ward: Mayor press conference summary, 5 November 2025 (minpaku ordinance amendment)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.toshima.lg.jp/214/kurashi/ese/kankyoese/minpaku/kaisei.html",
+     "title": "Toshima ward: The minpaku ordinance has been revised (study group pages)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-pubcomment",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Toshima ward ran its public comment on the draft revision of its minpaku ordinance from 18 September 2025 to 17 October 2025 and received 263 comments (238 by email, 10 by post, 8 by fax, 7 delivered in person).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54011/pabkomkekka.pdf",
+     "title": "Toshima ward: Public comment results on the draft revision of the minpaku ordinance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-draft-vs-final",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Toshima ward's draft limited operation to 84 days a year with the zone and period limits starting 21 July 2026; after the public comment its amendment bill set 120 days a year and 16 December 2026, with about one year of transitional period from the ordinance revision.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54619/jigyougaiyou.pdf",
+     "title": "Toshima ward: Mayor press conference summary, 5 November 2025 (minpaku ordinance amendment)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-assembly",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Toshima ward submitted the amendment bill to its fourth regular ward assembly session of 2025 (from 12 November 2025), where it was passed unanimously; the ward then announced it would enforce the revised ordinance from 15 December 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54619/jigyougaiyou.pdf",
+     "title": "Toshima ward: Mayor press conference summary, 5 November 2025 (minpaku ordinance amendment)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54937/jigyougaiyou.pdf",
+     "title": "Toshima ward: Mayor press conference summary, 9 December 2025 (minpaku ordinance revision)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-in-force",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Toshima ward's revised minpaku ordinance took effect on 15 December 2025 with stronger procedural rules; the zone and period limits (and the fine of up to 50,000 yen for breaking them) apply from 16 December 2026, and the limits also apply to existing facilities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/53829/gaiyou1.pdf",
+     "title": "Toshima ward: Summary of the minpaku ordinance revision",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.toshima.str-process-limits",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Toshima ward's revised ordinance limits operation citywide to 120 days a year in the spring, summer and winter school holidays (15 March to 10 April, 1 July to 31 August, 15 December to 14 January) and bans operation in all periods in residential-exclusive, residential and quasi-industrial zones and educational districts, about 70 percent of the ward.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/54937/jigyougaiyou.pdf",
+     "title": "Toshima ward: Mayor press conference summary, 9 December 2025 (minpaku ordinance revision)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Toshima",
+   "pages": []
+  },
+  {
+   "id": "jp.setagaya.str-process-council",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Setagaya ward set up a council of experts, local groups and business representatives on lodging businesses in May 2026, then reported its draft ordinance revisions to the ward assembly's welfare and health standing committee on 2 September 2026 and explained them at a mayoral press conference on 4 September 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/35770.html",
+     "title": "Setagaya ward: The ward's view on the draft ordinance revisions (Ryokan Business Act and minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Setagaya",
+   "pages": []
+  },
+  {
+   "id": "jp.setagaya.str-process-pubcomment",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Setagaya ward collected resident opinions on its draft minpaku ordinance revision and draft Ryokan Business Act ordinance from 15 September 2026 to 6 October 2026, and lists February 2027 as the date for publishing the opinions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/35467.html",
+     "title": "Setagaya ward: Public comment on the draft ordinance revisions (closed)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/35770.html",
+     "title": "Setagaya ward: The ward's view on the draft ordinance revisions (Ryokan Business Act and minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Setagaya",
+   "pages": []
+  },
+  {
+   "id": "jp.setagaya.str-process-review",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "On 20 October 2026 Setagaya ward said that, after many concerns raised in the ward assembly and the public comment, it was revising its draft to stricter terms: new minpaku openings in residential-exclusive zones would in principle not be allowed (owner-occupied types excepted).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/36499.html",
+     "title": "Setagaya ward: Draft ordinance revisions made stricter (20 October 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Setagaya",
+   "pages": []
+  },
+  {
+   "id": "jp.setagaya.str-process-schedule",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "In its explanation dated 14 September 2026, Setagaya ward said it planned to submit the revision bill to the first regular ward assembly session of February 2027, aiming for enforcement in April 2027; the ward said this plan was before its 20 October 2026 revision of the draft.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.setagaya.lg.jp/02245/35770.html",
+     "title": "Setagaya ward: The ward's view on the draft ordinance revisions (Ryokan Business Act and minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Setagaya",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.str-process-decision",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Osaka City decided to end new acceptance of tokku minpaku at the second meeting, on 30 September 2025, of its accommodation countermeasures project team chaired by the mayor; the city said the growth in minpaku facilities had raised various problems and that a monitoring and guidance system had to be prepared.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.osaka.lg.jp/seisakukikakushitsu/page/0000672635.html",
+     "title": "Osaka City: Citizens' voice reply on the tokku minpaku policy",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000664114.html",
+     "title": "Osaka City: End of new acceptance of the Osaka City foreign-guest accommodation business (tokku minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.str-process-timeline",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Osaka City's tokku minpaku timeline: project team meetings on 25 July and 30 September 2025, a policy decision on 27 October 2025, a National Strategic Special Zone council on 17 November 2025, and the Prime Minister's approval of the changed zone plan on 28 November 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000664114.html",
+     "title": "Osaka City: End of new acceptance of the Osaka City foreign-guest accommodation business (tokku minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.str-process-after-end",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "In Osaka City, applications for tokku minpaku (and for adding rooms or floor area) ended on 29 May 2026; facilities certified on or before that date may continue operating as before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000664114.html",
+     "title": "Osaka City: End of new acceptance of the Osaka City foreign-guest accommodation business (tokku minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Osaka",
+   "pages": []
+  },
+  {
+   "id": "jp.osaka.str-process-prefecture",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Osaka Prefecture said that tokku minpaku had caused more neighbour troubles and complaints as facilities grew in Osaka City, and that 29 municipalities and part of one more asked to end the business; applications there were to end on 29 May 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o060040/prs_50933.html",
+     "title": "Osaka Prefecture: Policy on tokku minpaku (press release)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Osaka Prefecture",
+   "pages": []
+  },
+  {
+   "id": "jp.national.tokku-chronology-2025-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "A Cabinet Office secretariat document of 30 November 2026 records that the Kansai zone plan change ending new acceptance was decided by the zone council and approved by the Prime Minister in November 2025, that new acceptance in Osaka City and Osaka Prefecture ended on 29 May 2026, and that Osaka City holds over 90 percent of the nation's tokku minpaku.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r8/pdf/261130_shiryou_1.pdf",
+     "title": "Cabinet Office: Review of tokku minpaku (30 November 2026 material)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.tokku-cabinet-decision-2026-01",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "In January 2026 a cabinet ministers' meeting decided a comprehensive response on foreign residents that includes extending the minpaku system database to cover tokku minpaku and simple lodgings, and studying differences between the three minpaku systems.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r8/pdf/261130_shiryou_1.pdf",
+     "title": "Cabinet Office: Review of tokku minpaku (30 November 2026 material)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.tokku-measures-considered-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "In a material dated 30 November 2026 the Cabinet Office secretariat listed measures it was considering for tokku minpaku, including signage with complaint contacts, response-time guidelines, ICT equipment and securing a domestic contact system, while saying reasonable transitional measures for existing operators would be needed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r8/pdf/261130_shiryou_1.pdf",
+     "title": "Cabinet Office: Review of tokku minpaku (30 November 2026 material)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-zero-day-advice-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "On 15 July 2026 the Japan Tourism Agency and other national ministries sent local governments a technical advice under the Local Autonomy Act on zero-day regulation for notified minpaku properties and on requiring ICT-based management.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/news06_00067.html",
+     "title": "Japan Tourism Agency: Notice to local governments on minpaku (zero-day regulation technical advice)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.str-process-ordinance-2018",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Kyoto City's ordinance on measures to ensure proper operation of private lodging business is recorded as Ordinance No. 21 of 6 March 2018; it took effect on 15 June 2018, with some provisions effective from 15 March 2018, and its supplementary provisions require the mayor to review it three years after entry into force.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H430901010021/H430901010021_j.html",
+     "title": "Kyoto City: Ordinance on measures to ensure proper operation of private lodging business (reiki database)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www2.city.kyoto.lg.jp/shikai/img/joho/kankobutsu/siryou/H29/9-1.pdf",
+     "title": "Kyoto City: Ordinance on measures to ensure proper operation of private lodging business (text)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Kyoto",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.str-process-review-2026",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Kyoto City set up an external expert council on minpaku regulation aiming to propose an ordinance revision within fiscal 2026; the council met on 15 April 2026, 31 August 2026 and 2 November 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/sankan/page/0000352621.html",
+     "title": "Kyoto City: First 2026 council on minpaku suited to Kyoto",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.kyoto.lg.jp/sankan/page/0000357294.html",
+     "title": "Kyoto City: Second 2026 council on minpaku suited to Kyoto",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.kyoto.lg.jp/sankan/page/0000358889.html",
+     "title": "Kyoto City: Third 2026 council on minpaku suited to Kyoto",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Kyoto",
+   "pages": []
+  },
+  {
+   "id": "jp.taito.str-process-assembly",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Taito ward's mayor submitted the bill amending its minpaku ordinance (Bill No. 54) to the ward assembly on 2 June 2026, and the amended ordinance took effect on 1 October 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.taito.lg.jp/kugikai/kaigi/honkaigi/r8/r8tei2/08-dai2kai-gian.files/8-2-54.pdf",
+     "title": "Taito ward: Bill No. 54 amending the minpaku ordinance",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_003.files/kaiseigaiyou.pdf",
+     "title": "Taito ward: Strengthened minpaku measures from October 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Taito",
+   "pages": []
+  },
+  {
+   "id": "jp.taito.str-process-zero-day",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Taito ward's page says that, based on the technical advice of 15 July 2026 from the national ministries, new notified properties from 1 January 2027 may not operate in any period in the zones listed, which include category 1 and 2 medium-to-high-rise exclusive residential zones and educational districts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_003.html",
+     "title": "Taito ward: Minpaku ordinance revised",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Taito",
+   "pages": []
+  },
+  {
+   "id": "jp.shinjuku.str-process-pubcomment",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Shinjuku ward held a public comment on draft revisions of its minpaku ordinance and Ryokan Business Act ordinance from 15 October 2026 to 13 November 2026, and plans to publish the decided content and its responses around February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.shinjuku.lg.jp/kenkou/kenko01_002177_01_00001.html",
+     "title": "Shinjuku ward: Public comment on draft revisions of the minpaku and Ryokan Business Act ordinances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 180,
+   "note": "",
+   "city": "Shinjuku",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-zero-day-advice-content",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The national technical advice of 15 July 2026 says local governments may, where reasonably necessary, bar new private lodging in residential areas or around schools (a 'zero-day' rule) or limit it to weekends and days before holidays, and in strong cases restrict existing homes after a grace period; the 2017 guideline had called zero-day rules not appropriate, and the advice is to be reflected in the guideline later.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/content/002011734.pdf",
+     "title": "Japan Tourism Agency: technical advice on zero-day rules for notified minpaku homes (press material, PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.national.str-ict-advice",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "The same 15 July 2026 advice says an ordinance may require ICT-based management of notified homes, for example noise meters and entrance cameras with monitoring and data kept for a set period such as the past year; it is technical advice under Article 245-4 of the Local Autonomy Act.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mlit.go.jp/kankocho/content/002011734.pdf",
+     "title": "Japan Tourism Agency: technical advice on zero-day rules for notified minpaku homes (press material, PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-11",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "jo.petra.reserve-rule-passport",
