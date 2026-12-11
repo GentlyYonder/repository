@@ -6007,3 +6007,18 @@ li.gy-has-photo { overflow: hidden; }
 @media (min-width: 900px) { .gy-aff-bar-pick .gy-aff-bar-tag { flex: 0 1 auto; font-size: .95rem; } }
 .gy-h4-photocredit { width: min(1120px, 100%); margin: 28px auto 8px; padding: 0 24px; font: 400 .78rem var(--sans); color: var(--ts-mute); }
 .gy-aff-bar.gy-aff-bar-pick .gy-aff-bar-tag { max-width: none; letter-spacing: normal; font-size: .86rem; line-height: 1.25; }
+/* 25g. Hero search suggestions (gy-search.js initHero, 2026-12-11) */
+.gy-h4-search { position: relative; }
+.gy-h4-suggest { position: absolute; left: 0; right: 0; top: calc(100% + 8px); z-index: 20; margin: 0; padding: 6px;
+  list-style: none; background: #fff; border-radius: var(--ts-r); box-shadow: 0 14px 40px rgba(0,0,0,.28); text-align: left; }
+.gy-h4-suggest[hidden] { display: none; }
+.gy-h4-suggest-h { padding: 8px 12px 4px; font: 600 .8rem var(--sans); color: var(--ts-mute); }
+.gy-h4-suggest a { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 10px; padding: 10px 12px;
+  border-radius: 8px; color: var(--ts-ink); text-decoration: none; }
+.gy-h4-suggest li.is-active a, .gy-h4-suggest a:hover { background: var(--ts-soft); }
+.gy-h4-suggest-ic { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; background: var(--ts-soft); font-size: 1.05rem; }
+.gy-h4-suggest-t { font: 600 1rem/1.25 var(--sans); }
+.gy-h4-suggest-k { font: 500 .82rem var(--sans); color: var(--ts-mute); white-space: nowrap; }
+@media (max-width: 640px) { .gy-h4-suggest-k { display: none; } .gy-h4-suggest a { grid-template-columns: 30px 1fr; } }
+.gy-h4-hero { overflow: visible; z-index: 5; }
+.gy-h4-hero-inner { z-index: 6; }

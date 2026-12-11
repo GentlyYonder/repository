@@ -394,7 +394,88 @@
     run(q, false);
   }
 
-  function init() { initNav(); initPage(); }
+  /* ---------------- homepage hero search (2026-12-11) ----------------
+   * As the best-earning travel sites do (Travel Lemming's "Try: Tokyo", rome2rio's place list), a click into the
+   * box opens six suggestions that go straight to the guides readers book from; typing turns them into matches
+   * from the site index, money pages (stay, tickets, tours) first. Enter on a highlighted row opens it; Enter
+   * with nothing highlighted searches as before. Suggestions come from the form's data-suggest (ops/build_home.py). */
+  function initHero() {
+    var form = document.querySelector('.gy-h4-search');
+    if (!form) return;
+    var input = form.querySelector('input');
+    var list = document.createElement('ul');
+    list.className = 'gy-h4-suggest';
+    list.id = 'gy-h4-suggest';
+    list.setAttribute('role', 'listbox');
+    list.hidden = true;
+    form.appendChild(list);
+    input.setAttribute('role', 'combobox');
+    input.setAttribute('aria-autocomplete', 'list');
+    input.setAttribute('aria-controls', 'gy-h4-suggest');
+    input.setAttribute('aria-expanded', 'false');
+    var preset = [];
+    try { preset = JSON.parse(form.getAttribute('data-suggest') || '[]'); } catch (e) {}
+    var rows = [], active = -1;
+    var ICON = { stay: '\u{1F6CF}️', tickets: '\u{1F3AB}', tours: '\u{1F9ED}', guide: '\u{1F4CD}' };
+    function kind(u) {
+      return /where-to-stay/.test(u) ? 'stay' : /where-to-buy/.test(u) ? 'tickets'
+        : /where-to-book|cruise|tour/.test(u) ? 'tours' : 'guide';
+    }
+    var LABEL = { stay: 'Where to stay', tickets: 'Tickets', tours: 'Tours', guide: 'Guide' };
+    function show(items, heading) {
+      rows = items.slice(0, 6);
+      active = -1;
+      if (!rows.length) { hide(); return; }
+      list.innerHTML = (heading ? '<li class="gy-h4-suggest-h" role="presentation">' + esc(heading) + '</li>' : '') +
+        rows.map(function (r, i) {
+          var k = r.k || kind(r.u);
+          return '<li role="option" id="gy-h4-opt-' + i + '"><a href="' + root() + esc(r.u) + '" data-i="' + i + '">' +
+            '<span class="gy-h4-suggest-ic" aria-hidden="true">' + ICON[k] + '</span>' +
+            '<span class="gy-h4-suggest-t">' + esc(r.t) + '</span>' +
+            '<span class="gy-h4-suggest-k">' + esc(r.s || LABEL[k]) + '</span></a></li>';
+        }).join('');
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    }
+    function hide() { list.hidden = true; active = -1; input.setAttribute('aria-expanded', 'false'); }
+    function mark() {
+      var as = list.querySelectorAll('[role="option"]');
+      for (var i = 0; i < as.length; i++) as[i].classList.toggle('is-active', i === active);
+      if (active >= 0) input.setAttribute('aria-activedescendant', 'gy-h4-opt-' + active);
+      else input.removeAttribute('aria-activedescendant');
+    }
+    function update() {
+      var q = input.value.trim();
+      if (q.length < 2) { show(preset, 'Popular right now'); return; }
+      load().then(function () {
+        var hits = search(q).map(function (r) {
+          var k = kind(r.doc.u);
+          var t = String(r.doc.t).replace(/\s*\([^)]*\)/g, '').split(/:\s/)[0];
+          return { u: r.doc.u, t: t, k: k, s: LABEL[k], w: r.s * (k === 'guide' ? 1 : 1.6) };
+        });
+        hits.sort(function (a, b) { return b.w - a.w; });
+        if (hits.length) show(hits, null);
+        else list.innerHTML = '<li class="gy-h4-suggest-h" role="presentation">No guide matches yet: press Search for everything</li>';
+      });
+    }
+    input.addEventListener('focus', update);
+    input.addEventListener('input', update);
+    input.addEventListener('keydown', function (e) {
+      if (list.hidden || !rows.length) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); active = (active + 1) % rows.length; mark(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); active = (active - 1 + rows.length) % rows.length; mark(); }
+      else if (e.key === 'Escape') { hide(); }
+      else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); location.href = root() + rows[active].u; }
+    });
+    list.addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      if (a && window.gtag) gtag('event', 'home_click', { block: 'search_suggest', target: a.getAttribute('href'), typed: input.value.trim().length >= 2 ? 'yes' : 'no' });
+    });
+    document.addEventListener('click', function (e) { if (!form.contains(e.target)) hide(); });
+    load();
+  }
+
+  function init() { initNav(); initPage(); initHero(); }
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
