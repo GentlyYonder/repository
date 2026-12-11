@@ -5939,3 +5939,14 @@ html { background: #fff !important; }
 .gy-tool-partner .gy-btn-partner { display: inline-block; padding: 9px 18px; border-radius: 999px; background: var(--cta); color: #fff;
   font: 600 15px var(--sans); text-decoration: none; }
 .gy-tool-partner .gy-tool-partner-note { margin: 0; font-size: .82rem; color: var(--ts-mute); }
+
+/* 25c. Hotel photos in picks (2026-12-11): freely licensed Commons photos only (ops/add_hotel_photos.py).
+   The photo sits beside the pick on wide screens and above it on phones; the credit stays with the photo. */
+li.gy-has-photo { overflow: hidden; }
+.gy-hotel-photo { float: right; width: 300px; margin: 4px 0 12px 20px; }
+.gy-hotel-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--ts-r); }
+.gy-hotel-photo figcaption { margin-top: 4px; font: 400 .72rem/1.35 var(--sans); color: var(--ts-mute); }
+.gy-hotel-photo figcaption a { color: inherit; }
+@media (max-width: 600px) {
+  .gy-hotel-photo { float: none; width: 100%; margin: 6px 0 10px; }
+}
