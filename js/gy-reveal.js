@@ -910,6 +910,17 @@ window.gySaveTrip = function (box, dep) {
     + '<button type="button" aria-label="Hide this bar">×</button>';
   var link = bar.querySelector('a');
   link.textContent = src.textContent.replace(/\s+/g, ' ').trim().replace(/^See hotels around /, 'Hotels near ');
+  /* Stay guides (2026-12-11): name the guide's #1 pick and offer its rates, as the best-earning hotel sites do
+     (a "check rates" button beside a named pick), instead of a general area link. 28 days to 10 Dec: the bar
+     earned 9 clicks; this measures the change (aff_view placement 'stickybar' below). */
+  var pick = main.querySelector('.gy-quick-picks li a.gy-hotel-name[rel~="sponsored"]');
+  if (pick) {
+    src = pick;
+    bar.querySelector('.gy-aff-bar-tag').textContent = '#1 pick: ' + pick.textContent.replace(/\s+/g, ' ').trim();
+    link.textContent = 'Check rates';
+    bar.classList.add('gy-aff-bar-pick');
+  }
+  var seen = false;
   var off = false;
   bar.querySelector('button').addEventListener('click', function () {
     bar.hidden = true; off = true;
@@ -926,6 +937,10 @@ window.gySaveTrip = function (box, dep) {
     var promo = document.querySelector('.gy-promo-bar:not([hidden])');
     bar.hidden = !past || atFoot || !!promo;
     document.body.classList.toggle('gy-has-aff-bar', !bar.hidden);
+    if (!bar.hidden && !seen && window.gtag) {
+      seen = true;
+      gtag('event', 'aff_view', { page: location.pathname, placement: 'stickybar' });
+    }
   }
   addEventListener('scroll', update, { passive: true });
   addEventListener('resize', update);
