@@ -1,0 +1,1801 @@
+region_code,region,country,month,nights_total,nights_foreign,flag,source
+AT13,Vienna,Austria,2023-01,892141,716284,,Eurostat
+AT13,Vienna,Austria,2023-02,849961,653169,,Eurostat
+AT13,Vienna,Austria,2023-03,1098113,850125,,Eurostat
+AT13,Vienna,Austria,2023-04,1455798,1194000,,Eurostat
+AT13,Vienna,Austria,2023-05,1425547,1137621,,Eurostat
+AT13,Vienna,Austria,2023-06,1458474,1162874,,Eurostat
+AT13,Vienna,Austria,2023-07,1639116,1376012,,Eurostat
+AT13,Vienna,Austria,2023-08,1639600,1416445,,Eurostat
+AT13,Vienna,Austria,2023-09,1519892,1247568,,Eurostat
+AT13,Vienna,Austria,2023-10,1470934,1160319,,Eurostat
+AT13,Vienna,Austria,2023-11,1314623,1026332,,Eurostat
+AT13,Vienna,Austria,2023-12,1709861,1445648,,Eurostat
+AT13,Vienna,Austria,2024-01,959139,753679,,Eurostat
+AT13,Vienna,Austria,2024-02,978344,758536,,Eurostat
+AT13,Vienna,Austria,2024-03,1301046,1016085,,Eurostat
+AT13,Vienna,Austria,2024-04,1472240,1185069,,Eurostat
+AT13,Vienna,Austria,2024-05,1649904,1337358,,Eurostat
+AT13,Vienna,Austria,2024-06,1587178,1266600,,Eurostat
+AT13,Vienna,Austria,2024-07,1750559,1497024,,Eurostat
+AT13,Vienna,Austria,2024-08,1875314,1612754,,Eurostat
+AT13,Vienna,Austria,2024-09,1509243,1247097,,Eurostat
+AT13,Vienna,Austria,2024-10,1648018,1320548,,Eurostat
+AT13,Vienna,Austria,2024-11,1506503,1201164,,Eurostat
+AT13,Vienna,Austria,2024-12,1938455,1678237,,Eurostat
+AT13,Vienna,Austria,2025-01,1093407,894609,,Eurostat
+AT13,Vienna,Austria,2025-02,1080318,859404,,Eurostat
+AT13,Vienna,Austria,2025-03,1319314,1044393,,Eurostat
+AT13,Vienna,Austria,2025-04,1737132,1440465,,Eurostat
+AT13,Vienna,Austria,2025-05,1718730,1402191,,Eurostat
+AT13,Vienna,Austria,2025-06,1646442,1345292,,Eurostat
+AT13,Vienna,Austria,2025-07,1741032,1473701,,Eurostat
+AT13,Vienna,Austria,2025-08,1851785,1612024,,Eurostat
+AT13,Vienna,Austria,2025-09,1704051,1413027,,Eurostat
+AT13,Vienna,Austria,2025-10,1824071,1477475,,Eurostat
+AT13,Vienna,Austria,2025-11,1660967,1344959,,Eurostat
+AT13,Vienna,Austria,2025-12,2123205,1845467,,Eurostat
+AT32,Salzburg,Austria,2023-01,3080189,2500946,,Eurostat
+AT32,Salzburg,Austria,2023-02,3500574,2732294,,Eurostat
+AT32,Salzburg,Austria,2023-03,2540104,1982017,,Eurostat
+AT32,Salzburg,Austria,2023-04,1159669,853483,,Eurostat
+AT32,Salzburg,Austria,2023-05,1100457,722925,,Eurostat
+AT32,Salzburg,Austria,2023-06,1866178,1362962,,Eurostat
+AT32,Salzburg,Austria,2023-07,3016360,2368607,,Eurostat
+AT32,Salzburg,Austria,2023-08,3211003,2526802,,Eurostat
+AT32,Salzburg,Austria,2023-09,1753727,1282849,,Eurostat
+AT32,Salzburg,Austria,2023-10,1196451,825004,,Eurostat
+AT32,Salzburg,Austria,2023-11,613190,341632,,Eurostat
+AT32,Salzburg,Austria,2023-12,2026102,1564870,,Eurostat
+AT32,Salzburg,Austria,2024-01,3159222,2553472,,Eurostat
+AT32,Salzburg,Austria,2024-02,3670364,2895103,,Eurostat
+AT32,Salzburg,Austria,2024-03,2612292,2054609,,Eurostat
+AT32,Salzburg,Austria,2024-04,825292,552462,,Eurostat
+AT32,Salzburg,Austria,2024-05,1285593,894801,,Eurostat
+AT32,Salzburg,Austria,2024-06,1650673,1176440,,Eurostat
+AT32,Salzburg,Austria,2024-07,2980205,2341832,,Eurostat
+AT32,Salzburg,Austria,2024-08,3270072,2558690,,Eurostat
+AT32,Salzburg,Austria,2024-09,1619344,1185369,,Eurostat
+AT32,Salzburg,Austria,2024-10,1255789,875675,,Eurostat
+AT32,Salzburg,Austria,2024-11,639419,337583,,Eurostat
+AT32,Salzburg,Austria,2024-12,2251962,1782619,,Eurostat
+AT32,Salzburg,Austria,2025-01,3268896,2607202,,Eurostat
+AT32,Salzburg,Austria,2025-02,3353516,2500159,,Eurostat
+AT32,Salzburg,Austria,2025-03,2274354,1784185,,Eurostat
+AT32,Salzburg,Austria,2025-04,1104369,796552,,Eurostat
+AT32,Salzburg,Austria,2025-05,1101252,703186,,Eurostat
+AT32,Salzburg,Austria,2025-06,2004823,1492312,,Eurostat
+AT32,Salzburg,Austria,2025-07,3027040,2403942,,Eurostat
+AT32,Salzburg,Austria,2025-08,3437127,2718989,,Eurostat
+AT32,Salzburg,Austria,2025-09,1795361,1333801,,Eurostat
+AT32,Salzburg,Austria,2025-10,1286887,915692,,Eurostat
+AT32,Salzburg,Austria,2025-11,697943,404294,,Eurostat
+AT32,Salzburg,Austria,2025-12,2548589,2014939,,Eurostat
+AT33,Tyrol,Austria,2023-01,4718747,4431998,,Eurostat
+AT33,Tyrol,Austria,2023-02,5393345,5041627,,Eurostat
+AT33,Tyrol,Austria,2023-03,3898698,3620172,,Eurostat
+AT33,Tyrol,Austria,2023-04,1933283,1742288,,Eurostat
+AT33,Tyrol,Austria,2023-05,1444119,1227578,,Eurostat
+AT33,Tyrol,Austria,2023-06,2715933,2386966,,Eurostat
+AT33,Tyrol,Austria,2023-07,4407361,3976953,,Eurostat
+AT33,Tyrol,Austria,2023-08,4971768,4478421,,Eurostat
+AT33,Tyrol,Austria,2023-09,2924573,2580972,,Eurostat
+AT33,Tyrol,Austria,2023-10,1954350,1692684,,Eurostat
+AT33,Tyrol,Austria,2023-11,923342,751224,,Eurostat
+AT33,Tyrol,Austria,2023-12,3154105,2926454,,Eurostat
+AT33,Tyrol,Austria,2024-01,4872802,4571881,,Eurostat
+AT33,Tyrol,Austria,2024-02,5729089,5370091,,Eurostat
+AT33,Tyrol,Austria,2024-03,4254076,3963609,,Eurostat
+AT33,Tyrol,Austria,2024-04,1333477,1153157,,Eurostat
+AT33,Tyrol,Austria,2024-05,1786993,1551605,,Eurostat
+AT33,Tyrol,Austria,2024-06,2423715,2121222,,Eurostat
+AT33,Tyrol,Austria,2024-07,4426403,3986619,,Eurostat
+AT33,Tyrol,Austria,2024-08,5092574,4608988,,Eurostat
+AT33,Tyrol,Austria,2024-09,2783608,2464236,,Eurostat
+AT33,Tyrol,Austria,2024-10,2047314,1776892,,Eurostat
+AT33,Tyrol,Austria,2024-11,975029,783892,,Eurostat
+AT33,Tyrol,Austria,2024-12,3545086,3307874,,Eurostat
+AT33,Tyrol,Austria,2025-01,5074685,4757341,,Eurostat
+AT33,Tyrol,Austria,2025-02,5312788,4928785,,Eurostat
+AT33,Tyrol,Austria,2025-03,3974053,3717075,,Eurostat
+AT33,Tyrol,Austria,2025-04,1910630,1706122,,Eurostat
+AT33,Tyrol,Austria,2025-05,1430204,1195123,,Eurostat
+AT33,Tyrol,Austria,2025-06,3013860,2676309,,Eurostat
+AT33,Tyrol,Austria,2025-07,4440113,4025812,,Eurostat
+AT33,Tyrol,Austria,2025-08,5199319,4721221,,Eurostat
+AT33,Tyrol,Austria,2025-09,2968674,2637599,,Eurostat
+AT33,Tyrol,Austria,2025-10,2029790,1768458,,Eurostat
+AT33,Tyrol,Austria,2025-11,1037982,858334,,Eurostat
+AT33,Tyrol,Austria,2025-12,3932966,3678497,,Eurostat
+BE10,Brussels,Belgium,2023-01,452193,345176,,Eurostat
+BE10,Brussels,Belgium,2023-02,490501,371449,,Eurostat
+BE10,Brussels,Belgium,2023-03,589394,447776,,Eurostat
+BE10,Brussels,Belgium,2023-04,651998,510219,,Eurostat
+BE10,Brussels,Belgium,2023-05,637029,489910,,Eurostat
+BE10,Brussels,Belgium,2023-06,611954,469199,,Eurostat
+BE10,Brussels,Belgium,2023-07,651699,501285,,Eurostat
+BE10,Brussels,Belgium,2023-08,619173,492786,,Eurostat
+BE10,Brussels,Belgium,2023-09,605720,452659,,Eurostat
+BE10,Brussels,Belgium,2023-10,629428,483176,,Eurostat
+BE10,Brussels,Belgium,2023-11,567181,426080,,Eurostat
+BE10,Brussels,Belgium,2023-12,620853,479814,,Eurostat
+BE10,Brussels,Belgium,2024-01,450284,351584,,Eurostat
+BE10,Brussels,Belgium,2024-02,518353,402094,,Eurostat
+BE10,Brussels,Belgium,2024-03,612992,484230,,Eurostat
+BE10,Brussels,Belgium,2024-04,632965,490432,,Eurostat
+BE10,Brussels,Belgium,2024-05,645208,498824,,Eurostat
+BE10,Brussels,Belgium,2024-06,615781,477929,,Eurostat
+BE10,Brussels,Belgium,2024-07,700966,534204,,Eurostat
+BE10,Brussels,Belgium,2024-08,650703,525388,,Eurostat
+BE10,Brussels,Belgium,2024-09,600014,463231,,Eurostat
+BE10,Brussels,Belgium,2024-10,657872,504388,,Eurostat
+BE10,Brussels,Belgium,2024-11,613974,470400,,Eurostat
+BE10,Brussels,Belgium,2024-12,673859,529525,,Eurostat
+BE10,Brussels,Belgium,2025-01,484332,376255,,Eurostat
+BE10,Brussels,Belgium,2025-02,517707,403351,,Eurostat
+BE10,Brussels,Belgium,2025-03,598909,463019,,Eurostat
+BE10,Brussels,Belgium,2025-04,660703,525682,,Eurostat
+BE10,Brussels,Belgium,2025-05,665696,522175,,Eurostat
+BE10,Brussels,Belgium,2025-06,628113,490789,,Eurostat
+BE10,Brussels,Belgium,2025-07,674571,509867,,Eurostat
+BE10,Brussels,Belgium,2025-08,661410,542067,,Eurostat
+BE10,Brussels,Belgium,2025-09,607135,473440,,Eurostat
+BE10,Brussels,Belgium,2025-10,654692,510392,,Eurostat
+BE10,Brussels,Belgium,2025-11,595813,461633,,Eurostat
+BE10,Brussels,Belgium,2025-12,673995,538301,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-01,1427568,602715,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-02,1847473,652900,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-03,1414706,683503,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-04,1042089,528034,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-05,981188,502185,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-06,1273437,678765,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-07,1998855,993922,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-08,1872347,1036943,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-09,1351494,659378,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-10,980804,457816,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-11,641061,348925,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2023-12,1132268,597798,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-01,1421520,630365,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-02,1819357,707671,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-03,1456120,752171,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-04,942076,482384,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-05,1040473,541791,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-06,1276435,702500,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-07,1934727,1003134,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-08,1957471,1101092,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-09,1308115,675400,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-10,966127,473480,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-11,676379,353091,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2024-12,1250193,675024,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-01,1477698,693280,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-02,1819280,754658,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-03,1477572,740653,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-04,1045633,559077,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-05,1005347,529295,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-06,1366992,720363,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-07,2079506,1072207,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-08,2074632,1165107,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-09,1352481,700864,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-10,1011162,489373,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-11,690131,360359,,Eurostat
+CH01,The Lake Geneva region,Switzerland,2025-12,1373497,755864,,Eurostat
+CH04,Zurich,Switzerland,2023-01,394475,250301,,Eurostat
+CH04,Zurich,Switzerland,2023-02,360828,225484,,Eurostat
+CH04,Zurich,Switzerland,2023-03,476164,293193,,Eurostat
+CH04,Zurich,Switzerland,2023-04,537510,326042,,Eurostat
+CH04,Zurich,Switzerland,2023-05,619393,392627,,Eurostat
+CH04,Zurich,Switzerland,2023-06,695913,441550,,Eurostat
+CH04,Zurich,Switzerland,2023-07,709161,451919,,Eurostat
+CH04,Zurich,Switzerland,2023-08,689413,443917,,Eurostat
+CH04,Zurich,Switzerland,2023-09,648355,404680,,Eurostat
+CH04,Zurich,Switzerland,2023-10,589414,357390,,Eurostat
+CH04,Zurich,Switzerland,2023-11,497848,296830,,Eurostat
+CH04,Zurich,Switzerland,2023-12,536407,337144,,Eurostat
+CH04,Zurich,Switzerland,2024-01,406215,260518,,Eurostat
+CH04,Zurich,Switzerland,2024-02,388004,243475,,Eurostat
+CH04,Zurich,Switzerland,2024-03,488382,300114,,Eurostat
+CH04,Zurich,Switzerland,2024-04,542485,326843,,Eurostat
+CH04,Zurich,Switzerland,2024-05,661568,398138,,Eurostat
+CH04,Zurich,Switzerland,2024-06,725208,441734,,Eurostat
+CH04,Zurich,Switzerland,2024-07,770906,486567,,Eurostat
+CH04,Zurich,Switzerland,2024-08,735170,459290,,Eurostat
+CH04,Zurich,Switzerland,2024-09,677480,414716,,Eurostat
+CH04,Zurich,Switzerland,2024-10,597776,363650,,Eurostat
+CH04,Zurich,Switzerland,2024-11,511990,304417,,Eurostat
+CH04,Zurich,Switzerland,2024-12,588478,383904,,Eurostat
+CH04,Zurich,Switzerland,2025-01,455220,291316,,Eurostat
+CH04,Zurich,Switzerland,2025-02,395726,250134,,Eurostat
+CH04,Zurich,Switzerland,2025-03,505427,305815,,Eurostat
+CH04,Zurich,Switzerland,2025-04,573383,340087,,Eurostat
+CH04,Zurich,Switzerland,2025-05,689651,402119,,Eurostat
+CH04,Zurich,Switzerland,2025-06,725276,429434,,Eurostat
+CH04,Zurich,Switzerland,2025-07,759403,477486,,Eurostat
+CH04,Zurich,Switzerland,2025-08,773888,487695,,Eurostat
+CH04,Zurich,Switzerland,2025-09,685863,416387,,Eurostat
+CH04,Zurich,Switzerland,2025-10,627749,382199,,Eurostat
+CH04,Zurich,Switzerland,2025-11,533451,308800,,Eurostat
+CH04,Zurich,Switzerland,2025-12,625682,400359,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-01,324200,118230,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-02,400414,134623,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-03,357874,153059,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-04,414850,197858,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-05,523299,259347,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-06,636653,326407,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-07,794318,397043,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-08,748384,395917,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-09,609391,288767,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-10,488313,212571,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-11,274276,118284,,Eurostat
+CH06,Central Switzerland,Switzerland,2023-12,340790,161311,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-01,341209,127748,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-02,416201,136881,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-03,404142,177228,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-04,397431,190001,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-05,566250,282462,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-06,642059,346296,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-07,824153,424934,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-08,800403,434000,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-09,596384,301280,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-10,482643,221426,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-11,298974,127885,,Eurostat
+CH06,Central Switzerland,Switzerland,2024-12,364917,182722,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-01,362373,144417,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-02,394680,142833,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-03,397966,169604,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-04,450490,220261,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-05,565802,288564,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-06,705135,366132,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-07,848323,455717,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-08,836467,469580,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-09,632854,320296,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-10,492447,234053,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-11,296573,129289,,Eurostat
+CH06,Central Switzerland,Switzerland,2025-12,405458,209483,,Eurostat
+CZ01,Prague,Czechia,2023-01,907434,740532,,Eurostat
+CZ01,Prague,Czechia,2023-02,885923,707166,,Eurostat
+CZ01,Prague,Czechia,2023-03,1154408,927314,,Eurostat
+CZ01,Prague,Czechia,2023-04,1463017,1245748,,Eurostat
+CZ01,Prague,Czechia,2023-05,1479549,1239843,,Eurostat
+CZ01,Prague,Czechia,2023-06,1473850,1225259,,Eurostat
+CZ01,Prague,Czechia,2023-07,1708472,1464629,,Eurostat
+CZ01,Prague,Czechia,2023-08,1781641,1541273,,Eurostat
+CZ01,Prague,Czechia,2023-09,1548978,1317352,,Eurostat
+CZ01,Prague,Czechia,2023-10,1559912,1312453,,Eurostat
+CZ01,Prague,Czechia,2023-11,1262062,1022429,,Eurostat
+CZ01,Prague,Czechia,2023-12,1636418,1426375,,Eurostat
+CZ01,Prague,Czechia,2024-01,1000987,826594,,Eurostat
+CZ01,Prague,Czechia,2024-02,1060456,864342,,Eurostat
+CZ01,Prague,Czechia,2024-03,1444999,1209268,,Eurostat
+CZ01,Prague,Czechia,2024-04,1460826,1255162,,Eurostat
+CZ01,Prague,Czechia,2024-05,1644582,1427412,,Eurostat
+CZ01,Prague,Czechia,2024-06,1552976,1328690,,Eurostat
+CZ01,Prague,Czechia,2024-07,1836300,1599881,,Eurostat
+CZ01,Prague,Czechia,2024-08,1859470,1641200,,Eurostat
+CZ01,Prague,Czechia,2024-09,1530372,1321717,,Eurostat
+CZ01,Prague,Czechia,2024-10,1694628,1451283,,Eurostat
+CZ01,Prague,Czechia,2024-11,1403033,1153576,,Eurostat
+CZ01,Prague,Czechia,2024-12,1790627,1585665,,Eurostat
+CZ01,Prague,Czechia,2025-01,1099406,923887,,Eurostat
+CZ01,Prague,Czechia,2025-02,1090321,902188,,Eurostat
+CZ01,Prague,Czechia,2025-03,1335685,1117472,,Eurostat
+CZ01,Prague,Czechia,2025-04,1653416,1452758,,Eurostat
+CZ01,Prague,Czechia,2025-05,1677829,1451262,,Eurostat
+CZ01,Prague,Czechia,2025-06,1655511,1429673,,Eurostat
+CZ01,Prague,Czechia,2025-07,1783501,1574651,,Eurostat
+CZ01,Prague,Czechia,2025-08,1883787,1654424,,Eurostat
+CZ01,Prague,Czechia,2025-09,1643089,1416705,,Eurostat
+CZ01,Prague,Czechia,2025-10,1789161,1527069,,Eurostat
+CZ01,Prague,Czechia,2025-11,1490107,1233200,,Eurostat
+CZ01,Prague,Czechia,2025-12,1891398,1677464,,Eurostat
+DE21,Upper Bavaria,Germany,2023-01,2212746,605255,,Eurostat
+DE21,Upper Bavaria,Germany,2023-02,2418054,694195,,Eurostat
+DE21,Upper Bavaria,Germany,2023-03,2534162,739032,,Eurostat
+DE21,Upper Bavaria,Germany,2023-04,3116494,908502,,Eurostat
+DE21,Upper Bavaria,Germany,2023-05,3653411,1038130,,Eurostat
+DE21,Upper Bavaria,Germany,2023-06,4259536,1129764,,Eurostat
+DE21,Upper Bavaria,Germany,2023-07,5131831,1469000,,Eurostat
+DE21,Upper Bavaria,Germany,2023-08,4802489,1333133,,Eurostat
+DE21,Upper Bavaria,Germany,2023-09,4383943,1334765,,Eurostat
+DE21,Upper Bavaria,Germany,2023-10,3764772,1084576,,Eurostat
+DE21,Upper Bavaria,Germany,2023-11,2495976,830609,,Eurostat
+DE21,Upper Bavaria,Germany,2023-12,2832695,1013009,,Eurostat
+DE21,Upper Bavaria,Germany,2024-01,2335495,666890,,Eurostat
+DE21,Upper Bavaria,Germany,2024-02,2637052,776121,,Eurostat
+DE21,Upper Bavaria,Germany,2024-03,2865634,816790,,Eurostat
+DE21,Upper Bavaria,Germany,2024-04,2946583,900899,,Eurostat
+DE21,Upper Bavaria,Germany,2024-05,3916113,1084100,,Eurostat
+DE21,Upper Bavaria,Germany,2024-06,4139233,1287761,,Eurostat
+DE21,Upper Bavaria,Germany,2024-07,5181424,1537374,,Eurostat
+DE21,Upper Bavaria,Germany,2024-08,5448143,1679901,,Eurostat
+DE21,Upper Bavaria,Germany,2024-09,4227671,1318910,,Eurostat
+DE21,Upper Bavaria,Germany,2024-10,3965877,1132189,,Eurostat
+DE21,Upper Bavaria,Germany,2024-11,2767647,904641,,Eurostat
+DE21,Upper Bavaria,Germany,2024-12,3079617,1099848,,Eurostat
+DE21,Upper Bavaria,Germany,2025-01,2558633,742374,,Eurostat
+DE21,Upper Bavaria,Germany,2025-02,2487832,746261,,Eurostat
+DE21,Upper Bavaria,Germany,2025-03,2672313,773716,,Eurostat
+DE21,Upper Bavaria,Germany,2025-04,3388026,1031041,,Eurostat
+DE21,Upper Bavaria,Germany,2025-05,3828962,1161149,,Eurostat
+DE21,Upper Bavaria,Germany,2025-06,4212405,1141753,,Eurostat
+DE21,Upper Bavaria,Germany,2025-07,5015392,1507795,,Eurostat
+DE21,Upper Bavaria,Germany,2025-08,5078054,1407790,,Eurostat
+DE21,Upper Bavaria,Germany,2025-09,4415446,1408759,,Eurostat
+DE21,Upper Bavaria,Germany,2025-10,3986115,1187036,,Eurostat
+DE21,Upper Bavaria,Germany,2025-11,2680951,862610,,Eurostat
+DE21,Upper Bavaria,Germany,2025-12,3191560,1165927,,Eurostat
+DE30,Berlin,Germany,2023-01,1628935,606490,,Eurostat
+DE30,Berlin,Germany,2023-02,1909040,810063,,Eurostat
+DE30,Berlin,Germany,2023-03,2210436,825960,,Eurostat
+DE30,Berlin,Germany,2023-04,2581728,1042374,,Eurostat
+DE30,Berlin,Germany,2023-05,2648334,1053626,,Eurostat
+DE30,Berlin,Germany,2023-06,2738065,1026751,,Eurostat
+DE30,Berlin,Germany,2023-07,2953971,1324777,,Eurostat
+DE30,Berlin,Germany,2023-08,2757882,1256703,,Eurostat
+DE30,Berlin,Germany,2023-09,2783780,1112601,,Eurostat
+DE30,Berlin,Germany,2023-10,2710020,1060241,,Eurostat
+DE30,Berlin,Germany,2023-11,2234733,806548,,Eurostat
+DE30,Berlin,Germany,2023-12,2226454,990631,,Eurostat
+DE30,Berlin,Germany,2024-01,1700607,621432,,Eurostat
+DE30,Berlin,Germany,2024-02,2049751,831693,,Eurostat
+DE30,Berlin,Germany,2024-03,2460057,959911,,Eurostat
+DE30,Berlin,Germany,2024-04,2534893,1054780,,Eurostat
+DE30,Berlin,Germany,2024-05,2819739,1174725,,Eurostat
+DE30,Berlin,Germany,2024-06,2688106,1197483,,Eurostat
+DE30,Berlin,Germany,2024-07,2950796,1409035,,Eurostat
+DE30,Berlin,Germany,2024-08,2886857,1295955,,Eurostat
+DE30,Berlin,Germany,2024-09,2730955,1176249,,Eurostat
+DE30,Berlin,Germany,2024-10,2837572,1095047,,Eurostat
+DE30,Berlin,Germany,2024-11,2370269,874532,,Eurostat
+DE30,Berlin,Germany,2024-12,2365242,1092090,,Eurostat
+DE30,Berlin,Germany,2025-01,1708447,648894,,Eurostat
+DE30,Berlin,Germany,2025-02,1969817,833512,,Eurostat
+DE30,Berlin,Germany,2025-03,2259340,901045,,Eurostat
+DE30,Berlin,Germany,2025-04,2535517,1055274,,Eurostat
+DE30,Berlin,Germany,2025-05,2693632,1076912,,Eurostat
+DE30,Berlin,Germany,2025-06,2671270,1049076,,Eurostat
+DE30,Berlin,Germany,2025-07,2898785,1323117,,Eurostat
+DE30,Berlin,Germany,2025-08,2613420,1197849,,Eurostat
+DE30,Berlin,Germany,2025-09,2559972,1063444,,Eurostat
+DE30,Berlin,Germany,2025-10,2693513,1036343,,Eurostat
+DE30,Berlin,Germany,2025-11,2313448,845730,,Eurostat
+DE30,Berlin,Germany,2025-12,2321541,1064109,,Eurostat
+DE60,Hamburg,Germany,2023-01,883030,171302,,Eurostat
+DE60,Hamburg,Germany,2023-02,1032166,208591,,Eurostat
+DE60,Hamburg,Germany,2023-03,1232624,233690,,Eurostat
+DE60,Hamburg,Germany,2023-04,1495424,316751,,Eurostat
+DE60,Hamburg,Germany,2023-05,1450437,299409,,Eurostat
+DE60,Hamburg,Germany,2023-06,1452496,338961,,Eurostat
+DE60,Hamburg,Germany,2023-07,1530080,441696,,Eurostat
+DE60,Hamburg,Germany,2023-08,1554162,359871,,Eurostat
+DE60,Hamburg,Germany,2023-09,1402165,300123,,Eurostat
+DE60,Hamburg,Germany,2023-10,1435074,309683,,Eurostat
+DE60,Hamburg,Germany,2023-11,1230528,270790,,Eurostat
+DE60,Hamburg,Germany,2023-12,1196678,278338,,Eurostat
+DE60,Hamburg,Germany,2024-01,908278,181656,,Eurostat
+DE60,Hamburg,Germany,2024-02,1065973,216926,,Eurostat
+DE60,Hamburg,Germany,2024-03,1337270,253494,,Eurostat
+DE60,Hamburg,Germany,2024-04,1323750,276806,,Eurostat
+DE60,Hamburg,Germany,2024-05,1509580,331333,,Eurostat
+DE60,Hamburg,Germany,2024-06,1392360,396030,,Eurostat
+DE60,Hamburg,Germany,2024-07,1585790,483819,,Eurostat
+DE60,Hamburg,Germany,2024-08,1592457,379045,,Eurostat
+DE60,Hamburg,Germany,2024-09,1364536,360908,,Eurostat
+DE60,Hamburg,Germany,2024-10,1449063,323302,,Eurostat
+DE60,Hamburg,Germany,2024-11,1255164,266659,,Eurostat
+DE60,Hamburg,Germany,2024-12,1283884,298459,,Eurostat
+DE60,Hamburg,Germany,2025-01,965082,175278,,Eurostat
+DE60,Hamburg,Germany,2025-02,1060042,220030,,Eurostat
+DE60,Hamburg,Germany,2025-03,1267093,217570,,Eurostat
+DE60,Hamburg,Germany,2025-04,1453409,322192,,Eurostat
+DE60,Hamburg,Germany,2025-05,1493852,326354,,Eurostat
+DE60,Hamburg,Germany,2025-06,1451167,321477,,Eurostat
+DE60,Hamburg,Germany,2025-07,1622132,457502,,Eurostat
+DE60,Hamburg,Germany,2025-08,1593486,365915,,Eurostat
+DE60,Hamburg,Germany,2025-09,1422491,315602,,Eurostat
+DE60,Hamburg,Germany,2025-10,1506542,311567,,Eurostat
+DE60,Hamburg,Germany,2025-11,1256585,267244,,Eurostat
+DE60,Hamburg,Germany,2025-12,1297592,303449,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-01,672066,316915,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-02,726053,340052,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-03,899029,422994,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-04,1192231,609855,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-05,1313819,637236,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-06,1479499,750600,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-07,1954820,1018313,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-08,1833780,1041095,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-09,1352756,680503,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-10,1151638,586895,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-11,979025,475096,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2023-12,954872,510189,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-01,711443,342945,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-02,751460,370963,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-03,1018510,538591,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-04,1137911,609029,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-05,1453925,790956,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-06,1541095,827011,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-07,1954075,1096029,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-08,1921504,1155110,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-09,1399572,754423,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-10,1236824,683656,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-11,1044678,567354,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2024-12,1048173,609202,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-01,762795,399172,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-02,806049,421312,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-03,1004085,559674,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-04,1231243,690582,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-05,1460629,813315,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-06,1540926,880453,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-07,2004813,1164383,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-08,1986612,1200668,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-09,1429795,801088,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-10,1296673,734421,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-11,1111427,609389,,Eurostat
+DK01,Capital Region of Denmark,Denmark,2025-12,1146704,684054,,Eurostat
+EL30,Attica,Greece,2023-01,562843,343052,,Eurostat
+EL30,Attica,Greece,2023-02,614150,393926,,Eurostat
+EL30,Attica,Greece,2023-03,821107,532099,,Eurostat
+EL30,Attica,Greece,2023-04,914851,666937,,Eurostat
+EL30,Attica,Greece,2023-05,1154125,915384,,Eurostat
+EL30,Attica,Greece,2023-06,1408186,1124726,,Eurostat
+EL30,Attica,Greece,2023-07,1579246,1259903,,Eurostat
+EL30,Attica,Greece,2023-08,1611960,1268275,,Eurostat
+EL30,Attica,Greece,2023-09,1399182,1124463,,Eurostat
+EL30,Attica,Greece,2023-10,1058665,811948,,Eurostat
+EL30,Attica,Greece,2023-11,632189,416708,,Eurostat
+EL30,Attica,Greece,2023-12,653094,403560,,Eurostat
+EL30,Attica,Greece,2024-01,561264,346216,,Eurostat
+EL30,Attica,Greece,2024-02,602362,387899,,Eurostat
+EL30,Attica,Greece,2024-03,859615,531928,,Eurostat
+EL30,Attica,Greece,2024-04,998144,726074,,Eurostat
+EL30,Attica,Greece,2024-05,1167181,937801,,Eurostat
+EL30,Attica,Greece,2024-06,1466773,1180744,,Eurostat
+EL30,Attica,Greece,2024-07,1640207,1303436,,Eurostat
+EL30,Attica,Greece,2024-08,1670190,1296852,,Eurostat
+EL30,Attica,Greece,2024-09,1416127,1134282,,Eurostat
+EL30,Attica,Greece,2024-10,1007906,782611,,Eurostat
+EL30,Attica,Greece,2024-11,662323,447779,,Eurostat
+EL30,Attica,Greece,2024-12,690540,440516,,Eurostat
+EL30,Attica,Greece,2025-01,568996,358652,,Eurostat
+EL30,Attica,Greece,2025-02,610905,397448,,Eurostat
+EL30,Attica,Greece,2025-03,828052,521578,,Eurostat
+EL30,Attica,Greece,2025-04,999739,740808,,Eurostat
+EL30,Attica,Greece,2025-05,1198021,979828,,Eurostat
+EL30,Attica,Greece,2025-06,1451186,1167638,,Eurostat
+EL30,Attica,Greece,2025-07,1632052,1293932,,Eurostat
+EL30,Attica,Greece,2025-08,1712942,1329653,,Eurostat
+EL30,Attica,Greece,2025-09,1430073,1147701,,Eurostat
+EL30,Attica,Greece,2025-10,1002394,785346,,Eurostat
+EL30,Attica,Greece,2025-11,664221,454201,,Eurostat
+EL30,Attica,Greece,2025-12,696200,466238,,Eurostat
+EL42,The South Aegean,Greece,2023-01,104549,21279,,Eurostat
+EL42,The South Aegean,Greece,2023-02,79538,17540,,Eurostat
+EL42,The South Aegean,Greece,2023-03,260696,132665,,Eurostat
+EL42,The South Aegean,Greece,2023-04,1555202,1380000,,Eurostat
+EL42,The South Aegean,Greece,2023-05,4468407,4261885,,Eurostat
+EL42,The South Aegean,Greece,2023-06,6530781,6136250,,Eurostat
+EL42,The South Aegean,Greece,2023-07,7920557,7336353,,Eurostat
+EL42,The South Aegean,Greece,2023-08,7923980,7201033,,Eurostat
+EL42,The South Aegean,Greece,2023-09,6004034,5696107,,Eurostat
+EL42,The South Aegean,Greece,2023-10,3029512,2892350,,Eurostat
+EL42,The South Aegean,Greece,2023-11,272093,152086,,Eurostat
+EL42,The South Aegean,Greece,2023-12,210837,68320,,Eurostat
+EL42,The South Aegean,Greece,2024-01,110078,20263,,Eurostat
+EL42,The South Aegean,Greece,2024-02,98147,22964,,Eurostat
+EL42,The South Aegean,Greece,2024-03,325938,171348,,Eurostat
+EL42,The South Aegean,Greece,2024-04,1635008,1461997,,Eurostat
+EL42,The South Aegean,Greece,2024-05,4715252,4495370,,Eurostat
+EL42,The South Aegean,Greece,2024-06,6921142,6529411,,Eurostat
+EL42,The South Aegean,Greece,2024-07,8558904,7960584,,Eurostat
+EL42,The South Aegean,Greece,2024-08,8790735,8020944,,Eurostat
+EL42,The South Aegean,Greece,2024-09,6527677,6193343,,Eurostat
+EL42,The South Aegean,Greece,2024-10,3356120,3202835,,Eurostat
+EL42,The South Aegean,Greece,2024-11,257904,146698,,Eurostat
+EL42,The South Aegean,Greece,2024-12,203561,55724,,Eurostat
+EL42,The South Aegean,Greece,2025-01,109155,17814,,Eurostat
+EL42,The South Aegean,Greece,2025-02,124284,25786,,Eurostat
+EL42,The South Aegean,Greece,2025-03,351624,183612,,Eurostat
+EL42,The South Aegean,Greece,2025-04,1624411,1427990,,Eurostat
+EL42,The South Aegean,Greece,2025-05,4724720,4507770,,Eurostat
+EL42,The South Aegean,Greece,2025-06,6807581,6410366,,Eurostat
+EL42,The South Aegean,Greece,2025-07,8600133,7984250,,Eurostat
+EL42,The South Aegean,Greece,2025-08,9148726,8341449,,Eurostat
+EL42,The South Aegean,Greece,2025-09,6505716,6172613,,Eurostat
+EL42,The South Aegean,Greece,2025-10,3364239,3199044,,Eurostat
+EL42,The South Aegean,Greece,2025-11,284891,162584,,Eurostat
+EL42,The South Aegean,Greece,2025-12,190352,53156,,Eurostat
+EL43,Crete,Greece,2023-01,76532,32120,,Eurostat
+EL43,Crete,Greece,2023-02,92567,31631,,Eurostat
+EL43,Crete,Greece,2023-03,215999,128177,,Eurostat
+EL43,Crete,Greece,2023-04,1670326,1527968,,Eurostat
+EL43,Crete,Greece,2023-05,3759862,3635782,,Eurostat
+EL43,Crete,Greece,2023-06,5390387,5210852,,Eurostat
+EL43,Crete,Greece,2023-07,6771870,6513490,,Eurostat
+EL43,Crete,Greece,2023-08,7211676,6801210,,Eurostat
+EL43,Crete,Greece,2023-09,5494682,5336722,,Eurostat
+EL43,Crete,Greece,2023-10,3210251,3079046,,Eurostat
+EL43,Crete,Greece,2023-11,311150,159557,,Eurostat
+EL43,Crete,Greece,2023-12,137589,37169,,Eurostat
+EL43,Crete,Greece,2024-01,86788,34537,,Eurostat
+EL43,Crete,Greece,2024-02,138855,59277,,Eurostat
+EL43,Crete,Greece,2024-03,262425,170677,,Eurostat
+EL43,Crete,Greece,2024-04,1546429,1410009,,Eurostat
+EL43,Crete,Greece,2024-05,3949408,3821753,,Eurostat
+EL43,Crete,Greece,2024-06,5487247,5303410,,Eurostat
+EL43,Crete,Greece,2024-07,6677696,6414172,,Eurostat
+EL43,Crete,Greece,2024-08,7077616,6663116,,Eurostat
+EL43,Crete,Greece,2024-09,5556876,5380292,,Eurostat
+EL43,Crete,Greece,2024-10,3262893,3115028,,Eurostat
+EL43,Crete,Greece,2024-11,350099,198615,,Eurostat
+EL43,Crete,Greece,2024-12,142247,43551,,Eurostat
+EL43,Crete,Greece,2025-01,91156,36972,,Eurostat
+EL43,Crete,Greece,2025-02,152692,72110,,Eurostat
+EL43,Crete,Greece,2025-03,273599,163848,,Eurostat
+EL43,Crete,Greece,2025-04,1736904,1591583,,Eurostat
+EL43,Crete,Greece,2025-05,4054734,3934410,,Eurostat
+EL43,Crete,Greece,2025-06,5582498,5394060,,Eurostat
+EL43,Crete,Greece,2025-07,6659212,6410229,,Eurostat
+EL43,Crete,Greece,2025-08,7164766,6760935,,Eurostat
+EL43,Crete,Greece,2025-09,5554585,5392631,,Eurostat
+EL43,Crete,Greece,2025-10,3445832,3304535,,Eurostat
+EL43,Crete,Greece,2025-11,335287,204906,,Eurostat
+EL43,Crete,Greece,2025-12,147997,44069,,Eurostat
+EL62,The Ionian Islands,Greece,2023-01,19164,2774,,Eurostat
+EL62,The Ionian Islands,Greece,2023-02,27636,3590,,Eurostat
+EL62,The Ionian Islands,Greece,2023-03,37014,7506,,Eurostat
+EL62,The Ionian Islands,Greece,2023-04,518558,371972,,Eurostat
+EL62,The Ionian Islands,Greece,2023-05,1975245,1898529,,Eurostat
+EL62,The Ionian Islands,Greece,2023-06,3411642,3265223,,Eurostat
+EL62,The Ionian Islands,Greece,2023-07,4386318,4170634,,Eurostat
+EL62,The Ionian Islands,Greece,2023-08,4707007,4375492,,Eurostat
+EL62,The Ionian Islands,Greece,2023-09,3516683,3379474,,Eurostat
+EL62,The Ionian Islands,Greece,2023-10,1045691,976125,,Eurostat
+EL62,The Ionian Islands,Greece,2023-11,58571,21794,,Eurostat
+EL62,The Ionian Islands,Greece,2023-12,59270,20677,,Eurostat
+EL62,The Ionian Islands,Greece,2024-01,20748,3220,,Eurostat
+EL62,The Ionian Islands,Greece,2024-02,37723,4721,,Eurostat
+EL62,The Ionian Islands,Greece,2024-03,43846,8955,,Eurostat
+EL62,The Ionian Islands,Greece,2024-04,565495,409683,,Eurostat
+EL62,The Ionian Islands,Greece,2024-05,2123557,2028195,,Eurostat
+EL62,The Ionian Islands,Greece,2024-06,3402431,3257458,,Eurostat
+EL62,The Ionian Islands,Greece,2024-07,4662212,4435578,,Eurostat
+EL62,The Ionian Islands,Greece,2024-08,4971842,4632655,,Eurostat
+EL62,The Ionian Islands,Greece,2024-09,3499191,3360507,,Eurostat
+EL62,The Ionian Islands,Greece,2024-10,1085936,1013605,,Eurostat
+EL62,The Ionian Islands,Greece,2024-11,55487,16737,,Eurostat
+EL62,The Ionian Islands,Greece,2024-12,56232,17858,,Eurostat
+EL62,The Ionian Islands,Greece,2025-01,24042,4284,,Eurostat
+EL62,The Ionian Islands,Greece,2025-02,45683,5052,,Eurostat
+EL62,The Ionian Islands,Greece,2025-03,63571,20785,,Eurostat
+EL62,The Ionian Islands,Greece,2025-04,535673,388122,,Eurostat
+EL62,The Ionian Islands,Greece,2025-05,2162208,2070721,,Eurostat
+EL62,The Ionian Islands,Greece,2025-06,3400994,3265210,,Eurostat
+EL62,The Ionian Islands,Greece,2025-07,4721071,4498427,,Eurostat
+EL62,The Ionian Islands,Greece,2025-08,4892165,4566499,,Eurostat
+EL62,The Ionian Islands,Greece,2025-09,3369809,3232865,,Eurostat
+EL62,The Ionian Islands,Greece,2025-10,1036988,959985,,Eurostat
+EL62,The Ionian Islands,Greece,2025-11,58085,19206,,Eurostat
+EL62,The Ionian Islands,Greece,2025-12,53540,17870,,Eurostat
+ES30,Madrid,Spain,2023-01,2033993,966394,,Eurostat
+ES30,Madrid,Spain,2023-02,1997711,945739,,Eurostat
+ES30,Madrid,Spain,2023-03,2389164,1253920,,Eurostat
+ES30,Madrid,Spain,2023-04,2675557,1431105,,Eurostat
+ES30,Madrid,Spain,2023-05,2633007,1498900,,Eurostat
+ES30,Madrid,Spain,2023-06,2701514,1452332,,Eurostat
+ES30,Madrid,Spain,2023-07,2728412,1509523,,Eurostat
+ES30,Madrid,Spain,2023-08,2537193,1381190,,Eurostat
+ES30,Madrid,Spain,2023-09,2732897,1539831,,Eurostat
+ES30,Madrid,Spain,2023-10,2794728,1622116,,Eurostat
+ES30,Madrid,Spain,2023-11,2492478,1301555,,Eurostat
+ES30,Madrid,Spain,2023-12,2521354,1146702,,Eurostat
+ES30,Madrid,Spain,2024-01,2159024,1114842,,Eurostat
+ES30,Madrid,Spain,2024-02,2286921,1167390,,Eurostat
+ES30,Madrid,Spain,2024-03,2713462,1452091,,Eurostat
+ES30,Madrid,Spain,2024-04,2757670,1648003,,Eurostat
+ES30,Madrid,Spain,2024-05,2951609,1714793,,Eurostat
+ES30,Madrid,Spain,2024-06,2840465,1547926,,Eurostat
+ES30,Madrid,Spain,2024-07,2879688,1582125,,Eurostat
+ES30,Madrid,Spain,2024-08,2604789,1452739,,Eurostat
+ES30,Madrid,Spain,2024-09,2820870,1662760,,Eurostat
+ES30,Madrid,Spain,2024-10,2999914,1781771,,Eurostat
+ES30,Madrid,Spain,2024-11,2707850,1435099,,Eurostat
+ES30,Madrid,Spain,2024-12,2598736,1248077,,Eurostat
+ES30,Madrid,Spain,2025-01,2296132,1246567,,Eurostat
+ES30,Madrid,Spain,2025-02,2243866,1195704,,Eurostat
+ES30,Madrid,Spain,2025-03,2618432,1502986,,Eurostat
+ES30,Madrid,Spain,2025-04,2956879,1759928,,Eurostat
+ES30,Madrid,Spain,2025-05,3019954,1826679,,Eurostat
+ES30,Madrid,Spain,2025-06,2930350,1683308,,Eurostat
+ES30,Madrid,Spain,2025-07,2830105,1656020,,Eurostat
+ES30,Madrid,Spain,2025-08,2681502,1596288,,Eurostat
+ES30,Madrid,Spain,2025-09,2877766,1687278,,Eurostat
+ES30,Madrid,Spain,2025-10,3098960,1920138,,Eurostat
+ES30,Madrid,Spain,2025-11,2750976,1545531,,Eurostat
+ES30,Madrid,Spain,2025-12,2721816,1367546,,Eurostat
+ES51,Catalonia,Spain,2023-01,2585207,1543575,,Eurostat
+ES51,Catalonia,Spain,2023-02,2975110,1861272,,Eurostat
+ES51,Catalonia,Spain,2023-03,3794531,2292293,,Eurostat
+ES51,Catalonia,Spain,2023-04,6928385,3994209,,Eurostat
+ES51,Catalonia,Spain,2023-05,7714723,5324097,,Eurostat
+ES51,Catalonia,Spain,2023-06,9662852,5931865,,Eurostat
+ES51,Catalonia,Spain,2023-07,13708493,9112275,,Eurostat
+ES51,Catalonia,Spain,2023-08,15841637,9959653,,Eurostat
+ES51,Catalonia,Spain,2023-09,9550911,6635757,,Eurostat
+ES51,Catalonia,Spain,2023-10,6645422,4711673,,Eurostat
+ES51,Catalonia,Spain,2023-11,3156399,2074949,,Eurostat
+ES51,Catalonia,Spain,2023-12,3072183,1748072,,Eurostat
+ES51,Catalonia,Spain,2024-01,2698646,1682513,,Eurostat
+ES51,Catalonia,Spain,2024-02,3197521,2064303,,Eurostat
+ES51,Catalonia,Spain,2024-03,4985168,2774465,,Eurostat
+ES51,Catalonia,Spain,2024-04,6072921,4042912,,Eurostat
+ES51,Catalonia,Spain,2024-05,8741493,6123208,,Eurostat
+ES51,Catalonia,Spain,2024-06,10376663,6525677,,Eurostat
+ES51,Catalonia,Spain,2024-07,14047728,9572177,,Eurostat
+ES51,Catalonia,Spain,2024-08,15875010,10107586,,Eurostat
+ES51,Catalonia,Spain,2024-09,9767782,6914962,,Eurostat
+ES51,Catalonia,Spain,2024-10,6622862,4860576,,Eurostat
+ES51,Catalonia,Spain,2024-11,3277645,2081141,,Eurostat
+ES51,Catalonia,Spain,2024-12,3007249,1767358,,Eurostat
+ES51,Catalonia,Spain,2025-01,2739820,1739056,,Eurostat
+ES51,Catalonia,Spain,2025-02,3047881,1938993,,Eurostat
+ES51,Catalonia,Spain,2025-03,3916310,2426249,,Eurostat
+ES51,Catalonia,Spain,2025-04,7034705,4303985,,Eurostat
+ES51,Catalonia,Spain,2025-05,8419595,5596656,,Eurostat
+ES51,Catalonia,Spain,2025-06,10919065,6908321,,Eurostat
+ES51,Catalonia,Spain,2025-07,14164773,9868473,,Eurostat
+ES51,Catalonia,Spain,2025-08,16092430,10264271,,Eurostat
+ES51,Catalonia,Spain,2025-09,10014924,6928171,,Eurostat
+ES51,Catalonia,Spain,2025-10,6912501,5030428,,Eurostat
+ES51,Catalonia,Spain,2025-11,3292897,2148602,,Eurostat
+ES51,Catalonia,Spain,2025-12,3206714,1926572,,Eurostat
+ES52,Valencia region,Spain,2023-01,2415459,1595223,,Eurostat
+ES52,Valencia region,Spain,2023-02,2596496,1660127,,Eurostat
+ES52,Valencia region,Spain,2023-03,3313386,1921032,,Eurostat
+ES52,Valencia region,Spain,2023-04,4596145,2289745,,Eurostat
+ES52,Valencia region,Spain,2023-05,4286316,2488284,,Eurostat
+ES52,Valencia region,Spain,2023-06,5144388,2507623,,Eurostat
+ES52,Valencia region,Spain,2023-07,6922267,2892690,,Eurostat
+ES52,Valencia region,Spain,2023-08,8100377,3214309,,Eurostat
+ES52,Valencia region,Spain,2023-09,4910345,2634211,,Eurostat
+ES52,Valencia region,Spain,2023-10,4356905,2776899,,Eurostat
+ES52,Valencia region,Spain,2023-11,3009630,1963685,,Eurostat
+ES52,Valencia region,Spain,2023-12,2797980,1654402,,Eurostat
+ES52,Valencia region,Spain,2024-01,2616013,1769945,,Eurostat
+ES52,Valencia region,Spain,2024-02,2992292,1960357,,Eurostat
+ES52,Valencia region,Spain,2024-03,3996700,2258528,,Eurostat
+ES52,Valencia region,Spain,2024-04,3958434,2409519,,Eurostat
+ES52,Valencia region,Spain,2024-05,4539571,2641222,,Eurostat
+ES52,Valencia region,Spain,2024-06,5173972,2563169,,Eurostat
+ES52,Valencia region,Spain,2024-07,6868169,2989282,,Eurostat
+ES52,Valencia region,Spain,2024-08,8018174,3435336,,Eurostat
+ES52,Valencia region,Spain,2024-09,5248131,2878200,,Eurostat
+ES52,Valencia region,Spain,2024-10,4435214,2982026,,Eurostat
+ES52,Valencia region,Spain,2024-11,3036957,1865215,,Eurostat
+ES52,Valencia region,Spain,2024-12,2778715,1654973,,Eurostat
+ES52,Valencia region,Spain,2025-01,2566469,1728856,,Eurostat
+ES52,Valencia region,Spain,2025-02,2882061,1902755,,Eurostat
+ES52,Valencia region,Spain,2025-03,3659836,2329535,,Eurostat
+ES52,Valencia region,Spain,2025-04,4369540,2373024,,Eurostat
+ES52,Valencia region,Spain,2025-05,4586986,2738011,,Eurostat
+ES52,Valencia region,Spain,2025-06,5460877,2743275,,Eurostat
+ES52,Valencia region,Spain,2025-07,7086406,3164991,,Eurostat
+ES52,Valencia region,Spain,2025-08,7920700,3454601,,Eurostat
+ES52,Valencia region,Spain,2025-09,5367694,3046012,,Eurostat
+ES52,Valencia region,Spain,2025-10,4574237,3037779,,Eurostat
+ES52,Valencia region,Spain,2025-11,3354299,2120198,,Eurostat
+ES52,Valencia region,Spain,2025-12,2910914,1843775,,Eurostat
+ES53,The Balearic Islands,Spain,2023-01,284116,183920,,Eurostat
+ES53,The Balearic Islands,Spain,2023-02,535493,377747,,Eurostat
+ES53,The Balearic Islands,Spain,2023-03,1064929,869131,,Eurostat
+ES53,The Balearic Islands,Spain,2023-04,3731469,3389174,,Eurostat
+ES53,The Balearic Islands,Spain,2023-05,8400957,7629002,,Eurostat
+ES53,The Balearic Islands,Spain,2023-06,10475896,9332503,,Eurostat
+ES53,The Balearic Islands,Spain,2023-07,12519058,11184979,,Eurostat
+ES53,The Balearic Islands,Spain,2023-08,13068195,11630005,,Eurostat
+ES53,The Balearic Islands,Spain,2023-09,10618155,9736991,,Eurostat
+ES53,The Balearic Islands,Spain,2023-10,7278600,6727167,,Eurostat
+ES53,The Balearic Islands,Spain,2023-11,481852,383130,,Eurostat
+ES53,The Balearic Islands,Spain,2023-12,333090,240403,,Eurostat
+ES53,The Balearic Islands,Spain,2024-01,274139,198051,,Eurostat
+ES53,The Balearic Islands,Spain,2024-02,650159,461785,,Eurostat
+ES53,The Balearic Islands,Spain,2024-03,1874493,1530979,,Eurostat
+ES53,The Balearic Islands,Spain,2024-04,3833032,3437405,,Eurostat
+ES53,The Balearic Islands,Spain,2024-05,9528191,8785334,,Eurostat
+ES53,The Balearic Islands,Spain,2024-06,11282724,10079761,,Eurostat
+ES53,The Balearic Islands,Spain,2024-07,12900921,11739792,,Eurostat
+ES53,The Balearic Islands,Spain,2024-08,13550855,12133928,,Eurostat
+ES53,The Balearic Islands,Spain,2024-09,11040407,10125258,,Eurostat
+ES53,The Balearic Islands,Spain,2024-10,8032910,7413696,,Eurostat
+ES53,The Balearic Islands,Spain,2024-11,492598,395814,,Eurostat
+ES53,The Balearic Islands,Spain,2024-12,384792,281086,,Eurostat
+ES53,The Balearic Islands,Spain,2025-01,289094,207496,,Eurostat
+ES53,The Balearic Islands,Spain,2025-02,703629,550909,,Eurostat
+ES53,The Balearic Islands,Spain,2025-03,1566915,1191836,,Eurostat
+ES53,The Balearic Islands,Spain,2025-04,4036198,3552521,,Eurostat
+ES53,The Balearic Islands,Spain,2025-05,9197353,8480819,,Eurostat
+ES53,The Balearic Islands,Spain,2025-06,11354763,10408995,,Eurostat
+ES53,The Balearic Islands,Spain,2025-07,12910531,11816186,,Eurostat
+ES53,The Balearic Islands,Spain,2025-08,13444727,12165573,,Eurostat
+ES53,The Balearic Islands,Spain,2025-09,11182447,10301090,,Eurostat
+ES53,The Balearic Islands,Spain,2025-10,7813363,7297670,,Eurostat
+ES53,The Balearic Islands,Spain,2025-11,526906,418401,,Eurostat
+ES53,The Balearic Islands,Spain,2025-12,383111,303903,,Eurostat
+ES61,Andalusia,Spain,2023-01,3132145,1715216,,Eurostat
+ES61,Andalusia,Spain,2023-02,3747888,1967178,,Eurostat
+ES61,Andalusia,Spain,2023-03,4577965,2525540,,Eurostat
+ES61,Andalusia,Spain,2023-04,6448428,3474986,,Eurostat
+ES61,Andalusia,Spain,2023-05,6588724,3983116,,Eurostat
+ES61,Andalusia,Spain,2023-06,7299127,3700464,,Eurostat
+ES61,Andalusia,Spain,2023-07,9256266,3941725,,Eurostat
+ES61,Andalusia,Spain,2023-08,10540609,4256639,,Eurostat
+ES61,Andalusia,Spain,2023-09,7855754,4303114,,Eurostat
+ES61,Andalusia,Spain,2023-10,6611713,4216793,,Eurostat
+ES61,Andalusia,Spain,2023-11,4025420,2352035,,Eurostat
+ES61,Andalusia,Spain,2023-12,3818411,1910476,,Eurostat
+ES61,Andalusia,Spain,2024-01,3467169,2059878,,Eurostat
+ES61,Andalusia,Spain,2024-02,4264132,2444390,,Eurostat
+ES61,Andalusia,Spain,2024-03,5679460,3105529,,Eurostat
+ES61,Andalusia,Spain,2024-04,6326483,3831301,,Eurostat
+ES61,Andalusia,Spain,2024-05,7384190,4372558,,Eurostat
+ES61,Andalusia,Spain,2024-06,7722271,4056436,,Eurostat
+ES61,Andalusia,Spain,2024-07,9240207,4145551,,Eurostat
+ES61,Andalusia,Spain,2024-08,10684142,4527384,,Eurostat
+ES61,Andalusia,Spain,2024-09,8035552,4489208,,Eurostat
+ES61,Andalusia,Spain,2024-10,6642258,4468017,,Eurostat
+ES61,Andalusia,Spain,2024-11,4190014,2492742,,Eurostat
+ES61,Andalusia,Spain,2024-12,3675342,1925600,,Eurostat
+ES61,Andalusia,Spain,2025-01,3311870,2009994,,Eurostat
+ES61,Andalusia,Spain,2025-02,4077347,2434071,,Eurostat
+ES61,Andalusia,Spain,2025-03,4981195,3051253,,Eurostat
+ES61,Andalusia,Spain,2025-04,6634473,3890753,,Eurostat
+ES61,Andalusia,Spain,2025-05,7326596,4400846,,Eurostat
+ES61,Andalusia,Spain,2025-06,8005901,4266872,,Eurostat
+ES61,Andalusia,Spain,2025-07,9570413,4192695,,Eurostat
+ES61,Andalusia,Spain,2025-08,10825996,4477591,,Eurostat
+ES61,Andalusia,Spain,2025-09,8168571,4506125,,Eurostat
+ES61,Andalusia,Spain,2025-10,6844836,4574946,,Eurostat
+ES61,Andalusia,Spain,2025-11,4307329,2613161,,Eurostat
+ES61,Andalusia,Spain,2025-12,3854269,2113638,,Eurostat
+ES70,The Canary Islands,Spain,2023-01,8052274,7348603,,Eurostat
+ES70,The Canary Islands,Spain,2023-02,7689749,7087239,,Eurostat
+ES70,The Canary Islands,Spain,2023-03,8064850,7357776,,Eurostat
+ES70,The Canary Islands,Spain,2023-04,7551075,6495160,,Eurostat
+ES70,The Canary Islands,Spain,2023-05,6878685,5912727,,Eurostat
+ES70,The Canary Islands,Spain,2023-06,7180509,6027812,,Eurostat
+ES70,The Canary Islands,Spain,2023-07,8521062,6908049,,Eurostat
+ES70,The Canary Islands,Spain,2023-08,8967673,7058534,,Eurostat
+ES70,The Canary Islands,Spain,2023-09,7879872,6586440,,Eurostat
+ES70,The Canary Islands,Spain,2023-10,8372249,7410443,,Eurostat
+ES70,The Canary Islands,Spain,2023-11,8207846,7567553,,Eurostat
+ES70,The Canary Islands,Spain,2023-12,8209112,7467808,,Eurostat
+ES70,The Canary Islands,Spain,2024-01,8538783,7855370,,Eurostat
+ES70,The Canary Islands,Spain,2024-02,8274901,7672707,,Eurostat
+ES70,The Canary Islands,Spain,2024-03,8864653,8089482,,Eurostat
+ES70,The Canary Islands,Spain,2024-04,7557618,6793002,,Eurostat
+ES70,The Canary Islands,Spain,2024-05,7266594,6249835,,Eurostat
+ES70,The Canary Islands,Spain,2024-06,7529539,6297486,,Eurostat
+ES70,The Canary Islands,Spain,2024-07,8676467,7118120,,Eurostat
+ES70,The Canary Islands,Spain,2024-08,9386778,7447015,,Eurostat
+ES70,The Canary Islands,Spain,2024-09,7999473,6686993,,Eurostat
+ES70,The Canary Islands,Spain,2024-10,8708047,7742193,,Eurostat
+ES70,The Canary Islands,Spain,2024-11,8398193,7708870,,Eurostat
+ES70,The Canary Islands,Spain,2024-12,8287773,7526836,,Eurostat
+ES70,The Canary Islands,Spain,2025-01,8915866,8302076,,Eurostat
+ES70,The Canary Islands,Spain,2025-02,8470937,7946090,,Eurostat
+ES70,The Canary Islands,Spain,2025-03,8740231,8083040,,Eurostat
+ES70,The Canary Islands,Spain,2025-04,8018518,7106984,,Eurostat
+ES70,The Canary Islands,Spain,2025-05,7401255,6261068,,Eurostat
+ES70,The Canary Islands,Spain,2025-06,7738508,6507905,,Eurostat
+ES70,The Canary Islands,Spain,2025-07,9327590,7636315,,Eurostat
+ES70,The Canary Islands,Spain,2025-08,9902573,7737221,,Eurostat
+ES70,The Canary Islands,Spain,2025-09,8218677,6750242,,Eurostat
+ES70,The Canary Islands,Spain,2025-10,8858375,7956591,,Eurostat
+ES70,The Canary Islands,Spain,2025-11,8398414,7730828,,Eurostat
+ES70,The Canary Islands,Spain,2025-12,8336756,7677136,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-01,407611,146117,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-02,406531,140004,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-03,446221,165382,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-04,428705,152546,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-05,571816,226166,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-06,600253,241218,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-07,746845,276119,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-08,708225,324880,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-09,574759,240573,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-10,520802,183748,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-11,489750,184970,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2023-12,459035,191729,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-01,397382,153568,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-02,425584,158103,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-03,458896,167376,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-04,464971,169262,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-05,558671,227171,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-06,716327,310654,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-07,796528,334689,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-08,760506,375171,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-09,566445,250037,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-10,587981,215421,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-11,560412,222546,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2024-12,512930,246054,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-01,450424,193155,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-02,463479,189524,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-03,485615,206660,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-04,490426,195575,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-05,639820,291524,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-06,742975,362954,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-07,826518,377375,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-08,830468,451304,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-09,621180,297867,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-10,611175,235103,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-11,595397,252152,,Eurostat
+FI1B,Helsinki-Uusimaa,Finland,2025-12,561812,286934,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-01,696864,342162,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-02,835014,360977,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-03,885278,260091,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-04,570433,59567,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-05,342037,38673,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-06,684565,91971,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-07,1043198,139486,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-08,690803,116056,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-09,620224,62342,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-10,486476,62706,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-11,488510,159217,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2023-12,918968,551669,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-01,688746,398381,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-02,834620,423830,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-03,853036,311598,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-04,466572,57739,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-05,318721,36043,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-06,645948,92571,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-07,1004741,143151,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-08,663409,133046,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-09,577527,76869,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-10,446060,78529,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-11,486266,191766,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2024-12,935832,616245,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-01,722015,438696,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-02,852664,457061,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-03,823548,336127,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-04,483863,68537,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-05,328576,38665,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-06,645439,104159,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-07,1027826,163044,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-08,651952,136669,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-09,571651,83794,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-10,476974,91124,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-11,484603,196977,,Eurostat
+FI1D,Northern and Eastern Finland,Finland,2025-12,950121,655590,,Eurostat
+FR10,Ile-de-France,France,2023-01,6013946,2875912,,Eurostat
+FR10,Ile-de-France,France,2023-02,5648548,2626380,,Eurostat
+FR10,Ile-de-France,France,2023-03,6624891,3223100,,Eurostat
+FR10,Ile-de-France,France,2023-04,7599702,4149049,,Eurostat
+FR10,Ile-de-France,France,2023-05,7720268,4180609,,Eurostat
+FR10,Ile-de-France,France,2023-06,8162048,4480259,,Eurostat
+FR10,Ile-de-France,France,2023-07,8214174,4843465,,Eurostat
+FR10,Ile-de-France,France,2023-08,7626367,4730859,,Eurostat
+FR10,Ile-de-France,France,2023-09,7247857,4004891,,Eurostat
+FR10,Ile-de-France,France,2023-10,7389088,3981780,,Eurostat
+FR10,Ile-de-France,France,2023-11,6314603,2970490,,Eurostat
+FR10,Ile-de-France,France,2023-12,6601179,3349258,,Eurostat
+FR10,Ile-de-France,France,2024-01,5739472,2755804,,Eurostat
+FR10,Ile-de-France,France,2024-02,5601526,2734154,,Eurostat
+FR10,Ile-de-France,France,2024-03,7001192,3684830,,Eurostat
+FR10,Ile-de-France,France,2024-04,6972629,3769096,,Eurostat
+FR10,Ile-de-France,France,2024-05,7650981,4292832,,Eurostat
+FR10,Ile-de-France,France,2024-06,7223840,3879633,,Eurostat
+FR10,Ile-de-France,France,2024-07,7144002,3938880,,Eurostat
+FR10,Ile-de-France,France,2024-08,7400789,4254965,,Eurostat
+FR10,Ile-de-France,France,2024-09,7295842,3827835,,Eurostat
+FR10,Ile-de-France,France,2024-10,7841594,4175704,,Eurostat
+FR10,Ile-de-France,France,2024-11,6701710,3129889,,Eurostat
+FR10,Ile-de-France,France,2024-12,7105851,3670370,,Eurostat
+FR10,Ile-de-France,France,2025-01,6137439,2975635,,Eurostat
+FR10,Ile-de-France,France,2025-02,5787406,2789486,,Eurostat
+FR10,Ile-de-France,France,2025-03,6871161,3536636,,Eurostat
+FR10,Ile-de-France,France,2025-04,8053270,4517701,,Eurostat
+FR10,Ile-de-France,France,2025-05,8142658,4544439,,Eurostat
+FR10,Ile-de-France,France,2025-06,8362510,4550908,,Eurostat
+FR10,Ile-de-France,France,2025-07,8616368,4991934,,Eurostat
+FR10,Ile-de-France,France,2025-08,8086093,4995046,,Eurostat
+FR10,Ile-de-France,France,2025-09,7671530,4274944,,Eurostat
+FR10,Ile-de-France,France,2025-10,8204574,4462292,,Eurostat
+FR10,Ile-de-France,France,2025-11,6872968,3347204,,Eurostat
+FR10,Ile-de-France,France,2025-12,7566559,3972978,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-01,1869905,396075,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-02,2278343,373455,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-03,2440634,570268,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-04,4351511,1265369,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-05,4942383,1584877,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-06,5728886,2144833,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-07,9474915,3308891,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-08,11144753,3402729,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-09,5783775,2239457,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-10,3575302,1184644,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-11,1687482,360769,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2023-12,1802154,407004,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-01,1922453,410299,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-02,2295825,452574,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-03,2791923,751100,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-04,3983931,1182743,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-05,5429497,1911498,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-06,5928807,2282969,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-07,9720128,3676246,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-08,11449246,3477454,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-09,5818687,2365856,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-10,3585019,1228461,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-11,1757001,402846,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2024-12,1896000,464222,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-01,1922963,458134,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-02,2327924,435410,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-03,2517824,655356,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-04,4441343,1431953,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-05,5085269,1663398,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-06,6426186,2584221,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-07,9860220,3752482,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-08,11405551,3534112,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-09,5923987,2474819,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-10,3757773,1315541,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-11,1650649,403969,,Eurostat
+FRL0,Provence-Alpes-Cote d'Azur,France,2025-12,1972332,508087,,Eurostat
+FRM0,Corsica,France,2023-01,57314,,,Eurostat
+FRM0,Corsica,France,2023-02,64777,4995,,Eurostat
+FRM0,Corsica,France,2023-03,70910,7244,,Eurostat
+FRM0,Corsica,France,2023-04,397092,69560,,Eurostat
+FRM0,Corsica,France,2023-05,869842,242761,,Eurostat
+FRM0,Corsica,France,2023-06,1410695,491380,,Eurostat
+FRM0,Corsica,France,2023-07,2262796,777109,,Eurostat
+FRM0,Corsica,France,2023-08,2811117,981322,,Eurostat
+FRM0,Corsica,France,2023-09,1564089,509235,,Eurostat
+FRM0,Corsica,France,2023-10,554805,128007,,Eurostat
+FRM0,Corsica,France,2023-11,89727,8499,,Eurostat
+FRM0,Corsica,France,2023-12,63382,5591,,Eurostat
+FRM0,Corsica,France,2024-01,49816,4494,,Eurostat
+FRM0,Corsica,France,2024-02,58658,5192,,Eurostat
+FRM0,Corsica,France,2024-03,84587,12048,,Eurostat
+FRM0,Corsica,France,2024-04,409223,73424,,Eurostat
+FRM0,Corsica,France,2024-05,1036600,347234,,Eurostat
+FRM0,Corsica,France,2024-06,1428358,511290,,Eurostat
+FRM0,Corsica,France,2024-07,2417421,883335,,Eurostat
+FRM0,Corsica,France,2024-08,3020977,1090637,,Eurostat
+FRM0,Corsica,France,2024-09,1642242,579535,,Eurostat
+FRM0,Corsica,France,2024-10,584571,149879,,Eurostat
+FRM0,Corsica,France,2024-11,88256,8911,,Eurostat
+FRM0,Corsica,France,2024-12,63346,6577,,Eurostat
+FRM0,Corsica,France,2025-01,45731,5331,,Eurostat
+FRM0,Corsica,France,2025-02,54779,4167,,Eurostat
+FRM0,Corsica,France,2025-03,76505,10640,,Eurostat
+FRM0,Corsica,France,2025-04,468743,97254,,Eurostat
+FRM0,Corsica,France,2025-05,918385,259197,,Eurostat
+FRM0,Corsica,France,2025-06,1582594,611605,,Eurostat
+FRM0,Corsica,France,2025-07,2487792,858137,,Eurostat
+FRM0,Corsica,France,2025-08,2885536,997390,,Eurostat
+FRM0,Corsica,France,2025-09,1746221,663758,,Eurostat
+FRM0,Corsica,France,2025-10,641167,186298,,Eurostat
+FRM0,Corsica,France,2025-11,66262,7267,,Eurostat
+FRM0,Corsica,France,2025-12,60868,7212,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-01,353870,220072,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-02,411618,264099,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-03,698375,512495,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-04,2646085,2281412,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-05,5135325,4705262,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-06,12706943,11926446,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-07,24412391,22908941,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-08,26165474,24269067,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-09,11065182,10545680,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-10,2749829,2452828,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-11,507551,350913,,Eurostat
+HR03,Adriatic Croatia,Croatia,2023-12,464871,325165,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-01,343511,212517,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-02,441474,279361,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-03,1015048,788531,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-04,2349214,2016123,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-05,6408510,5935864,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-06,12023505,11244715,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-07,24545481,22920729,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-08,26433889,24321970,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-09,10671350,10132820,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-10,3010183,2702556,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-11,641755,417734,,Eurostat
+HR03,Adriatic Croatia,Croatia,2024-12,496769,346488,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-01,369961,230869,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-02,453475,277397,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-03,699814,482330,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-04,2877072,2527377,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-05,5358337,4766644,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-06,13816653,12878810,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-07,24315725,22690644,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-08,25960359,23782319,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-09,11337734,10755469,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-10,3074327,2747384,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-11,577915,364457,,Eurostat
+HR03,Adriatic Croatia,Croatia,2025-12,550850,385711,,Eurostat
+HU11,Budapest,Hungary,2023-01,617234,480290,,Eurostat
+HU11,Budapest,Hungary,2023-02,589561,461529,,Eurostat
+HU11,Budapest,Hungary,2023-03,701252,565756,,Eurostat
+HU11,Budapest,Hungary,2023-04,843065,702736,,Eurostat
+HU11,Budapest,Hungary,2023-05,851297,705017,,Eurostat
+HU11,Budapest,Hungary,2023-06,867596,715120,,Eurostat
+HU11,Budapest,Hungary,2023-07,964126,803738,,Eurostat
+HU11,Budapest,Hungary,2023-08,1054552,888404,,Eurostat
+HU11,Budapest,Hungary,2023-09,884849,739548,,Eurostat
+HU11,Budapest,Hungary,2023-10,905883,746476,,Eurostat
+HU11,Budapest,Hungary,2023-11,772740,631774,,Eurostat
+HU11,Budapest,Hungary,2023-12,927867,777634,,Eurostat
+HU11,Budapest,Hungary,2024-01,624534,504016,,Eurostat
+HU11,Budapest,Hungary,2024-02,663161,539339,,Eurostat
+HU11,Budapest,Hungary,2024-03,819400,677890,,Eurostat
+HU11,Budapest,Hungary,2024-04,867370,720395,,Eurostat
+HU11,Budapest,Hungary,2024-05,999562,829683,,Eurostat
+HU11,Budapest,Hungary,2024-06,953438,795294,,Eurostat
+HU11,Budapest,Hungary,2024-07,1016833,853075,,Eurostat
+HU11,Budapest,Hungary,2024-08,1114916,945396,,Eurostat
+HU11,Budapest,Hungary,2024-09,967286,818887,,Eurostat
+HU11,Budapest,Hungary,2024-10,970699,817076,,Eurostat
+HU11,Budapest,Hungary,2024-11,892308,739229,,Eurostat
+HU11,Budapest,Hungary,2024-12,1032981,881432,,Eurostat
+HU11,Budapest,Hungary,2025-01,692161,571815,,Eurostat
+HU11,Budapest,Hungary,2025-02,696059,571211,,Eurostat
+HU11,Budapest,Hungary,2025-03,854782,711246,,Eurostat
+HU11,Budapest,Hungary,2025-04,977180,830719,,Eurostat
+HU11,Budapest,Hungary,2025-05,1019311,864817,,Eurostat
+HU11,Budapest,Hungary,2025-06,954873,805433,,Eurostat
+HU11,Budapest,Hungary,2025-07,1022455,853554,,Eurostat
+HU11,Budapest,Hungary,2025-08,1179893,993570,,Eurostat
+HU11,Budapest,Hungary,2025-09,1033912,870155,,Eurostat
+HU11,Budapest,Hungary,2025-10,1088327,919786,,Eurostat
+HU11,Budapest,Hungary,2025-11,993193,838033,,Eurostat
+HU11,Budapest,Hungary,2025-12,1165277,1006470,,Eurostat
+IE06,Dublin and the East,Ireland,2023-01,455382,232382,,Eurostat
+IE06,Dublin and the East,Ireland,2023-02,935925,511923,,Eurostat
+IE06,Dublin and the East,Ireland,2023-03,563958,402958,,Eurostat
+IE06,Dublin and the East,Ireland,2023-04,911523,548524,,Eurostat
+IE06,Dublin and the East,Ireland,2023-05,916314,590313,,Eurostat
+IE06,Dublin and the East,Ireland,2023-06,916195,608196,,Eurostat
+IE06,Dublin and the East,Ireland,2023-07,762364,528362,,Eurostat
+IE06,Dublin and the East,Ireland,2023-08,1137385,679386,,Eurostat
+IE06,Dublin and the East,Ireland,2023-09,697832,507832,,Eurostat
+IE06,Dublin and the East,Ireland,2023-10,864824,523825,,Eurostat
+IE06,Dublin and the East,Ireland,2023-11,527966,263966,,Eurostat
+IE06,Dublin and the East,Ireland,2023-12,1262128,1067128,,Eurostat
+IE06,Dublin and the East,Ireland,2024-01,959767,655766,,Eurostat
+IE06,Dublin and the East,Ireland,2024-02,806265,531263,,Eurostat
+IE06,Dublin and the East,Ireland,2024-03,844001,672001,,Eurostat
+IE06,Dublin and the East,Ireland,2024-04,1000930,632929,,Eurostat
+IE06,Dublin and the East,Ireland,2024-05,1634041,1191042,,Eurostat
+IE06,Dublin and the East,Ireland,2024-06,1957294,1474293,,Eurostat
+IE06,Dublin and the East,Ireland,2024-07,1260008,898010,,Eurostat
+IE06,Dublin and the East,Ireland,2024-08,1718403,1018402,,Eurostat
+IE06,Dublin and the East,Ireland,2024-09,1319654,1092655,,Eurostat
+IE06,Dublin and the East,Ireland,2024-10,1324242,910242,,Eurostat
+IE06,Dublin and the East,Ireland,2024-11,1297916,865917,,Eurostat
+IE06,Dublin and the East,Ireland,2024-12,1026713,719713,,Eurostat
+IE06,Dublin and the East,Ireland,2025-01,417687,250687,,Eurostat
+IE06,Dublin and the East,Ireland,2025-02,515544,288543,,Eurostat
+IE06,Dublin and the East,Ireland,2025-03,1083713,841713,,Eurostat
+IE06,Dublin and the East,Ireland,2025-04,563068,386068,,Eurostat
+IE06,Dublin and the East,Ireland,2025-05,1147647,819645,,Eurostat
+IE06,Dublin and the East,Ireland,2025-06,1711542,1240543,,Eurostat
+IE06,Dublin and the East,Ireland,2025-07,1546289,927288,,Eurostat
+IE06,Dublin and the East,Ireland,2025-08,984321,664321,,Eurostat
+IE06,Dublin and the East,Ireland,2025-09,1020763,874763,,Eurostat
+IE06,Dublin and the East,Ireland,2025-10,1373447,1009448,,Eurostat
+IE06,Dublin and the East,Ireland,2025-11,914751,613751,,Eurostat
+IE06,Dublin and the East,Ireland,2025-12,1528466,1240465,,Eurostat
+ITC3,Liguria,Italy,2023-01,533143,115694,,Eurostat
+ITC3,Liguria,Italy,2023-02,532252,148643,,Eurostat
+ITC3,Liguria,Italy,2023-03,691988,239875,,Eurostat
+ITC3,Liguria,Italy,2023-04,1401434,642511,,Eurostat
+ITC3,Liguria,Italy,2023-05,1371648,821553,,Eurostat
+ITC3,Liguria,Italy,2023-06,1949272,848785,,Eurostat
+ITC3,Liguria,Italy,2023-07,2663313,1240761,,Eurostat
+ITC3,Liguria,Italy,2023-08,2967329,1197300,,Eurostat
+ITC3,Liguria,Italy,2023-09,1968890,998005,,Eurostat
+ITC3,Liguria,Italy,2023-10,1097287,677094,,Eurostat
+ITC3,Liguria,Italy,2023-11,438789,181979,,Eurostat
+ITC3,Liguria,Italy,2023-12,468865,126728,,Eurostat
+ITC3,Liguria,Italy,2024-01,503938,113488,,Eurostat
+ITC3,Liguria,Italy,2024-02,549305,150063,,Eurostat
+ITC3,Liguria,Italy,2024-03,792891,297073,,Eurostat
+ITC3,Liguria,Italy,2024-04,1189052,560897,,Eurostat
+ITC3,Liguria,Italy,2024-05,1552789,935456,,Eurostat
+ITC3,Liguria,Italy,2024-06,1873879,831941,,Eurostat
+ITC3,Liguria,Italy,2024-07,2643929,1248257,,Eurostat
+ITC3,Liguria,Italy,2024-08,3017726,1197370,,Eurostat
+ITC3,Liguria,Italy,2024-09,1942430,1023536,,Eurostat
+ITC3,Liguria,Italy,2024-10,1062302,687334,,Eurostat
+ITC3,Liguria,Italy,2024-11,514347,201474,,Eurostat
+ITC3,Liguria,Italy,2024-12,486278,147388,,Eurostat
+ITC3,Liguria,Italy,2025-01,514139,124526,,Eurostat
+ITC3,Liguria,Italy,2025-02,531879,151571,,Eurostat
+ITC3,Liguria,Italy,2025-03,711544,250723,,Eurostat
+ITC3,Liguria,Italy,2025-04,1280909,608739,,Eurostat
+ITC3,Liguria,Italy,2025-05,1540860,788058,,Eurostat
+ITC3,Liguria,Italy,2025-06,1994746,934448,,Eurostat
+ITC3,Liguria,Italy,2025-07,2593746,1244507,,Eurostat
+ITC3,Liguria,Italy,2025-08,2898718,1168980,,Eurostat
+ITC3,Liguria,Italy,2025-09,1882084,1019342,,Eurostat
+ITC3,Liguria,Italy,2025-10,1093598,703846,,Eurostat
+ITC3,Liguria,Italy,2025-11,425816,176088,,Eurostat
+ITC3,Liguria,Italy,2025-12,504475,156852,,Eurostat
+ITC4,Lombardy,Italy,2023-01,2255656,1054088,,Eurostat
+ITC4,Lombardy,Italy,2023-02,2390879,1277570,,Eurostat
+ITC4,Lombardy,Italy,2023-03,2593177,1407520,,Eurostat
+ITC4,Lombardy,Italy,2023-04,3652651,2327202,,Eurostat
+ITC4,Lombardy,Italy,2023-05,3699534,2510950,,Eurostat
+ITC4,Lombardy,Italy,2023-06,4254176,2909136,,Eurostat
+ITC4,Lombardy,Italy,2023-07,5390928,3734377,,Eurostat
+ITC4,Lombardy,Italy,2023-08,5293998,3680999,,Eurostat
+ITC4,Lombardy,Italy,2023-09,4234268,2947289,,Eurostat
+ITC4,Lombardy,Italy,2023-10,3321568,2138182,,Eurostat
+ITC4,Lombardy,Italy,2023-11,2259616,1132378,,Eurostat
+ITC4,Lombardy,Italy,2023-12,2448622,1180697,,Eurostat
+ITC4,Lombardy,Italy,2024-01,2490743,1264422,,Eurostat
+ITC4,Lombardy,Italy,2024-02,2692529,1515031,,Eurostat
+ITC4,Lombardy,Italy,2024-03,3104572,1831870,,Eurostat
+ITC4,Lombardy,Italy,2024-04,3541856,2263951,,Eurostat
+ITC4,Lombardy,Italy,2024-05,4238296,3019755,,Eurostat
+ITC4,Lombardy,Italy,2024-06,4333171,2987962,,Eurostat
+ITC4,Lombardy,Italy,2024-07,5658186,4040567,,Eurostat
+ITC4,Lombardy,Italy,2024-08,5735359,4011108,,Eurostat
+ITC4,Lombardy,Italy,2024-09,4412758,3134597,,Eurostat
+ITC4,Lombardy,Italy,2024-10,3548227,2377646,,Eurostat
+ITC4,Lombardy,Italy,2024-11,2621516,1338900,,Eurostat
+ITC4,Lombardy,Italy,2024-12,2753316,1463902,,Eurostat
+ITC4,Lombardy,Italy,2025-01,2975538,1634162,,Eurostat
+ITC4,Lombardy,Italy,2025-02,3221560,1968012,,Eurostat
+ITC4,Lombardy,Italy,2025-03,3410766,2026349,,Eurostat
+ITC4,Lombardy,Italy,2025-04,4737125,3344635,,Eurostat
+ITC4,Lombardy,Italy,2025-05,5116550,3561193,,Eurostat
+ITC4,Lombardy,Italy,2025-06,5787416,4270489,,Eurostat
+ITC4,Lombardy,Italy,2025-07,7301247,5461339,,Eurostat
+ITC4,Lombardy,Italy,2025-08,7303348,5328667,,Eurostat
+ITC4,Lombardy,Italy,2025-09,5762011,4236413,,Eurostat
+ITC4,Lombardy,Italy,2025-10,4578342,3143714,,Eurostat
+ITC4,Lombardy,Italy,2025-11,3126093,1734802,,Eurostat
+ITC4,Lombardy,Italy,2025-12,3373082,1880978,,Eurostat
+ITF3,Campania,Italy,2023-01,528686,135135,,Eurostat
+ITF3,Campania,Italy,2023-02,505693,177917,,Eurostat
+ITF3,Campania,Italy,2023-03,868883,362253,,Eurostat
+ITF3,Campania,Italy,2023-04,1696910,907709,,Eurostat
+ITF3,Campania,Italy,2023-05,2060910,1309687,,Eurostat
+ITF3,Campania,Italy,2023-06,2591658,1442985,,Eurostat
+ITF3,Campania,Italy,2023-07,3179763,1591792,,Eurostat
+ITF3,Campania,Italy,2023-08,3396410,1407580,,Eurostat
+ITF3,Campania,Italy,2023-09,2626155,1564212,,Eurostat
+ITF3,Campania,Italy,2023-10,1844619,1211679,,Eurostat
+ITF3,Campania,Italy,2023-11,740805,315625,,Eurostat
+ITF3,Campania,Italy,2023-12,655350,175306,,Eurostat
+ITF3,Campania,Italy,2024-01,555991,157495,,Eurostat
+ITF3,Campania,Italy,2024-02,566499,200372,,Eurostat
+ITF3,Campania,Italy,2024-03,951061,413851,,Eurostat
+ITF3,Campania,Italy,2024-04,1617932,920801,,Eurostat
+ITF3,Campania,Italy,2024-05,2213143,1446264,,Eurostat
+ITF3,Campania,Italy,2024-06,2669167,1564109,,Eurostat
+ITF3,Campania,Italy,2024-07,3226328,1818105,,Eurostat
+ITF3,Campania,Italy,2024-08,3397157,1608431,,Eurostat
+ITF3,Campania,Italy,2024-09,2622885,1688065,,Eurostat
+ITF3,Campania,Italy,2024-10,2018937,1276099,,Eurostat
+ITF3,Campania,Italy,2024-11,830589,344494,,Eurostat
+ITF3,Campania,Italy,2024-12,699773,204273,,Eurostat
+ITF3,Campania,Italy,2025-01,629775,195276,,Eurostat
+ITF3,Campania,Italy,2025-02,632555,228774,,Eurostat
+ITF3,Campania,Italy,2025-03,1003870,428172,,Eurostat
+ITF3,Campania,Italy,2025-04,1633090,963978,,Eurostat
+ITF3,Campania,Italy,2025-05,2275261,1495853,,Eurostat
+ITF3,Campania,Italy,2025-06,2950873,1736581,,Eurostat
+ITF3,Campania,Italy,2025-07,3554530,1888861,,Eurostat
+ITF3,Campania,Italy,2025-08,3869220,1731049,,Eurostat
+ITF3,Campania,Italy,2025-09,3060049,1918573,,Eurostat
+ITF3,Campania,Italy,2025-10,2396904,1583774,,Eurostat
+ITF3,Campania,Italy,2025-11,1043391,467648,,Eurostat
+ITF3,Campania,Italy,2025-12,988821,335435,,Eurostat
+ITF4,Apulia,Italy,2023-01,245742,55494,,Eurostat
+ITF4,Apulia,Italy,2023-02,241224,59305,,Eurostat
+ITF4,Apulia,Italy,2023-03,351955,111320,,Eurostat
+ITF4,Apulia,Italy,2023-04,707453,318004,,Eurostat
+ITF4,Apulia,Italy,2023-05,1018084,605556,,Eurostat
+ITF4,Apulia,Italy,2023-06,2277678,730162,,Eurostat
+ITF4,Apulia,Italy,2023-07,3776838,890257,,Eurostat
+ITF4,Apulia,Italy,2023-08,4498190,752029,,Eurostat
+ITF4,Apulia,Italy,2023-09,2153727,873426,,Eurostat
+ITF4,Apulia,Italy,2023-10,869333,529291,,Eurostat
+ITF4,Apulia,Italy,2023-11,348994,113629,,Eurostat
+ITF4,Apulia,Italy,2023-12,332926,69662,,Eurostat
+ITF4,Apulia,Italy,2024-01,244814,61974,,Eurostat
+ITF4,Apulia,Italy,2024-02,266459,74819,,Eurostat
+ITF4,Apulia,Italy,2024-03,412096,129724,,Eurostat
+ITF4,Apulia,Italy,2024-04,742949,372413,,Eurostat
+ITF4,Apulia,Italy,2024-05,1208153,763394,,Eurostat
+ITF4,Apulia,Italy,2024-06,2364973,804612,,Eurostat
+ITF4,Apulia,Italy,2024-07,3813220,997892,,Eurostat
+ITF4,Apulia,Italy,2024-08,4686703,878527,,Eurostat
+ITF4,Apulia,Italy,2024-09,2275318,1015797,,Eurostat
+ITF4,Apulia,Italy,2024-10,1075117,702208,,Eurostat
+ITF4,Apulia,Italy,2024-11,431729,140964,,Eurostat
+ITF4,Apulia,Italy,2024-12,372830,89232,,Eurostat
+ITF4,Apulia,Italy,2025-01,341199,103167,,Eurostat
+ITF4,Apulia,Italy,2025-02,342345,122661,,Eurostat
+ITF4,Apulia,Italy,2025-03,519735,210976,,Eurostat
+ITF4,Apulia,Italy,2025-04,1087496,610778,,Eurostat
+ITF4,Apulia,Italy,2025-05,1606607,1017719,,Eurostat
+ITF4,Apulia,Italy,2025-06,3028140,1242146,,Eurostat
+ITF4,Apulia,Italy,2025-07,4717147,1379671,,Eurostat
+ITF4,Apulia,Italy,2025-08,5905571,1214214,,Eurostat
+ITF4,Apulia,Italy,2025-09,2796088,1412550,,Eurostat
+ITF4,Apulia,Italy,2025-10,1320228,930378,,Eurostat
+ITF4,Apulia,Italy,2025-11,521462,236194,,Eurostat
+ITF4,Apulia,Italy,2025-12,492336,151736,,Eurostat
+ITG1,Sicily,Italy,2023-01,372389,112856,,Eurostat
+ITG1,Sicily,Italy,2023-02,379047,132944,,Eurostat
+ITG1,Sicily,Italy,2023-03,587847,257417,,Eurostat
+ITG1,Sicily,Italy,2023-04,1164016,662161,,Eurostat
+ITG1,Sicily,Italy,2023-05,1552209,986307,,Eurostat
+ITG1,Sicily,Italy,2023-06,2032651,1020970,,Eurostat
+ITG1,Sicily,Italy,2023-07,2586639,1162698,,Eurostat
+ITG1,Sicily,Italy,2023-08,2939330,1013399,,Eurostat
+ITG1,Sicily,Italy,2023-09,2222460,1179716,,Eurostat
+ITG1,Sicily,Italy,2023-10,1521531,1008296,,Eurostat
+ITG1,Sicily,Italy,2023-11,611529,298806,,Eurostat
+ITG1,Sicily,Italy,2023-12,478636,185371,,Eurostat
+ITG1,Sicily,Italy,2024-01,412684,138528,,Eurostat
+ITG1,Sicily,Italy,2024-02,455733,165430,,Eurostat
+ITG1,Sicily,Italy,2024-03,723068,336104,,Eurostat
+ITG1,Sicily,Italy,2024-04,1244034,726260,,Eurostat
+ITG1,Sicily,Italy,2024-05,1701782,1075684,,Eurostat
+ITG1,Sicily,Italy,2024-06,2115259,1081662,,Eurostat
+ITG1,Sicily,Italy,2024-07,2707591,1269170,,Eurostat
+ITG1,Sicily,Italy,2024-08,3136445,1159525,,Eurostat
+ITG1,Sicily,Italy,2024-09,2280935,1254600,,Eurostat
+ITG1,Sicily,Italy,2024-10,1554030,1063710,,Eurostat
+ITG1,Sicily,Italy,2024-11,580951,274010,,Eurostat
+ITG1,Sicily,Italy,2024-12,435726,152686,,Eurostat
+ITG1,Sicily,Italy,2025-01,566335,238071,,Eurostat
+ITG1,Sicily,Italy,2025-02,613355,282255,,Eurostat
+ITG1,Sicily,Italy,2025-03,929558,486641,,Eurostat
+ITG1,Sicily,Italy,2025-04,1819610,1195082,,Eurostat
+ITG1,Sicily,Italy,2025-05,2274478,1499699,,Eurostat
+ITG1,Sicily,Italy,2025-06,2823339,1621858,,Eurostat
+ITG1,Sicily,Italy,2025-07,3607498,1888478,,Eurostat
+ITG1,Sicily,Italy,2025-08,4208519,1727605,,Eurostat
+ITG1,Sicily,Italy,2025-09,3057286,1885055,,Eurostat
+ITG1,Sicily,Italy,2025-10,2109463,1565779,,Eurostat
+ITG1,Sicily,Italy,2025-11,755327,426643,,Eurostat
+ITG1,Sicily,Italy,2025-12,587155,258282,,Eurostat
+ITG2,Sardinia,Italy,2023-01,102498,16325,,Eurostat
+ITG2,Sardinia,Italy,2023-02,117450,21352,,Eurostat
+ITG2,Sardinia,Italy,2023-03,165163,36813,,Eurostat
+ITG2,Sardinia,Italy,2023-04,450051,239887,,Eurostat
+ITG2,Sardinia,Italy,2023-05,1008001,717658,,Eurostat
+ITG2,Sardinia,Italy,2023-06,2261852,1099654,,Eurostat
+ITG2,Sardinia,Italy,2023-07,3217457,1455802,,Eurostat
+ITG2,Sardinia,Italy,2023-08,3525577,1273590,,Eurostat
+ITG2,Sardinia,Italy,2023-09,2316046,1306966,,Eurostat
+ITG2,Sardinia,Italy,2023-10,804850,602139,,Eurostat
+ITG2,Sardinia,Italy,2023-11,126346,30269,,Eurostat
+ITG2,Sardinia,Italy,2023-12,105245,17490,,Eurostat
+ITG2,Sardinia,Italy,2024-01,101850,16886,,Eurostat
+ITG2,Sardinia,Italy,2024-02,114694,19967,,Eurostat
+ITG2,Sardinia,Italy,2024-03,155908,42582,,Eurostat
+ITG2,Sardinia,Italy,2024-04,445726,272559,,Eurostat
+ITG2,Sardinia,Italy,2024-05,1216947,932862,,Eurostat
+ITG2,Sardinia,Italy,2024-06,2427674,1218053,,Eurostat
+ITG2,Sardinia,Italy,2024-07,3358671,1582671,,Eurostat
+ITG2,Sardinia,Italy,2024-08,3771915,1431703,,Eurostat
+ITG2,Sardinia,Italy,2024-09,2606722,1522041,,Eurostat
+ITG2,Sardinia,Italy,2024-10,1128965,868860,,Eurostat
+ITG2,Sardinia,Italy,2024-11,152574,42794,,Eurostat
+ITG2,Sardinia,Italy,2024-12,128605,25685,,Eurostat
+ITG2,Sardinia,Italy,2025-01,147164,30827,,Eurostat
+ITG2,Sardinia,Italy,2025-02,153478,34319,,Eurostat
+ITG2,Sardinia,Italy,2025-03,208882,57782,,Eurostat
+ITG2,Sardinia,Italy,2025-04,768402,516829,,Eurostat
+ITG2,Sardinia,Italy,2025-05,1554658,1170400,,Eurostat
+ITG2,Sardinia,Italy,2025-06,3424273,2006993,,Eurostat
+ITG2,Sardinia,Italy,2025-07,4925364,2572601,,Eurostat
+ITG2,Sardinia,Italy,2025-08,5280150,2218437,,Eurostat
+ITG2,Sardinia,Italy,2025-09,3482068,2234372,,Eurostat
+ITG2,Sardinia,Italy,2025-10,1410604,1129197,,Eurostat
+ITG2,Sardinia,Italy,2025-11,196224,62631,,Eurostat
+ITG2,Sardinia,Italy,2025-12,169244,37479,,Eurostat
+ITH1,South Tyrol,Italy,2023-01,3119641,1920337,,Eurostat
+ITH1,South Tyrol,Italy,2023-02,3203953,2440683,,Eurostat
+ITH1,South Tyrol,Italy,2023-03,2203701,1702679,,Eurostat
+ITH1,South Tyrol,Italy,2023-04,1921556,1669844,,Eurostat
+ITH1,South Tyrol,Italy,2023-05,1938134,1779787,,Eurostat
+ITH1,South Tyrol,Italy,2023-06,3337691,2755979,,Eurostat
+ITH1,South Tyrol,Italy,2023-07,4919749,3075994,,Eurostat
+ITH1,South Tyrol,Italy,2023-08,5848610,2899342,,Eurostat
+ITH1,South Tyrol,Italy,2023-09,3813010,3200446,,Eurostat
+ITH1,South Tyrol,Italy,2023-10,2562792,2290592,,Eurostat
+ITH1,South Tyrol,Italy,2023-11,655604,401448,,Eurostat
+ITH1,South Tyrol,Italy,2023-12,2560746,1299047,,Eurostat
+ITH1,South Tyrol,Italy,2024-01,3256668,2105479,,Eurostat
+ITH1,South Tyrol,Italy,2024-02,3461905,2691695,,Eurostat
+ITH1,South Tyrol,Italy,2024-03,2675010,2143206,,Eurostat
+ITH1,South Tyrol,Italy,2024-04,1305694,1099529,,Eurostat
+ITH1,South Tyrol,Italy,2024-05,2255642,2085267,,Eurostat
+ITH1,South Tyrol,Italy,2024-06,3103745,2569500,,Eurostat
+ITH1,South Tyrol,Italy,2024-07,5050218,3276191,,Eurostat
+ITH1,South Tyrol,Italy,2024-08,6026610,3043977,,Eurostat
+ITH1,South Tyrol,Italy,2024-09,3759952,3170989,,Eurostat
+ITH1,South Tyrol,Italy,2024-10,2682633,2413554,,Eurostat
+ITH1,South Tyrol,Italy,2024-11,759171,423364,,Eurostat
+ITH1,South Tyrol,Italy,2024-12,2709555,1529949,,Eurostat
+ITH1,South Tyrol,Italy,2025-01,3346743,2230295,,Eurostat
+ITH1,South Tyrol,Italy,2025-02,3322624,2590212,,Eurostat
+ITH1,South Tyrol,Italy,2025-03,2437943,1913464,,Eurostat
+ITH1,South Tyrol,Italy,2025-04,1721510,1487771,,Eurostat
+ITH1,South Tyrol,Italy,2025-05,1857176,1628407,,Eurostat
+ITH1,South Tyrol,Italy,2025-06,3639709,3072639,,Eurostat
+ITH1,South Tyrol,Italy,2025-07,5339808,3489667,,Eurostat
+ITH1,South Tyrol,Italy,2025-08,6170785,3187284,,Eurostat
+ITH1,South Tyrol,Italy,2025-09,3881264,3304247,,Eurostat
+ITH1,South Tyrol,Italy,2025-10,2719577,2426484,,Eurostat
+ITH1,South Tyrol,Italy,2025-11,802564,510332,,Eurostat
+ITH1,South Tyrol,Italy,2025-12,2999676,1728155,,Eurostat
+ITH3,Veneto,Italy,2023-01,1954208,857975,,Eurostat
+ITH3,Veneto,Italy,2023-02,2110075,1143149,,Eurostat
+ITH3,Veneto,Italy,2023-03,2505748,1454181,,Eurostat
+ITH3,Veneto,Italy,2023-04,4814367,3193736,,Eurostat
+ITH3,Veneto,Italy,2023-05,6151654,4775241,,Eurostat
+ITH3,Veneto,Italy,2023-06,10102688,7172439,,Eurostat
+ITH3,Veneto,Italy,2023-07,13192045,9718866,,Eurostat
+ITH3,Veneto,Italy,2023-08,14117778,9878576,,Eurostat
+ITH3,Veneto,Italy,2023-09,8537275,6522438,,Eurostat
+ITH3,Veneto,Italy,2023-10,4152287,3027727,,Eurostat
+ITH3,Veneto,Italy,2023-11,2102009,1091433,,Eurostat
+ITH3,Veneto,Italy,2023-12,2156729,963276,,Eurostat
+ITH3,Veneto,Italy,2024-01,2053192,963332,,Eurostat
+ITH3,Veneto,Italy,2024-02,2316049,1297395,,Eurostat
+ITH3,Veneto,Italy,2024-03,3120709,1928106,,Eurostat
+ITH3,Veneto,Italy,2024-04,4297409,2830274,,Eurostat
+ITH3,Veneto,Italy,2024-05,7551308,6134641,,Eurostat
+ITH3,Veneto,Italy,2024-06,9298523,6469412,,Eurostat
+ITH3,Veneto,Italy,2024-07,13297415,10001389,,Eurostat
+ITH3,Veneto,Italy,2024-08,14354066,10202191,,Eurostat
+ITH3,Veneto,Italy,2024-09,8362906,6512715,,Eurostat
+ITH3,Veneto,Italy,2024-10,4298941,3222095,,Eurostat
+ITH3,Veneto,Italy,2024-11,2351547,1182204,,Eurostat
+ITH3,Veneto,Italy,2024-12,2170312,1034733,,Eurostat
+ITH3,Veneto,Italy,2025-01,2102213,1019261,,Eurostat
+ITH3,Veneto,Italy,2025-02,2235511,1263711,,Eurostat
+ITH3,Veneto,Italy,2025-03,2716741,1568923,,Eurostat
+ITH3,Veneto,Italy,2025-04,4762782,3310769,,Eurostat
+ITH3,Veneto,Italy,2025-05,6183832,4399516,,Eurostat
+ITH3,Veneto,Italy,2025-06,10620285,7915713,,Eurostat
+ITH3,Veneto,Italy,2025-07,13505070,10323386,,Eurostat
+ITH3,Veneto,Italy,2025-08,14216507,10156624,,Eurostat
+ITH3,Veneto,Italy,2025-09,8732839,6867071,,Eurostat
+ITH3,Veneto,Italy,2025-10,4411444,3239212,,Eurostat
+ITH3,Veneto,Italy,2025-11,2236134,1148500,,Eurostat
+ITH3,Veneto,Italy,2025-12,2433773,1199729,,Eurostat
+ITI1,Tuscany,Italy,2023-01,1234873,476114,,Eurostat
+ITI1,Tuscany,Italy,2023-02,1182953,508050,,Eurostat
+ITI1,Tuscany,Italy,2023-03,1756013,900209,,Eurostat
+ITI1,Tuscany,Italy,2023-04,3345503,1880232,,Eurostat
+ITI1,Tuscany,Italy,2023-05,3928361,2701430,,Eurostat
+ITI1,Tuscany,Italy,2023-06,5978958,3252454,,Eurostat
+ITI1,Tuscany,Italy,2023-07,8075106,4354892,,Eurostat
+ITI1,Tuscany,Italy,2023-08,8836873,4125915,,Eurostat
+ITI1,Tuscany,Italy,2023-09,5522361,3457732,,Eurostat
+ITI1,Tuscany,Italy,2023-10,3178910,2282482,,Eurostat
+ITI1,Tuscany,Italy,2023-11,1544431,774873,,Eurostat
+ITI1,Tuscany,Italy,2023-12,1434968,582926,,Eurostat
+ITI1,Tuscany,Italy,2024-01,1223559,555489,,Eurostat
+ITI1,Tuscany,Italy,2024-02,1270200,598131,,Eurostat
+ITI1,Tuscany,Italy,2024-03,2055044,1130402,,Eurostat
+ITI1,Tuscany,Italy,2024-04,3036547,1851062,,Eurostat
+ITI1,Tuscany,Italy,2024-05,4549627,3318333,,Eurostat
+ITI1,Tuscany,Italy,2024-06,5656791,3146195,,Eurostat
+ITI1,Tuscany,Italy,2024-07,7923971,4457197,,Eurostat
+ITI1,Tuscany,Italy,2024-08,8718789,4072867,,Eurostat
+ITI1,Tuscany,Italy,2024-09,5449743,3557645,,Eurostat
+ITI1,Tuscany,Italy,2024-10,3240159,2416345,,Eurostat
+ITI1,Tuscany,Italy,2024-11,1675232,853206,,Eurostat
+ITI1,Tuscany,Italy,2024-12,1421159,664355,,Eurostat
+ITI1,Tuscany,Italy,2025-01,1446360,705476,,Eurostat
+ITI1,Tuscany,Italy,2025-02,1423671,727627,,Eurostat
+ITI1,Tuscany,Italy,2025-03,2144943,1232693,,Eurostat
+ITI1,Tuscany,Italy,2025-04,3918732,2584007,,Eurostat
+ITI1,Tuscany,Italy,2025-05,5104852,3440235,,Eurostat
+ITI1,Tuscany,Italy,2025-06,7207087,4347208,,Eurostat
+ITI1,Tuscany,Italy,2025-07,9596656,5475121,,Eurostat
+ITI1,Tuscany,Italy,2025-08,10488648,5046980,,Eurostat
+ITI1,Tuscany,Italy,2025-09,6525743,4427129,,Eurostat
+ITI1,Tuscany,Italy,2025-10,3970005,2965212,,Eurostat
+ITI1,Tuscany,Italy,2025-11,1850811,1030194,,Eurostat
+ITI1,Tuscany,Italy,2025-12,1798367,844965,,Eurostat
+ITI4,Lazio,Italy,2023-01,2536253,1218046,,Eurostat
+ITI4,Lazio,Italy,2023-02,2609251,1462524,,Eurostat
+ITI4,Lazio,Italy,2023-03,3320038,1949431,,Eurostat
+ITI4,Lazio,Italy,2023-04,3975771,2602272,,Eurostat
+ITI4,Lazio,Italy,2023-05,4277487,2966679,,Eurostat
+ITI4,Lazio,Italy,2023-06,4535160,3020667,,Eurostat
+ITI4,Lazio,Italy,2023-07,5030749,3289084,,Eurostat
+ITI4,Lazio,Italy,2023-08,4691376,3019833,,Eurostat
+ITI4,Lazio,Italy,2023-09,4343197,3055700,,Eurostat
+ITI4,Lazio,Italy,2023-10,4156037,3003827,,Eurostat
+ITI4,Lazio,Italy,2023-11,3220086,1913979,,Eurostat
+ITI4,Lazio,Italy,2023-12,3031764,1608401,,Eurostat
+ITI4,Lazio,Italy,2024-01,2637133,1431118,,Eurostat
+ITI4,Lazio,Italy,2024-02,3174429,1907104,,Eurostat
+ITI4,Lazio,Italy,2024-03,3973064,2533219,,Eurostat
+ITI4,Lazio,Italy,2024-04,4477682,3089123,,Eurostat
+ITI4,Lazio,Italy,2024-05,5120980,3657523,,Eurostat
+ITI4,Lazio,Italy,2024-06,5137751,3596120,,Eurostat
+ITI4,Lazio,Italy,2024-07,5689076,3942629,,Eurostat
+ITI4,Lazio,Italy,2024-08,4981708,3385510,,Eurostat
+ITI4,Lazio,Italy,2024-09,4900336,3615332,,Eurostat
+ITI4,Lazio,Italy,2024-10,4969224,3742867,,Eurostat
+ITI4,Lazio,Italy,2024-11,3580963,2145497,,Eurostat
+ITI4,Lazio,Italy,2024-12,3111221,1743050,,Eurostat
+ITI4,Lazio,Italy,2025-01,3733215,2380699,,Eurostat
+ITI4,Lazio,Italy,2025-02,3797575,2555985,,Eurostat
+ITI4,Lazio,Italy,2025-03,4796258,3267092,,Eurostat
+ITI4,Lazio,Italy,2025-04,5572635,3958997,,Eurostat
+ITI4,Lazio,Italy,2025-05,5653815,4258604,,Eurostat
+ITI4,Lazio,Italy,2025-06,5909480,4362502,,Eurostat
+ITI4,Lazio,Italy,2025-07,6576858,4682399,,Eurostat
+ITI4,Lazio,Italy,2025-08,5616546,3759589,,Eurostat
+ITI4,Lazio,Italy,2025-09,5334007,4076807,,Eurostat
+ITI4,Lazio,Italy,2025-10,5579777,4504662,,Eurostat
+ITI4,Lazio,Italy,2025-11,4410597,3200596,,Eurostat
+ITI4,Lazio,Italy,2025-12,4551928,3061210,,Eurostat
+MT00,Malta,Malta,2023-01,446954,400851,,Eurostat
+MT00,Malta,Malta,2023-02,535980,473201,,Eurostat
+MT00,Malta,Malta,2023-03,676516,619427,,Eurostat
+MT00,Malta,Malta,2023-04,852786,797912,,Eurostat
+MT00,Malta,Malta,2023-05,887067,836435,,Eurostat
+MT00,Malta,Malta,2023-06,944312,887607,,Eurostat
+MT00,Malta,Malta,2023-07,1096007,1032730,,Eurostat
+MT00,Malta,Malta,2023-08,1200154,1138505,,Eurostat
+MT00,Malta,Malta,2023-09,962553,901500,,Eurostat
+MT00,Malta,Malta,2023-10,982766,933151,,Eurostat
+MT00,Malta,Malta,2023-11,720205,664201,,Eurostat
+MT00,Malta,Malta,2023-12,586992,521313,,Eurostat
+MT00,Malta,Malta,2024-01,529557,485185,,Eurostat
+MT00,Malta,Malta,2024-02,647382,584607,,Eurostat
+MT00,Malta,Malta,2024-03,809466,745182,,Eurostat
+MT00,Malta,Malta,2024-04,934202,883296,,Eurostat
+MT00,Malta,Malta,2024-05,1034372,982881,,Eurostat
+MT00,Malta,Malta,2024-06,1046824,990181,,Eurostat
+MT00,Malta,Malta,2024-07,1257738,1194279,,Eurostat
+MT00,Malta,Malta,2024-08,1320338,1252856,,Eurostat
+MT00,Malta,Malta,2024-09,1074009,1017597,,Eurostat
+MT00,Malta,Malta,2024-10,1108451,1054456,,Eurostat
+MT00,Malta,Malta,2024-11,869836,800398,,Eurostat
+MT00,Malta,Malta,2024-12,688004,614165,,Eurostat
+MT00,Malta,Malta,2025-01,603443,549618,,Eurostat
+MT00,Malta,Malta,2025-02,779680,702390,,Eurostat
+MT00,Malta,Malta,2025-03,943394,869357,,Eurostat
+MT00,Malta,Malta,2025-04,1075140,1020521,,Eurostat
+MT00,Malta,Malta,2025-05,1100903,1051878,,Eurostat
+MT00,Malta,Malta,2025-06,1137220,1087732,,Eurostat
+MT00,Malta,Malta,2025-07,1319543,1254822,,Eurostat
+MT00,Malta,Malta,2025-08,1404114,1335968,,Eurostat
+MT00,Malta,Malta,2025-09,1145145,1091027,,Eurostat
+MT00,Malta,Malta,2025-10,1255898,1206569,,Eurostat
+MT00,Malta,Malta,2025-11,925320,866913,,Eurostat
+MT00,Malta,Malta,2025-12,779612,721012,,Eurostat
+NL32,North Holland,Netherlands,2023-01,2104851,1387738,,Eurostat
+NL32,North Holland,Netherlands,2023-02,2120316,1423414,,Eurostat
+NL32,North Holland,Netherlands,2023-03,2623805,1743707,,Eurostat
+NL32,North Holland,Netherlands,2023-04,3580493,2587159,,Eurostat
+NL32,North Holland,Netherlands,2023-05,3741971,2521636,,Eurostat
+NL32,North Holland,Netherlands,2023-06,3772841,2557259,,Eurostat
+NL32,North Holland,Netherlands,2023-07,4470623,3177848,,Eurostat
+NL32,North Holland,Netherlands,2023-08,4322836,2797291,,Eurostat
+NL32,North Holland,Netherlands,2023-09,3337337,2215570,,Eurostat
+NL32,North Holland,Netherlands,2023-10,3410014,2342010,,Eurostat
+NL32,North Holland,Netherlands,2023-11,2444328,1679874,,Eurostat
+NL32,North Holland,Netherlands,2023-12,2367820,1576628,,Eurostat
+NL32,North Holland,Netherlands,2024-01,2328027,1502645,,Eurostat
+NL32,North Holland,Netherlands,2024-02,2350133,1514132,,Eurostat
+NL32,North Holland,Netherlands,2024-03,2954288,2064604,,Eurostat
+NL32,North Holland,Netherlands,2024-04,3482901,2450869,,Eurostat
+NL32,North Holland,Netherlands,2024-05,3947898,2528172,,Eurostat
+NL32,North Holland,Netherlands,2024-06,3663439,2372162,,Eurostat
+NL32,North Holland,Netherlands,2024-07,4435916,3057740,,Eurostat
+NL32,North Holland,Netherlands,2024-08,4736615,3074611,,Eurostat
+NL32,North Holland,Netherlands,2024-09,3654473,2372429,,Eurostat
+NL32,North Holland,Netherlands,2024-10,3449779,2411124,,Eurostat
+NL32,North Holland,Netherlands,2024-11,2617782,1760187,,Eurostat
+NL32,North Holland,Netherlands,2024-12,2511645,1689656,,Eurostat
+NL32,North Holland,Netherlands,2025-01,2393442,1666018,,Eurostat
+NL32,North Holland,Netherlands,2025-02,2337399,1534123,,Eurostat
+NL32,North Holland,Netherlands,2025-03,2866331,1981482,,Eurostat
+NL32,North Holland,Netherlands,2025-04,3954477,2961421,,Eurostat
+NL32,North Holland,Netherlands,2025-05,3686688,2459084,,Eurostat
+NL32,North Holland,Netherlands,2025-06,3937304,2678777,,Eurostat
+NL32,North Holland,Netherlands,2025-07,4217022,2981328,,Eurostat
+NL32,North Holland,Netherlands,2025-08,4869468,3376047,,Eurostat
+NL32,North Holland,Netherlands,2025-09,3510038,2396982,,Eurostat
+NL32,North Holland,Netherlands,2025-10,3616446,2514210,,Eurostat
+NL32,North Holland,Netherlands,2025-11,2716850,1866634,,Eurostat
+NL32,North Holland,Netherlands,2025-12,2550279,1763629,,Eurostat
+NO07,Northern Norway,Norway,2023-01,235898,89651,,Eurostat
+NO07,Northern Norway,Norway,2023-02,281973,118574,,Eurostat
+NO07,Northern Norway,Norway,2023-03,329533,113474,,Eurostat
+NO07,Northern Norway,Norway,2023-04,229416,59719,,Eurostat
+NO07,Northern Norway,Norway,2023-05,284101,93247,,Eurostat
+NO07,Northern Norway,Norway,2023-06,615818,292305,,Eurostat
+NO07,Northern Norway,Norway,2023-07,828239,431358,,Eurostat
+NO07,Northern Norway,Norway,2023-08,659801,322327,,Eurostat
+NO07,Northern Norway,Norway,2023-09,371747,128591,,Eurostat
+NO07,Northern Norway,Norway,2023-10,282500,76970,,Eurostat
+NO07,Northern Norway,Norway,2023-11,261610,68000,,Eurostat
+NO07,Northern Norway,Norway,2023-12,242687,100229,,Eurostat
+NO07,Northern Norway,Norway,2024-01,257928,98984,,Eurostat
+NO07,Northern Norway,Norway,2024-02,343183,154204,,Eurostat
+NO07,Northern Norway,Norway,2024-03,368731,160312,,Eurostat
+NO07,Northern Norway,Norway,2024-04,262139,72896,,Eurostat
+NO07,Northern Norway,Norway,2024-05,327002,118260,,Eurostat
+NO07,Northern Norway,Norway,2024-06,678578,324851,,Eurostat
+NO07,Northern Norway,Norway,2024-07,912641,466409,,Eurostat
+NO07,Northern Norway,Norway,2024-08,703579,350084,,Eurostat
+NO07,Northern Norway,Norway,2024-09,437418,174539,,Eurostat
+NO07,Northern Norway,Norway,2024-10,349601,132095,,Eurostat
+NO07,Northern Norway,Norway,2024-11,327107,121248,,Eurostat
+NO07,Northern Norway,Norway,2024-12,310286,165958,,Eurostat
+NO07,Northern Norway,Norway,2025-01,311849,147964,,Eurostat
+NO07,Northern Norway,Norway,2025-02,364454,179335,,Eurostat
+NO07,Northern Norway,Norway,2025-03,400711,186755,,Eurostat
+NO07,Northern Norway,Norway,2025-04,289370,103731,,Eurostat
+NO07,Northern Norway,Norway,2025-05,383042,149674,,Eurostat
+NO07,Northern Norway,Norway,2025-06,697683,368384,,Eurostat
+NO07,Northern Norway,Norway,2025-07,931721,521431,,Eurostat
+NO07,Northern Norway,Norway,2025-08,737029,403958,,Eurostat
+NO07,Northern Norway,Norway,2025-09,457121,197428,,Eurostat
+NO07,Northern Norway,Norway,2025-10,368190,144714,,Eurostat
+NO07,Northern Norway,Norway,2025-11,328919,125510,,Eurostat
+NO07,Northern Norway,Norway,2025-12,339854,190979,,Eurostat
+PL21,Lesser Poland,Poland,2023-01,1114538,231850,,Eurostat
+PL21,Lesser Poland,Poland,2023-02,1189427,242984,,Eurostat
+PL21,Lesser Poland,Poland,2023-03,983825,290818,,Eurostat
+PL21,Lesser Poland,Poland,2023-04,1011113,324339,,Eurostat
+PL21,Lesser Poland,Poland,2023-05,1144622,316629,,Eurostat
+PL21,Lesser Poland,Poland,2023-06,1293650,351464,,Eurostat
+PL21,Lesser Poland,Poland,2023-07,1655394,429815,,Eurostat
+PL21,Lesser Poland,Poland,2023-08,1749220,443058,,Eurostat
+PL21,Lesser Poland,Poland,2023-09,1307468,353848,,Eurostat
+PL21,Lesser Poland,Poland,2023-10,1127955,349677,,Eurostat
+PL21,Lesser Poland,Poland,2023-11,927138,286546,,Eurostat
+PL21,Lesser Poland,Poland,2023-12,1132628,381702,,Eurostat
+PL21,Lesser Poland,Poland,2024-01,1141951,270240,,Eurostat
+PL21,Lesser Poland,Poland,2024-02,1173034,283532,,Eurostat
+PL21,Lesser Poland,Poland,2024-03,972499,333325,,Eurostat
+PL21,Lesser Poland,Poland,2024-04,978388,338554,,Eurostat
+PL21,Lesser Poland,Poland,2024-05,1248990,382673,,Eurostat
+PL21,Lesser Poland,Poland,2024-06,1321704,388387,,Eurostat
+PL21,Lesser Poland,Poland,2024-07,1766941,529424,,Eurostat
+PL21,Lesser Poland,Poland,2024-08,1928079,570498,,Eurostat
+PL21,Lesser Poland,Poland,2024-09,1355378,423164,,Eurostat
+PL21,Lesser Poland,Poland,2024-10,1285663,437323,,Eurostat
+PL21,Lesser Poland,Poland,2024-11,1051988,338756,,Eurostat
+PL21,Lesser Poland,Poland,2024-12,1281807,476830,,Eurostat
+PL21,Lesser Poland,Poland,2025-01,1228531,316246,,Eurostat
+PL21,Lesser Poland,Poland,2025-02,1383288,332402,,Eurostat
+PL21,Lesser Poland,Poland,2025-03,1059521,377906,,Eurostat
+PL21,Lesser Poland,Poland,2025-04,1131308,436357,,Eurostat
+PL21,Lesser Poland,Poland,2025-05,1387774,445761,,Eurostat
+PL21,Lesser Poland,Poland,2025-06,1484106,438806,,Eurostat
+PL21,Lesser Poland,Poland,2025-07,1879813,535793,,Eurostat
+PL21,Lesser Poland,Poland,2025-08,2079770,603120,,Eurostat
+PL21,Lesser Poland,Poland,2025-09,1431093,429036,,Eurostat
+PL21,Lesser Poland,Poland,2025-10,1332307,460810,,Eurostat
+PL21,Lesser Poland,Poland,2025-11,1149394,373145,,Eurostat
+PL21,Lesser Poland,Poland,2025-12,1411632,568575,,Eurostat
+PT11,Northern Portugal,Portugal,2023-01,622136,336094,,Eurostat
+PT11,Northern Portugal,Portugal,2023-02,722690,385789,,Eurostat
+PT11,Northern Portugal,Portugal,2023-03,894781,544050,,Eurostat
+PT11,Northern Portugal,Portugal,2023-04,1273025,790866,,Eurostat
+PT11,Northern Portugal,Portugal,2023-05,1322090,892411,,Eurostat
+PT11,Northern Portugal,Portugal,2023-06,1323923,832260,,Eurostat
+PT11,Northern Portugal,Portugal,2023-07,1618873,980314,,Eurostat
+PT11,Northern Portugal,Portugal,2023-08,2039064,1192282,,Eurostat
+PT11,Northern Portugal,Portugal,2023-09,1533721,996502,,Eurostat
+PT11,Northern Portugal,Portugal,2023-10,1322383,871413,,Eurostat
+PT11,Northern Portugal,Portugal,2023-11,837968,487742,,Eurostat
+PT11,Northern Portugal,Portugal,2023-12,845740,417573,,Eurostat
+PT11,Northern Portugal,Portugal,2024-01,650809,353908,,Eurostat
+PT11,Northern Portugal,Portugal,2024-02,774998,425844,,Eurostat
+PT11,Northern Portugal,Portugal,2024-03,1036332,647359,,Eurostat
+PT11,Northern Portugal,Portugal,2024-04,1193988,777504,,Eurostat
+PT11,Northern Portugal,Portugal,2024-05,1433145,977060,,Eurostat
+PT11,Northern Portugal,Portugal,2024-06,1417146,896914,,Eurostat
+PT11,Northern Portugal,Portugal,2024-07,1703192,1075667,,Eurostat
+PT11,Northern Portugal,Portugal,2024-08,2185383,1291575,,Eurostat
+PT11,Northern Portugal,Portugal,2024-09,1601451,1063833,,Eurostat
+PT11,Northern Portugal,Portugal,2024-10,1367734,913638,,Eurostat
+PT11,Northern Portugal,Portugal,2024-11,983420,554539,,Eurostat
+PT11,Northern Portugal,Portugal,2024-12,864641,443186,,Eurostat
+PT11,Northern Portugal,Portugal,2025-01,692236,369155,,Eurostat
+PT11,Northern Portugal,Portugal,2025-02,776442,422058,,Eurostat
+PT11,Northern Portugal,Portugal,2025-03,1038743,624266,,Eurostat
+PT11,Northern Portugal,Portugal,2025-04,1347057,870672,,Eurostat
+PT11,Northern Portugal,Portugal,2025-05,1525437,1038236,,Eurostat
+PT11,Northern Portugal,Portugal,2025-06,1511752,974450,,Eurostat
+PT11,Northern Portugal,Portugal,2025-07,1766637,1117559,,Eurostat
+PT11,Northern Portugal,Portugal,2025-08,2186874,1307746,,Eurostat
+PT11,Northern Portugal,Portugal,2025-09,1637564,1089150,,Eurostat
+PT11,Northern Portugal,Portugal,2025-10,1430490,956763,,Eurostat
+PT11,Northern Portugal,Portugal,2025-11,998054,571003,,Eurostat
+PT11,Northern Portugal,Portugal,2025-12,903626,457404,,Eurostat
+PT15,The Algarve,Portugal,2023-01,694759,565409,,Eurostat
+PT15,The Algarve,Portugal,2023-02,933327,771288,,Eurostat
+PT15,The Algarve,Portugal,2023-03,1228392,1020352,,Eurostat
+PT15,The Algarve,Portugal,2023-04,1986720,1570751,,Eurostat
+PT15,The Algarve,Portugal,2023-05,2105588,1786603,,Eurostat
+PT15,The Algarve,Portugal,2023-06,2415255,1824812,,Eurostat
+PT15,The Algarve,Portugal,2023-07,3142921,2121239,,Eurostat
+PT15,The Algarve,Portugal,2023-08,3696425,2253965,,Eurostat
+PT15,The Algarve,Portugal,2023-09,2593764,1939204,,Eurostat
+PT15,The Algarve,Portugal,2023-10,2197216,1895906,,Eurostat
+PT15,The Algarve,Portugal,2023-11,924222,772002,,Eurostat
+PT15,The Algarve,Portugal,2023-12,730555,546289,,Eurostat
+PT15,The Algarve,Portugal,2024-01,703793,575956,,Eurostat
+PT15,The Algarve,Portugal,2024-02,960129,786242,,Eurostat
+PT15,The Algarve,Portugal,2024-03,1392433,1142379,,Eurostat
+PT15,The Algarve,Portugal,2024-04,1797888,1484117,,Eurostat
+PT15,The Algarve,Portugal,2024-05,2223931,1883111,,Eurostat
+PT15,The Algarve,Portugal,2024-06,2492985,1896574,,Eurostat
+PT15,The Algarve,Portugal,2024-07,3151679,2170924,,Eurostat
+PT15,The Algarve,Portugal,2024-08,3728896,2246731,,Eurostat
+PT15,The Algarve,Portugal,2024-09,2616564,1954873,,Eurostat
+PT15,The Algarve,Portugal,2024-10,2215689,1928712,,Eurostat
+PT15,The Algarve,Portugal,2024-11,951067,775821,,Eurostat
+PT15,The Algarve,Portugal,2024-12,748536,568058,,Eurostat
+PT15,The Algarve,Portugal,2025-01,704393,558390,,Eurostat
+PT15,The Algarve,Portugal,2025-02,913225,752616,,Eurostat
+PT15,The Algarve,Portugal,2025-03,1270268,1065689,,Eurostat
+PT15,The Algarve,Portugal,2025-04,1966063,1622810,,Eurostat
+PT15,The Algarve,Portugal,2025-05,2147217,1822007,,Eurostat
+PT15,The Algarve,Portugal,2025-06,2534003,1916517,,Eurostat
+PT15,The Algarve,Portugal,2025-07,3176985,2199759,,Eurostat
+PT15,The Algarve,Portugal,2025-08,3707472,2202381,,Eurostat
+PT15,The Algarve,Portugal,2025-09,2589735,1903701,,Eurostat
+PT15,The Algarve,Portugal,2025-10,2185264,1877160,,Eurostat
+PT15,The Algarve,Portugal,2025-11,976744,770851,,Eurostat
+PT15,The Algarve,Portugal,2025-12,770285,585100,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-01,1071081,812862,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-02,1173137,911429,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-03,1496573,1195244,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-04,1711128,1409723,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-05,1817421,1506945,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-06,1718612,1417309,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-07,1856957,1520115,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-08,2004597,1686734,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-09,1872791,1558374,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-10,1847976,1536640,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-11,1398739,1116090,,Eurostat
+PT1A,Greater Lisbon,Portugal,2023-12,1192886,880600,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-01,1030598,797088,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-02,1257403,994711,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-03,1634037,1340162,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-04,1713851,1405734,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-05,1933251,1617021,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-06,1805707,1477287,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-07,1939797,1598259,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-08,2100867,1758375,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-09,1908064,1605505,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-10,1888375,1571284,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-11,1465690,1149575,,Eurostat
+PT1A,Greater Lisbon,Portugal,2024-12,1216551,908445,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-01,1090667,841449,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-02,1185001,921502,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-03,1575407,1263601,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-04,1772964,1447727,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-05,1916071,1593976,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-06,1804917,1493434,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-07,1990991,1631070,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-08,2138991,1767898,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-09,1917310,1591272,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-10,1936273,1593862,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-11,1463078,1138949,,Eurostat
+PT1A,Greater Lisbon,Portugal,2025-12,1235882,902502,,Eurostat
+PT30,Madeira,Portugal,2023-01,591718,510957,,Eurostat
+PT30,Madeira,Portugal,2023-02,615872,519621,,Eurostat
+PT30,Madeira,Portugal,2023-03,732525,618069,,Eurostat
+PT30,Madeira,Portugal,2023-04,790271,645118,,Eurostat
+PT30,Madeira,Portugal,2023-05,817397,701983,,Eurostat
+PT30,Madeira,Portugal,2023-06,830375,679935,,Eurostat
+PT30,Madeira,Portugal,2023-07,930576,771461,,Eurostat
+PT30,Madeira,Portugal,2023-08,987005,797233,,Eurostat
+PT30,Madeira,Portugal,2023-09,879693,734731,,Eurostat
+PT30,Madeira,Portugal,2023-10,830719,702758,,Eurostat
+PT30,Madeira,Portugal,2023-11,678404,597034,,Eurostat
+PT30,Madeira,Portugal,2023-12,584781,495167,,Eurostat
+PT30,Madeira,Portugal,2024-01,582915,514558,,Eurostat
+PT30,Madeira,Portugal,2024-02,652043,564846,,Eurostat
+PT30,Madeira,Portugal,2024-03,765974,665217,,Eurostat
+PT30,Madeira,Portugal,2024-04,790481,687440,,Eurostat
+PT30,Madeira,Portugal,2024-05,870961,754647,,Eurostat
+PT30,Madeira,Portugal,2024-06,865051,726436,,Eurostat
+PT30,Madeira,Portugal,2024-07,943668,800375,,Eurostat
+PT30,Madeira,Portugal,2024-08,989440,823834,,Eurostat
+PT30,Madeira,Portugal,2024-09,889004,756978,,Eurostat
+PT30,Madeira,Portugal,2024-10,853956,718595,,Eurostat
+PT30,Madeira,Portugal,2024-11,731659,619036,,Eurostat
+PT30,Madeira,Portugal,2024-12,642029,536502,,Eurostat
+PT30,Madeira,Portugal,2025-01,632223,542656,,Eurostat
+PT30,Madeira,Portugal,2025-02,667848,572955,,Eurostat
+PT30,Madeira,Portugal,2025-03,782164,668143,,Eurostat
+PT30,Madeira,Portugal,2025-04,846251,717414,,Eurostat
+PT30,Madeira,Portugal,2025-05,899489,753010,,Eurostat
+PT30,Madeira,Portugal,2025-06,903270,720406,,Eurostat
+PT30,Madeira,Portugal,2025-07,1004197,803945,,Eurostat
+PT30,Madeira,Portugal,2025-08,1038523,815699,,Eurostat
+PT30,Madeira,Portugal,2025-09,916679,743380,,Eurostat
+PT30,Madeira,Portugal,2025-10,905198,750065,,Eurostat
+PT30,Madeira,Portugal,2025-11,734212,634076,,Eurostat
+PT30,Madeira,Portugal,2025-12,622783,524121,,Eurostat
+SE11,Stockholm,Sweden,2023-01,865377,243216,,Eurostat
+SE11,Stockholm,Sweden,2023-02,908845,258791,,Eurostat
+SE11,Stockholm,Sweden,2023-03,1100291,300204,,Eurostat
+SE11,Stockholm,Sweden,2023-04,1149462,370050,,Eurostat
+SE11,Stockholm,Sweden,2023-05,1419085,468218,,Eurostat
+SE11,Stockholm,Sweden,2023-06,1448031,544594,,Eurostat
+SE11,Stockholm,Sweden,2023-07,1773317,719931,,Eurostat
+SE11,Stockholm,Sweden,2023-08,1666303,715652,,Eurostat
+SE11,Stockholm,Sweden,2023-09,1364963,438133,,Eurostat
+SE11,Stockholm,Sweden,2023-10,1261115,381087,,Eurostat
+SE11,Stockholm,Sweden,2023-11,1156270,302877,,Eurostat
+SE11,Stockholm,Sweden,2023-12,1004351,333101,,Eurostat
+SE11,Stockholm,Sweden,2024-01,879926,238386,,Eurostat
+SE11,Stockholm,Sweden,2024-02,939606,294225,,Eurostat
+SE11,Stockholm,Sweden,2024-03,1102592,350915,,Eurostat
+SE11,Stockholm,Sweden,2024-04,1110793,349954,,Eurostat
+SE11,Stockholm,Sweden,2024-05,1456565,562634,,Eurostat
+SE11,Stockholm,Sweden,2024-06,1432441,578847,,Eurostat
+SE11,Stockholm,Sweden,2024-07,1810607,767908,,Eurostat
+SE11,Stockholm,Sweden,2024-08,1747657,760557,,Eurostat
+SE11,Stockholm,Sweden,2024-09,1337996,480837,,Eurostat
+SE11,Stockholm,Sweden,2024-10,1291437,426728,,Eurostat
+SE11,Stockholm,Sweden,2024-11,1171168,349173,,Eurostat
+SE11,Stockholm,Sweden,2024-12,1026931,390131,,Eurostat
+SE11,Stockholm,Sweden,2025-01,866796,260487,,Eurostat
+SE11,Stockholm,Sweden,2025-02,915836,270278,,Eurostat
+SE11,Stockholm,Sweden,2025-03,1132772,331416,,Eurostat
+SE11,Stockholm,Sweden,2025-04,1127198,395149,,Eurostat
+SE11,Stockholm,Sweden,2025-05,1461697,515513,,Eurostat
+SE11,Stockholm,Sweden,2025-06,1504421,603157,,Eurostat
+SE11,Stockholm,Sweden,2025-07,1816519,806270,,Eurostat
+SE11,Stockholm,Sweden,2025-08,1818904,820496,,Eurostat
+SE11,Stockholm,Sweden,2025-09,1376609,460876,,Eurostat
+SE11,Stockholm,Sweden,2025-10,1405841,458296,,Eurostat
+SE11,Stockholm,Sweden,2025-11,1200359,336676,,Eurostat
+SE11,Stockholm,Sweden,2025-12,1126538,403292,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-01,430336,306706,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-02,424567,261549,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-03,399458,266191,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-04,690011,549934,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-05,840615,692111,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-06,1233260,1006675,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-07,2151581,1813488,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-08,2157871,1826159,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-09,1183021,964096,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-10,659587,502250,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-11,351787,235040,,Eurostat
+SI04,Western Slovenia,Slovenia,2023-12,460551,334789,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-01,396557,292964,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-02,447519,286968,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-03,498341,371567,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-04,607732,482493,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-05,973362,819268,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-06,1200654,986577,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-07,2178898,1865189,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-08,2437640,2098519,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-09,1184481,1003606,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-10,709690,553905,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-11,413506,293694,,Eurostat
+SI04,Western Slovenia,Slovenia,2024-12,483024,360265,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-01,419297,319295,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-02,429474,274678,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-03,436981,312252,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-04,774479,641558,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-05,997689,833931,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-06,1455851,1229230,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-07,2258330,1968057,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-08,2479463,2165797,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-09,1330749,1136981,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-10,809596,645934,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-11,402569,287620,,Eurostat
+SI04,Western Slovenia,Slovenia,2025-12,529024,404940,,Eurostat
