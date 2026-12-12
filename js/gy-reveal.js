@@ -128,8 +128,8 @@ window.gySaveTrip = function (box, dep) {
     /* by rel, or by partner host: a partner link whose rel was forgotten must still be tagged and counted */
     var a = e.target.closest('a[rel~="sponsored"], a[href*="tpx.lu/"], a[href*="stay22.com/allez/"], a[href*=".sjv.io/"]');
     if (a) {
-      var partner = '';
-      try { partner = new URL(a.href).hostname.replace(/^www\./, ''); } catch (err) {}
+      var partner = a.getAttribute('data-partner') || '';
+      if (!partner) try { partner = new URL(a.href).hostname.replace(/^www\./, ''); } catch (err) {}
       /* Which placement earned the click: the verdict box, a table, the link
        * under a partner heading, a widget, or ordinary prose. Tells us whether
        * the answer-first layout (add_aeo.py) converts better than the old
@@ -165,6 +165,20 @@ window.gySaveTrip = function (box, dep) {
           /* Impact (Holafly) reports subId1-3; it wants letters and digits only */
           u.searchParams.set('subId1', page.replace(/[^A-Za-z0-9]+/g, ''));
           u.searchParams.set('subId2', placement);
+          a.href = u.toString();
+        } else if (/(^|\.)(jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|tkqlhce\.com|kqzyfj\.com)$/.test(u.hostname)) {
+          /* CJ (Agoda UK, Undercover Tourist) reports clicks and sales by sid */
+          u.searchParams.set('sid', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_').slice(0, 64));
+          var ag = a.getAttribute('data-partner') === 'agoda' && a.getAttribute('data-agoda');
+          var sd = ag && window.gyStayDates && gyStayDates();
+          if (sd) {
+            var d = new URL(ag), n = Math.round((new Date(sd.out) - new Date(sd.in)) / 864e5);
+            if (n > 0) {
+              d.searchParams.set('checkIn', sd.in); d.searchParams.set('los', n);
+              d.searchParams.set('adults', sd.a || 2); d.searchParams.set('rooms', 1);
+              u.searchParams.set('url', d.toString());
+            }
+          }
           a.href = u.toString();
         } else if (/(^|\.)stay22\.com$/.test(u.hostname) && /^\/allez\//.test(u.pathname)
                    && (!u.searchParams.has('campaign') || /^gentlyyonder-/.test(u.searchParams.get('campaign')))) {
@@ -1079,4 +1093,20 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     }, 0);
   });
   say();
+})();
+
+/* Country links (operator, 2026-12-12). CJ's Agoda UK programme pays on bookings made on Agoda's UK site, so readers
+   whose browser is set to a UK time zone get Agoda for the hotels we have matched to their Agoda page by hand
+   (data/agoda_hotels.json -> data-agoda); everyone else keeps the Booking.com link. Only the time zone is read: nothing
+   is stored or sent. */
+(function () {
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  if (!/^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(tz)) return;
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-agoda]'), function (a) {
+    a.href = 'https://www.jdoqocy.com/click-101769790-15735402?url=' + encodeURIComponent(a.getAttribute('data-agoda'));
+    a.setAttribute('data-partner', 'agoda');
+    if (/Booking\.com/.test(a.textContent)) a.textContent = a.textContent.replace(/Booking\.com/g, 'Agoda');
+    else if (/^Check rates at /.test(a.textContent.trim()) && !/ on Agoda$/.test(a.textContent)) a.textContent = a.textContent.trim() + ' on Agoda';
+  });
 })();

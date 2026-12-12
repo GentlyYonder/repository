@@ -5916,8 +5916,8 @@ html { background: #fff !important; }
 .gy-pcard--city .gy-pcard-kicker { font-size: .78rem; }
 .gy-pcard--city .gy-pcard-kicker { display: inline-flex; align-items: center; gap: 7px; }
 .gy-pcard--city .gy-pcard-desc { color: var(--ts-mute); }
-.gy-flag { display: inline-block; flex: none; width: 18px; height: 12px; border-radius: 3px; vertical-align: -1px;
-  box-shadow: inset 0 0 0 1px rgba(23, 32, 51, .14); background-color: #fff; }
+.gy-flag, .gy-pcard img.gy-flag { display: inline-block; flex: none; width: 16px; height: 12px; aspect-ratio: auto;
+  border-radius: 2px; vertical-align: -1px; object-fit: cover; box-shadow: 0 0 0 1px rgba(23, 32, 51, .14); background-color: #fff; }
 .gy-cgroup { display: grid; grid-template-columns: 170px 1fr; gap: 6px 18px; padding: 12px 0; border-top: 1px solid var(--ts-line); }
 .gy-cgroup-h { margin: 6px 0 0; font-family: var(--sans); font-size: .85rem; font-weight: 700; color: var(--ts-mute); }
 .gy-ctags { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -6061,3 +6061,7 @@ li.gy-has-photo { overflow: hidden; }
 .article .gy-verdict .gy-hold-tax { margin: 12px 0 0; font: 500 .88rem/1.45 var(--sans); color: rgba(255,255,255,.9); }
 .article .gy-verdict .gy-hold-tax strong { color: var(--gold-lit); }
 .article .gy-verdict .gy-hold-tax a { color: #fff; }
+
+/* 25j. Quick-pick cards with a photo (operator 2026-12-12): the hotel's reviewed Commons photo across the top of its card */
+.article .gy-quick-picks li.gy-has-photo .gy-hotel-photo { float: none; width: 100%; margin: 0 0 10px; }
+.article .gy-quick-picks li.gy-has-photo .gy-hotel-photo img { aspect-ratio: 16 / 9; }
