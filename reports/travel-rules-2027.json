@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-12).",
- "count": 91,
+ "count": 93,
  "changes": [
   {
    "date": "2027-01-01",
@@ -956,6 +956,34 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "jp.tokyo.sumida-fireworks.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Hakodate",
+   "kind": "Attraction entry fee",
+   "status": "scheduled",
+   "change": "Goryokaku Tower adult observation fee rises from ¥1,200 to ¥1,500 on 1 April 2027.",
+   "claim": "Goryokaku Tower's observation fee rises on 1 April 2027: adults ¥1,500 (from ¥1,200), junior-high and high-school students ¥1,130 (from ¥900), primary-school children ¥750 (from ¥600).",
+   "source": "https://www.goryokaku-tower.co.jp/eventtopics/20261011-12316/",
+   "source_kind": "operator",
+   "checked": "2026-12-12",
+   "fact": "jp.hakodate.goryokaku-tower-fee-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Fujiyoshida",
+   "kind": "Lodging tax",
+   "status": "scheduled",
+   "change": "Fujiyoshida's ¥200 per person per night accommodation tax is scheduled to start on 1 April 2027.",
+   "claim": "Fujiyoshida city's accommodation tax is ¥200 per person per night, with school-trip participants exempt; the ordinance is scheduled to take effect on 1 April 2027 (Minister consent 30 June 2026).",
+   "source": "https://www.soumu.go.jp/main_content/001080175.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "jp.fujiyoshida.accommodation-tax"
   },
   {
    "date": "2027-04-01",
