@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-12).",
- "count": 93,
+ "count": 94,
  "changes": [
   {
    "date": "2027-01-01",
@@ -984,6 +984,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "jp.fujiyoshida.accommodation-tax"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Yamagata City",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Yamagata City starts a 3% accommodation tax on 1 April 2027",
+   "claim": "Yamagata City accommodation tax: 3% of the room-only, pre-tax charge per person, room or building per night, from 1 April 2027; exempts school trips, certified community-club trips and diplomats on duty.",
+   "source": "https://www.city.yamagata-yamagata.lg.jp/kurashi/zeikin/1018323/1018324.html",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "jp.yamagata.accommodation-tax"
   },
   {
    "date": "2027-04-01",
