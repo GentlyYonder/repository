@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-12).",
- "count": 94,
+ "count": 98,
  "changes": [
   {
    "date": "2027-01-01",
@@ -316,6 +316,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Croatia",
+   "place": "Dubrovnik",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The 2027 tourist tax decision keeps Dubrovnik at EUR 2.65 a night from 1 April to 30 September and EUR 1.85 otherwise.",
+   "claim": "For 2027 the tourist tax in the City of Dubrovnik is EUR 2.65 per person per night from 1 April to 30 September and EUR 1.85 for the rest of the year, set by the Dubrovnik-Neretva County Assembly on 5 December 2025 (same as 2026).",
+   "source": "https://www.dnz.hr/wp-content/uploads/2025/10/Odluka-o-turistickoj-pristojbi-za-2027.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "hr.dubrovnik.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Austria",
    "place": "Vienna",
    "kind": "Short-term rental rule",
@@ -522,6 +536,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "fr.avignon.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Roissy-en-France",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "The commune's tourist-tax tariffs apply from 1 January 2027, with the departmental, Grand Paris and Île-de-France Mobilités additions.",
+   "claim": "The Roissy-en-France tourist-tax platform lists tariffs applicable from 1 January 2027, with additions of 10% for the Val-d'Oise département, 15% for the Société du Grand Paris and 200% for Île-de-France Mobilités.",
+   "source": "https://roissy.taxesejour.fr/?next=1",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "fr.roissy.tourist-tax-2027-surcharges"
   },
   {
    "date": "2027-01-07",
@@ -1182,6 +1210,20 @@
    "fact": "jp.oita.accommodation-tax-2027"
   },
   {
+   "date": "2027-06-01",
+   "when": null,
+   "country": "Austria",
+   "place": "Styria",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Styria announced an accommodation tax of €4.90 per person per night in lodging from June 2027.",
+   "claim": "The Land of Styria announced on 26 November 2026 a planned rise in the Nächtigungsabgabe to €4.90 per person per night in lodging from June 2027 (€3.90 on campsites, €2.90 in mountain huts); a press release, not yet legal text.",
+   "source": "https://www.kommunikation.steiermark.at/cms/beitrag/13034353/2861976/",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "at.styria.naechtigungsabgabe-2027-06"
+  },
+  {
    "date": "2027-06-05",
    "when": null,
    "country": "Spain",
@@ -1222,6 +1264,20 @@
    "source_kind": "official",
    "checked": "2026-12-04",
    "fact": "gb.west-dunbartonshire.visitor-levy-2027"
+  },
+  {
+   "date": "2027-07-01",
+   "when": null,
+   "country": "United States",
+   "place": "Atlanta",
+   "kind": "Event date",
+   "status": "scheduled",
+   "change": "ESSENCE Festival of Culture 2027 runs Thursday 1 to Sunday 4 July 2027 in Atlanta, moving from New Orleans; venues not yet announced.",
+   "claim": "Discover Atlanta, the city's tourism site, gives ESSENCE Festival of Culture 2027 as Thursday 1 July to Sunday 4 July 2027 in Atlanta, Georgia.",
+   "source": "https://discoveratlanta.com/stories/things-to-do/essence-festival-of-culture-comes-to-atlanta-in-2027/",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "us.ga.atlanta.essence-2027-dates"
   },
   {
    "date": "2027-08-01",
