@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-12).",
- "count": 98,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-13).",
+ "count": 106,
  "changes": [
   {
    "date": "2027-01-01",
@@ -190,6 +190,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Norway",
+   "place": "Lofoten (Vågan, Vestvågøy, Flakstad, Moskenes, Værøy, Røst)",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Lofoten's six municipalities have approved plans for a 3% overnight levy; Vågan says it starts as planned on 1 January 2027 and the others 1 January 2027 at the earliest.",
+   "claim": "Vågan municipality says its besøksbidrag takes effect, as planned, on 1 January 2027; Vestvågøy municipality says that once the ministry has approved the Lofoten plan and the municipal councils have adopted the regulations in December, collection can start from 1 January 2027 at the earliest. We found no list of the months in which each municipality will charge.",
+   "source": "https://vagan.kommune.no/aktuelt/besokesbidrag-hva-betyr-det-for-deg.46678.aspx",
+   "source_kind": "official",
+   "checked": "2026-12-13",
+   "fact": "no.lofoten.visitor-fee-start"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Finland",
    "place": "Helsinki",
    "kind": "Transport fare",
@@ -274,6 +288,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Italy",
+   "place": "Ostuni",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Ostuni's 2027 tariff applies from 1 January 2027, with a 50% reduction from January to March.",
+   "claim": "Ostuni's 2027 accommodation tax: from 1 January 2027, per person per night up to 7 consecutive nights; 5-star EUR 4.00, 4-star 3.00, 3-star 2.00 from 1 April to 31 December, halved from 1 January to 31 March.",
+   "source": "https://static.paytourist.com/media/ostuni/documents/2/default/4926/OSTUNI---TARIFFE-2027.pdf-6b058b89d4ef6.pdf?v=1795525515",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "it.ostuni.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "United Kingdom",
    "place": "London",
    "kind": "Tourist or accommodation tax",
@@ -298,6 +326,20 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "th.krabi.entry-fee-proposal"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Poland",
+   "place": "Gdańsk",
+   "kind": "Local fee (opłata miejscowa)",
+   "status": "scheduled",
+   "change": "From 1 January 2027 Gdańsk's local fee is charged per night to anyone using accommodation for at least one night; stays over 29 consecutive nights are exempt.",
+   "claim": "Gdańsk charged 3.46 zł per commenced day in 2026; from 1 January 2027 the local fee is charged per night to anyone using accommodation for at least one night, collected by the provider, with an exemption above 29 consecutive nights (resolution XXXIII/878/26 of 26 Nov 2026).",
+   "source": "https://bip.gdansk.pl/prawo-lokalne/podatki-i-oplaty-lokalne",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "pl.gdansk.local-fee.2026-2027"
   },
   {
    "date": "2027-01-01",
@@ -552,6 +594,20 @@
    "fact": "fr.roissy.tourist-tax-2027-surcharges"
   },
   {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Aix-en-Provence",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Aix-en-Provence's tourist tax is EUR 3.74 per person per night in a four-star hotel from 1 January 2027, on rates the council adopted on 29 June 2026.",
+   "claim": "From 1 January 2027 Aix-en-Provence's taxe de séjour per person per night, 10% departmental and 34% regional surcharges included, is: palace EUR 7.06, 5-star 5.18, 4-star 3.74, 3-star 2.45, 2-star 1.44, 1-star, guesthouses and hostels 1.15; unclassified lodging pays 5% of the per-person night price up to a ceiling tied to the 4-star rate. The council adopted the rates unanimously on 29 June 2026; the city says the rise averages 11.4%.",
+   "source": "https://aixenprovence.taxesejour.fr/portail/document/49315041/download",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "fr.aix-en-provence.taxe-de-sejour-2027"
+  },
+  {
    "date": "2027-01-07",
    "when": null,
    "country": "Japan",
@@ -732,6 +788,20 @@
    "source_kind": "operator",
    "checked": "2026-12-10",
    "fact": "za.sabisabi.sgr-levy"
+  },
+  {
+   "date": "2027-03-16",
+   "when": null,
+   "country": "India",
+   "place": "Braj (Mathura and Vrindavan)",
+   "kind": "Festival dates",
+   "status": "scheduled",
+   "change": "Rangotsav Uttar Pradesh 2027 is listed for 16 to 30 March 2027 on the Incredible India page.",
+   "claim": "The Ministry of Tourism's Incredible India page lists Rangotsav Uttar Pradesh 2027 for 16 to 30 March 2027, venue Mathura and Vrindavan, source Uttar Pradesh Tourism.",
+   "source": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027",
+   "source_kind": "official",
+   "checked": "2026-12-13",
+   "fact": "in.holi.rangotsav-2027-dates"
   },
   {
    "date": "2027-03-17",
@@ -1238,6 +1308,34 @@
    "fact": "es.madrid.ucl-final-2027.date-venue"
   },
   {
+   "date": "2027-06-12",
+   "when": null,
+   "country": "Australia",
+   "place": "Thredbo",
+   "kind": "Ski season",
+   "status": "scheduled",
+   "change": "Thredbo's planned 2027 winter lift access runs 12 June to 4 October 2027.",
+   "claim": "Thredbo's 2027 Winter Season Pass page gives winter lift access as 12 June to 4 October 2027.",
+   "source": "https://www.thredbo.com.au/passes-rentals/winter-passes/season-pass-2027/",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "au.thredbo.season-2027-dates"
+  },
+  {
+   "date": "2027-06-12",
+   "when": null,
+   "country": "Australia",
+   "place": "Perisher",
+   "kind": "Ski season",
+   "status": "scheduled",
+   "change": "Perisher's 2027 season is scheduled to run 12 June to 4 October 2027.",
+   "claim": "Perisher states the 2027 season is scheduled to start on 12 June and conclude on 4 October, with some role start dates depending on snow and conditions.",
+   "source": "https://www.perisher.com.au/perisher-jobs",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "au.perisher.season-2027-dates"
+  },
+  {
    "date": "2027-07-01",
    "when": null,
    "country": "Austria",
@@ -1278,6 +1376,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "us.ga.atlanta.essence-2027-dates"
+  },
+  {
+   "date": "2027-07-10",
+   "when": null,
+   "country": "Mongolia",
+   "place": "Ulaanbaatar",
+   "kind": "Public holiday",
+   "status": "in-force",
+   "change": "The Naadam and People's Revolution public holiday is set in law as 10 to 15 July; the Government can add days off.",
+   "claim": "Mongolia's Law on public holidays lists the Naadam and People's Revolution holiday as 10, 11, 12, 13, 14 and 15 July unless the law provides otherwise.",
+   "source": "https://legalinfo.mn/mn/detail/399",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "mn.naadam.public-holiday-days"
   },
   {
    "date": "2027-08-01",
