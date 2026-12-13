@@ -1,3 +1,6 @@
+/* Translated editions (ops/i18n.py): on a page whose <html lang> is ja, the strings this script writes are Japanese. */
+window.gyJa = document.documentElement.lang === 'ja';
+window.gyT = function (en, ja) { return window.gyJa && ja ? ja : en; };
 /* The reader's currency (operator 2026-12-14: "I am in Japan and everything is in dollars"). Read from the browser's
    time zone only; nothing is sent but the currency code a widget gets. Only codes tested in each widget are used
    (Vio, Viator and Klook showed yen; 12Go stays in dollars and Omio's European trains in euros). */
@@ -493,7 +496,7 @@ window.gySaveTrip = function (box, dep) {
   bar.setAttribute('role', 'region');
   bar.setAttribute('aria-label', 'Partner link');
   bar.hidden = true;
-  bar.innerHTML = '<span class="gy-aff-bar-tag">Partner link</span><a rel="nofollow sponsored noopener" target="_blank"></a>'
+  bar.innerHTML = '<span class="gy-aff-bar-tag">' + gyT('Partner link', '提携リンク') + '</span><a rel="nofollow sponsored noopener" target="_blank"></a>'
     + '<button type="button" aria-label="Hide this bar">\u00d7</button>';
   bar.querySelector('button').addEventListener('click', function () {
     bar.hidden = true; off = true;
@@ -566,7 +569,7 @@ window.gySaveTrip = function (box, dep) {
   var t = null;
   try { t = JSON.parse(sessionStorage.getItem('gy_trip') || 'null'); } catch (e) {}
   if (t && t.in >= today) Array.prototype.forEach.call(document.querySelectorAll('.gy-now-dates'), function (d) {
-    d.textContent = 'Our hotel links open your dates, so the booking site shows what is still free. ';
+    d.textContent = gyT('Our hotel links open your dates, so the booking site shows what is still free. ', 'ホテルのリンクはあなたの日程で開くので、予約サイトで空室を確かめられます。');
   });
 })();
 
@@ -811,6 +814,7 @@ window.gySaveTrip = function (box, dep) {
   var when = due <= today ? 'now' : 'by ' + due.toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
   var inArticle = /\/articles\//.test(location.pathname);
   var href = (inArticle ? '' : 'articles/') + next[2];
+  if (window.gyJa) return;   /* the trip jobs and the guides they open are in English; translated pages leave the card out */
   var card = document.createElement('aside');
   card.className = 'gy-mytrip';
   card.setAttribute('aria-label', 'Your trip');
@@ -948,7 +952,7 @@ window.gySaveTrip = function (box, dep) {
   bar.setAttribute('role', 'region');
   bar.setAttribute('aria-label', 'Partner link');
   bar.hidden = true;
-  bar.innerHTML = '<span class="gy-aff-bar-tag">Partner link</span><a rel="nofollow sponsored noopener" target="_blank"></a>'
+  bar.innerHTML = '<span class="gy-aff-bar-tag">' + gyT('Partner link', '提携リンク') + '</span><a rel="nofollow sponsored noopener" target="_blank"></a>'
     + '<button type="button" aria-label="Hide this bar">×</button>';
   var link = bar.querySelector('a');
   link.textContent = src.textContent.replace(/\s+/g, ' ').trim().replace(/^See hotels around /, 'Hotels near ');
@@ -958,8 +962,8 @@ window.gySaveTrip = function (box, dep) {
   var pick = main.querySelector('.gy-quick-picks li a.gy-hotel-name[rel~="sponsored"]');
   if (pick) {
     src = pick;
-    bar.querySelector('.gy-aff-bar-tag').textContent = '#1 pick: ' + pick.textContent.replace(/\s+/g, ' ').trim();
-    link.textContent = 'Check rates';
+    bar.querySelector('.gy-aff-bar-tag').textContent = gyT('#1 pick: ', 'イチオシ：') + pick.textContent.replace(/\s+/g, ' ').trim();
+    link.textContent = gyT('Check rates', '料金を見る');
     bar.classList.add('gy-aff-bar-pick');
   }
   var seen = false;
@@ -1097,14 +1101,16 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var W = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   function day(d) { var p = d.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
-  function nice(d) { var p = d.split('-'); return (+p[2]) + ' ' + M[+p[1] - 1]; }
-  function longDay(d) { var x = day(d); return W[x.getDay()] + ' ' + x.getDate() + ' ' + M[x.getMonth()]; }
+  function nice(d) { var p = d.split('-'); return gyJa ? (+p[1]) + '月' + (+p[2]) + '日' : (+p[2]) + ' ' + M[+p[1] - 1]; }
+  function longDay(d) { var x = day(d); return gyJa ? (x.getMonth() + 1) + '月' + x.getDate() + '日（' + '日月火水木金土'.charAt(x.getDay()) + '）' : W[x.getDay()] + ' ' + x.getDate() + ' ' + M[x.getMonth()]; }
   function span(st) {
     var a = st.in.split('-'), b = st.out.split('-');
+    if (gyJa) return a[1] === b[1] ? nice(st.in) + '〜' + (+b[2]) + '日' : nice(st.in) + '〜' + nice(st.out);
     return a[1] === b[1] ? (+a[2]) + '–' + nice(st.out) : nice(st.in) + ' – ' + nice(st.out);
   }
   function nights(st) { return Math.round((day(st.out) - day(st.in)) / 864e5); }
-  function guests(st) { return st.a ? ', ' + st.a + (st.a === '1' ? ' guest' : ' guests') : ''; }
+  function nightsWord(st) { var n = nights(st); return gyJa ? n + '泊' : n + (n === 1 ? ' night' : ' nights'); }
+  function guests(st) { return st.a ? (gyJa ? '、大人' + st.a + '名' : ', ' + st.a + (st.a === '1' ? ' guest' : ' guests')) : ''; }
 
   /* the guide's picks: the verdict's #1, then the quick picks, each once */
   function picks() {
@@ -1183,7 +1189,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       box.appendChild(list);
       var note = document.createElement('p');
       note.className = 'gy-hold-live-note';
-      note.textContent = 'The list and its prices come live from the booking sites through our partner Stay22, which pays us a commission if you book, at no extra cost to you.';
+      note.textContent = gyT('The list and its prices come live from the booking sites through our partner Stay22, which pays us a commission if you book, at no extra cost to you.', 'この一覧と料金は、提携先の Stay22 を通じて予約サイトから直接表示しています。ここから予約されると当サイトに手数料が入りますが、お支払いの金額は変わりません。');
       box.appendChild(note);
     }
     (when && when.nextSibling ? hold.insertBefore(box, when.nextSibling) : hold.appendChild(box));
@@ -1191,7 +1197,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   function show(st) {
     if (!box) build();
     var n = nights(st), sp = span(st);
-    head.textContent = 'Our picks for ' + sp;
+    head.textContent = gyT('Our picks for ' + sp, sp + 'のおすすめ');
     cards.innerHTML = '';
     picks().forEach(function (p) {
       var a = document.createElement('a');
@@ -1204,12 +1210,12 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (p.meta) { var m = document.createElement('span'); m.className = 'gy-hold-card-meta'; m.textContent = p.meta; a.appendChild(m); }
       if (p.why) { var w = document.createElement('span'); w.className = 'gy-hold-card-why'; w.textContent = p.why; a.appendChild(w); }
       var go = document.createElement('span'); go.className = 'gy-hold-card-go';
-      go.textContent = 'See prices for ' + sp; a.appendChild(go);
+      go.textContent = gyT('See prices for ' + sp, sp + 'の料金を見る'); a.appendChild(go);
       cards.appendChild(a);
     });
     head.hidden = cards.hidden = !cards.firstChild;
     if (list) {
-      box.querySelector('.gy-hold-live-h').textContent = 'Every place with a room for ' + sp + ', ' + n + (n === 1 ? ' night' : ' nights') + guests(st);
+      box.querySelector('.gy-hold-live-h').textContent = gyT('Every place with a room for ' + sp + ', ' + nightsWord(st) + guests(st), sp + '（' + nightsWord(st) + guests(st).replace(/^、/, '・') + '）に空室のある宿');
       var pl = JSON.parse(list.getAttribute('data-place')), u = new URL('https://www.stay22.com/embed/gm');
       u.searchParams.set('aid', 'gentlyyonder');
       if (pl.lat) { u.searchParams.set('lat', pl.lat); u.searchParams.set('lng', pl.lng); } else u.searchParams.set('address', pl.address);
@@ -1219,9 +1225,9 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (box.clientWidth >= 640) { u.searchParams.set('viewmode', 'all'); u.searchParams.set('listviewexpand', 'true'); }
       else u.searchParams.set('viewmode', 'listview');
       u.searchParams.set('maincolor', '0B63D6');
-      u.searchParams.set('ljs', 'en');
+      u.searchParams.set('ljs', gyJa ? 'ja' : 'en');
       u.searchParams.set('campaign', (page + '__hold_list').replace(/[^A-Za-z0-9]+/g, '_'));
-      list.title = 'Places with a room for ' + sp + ', with live prices, from Stay22';
+      list.title = gyT('Places with a room for ' + sp + ', with live prices, from Stay22', sp + 'に空室のある宿と料金（Stay22）');
       /* Stay22 shows only a map in a frame narrower than 322px: on phones the list reaches the verdict's edges */
       var vd = hold.closest('.gy-verdict');
       if (vd && box.clientWidth < 330) {
@@ -1239,16 +1245,16 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     if (st.own) {
       when.innerHTML = '';
       var b = document.createElement('strong');
-      b.textContent = longDay(st.in) + ' to ' + longDay(st.out);
+      b.textContent = longDay(st.in) + gyT(' to ', '〜') + longDay(st.out);
       when.appendChild(b);
-      when.appendChild(document.createTextNode(', ' + nights(st) + (nights(st) === 1 ? ' night' : ' nights') + guests(st) + '. Every hotel button on this page now opens this stay.'));
+      when.appendChild(document.createTextNode(gyT(', ' + nightsWord(st) + guests(st) + '. Every hotel button on this page now opens this stay.', '、' + nightsWord(st) + guests(st) + '。このページのホテルのボタンは、すべてこの日程で開きます。')));
       when.className = 'gy-hold-when gy-hold-when-own';
       Array.prototype.forEach.call(document.querySelectorAll('.gy-now-dates'), function (d) {
-        d.textContent = 'Our hotel links open your dates, so the booking site shows what is still free. ';
+        d.textContent = gyT('Our hotel links open your dates, so the booking site shows what is still free. ', 'ホテルのリンクはあなたの日程で開くので、予約サイトで空室を確かめられます。');
       });
       show(st);
     } else {
-      when.textContent = 'Hotel links open on ' + nice(st.in) + ' to ' + nice(st.out) + guests(st) + '. Choose your own dates above to see what is free.';
+      when.textContent = gyT('Hotel links open on ' + nice(st.in) + ' to ' + nice(st.out) + guests(st) + '. Choose your own dates above to see what is free.', 'ホテルのリンクは' + nice(st.in) + '〜' + nice(st.out) + guests(st) + 'の日程で開きます。上で日程を選ぶと、空室のある宿を表示します。');
     }
     when.hidden = false;
   }
@@ -1276,7 +1282,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   });
   /* the reader confirms with one clear button (operator 2026-12-14: change only after the button is pressed) */
   var btn = form.querySelector('button');
-  if (btn) { btn.textContent = 'Show hotels for these dates'; btn.className = 'gy-hold-go'; }
+  if (btn) { btn.textContent = gyT('Show hotels for these dates', 'この日程でホテルを表示'); btn.className = 'gy-hold-go'; }
   say(false);
 })();
 
