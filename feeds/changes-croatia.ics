@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:655a930334cfa392@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Split: 2026 rates in Split: EUR 2.65 per person per night April-Sep
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b488a9d89d815222@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Split: Jadrolinija's seasonal Split-Bol-Hvar-Vis fast catamaran ran
@@ -40,6 +40,22 @@ DESCRIPTION:Jadrolinija's seasonal fast catamaran Split - Bol - Hvar - Vis
  it to Vis in 1 hour 55 minutes\; 2027 dates not yet published.\n\nOfficial
   source: https://www.jadrolinija.hr/hr/putovanje/split_-_bol_-_hvar_-_vis_
  2\nLast checked: 2026-12-03\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c7dc1c02dc14e09@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Dubrovnik: The 2027 tourist tax decision keeps Dubrovnik at EUR 2.6
+ 5 a night from 1 April to 30 September and EUR 1.85 otherwise.
+DESCRIPTION:For 2027 the tourist tax in the City of Dubrovnik is EUR 2.65 p
+ er person per night from 1 April to 30 September and EUR 1.85 for the rest
+  of the year\, set by the Dubrovnik-Neretva County Assembly on 5 December 
+ 2025 (same as 2026).\n\nOfficial source: https://www.dnz.hr/wp-content/upl
+ oads/2025/10/Odluka-o-turistickoj-pristojbi-za-2027.pdf\nLast checked: 202
+ 6-12-12\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

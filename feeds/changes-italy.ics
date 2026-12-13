@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:55b452a2ee6ca068@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20250701
 DTEND;VALUE=DATE:20250702
 SUMMARY:Palermo: Palermo's hotel tax is EUR 4.50 per person per night in a 
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e6cd997385ab990@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Milan: Milan's nightly city tax is EUR 10 per person in 4-5 star ho
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:50ea1e114f317abd@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Sorrento: Sorrento's tourist tax stays at €2\, €4 and €5 per 
@@ -58,8 +58,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dadeedd1696b5bc5@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Ortisei: Ortisei's tourist tax is 5.00\, 4.50 or 4.00 euro per nigh
+ t by category from 1 January 2026.
+DESCRIPTION:The Municipality of St. Ulrich (Ortisei) tariff sheet valid fro
+ m 1 January 2026 sets three categories at 5.00\, 4.50 and 4.00 euro per ni
+ ght.\n\nOfficial source: https://www.gemeinde.stulrich.bz.it/de/Fokus/Orts
+ taxe_-_Tarife_ab_2026\nLast checked: 2026-12-12\nConfirm with the source b
+ efore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ad14302d80875679@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Milan: Tourist tax up to €12 a night at five-star hotels
@@ -77,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7371db70198becd2@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Turin: Turin's city tax rates in force from 1 April 2026: €3.00 t
@@ -94,7 +109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:90c3523e4ac917ea@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Campania: Campania raised regional single and hourly ticket fares f
@@ -108,8 +123,24 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dc5c3bb0c0921584@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Ostuni: Ostuni's 2027 tariff applies from 1 January 2027\, with a 5
+ 0% reduction from January to March.
+DESCRIPTION:Ostuni's 2027 accommodation tax: from 1 January 2027\, per pers
+ on per night up to 7 consecutive nights\; 5-star EUR 4.00\, 4-star 3.00\, 
+ 3-star 2.00 from 1 April to 31 December\, halved from 1 January to 31 Marc
+ h.\n\nOfficial source: https://static.paytourist.com/media/ostuni/document
+ s/2/default/4926/OSTUNI---TARIFFE-2027.pdf-6b058b89d4ef6.pdf?v=1795525515\
+ nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:23c64a2c4f871062@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: Day-tripper access fee on 72 days from 26 March to 15 Augus
@@ -125,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:55094e726cb4ee0c@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: Venice day-visitor access fee returns on 72 days from 26 Ma
@@ -146,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be786b58df3a38b2@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: The City of Venice's council approved 72 access-fee days fr
@@ -163,7 +194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eca975e533cb79a8@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Venice: La Biennale's Early Bird Architecture Biennale ticket rate 
@@ -180,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:667c38503f886f5a@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Venice: The 84th Venice International Film Festival runs on the Lid

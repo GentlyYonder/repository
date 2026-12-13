@@ -8,4 +8,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Keny
  a that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b76ea2b65909712a@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Masai Mara: Non-resident adult daily fee is USD 100 in the low seas
+ on (January to June) and USD 200 in the high season (July to December) in 
+ Narok County's 2025/26 schedule.
+DESCRIPTION:Narok County Government's 2025/26 Masai Mara National Reserve p
+ ark fees schedule lists the non-resident adult fee as USD 100 per person p
+ er day in the low season (January to June) and USD 200 in the high season 
+ (July to December)\, USD 50 for children aged 9 to 17\, and free entry for
+  children aged 8 and under\; no 2027 schedule was found.\n\nOfficial sourc
+ e: https://narok.go.ke/wp-content/uploads/2026/06/FS-25-26-MM-NC-FT-Final-
+ SQ.pdf\nLast checked: 2026-12-12\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

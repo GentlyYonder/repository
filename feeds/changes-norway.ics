@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:896c5e22d5b1b74d@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002526Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Tromsø: A 3% overnight visitor fee\, once the ministry approves it
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a17c874622a18ab9@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002526Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Oslo: Oslo's city government wants a cruise-visit levy from January
@@ -38,6 +38,26 @@ DESCRIPTION:Reiseliv1 reported on 28 September 2026 that Oslo's city govern
   https://www.reiseliv1.no/politikk/oslo-vil-innfore-avgift-pa-cruise-ikke-
  pa-hotellovernatting/1453886\nLast checked: 2026-12-09\nConfirm with the s
  ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbc9dc1fb6bbd202@gentlyyonder.com
+DTSTAMP:20261213T002526Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Lofoten (Vågan\, Vestvågøy\, Flakstad\, Moskenes\, Værøy\, Rø
+ st): Lofoten's six municipalities have approved plans for a 3% overnight l
+ evy\; Vågan says it starts as planned on 1 January 2027 and the others 1 
+ January 2027 at the earliest.
+DESCRIPTION:Vågan municipality says its besøksbidrag takes effect\, as pl
+ anned\, on 1 January 2027\; Vestvågøy municipality says that once the mi
+ nistry has approved the Lofoten plan and the municipal councils have adopt
+ ed the regulations in December\, collection can start from 1 January 2027 
+ at the earliest. We found no list of the months in which each municipality
+  will charge.\n\nOfficial source: https://vagan.kommune.no/aktuelt/besokes
+ bidrag-hva-betyr-det-for-deg.46678.aspx\nLast checked: 2026-12-13\nConfirm
+  with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

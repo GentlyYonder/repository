@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mongolia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Mong
+ olia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7ab0ec8346d51bf0@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Mongolia: 34 countries' nationals are exempt from visas for tourism
+  stays up to 30 days in 2026\; the agency page does not state 2027.
+DESCRIPTION:The Immigration Agency of Mongolia says the Government exempted
+  nationals of 34 countries\, including the United Kingdom\, Ireland\, Aust
+ ralia and New Zealand\, from visa requirements for tourism stays up to 30 
+ days in 2026\; the page does not state 2027 and an e-visa country list exi
+ sts on the same agency site.\n\nOfficial source: https://www.immigration.g
+ ov.mn/en/articles/537/\nLast checked: 2026-12-12\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8cd4743b9cf144c@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Ulaanbaatar: The Naadam and People's Revolution public holiday is s
+ et in law as 10 to 15 July\; the Government can add days off.
+DESCRIPTION:Mongolia's Law on public holidays lists the Naadam and People's
+  Revolution holiday as 10\, 11\, 12\, 13\, 14 and 15 July unless the law p
+ rovides otherwise.\n\nOfficial source: https://legalinfo.mn/mn/detail/399\
+ nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

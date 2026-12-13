@@ -9,8 +9,38 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Hung
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:1a421836fb2a360c@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Budapest District X (Kőbánya): Kőbánya's tourist tax rose to 80
+ 0 HUF per person per guest night from 1 January 2026 (600 HUF in 2025).
+DESCRIPTION:District X (Kőbánya) charges a tourist tax of 800 HUF per per
+ son per guest night from 1 January 2026 (600 HUF in 2025)\, on the number 
+ of started guest nights.\n\nOfficial source: https://www.kobanya.hu/?modul
+ e=news&action=show&nid=202197\nLast checked: 2026-12-12\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c858b7c675f8a56a@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Gödöllő: Gödöllő's tourist tax changed to 650 HUF per person 
+ per guest night from 1 January 2026.
+DESCRIPTION:Gödöllő's tourist tax is 650 HUF per person per guest night 
+ from 1 January 2026\, based on the number of guest nights.\n\nOfficial sou
+ rce: https://www.godollo.hu/irodadoingatlangaz/2026-evi-idegenforgalmi-ado
+ -mertekvaltozas/\nLast checked: 2026-12-12\nConfirm with the source before
+  you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bb264c3abba6d99c@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Budapest: Sziget Festival 2027 runs 10 to 14 August on Óbuda Islan

@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Belg
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:a0fa317215d8f9ad@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20251227
+DTEND;VALUE=DATE:20251228
+SUMMARY:Stavelot: Stavelot's stay tax for 2026 to 2031 is €120 to €175 
+ per bed per year by capacity\, paid by the operator.
+DESCRIPTION:Stavelot has a stay tax regulation for 2026 to 2031\; the amoun
+ t is not stated in page text we could read\, so readers are told to ask th
+ e hotel.\n\nOfficial source: https://www.deliberations.be/stavelot/publica
+ tions/reglement-taxe-sur-les-sejours-exercices-2026-a-2031\nLast checked: 
+ 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6f11b44db66dfc15@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Brussels: The regional tax on tourist accommodation rose to EUR 5 p
@@ -26,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7189f994d1c7c735@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Brussels: Brussels hotel tax rose to €5 per room per night (€4 
@@ -41,8 +56,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:95c831c64a9634a7@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Spa: Spa's stay tax for 2026 to 2031 is €190 per bed per year\, p
+ aid by the operator.
+DESCRIPTION:Spa's stay tax for 2026 to 2031 is €190 per bed per year (ind
+ exed)\, paid by the operator\, with a 40% reduction for certified tourist 
+ accommodation\; in force since 22 June 2026.\n\nOfficial source: https://w
+ ww.deliberations.be/spa/publications/taxe-sur-le-sejour-exercices-2026-a-2
+ 031-1\nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:58936d4e15d434d3@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Bruges: Bruges's holiday-rental tax rises from €3.75 to €5 per 
@@ -56,8 +86,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ff1afa040d66879c@gentlyyonder.com
+DTSTAMP:20261213T002525Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Leuven: Leuven's overnight tax rises from EUR 4.50 to EUR 5.50 per 
+ person (aged 18+) per night.
+DESCRIPTION:Leuven charges EUR 4.50 (VAT included) per night per person age
+ d 18 or over up to and including 2027\, rising to EUR 5.50 from 2028\; und
+ er-18s pay nothing.\n\nOfficial source: https://www.leuven.be/belasting-lo
+ gies\nLast checked: 2026-12-13\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5b7cf454371a8585@gentlyyonder.com
-DTSTAMP:20261212T081126Z
+DTSTAMP:20261213T002525Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
 SUMMARY:Bruges: VRT reported on 24 November 2026 that Bruges's per-night ta
