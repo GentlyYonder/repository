@@ -6065,3 +6065,35 @@ li.gy-has-photo { overflow: hidden; }
 /* 25j. Quick-pick cards with a photo (operator 2026-12-12): the hotel's reviewed Commons photo across the top of its card */
 .article .gy-quick-picks li.gy-has-photo .gy-hotel-photo { float: none; width: 100%; margin: 0 0 10px; }
 .article .gy-quick-picks li.gy-has-photo .gy-hotel-photo img { aspect-ratio: 16 / 9; }
+
+/* 25k. Booking hold results (operator 2026-12-13: "I typed my dates and nothing happened"). A change to the dates applies at
+   once; the line under the form says which stay every hotel button opens; the guide's picks appear as white cards that open
+   those dates; Stay22's live list shows the places with a room on them. Built by gy-reveal.js only after the reader gives dates. */
+.article .gy-verdict .gy-hold-when-own { margin: 12px 0 0; padding: 10px 12px; border-left: 3px solid var(--gold-lit); border-radius: 0 10px 10px 0;
+  background: rgba(255,255,255,.08); font: 500 .95rem/1.45 var(--sans); color: #fff; }
+.article .gy-verdict .gy-hold-when-own strong { color: var(--gold-lit); font-weight: 700; }
+.article .gy-verdict .gy-hold-dates button[hidden] { display: none; }
+.article .gy-verdict .gy-hold-res { margin: 16px 0 0; }
+.article .gy-verdict .gy-hold-res[hidden], .article .gy-verdict .gy-hold-res [hidden] { display: none; }
+.article .gy-verdict .gy-hold-res-h, .article .gy-verdict .gy-hold-live-h { margin: 0 0 8px; font: 700 1rem/1.35 var(--sans); color: #fff; }
+.article .gy-verdict .gy-hold-live-h { margin-top: 18px; }
+.article .gy-verdict .gy-hold-cards { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 80%); gap: 10px;
+  overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
+@media (min-width: 760px) {
+  .article .gy-verdict .gy-hold-cards { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; }
+}
+.article .gy-verdict a.gy-hold-card { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 12px; background: #fff;
+  color: var(--ts-ink, #172033); text-decoration: none; scroll-snap-align: start; box-shadow: none; }
+.article .gy-verdict a.gy-hold-card:hover, .article .gy-verdict a.gy-hold-card:focus-visible { outline: 2px solid var(--gold-lit); outline-offset: 2px; }
+.article .gy-verdict .gy-hold-card strong { font: 700 1rem/1.3 var(--sans); color: var(--ts-ink, #172033); }
+.article .gy-verdict .gy-hold-card-meta { font: 600 .8rem/1.35 var(--sans); color: var(--ts-mute, #5B6576); }
+.article .gy-verdict .gy-hold-card-why { font: 400 .9rem/1.45 var(--serif); color: var(--ts-ink, #172033);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.article .gy-verdict .gy-hold-card-go { margin-top: auto; padding-top: 6px; font: 700 .9rem/1.3 var(--sans); color: var(--cta, #0B63D6); }
+.article .gy-verdict iframe.gy-hold-live { display: block; width: 100%; height: 560px; border: 0; border-radius: 12px; background: #fff; }
+.article .gy-verdict .gy-hold-live-note { margin: 8px 0 0; font: 500 .78rem/1.45 var(--sans); color: rgba(255,255,255,.8); }
+/* the verdict paints every p/span/strong light (#E9EDF3 !important, 25 above); the white cards and the dates line take their own ink */
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-hold-card :is(strong, span) { color: var(--ts-ink, #172033) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-hold-card span.gy-hold-card-meta { color: var(--ts-mute, #5B6576) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-hold-card span.gy-hold-card-go { color: var(--cta, #0B63D6) !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict p.gy-hold-when-own strong { color: var(--gold-lit) !important; }

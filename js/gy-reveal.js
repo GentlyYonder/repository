@@ -188,9 +188,10 @@ window.gySaveTrip = function (box, dep) {
           u.searchParams.set('campaign', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_'));
           /* Open the booking site on real dates, so it shows live prices and what is still
              free: the reader's own (given on a hotel map this visit), else the event's nights
-             (add_aeo.why_now). Stay22 passes checkin/checkout on to the booking site. */
+             (add_aeo.why_now). Stay22 passes checkin/checkout on to the booking site. A link
+             built with the event's nights still opens the reader's own dates once they gave some. */
           var st = window.gyStayDates && gyStayDates();
-          if (st && !u.searchParams.has('checkin')) {
+          if (st && (st.own || !u.searchParams.has('checkin'))) {
             u.searchParams.set('checkin', st.in);
             u.searchParams.set('checkout', st.out);
             if (st.a) u.searchParams.set('adults', st.a);
@@ -519,7 +520,7 @@ window.gySaveTrip = function (box, dep) {
   window.gyStayDates = function () {
     var t = null;
     try { t = JSON.parse(sessionStorage.getItem('gy_trip') || 'null'); } catch (e) {}
-    if (t && t.in >= today) return { in: t.in, out: plus(t.in, +t.n), a: t.a };
+    if (t && t.in >= today) return { in: t.in, out: plus(t.in, +t.n), a: t.a, own: true };
     var v = document.querySelector('[data-stay-in]');
     if (v && v.getAttribute('data-stay-in') > today)
       return { in: v.getAttribute('data-stay-in'), out: v.getAttribute('data-stay-out') };
@@ -1056,18 +1057,171 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
 
 /* Booking hold (ops/booking_hold.py): the dates box in a stay guide's verdict. The form is also a
    .gy-map-dates form, so the code above fills it (the reader's dates this visit, else the event's
-   nights) and saves it; this part repeats the dates on every hotel map on the page and says, under
-   the buttons, which stay the hotel links will open on (gy-reveal's click handler adds the dates). */
+   nights) and saves it. This part (operator, 2026-12-13: "nothing happens when I type my dates"):
+   - a change to the dates, nights or guests applies at once, no button to find;
+   - a plain line says which stay every hotel button now opens;
+   - the guide's own picks appear as cards that open those dates;
+   - Stay22's live list (viewmode=listview) shows the places that have a room on those dates, with prices.
+   Nothing shows until the reader gives dates (this visit, here or on another guide), so the verdict stays short. */
 (function () {
   var form = document.querySelector('form.gy-hold-dates');
   if (!form) return;
-  var when = form.parentNode.querySelector('.gy-hold-when');
+  var hold = form.parentNode;
+  var when = hold.querySelector('.gy-hold-when');
   var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var W = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function day(d) { var p = d.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
   function nice(d) { var p = d.split('-'); return (+p[2]) + ' ' + M[+p[1] - 1]; }
-  function say() {
+  function longDay(d) { var x = day(d); return W[x.getDay()] + ' ' + x.getDate() + ' ' + M[x.getMonth()]; }
+  function span(st) {
+    var a = st.in.split('-'), b = st.out.split('-');
+    return a[1] === b[1] ? (+a[2]) + '–' + nice(st.out) : nice(st.in) + ' – ' + nice(st.out);
+  }
+  function nights(st) { return Math.round((day(st.out) - day(st.in)) / 864e5); }
+  function guests(st) { return st.a ? ', ' + st.a + (st.a === '1' ? ' guest' : ' guests') : ''; }
+
+  /* the guide's picks: the verdict's #1, then the quick picks, each once */
+  function picks() {
+    var out = [], seen = {};
+    function add(name, href, meta, why) {
+      if (!name || !href || seen[name]) return;
+      seen[name] = 1; out.push({ name: name, href: href, meta: meta || '', why: why || '' });
+    }
+    var p1 = hold.querySelector('.gy-hold-pick strong'), b1 = hold.querySelector('a.gy-hold-btn');
+    var m1 = hold.querySelector('.gy-hold-meta');
+    if (p1 && b1) add(p1.textContent.trim(), b1.href, m1 && m1.textContent.trim(), '');
+    Array.prototype.forEach.call(document.querySelectorAll('.gy-quick-picks li'), function (li) {
+      var n = li.querySelector('strong'), a = li.querySelector('a.gy-qp-rates') || li.querySelector('a.gy-hotel-name');
+      var m = li.querySelector('.gy-qp-meta'), w = li.querySelector('.gy-qp-why');
+      if (n && a) {
+        var name = n.textContent.trim();
+        if (seen[name]) { out.forEach(function (o) { if (o.name === name && !o.why && w) o.why = w.textContent.trim(); }); return; }
+        add(name, a.href, m && m.textContent.trim(), w && w.textContent.trim());
+      }
+    });
+    /* fewer than three: the next hotels the guide names, in page order, with their table row's tier, area and "best for" */
+    Array.prototype.forEach.call(document.querySelectorAll('a.gy-hotel-name[href*="stay22.com/allez/"]'), function (a) {
+      if (out.length >= 3) return;
+      var name = a.textContent.trim(), cell = {};
+      /* its row in a table that names hotels in the first column ("at a glance"), read by the table's headings */
+      Array.prototype.some.call(document.querySelectorAll('.article table'), function (tb) {
+        var heads = Array.prototype.map.call(tb.querySelectorAll('th'), function (th) { return th.textContent.trim().toLowerCase(); });
+        return Array.prototype.some.call(tb.querySelectorAll('tr'), function (tr) {
+          var c = tr.children;
+          if (!c.length || c[0].tagName === 'TH' && !c[0].closest('tbody') || c[0].textContent.trim().indexOf(name) !== 0) return false;
+          for (var i = 1; i < c.length && i < heads.length; i++) cell[heads[i]] = c[i].textContent.trim();
+          return true;
+        });
+      });
+      var meta = [cell.tier, cell.area].filter(Boolean).join(' · ');
+      add(name, a.href, meta, cell['best for'] || '');
+    });
+    return out.slice(0, 3);
+  }
+  function dated(href, st) {
+    try {
+      var u = new URL(href);
+      u.searchParams.set('checkin', st.in); u.searchParams.set('checkout', st.out);
+      if (st.a) u.searchParams.set('adults', st.a);
+      return u.toString();
+    } catch (e) { return href; }
+  }
+  /* where the live list centres: the area button's coordinates, else the hotel map's address */
+  function place() {
+    var r = hold.querySelector('a.gy-verdict-btn2[href*="/allez/roam"]');
+    if (r) { try { var u = new URL(r.href); if (u.searchParams.get('lat')) return { lat: u.searchParams.get('lat'), lng: u.searchParams.get('lng') }; } catch (e) {} }
+    var f = document.querySelector('iframe[src*="stay22.com/embed"]');
+    if (f) { try { var v = new URL(f.src); if (v.searchParams.get('address')) return { address: v.searchParams.get('address') }; if (v.searchParams.get('lat')) return { lat: v.searchParams.get('lat'), lng: v.searchParams.get('lng') }; } catch (e) {} }
+    return null;
+  }
+  var page = location.pathname.replace(/^\/(articles\/)?/, '').replace(/(\/index)?\.html$|\/$/, '') || 'home';
+  var box = null, list = null, cards = null, head = null;
+  function build() {
+    box = document.createElement('div');
+    box.className = 'gy-hold-res';
+    head = document.createElement('p');
+    head.className = 'gy-hold-res-h';
+    cards = document.createElement('div');
+    cards.className = 'gy-hold-cards';
+    box.appendChild(head);
+    box.appendChild(cards);
+    var pl = place();
+    if (pl) {
+      var lh = document.createElement('p');
+      lh.className = 'gy-hold-live-h';
+      box.appendChild(lh);
+      list = document.createElement('iframe');
+      list.className = 'gy-hold-live';
+      list.loading = 'lazy';
+      list.setAttribute('data-place', JSON.stringify(pl));
+      box.appendChild(list);
+      var note = document.createElement('p');
+      note.className = 'gy-hold-live-note';
+      note.textContent = 'The list and its prices come live from the booking sites through our partner Stay22, which pays us a commission if you book, at no extra cost to you.';
+      box.appendChild(note);
+    }
+    (when && when.nextSibling ? hold.insertBefore(box, when.nextSibling) : hold.appendChild(box));
+  }
+  function show(st) {
+    if (!box) build();
+    var n = nights(st), sp = span(st);
+    head.textContent = 'Our picks for ' + sp;
+    cards.innerHTML = '';
+    picks().forEach(function (p) {
+      var a = document.createElement('a');
+      a.className = 'gy-hold-card';
+      a.href = dated(p.href, st);
+      a.target = '_blank';
+      a.rel = 'nofollow sponsored noopener';
+      a.setAttribute('data-pl', 'hold_card');
+      var t = document.createElement('strong'); t.textContent = p.name; a.appendChild(t);
+      if (p.meta) { var m = document.createElement('span'); m.className = 'gy-hold-card-meta'; m.textContent = p.meta; a.appendChild(m); }
+      if (p.why) { var w = document.createElement('span'); w.className = 'gy-hold-card-why'; w.textContent = p.why; a.appendChild(w); }
+      var go = document.createElement('span'); go.className = 'gy-hold-card-go';
+      go.textContent = 'See prices for ' + sp; a.appendChild(go);
+      cards.appendChild(a);
+    });
+    head.hidden = cards.hidden = !cards.firstChild;
+    if (list) {
+      box.querySelector('.gy-hold-live-h').textContent = 'Every place with a room for ' + sp + ', ' + n + (n === 1 ? ' night' : ' nights') + guests(st);
+      var pl = JSON.parse(list.getAttribute('data-place')), u = new URL('https://www.stay22.com/embed/gm');
+      u.searchParams.set('aid', 'gentlyyonder');
+      if (pl.lat) { u.searchParams.set('lat', pl.lat); u.searchParams.set('lng', pl.lng); } else u.searchParams.set('address', pl.address);
+      u.searchParams.set('checkin', st.in); u.searchParams.set('checkout', st.out);
+      if (st.a) u.searchParams.set('adults', st.a);
+      u.searchParams.set('viewmode', 'listview');
+      u.searchParams.set('maincolor', '0B63D6');
+      u.searchParams.set('ljs', 'en');
+      u.searchParams.set('campaign', (page + '__hold_list').replace(/[^A-Za-z0-9]+/g, '_'));
+      list.title = 'Places with a room for ' + sp + ', with live prices, from Stay22';
+      /* Stay22 shows only a map in a frame narrower than 322px: on phones the list reaches the verdict's edges */
+      var vd = hold.closest('.gy-verdict');
+      if (vd && box.clientWidth < 330) {
+        var cs = getComputedStyle(vd), pl = parseFloat(cs.paddingLeft) || 0, pr = parseFloat(cs.paddingRight) || 0;
+        list.style.marginLeft = -pl + 'px'; list.style.marginRight = -pr + 'px';
+        list.style.width = 'calc(100% + ' + (pl + pr) + 'px)'; list.style.borderRadius = '0';
+      }
+      if (list.src !== u.toString()) list.src = u.toString();
+    }
+    box.hidden = false;
+  }
+  function say(fresh) {
     var st = window.gyStayDates && gyStayDates();
     if (!st || !when) return;
-    when.textContent = 'Hotel links open on ' + nice(st.in) + ' to ' + nice(st.out) + (st.a ? ', ' + st.a + (st.a === '1' ? ' guest' : ' guests') : '') + ', with live prices for that stay.';
+    if (st.own) {
+      when.innerHTML = '';
+      var b = document.createElement('strong');
+      b.textContent = longDay(st.in) + ' to ' + longDay(st.out);
+      when.appendChild(b);
+      when.appendChild(document.createTextNode(', ' + nights(st) + (nights(st) === 1 ? ' night' : ' nights') + guests(st) + '. Every hotel button on this page now opens this stay.'));
+      when.className = 'gy-hold-when gy-hold-when-own';
+      Array.prototype.forEach.call(document.querySelectorAll('.gy-now-dates'), function (d) {
+        d.textContent = 'Our hotel links open your dates, so the booking site shows what is still free. ';
+      });
+      show(st);
+    } else {
+      when.textContent = 'Hotel links open on ' + nice(st.in) + ' to ' + nice(st.out) + guests(st) + '. Choose your own dates above to see what is free.';
+    }
     when.hidden = false;
   }
   form.addEventListener('submit', function () {
@@ -1088,11 +1242,20 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
           } catch (e) {}
         }
       });
-      say();
+      say(true);
       if (window.gtag) gtag('event', 'hold_dates', { page: location.pathname });
     }, 0);
   });
-  say();
+  /* apply as soon as something changes: the reader never has to find a button */
+  function auto() {
+    if (!form.elements['in'].value) return;
+    if (form.requestSubmit) form.requestSubmit();
+    else form.dispatchEvent(new Event('submit', { cancelable: true }));
+  }
+  ['in', 'n', 'a'].forEach(function (k) { form.elements[k].addEventListener('change', auto); });
+  var btn = form.querySelector('button');
+  if (btn) btn.hidden = true;
+  say(false);
 })();
 
 /* Country links (operator, 2026-12-12). CJ's Agoda UK programme pays on bookings made on Agoda's UK site, so readers
