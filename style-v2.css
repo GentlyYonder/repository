@@ -6097,3 +6097,6 @@ body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-hold-card :is(stron
 body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-hold-card span.gy-hold-card-meta { color: var(--ts-mute, #5B6576) !important; }
 body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict a.gy-hold-card span.gy-hold-card-go { color: var(--cta, #0B63D6) !important; }
 body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict p.gy-hold-when-own strong { color: var(--gold-lit) !important; }
+/* the dates box's confirm button: the one filled action under the dates (on-page, so white rather than partner blue) */
+.article .gy-verdict .gy-hold-dates button.gy-hold-go { background: #fff; color: var(--ts-ink, #172033); box-shadow: none; border-radius: 999px; font-weight: 700; }
+.article .gy-verdict .gy-hold-dates button.gy-hold-go:hover, .article .gy-verdict .gy-hold-dates button.gy-hold-go:focus-visible { background: var(--gold-lit); color: var(--ts-ink, #172033); box-shadow: none; }

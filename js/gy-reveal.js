@@ -1,3 +1,29 @@
+/* The reader's currency (operator 2026-12-14: "I am in Japan and everything is in dollars"). Read from the browser's
+   time zone only; nothing is sent but the currency code a widget gets. Only codes tested in each widget are used
+   (Vio, Viator and Klook showed yen; 12Go stays in dollars and Omio's European trains in euros). */
+window.gyCur = window.gyCur || function () {
+  if (window.gyCur.v) return window.gyCur.v;
+  window.gyCur.v = (function () {
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  if (tz === 'Asia/Tokyo') return 'JPY';
+  if (/^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(tz)) return 'GBP';
+  if (/^Australia\//.test(tz)) return 'AUD';
+  if (/^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Moncton|Whitehorse|Yellowknife|Iqaluit|Glace_Bay|Goose_Bay|Swift_Current|Dawson_Creek|Fort_Nelson)$/.test(tz)) return 'CAD';
+  if (/^Europe\/(Paris|Berlin|Madrid|Rome|Amsterdam|Brussels|Vienna|Lisbon|Dublin|Helsinki|Athens|Luxembourg|Bratislava|Ljubljana|Tallinn|Riga|Vilnius|Zagreb|Malta|Monaco|Andorra|San_Marino|Vatican|Busingen)$|^Atlantic\/(Canary|Madeira|Azores)$/.test(tz)) return 'EUR';
+  return 'USD';
+  })();
+  return window.gyCur.v;
+};
+/* widgets that take the reader's currency: their query keeps its own case (Viator wants lower case) */
+window.gyCurQuery = function (w, q) {
+  if (!/^(vio|viator|klook|discovercars)$/.test(w || '')) return q;
+  return q.replace(/(^|&)currency=([A-Za-z]{3})/, function (m, pre, c) {
+    var cur = gyCur();
+    return pre + 'currency=' + (c === c.toLowerCase() ? cur.toLowerCase() : cur);
+  });
+};
+
 /* The reader's trip, kept in this browser only (privacy.html, section 6): the destination,
    the departure date and the jobs marked done, so the next visit can show the next job. */
 window.gySaveTrip = function (box, dep) {
@@ -628,7 +654,7 @@ window.gySaveTrip = function (box, dep) {
       loaded = true;
       frame.innerHTML = '';
       var w = Math.round(frame.clientWidth) || 600, h = w < 560 ? 360 : 440;
-      var q = 'currency=usd&trs=547982&shmarker=743846.' + box.getAttribute('data-sub')
+      var q = 'currency=' + (window.gyCur ? gyCur() : 'USD').toLowerCase() + '&trs=547982&shmarker=743846.' + box.getAttribute('data-sub')
         + '&lat=' + box.getAttribute('data-lat') + '&lng=' + box.getAttribute('data-lng')
         + '&powered_by=true&search_host=www.aviasales.com%2Fsearch&locale=en&origin=' + cur
         + '&value_min=0&value_max=1000000&round_trip=true&only_direct=false&radius=1'
@@ -836,7 +862,7 @@ window.gySaveTrip = function (box, dep) {
     var kind = f.getAttribute('data-kind'), sub = f.getAttribute('data-sub'), q;
     if (kind === 'flights') {
       var dest = f.getAttribute('data-dest'), from = origin();
-      q = 'trs=547982&shmarker=743846.' + sub + '&locale=en&curr=USD'
+      q = 'trs=547982&shmarker=743846.' + sub + '&locale=en&curr=' + (window.gyCur ? gyCur() : 'USD')
         + (from !== dest ? '&default_origin=' + encodeURIComponent(from) : '')
         + '&default_destination=' + encodeURIComponent(dest)
         + '&powered_by=true&border_radius=0&plain=true&color_button=%230B63D6&color_button_text=%23ffffff'
@@ -973,7 +999,7 @@ window.gySaveTrip = function (box, dep) {
     var f = b.querySelector('.gy-tpw-frame') || b;
     var s = document.createElement('script');
     s.async = true; s.charset = 'utf-8';
-    s.src = 'https://tpemb.com/content?trs=547982&shmarker=743846.' + b.getAttribute('data-sub') + '&' + b.getAttribute('data-q');
+    s.src = 'https://tpemb.com/content?trs=547982&shmarker=743846.' + b.getAttribute('data-sub') + '&' + gyCurQuery(b.getAttribute('data-w'), b.getAttribute('data-q'));
     f.appendChild(s);
   }
   function check() {
@@ -1058,7 +1084,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
 /* Booking hold (ops/booking_hold.py): the dates box in a stay guide's verdict. The form is also a
    .gy-map-dates form, so the code above fills it (the reader's dates this visit, else the event's
    nights) and saves it. This part (operator, 2026-12-13: "nothing happens when I type my dates"):
-   - a change to the dates, nights or guests applies at once, no button to find;
+   - one clear button ("Show hotels for these dates") applies the dates, nights and guests;
    - a plain line says which stay every hotel button now opens;
    - the guide's own picks appear as cards that open those dates;
    - Stay22's live list (viewmode=listview) shows the places that have a room on those dates, with prices.
@@ -1189,7 +1215,9 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (pl.lat) { u.searchParams.set('lat', pl.lat); u.searchParams.set('lng', pl.lng); } else u.searchParams.set('address', pl.address);
       u.searchParams.set('checkin', st.in); u.searchParams.set('checkout', st.out);
       if (st.a) u.searchParams.set('adults', st.a);
-      u.searchParams.set('viewmode', 'listview');
+      /* wide: the list beside a map with prices (two columns, no empty margins); phones: the list alone */
+      if (box.clientWidth >= 640) { u.searchParams.set('viewmode', 'all'); u.searchParams.set('listviewexpand', 'true'); }
+      else u.searchParams.set('viewmode', 'listview');
       u.searchParams.set('maincolor', '0B63D6');
       u.searchParams.set('ljs', 'en');
       u.searchParams.set('campaign', (page + '__hold_list').replace(/[^A-Za-z0-9]+/g, '_'));
@@ -1246,15 +1274,9 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (window.gtag) gtag('event', 'hold_dates', { page: location.pathname });
     }, 0);
   });
-  /* apply as soon as something changes: the reader never has to find a button */
-  function auto() {
-    if (!form.elements['in'].value) return;
-    if (form.requestSubmit) form.requestSubmit();
-    else form.dispatchEvent(new Event('submit', { cancelable: true }));
-  }
-  ['in', 'n', 'a'].forEach(function (k) { form.elements[k].addEventListener('change', auto); });
+  /* the reader confirms with one clear button (operator 2026-12-14: change only after the button is pressed) */
   var btn = form.querySelector('button');
-  if (btn) btn.hidden = true;
+  if (btn) { btn.textContent = 'Show hotels for these dates'; btn.className = 'gy-hold-go'; }
   say(false);
 })();
 
