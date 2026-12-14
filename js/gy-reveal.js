@@ -1,3 +1,6 @@
+/* Our CJ Booking.com North America deep link (advertiser 7864295, evergreen link 17293132; operator, 2026-12-14).
+   Hotel links to one Booking.com property are sent through it at click time. Set to '' to switch it off. */
+var GY_CJ_BOOKING = 'https://www.jdoqocy.com/click-101769790-17293132';
 /* Translated editions (ops/i18n.py): on a page whose <html lang> is ja, the strings this script writes are Japanese. */
 window.gyJa = document.documentElement.lang === 'ja';
 window.gyT = function (en, ja) { return window.gyJa && ja ? ja : en; };
@@ -209,6 +212,28 @@ window.gySaveTrip = function (box, dep) {
             }
           }
           a.href = u.toString();
+        } else if (GY_CJ_BOOKING && /(^|\.)stay22\.com$/.test(u.hostname) && u.pathname === '/allez/booking'
+                   && /^https:\/\/www\.booking\.com\/hotel\//.test(u.searchParams.get('link') || '')) {
+          /* Booking.com through CJ (operator, 2026-12-14): a link to one hotel's Booking.com page goes through our
+             own CJ Booking.com programme (4% of a completed stay, credited within the click's session), so every
+             stay counts toward the volume Booking.com sets for its Demand API. The programme takes readers from
+             any country. Maps and area links stay on Stay22. The reader's dates (or the event's nights) travel
+             with the link, as they do through Stay22. */
+          var bu = new URL(u.searchParams.get('link'));
+          var sb = window.gyStayDates && gyStayDates();
+          var ci = sb && (sb.own || !u.searchParams.has('checkin')) ? sb.in : u.searchParams.get('checkin');
+          var co = sb && (sb.own || !u.searchParams.has('checkin')) ? sb.out : u.searchParams.get('checkout');
+          if (ci && co) {
+            bu.searchParams.set('checkin', ci);
+            bu.searchParams.set('checkout', co);
+            bu.searchParams.set('group_adults', (sb && sb.a) || u.searchParams.get('adults') || 2);
+            bu.searchParams.set('no_rooms', 1);
+          }
+          var cj = new URL(GY_CJ_BOOKING);
+          cj.searchParams.set('url', bu.toString());
+          cj.searchParams.set('sid', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_').slice(0, 64));
+          a.href = cj.toString();
+          partner = 'booking-cj';
         } else if (/(^|\.)stay22\.com$/.test(u.hostname) && /^\/allez\//.test(u.pathname)
                    && (!u.searchParams.has('campaign') || /^gentlyyonder-/.test(u.searchParams.get('campaign')))) {
           /* Stay22 (hotels, GetYourGuide) splits its stats by campaign; it wants _ not -.
