@@ -3,7 +3,7 @@
  "version": "2026-12-14",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 30745,
+ "count": 30820,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -2515,6 +2515,7 @@
    "recheck_days": null,
    "note": "Negative finding, as in data/facts/australia.json.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-sydney-mardi-gras.html"
    ]
   },
@@ -2535,6 +2536,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-sydney-mardi-gras.html"
    ]
   },
@@ -2555,6 +2557,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-sydney-mardi-gras.html"
    ]
   },
@@ -5927,6 +5930,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
    ]
   },
@@ -5947,6 +5951,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
    ]
   },
@@ -5987,6 +5992,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-brisbane.html"
    ]
   },
@@ -7473,6 +7479,216 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-snowy-mountains-ski-season.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.dates",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "Men's Rugby World Cup 2027 opens on 1 October 2027 (Australia v Hong Kong China, Perth Stadium) and ends with the final on 13 November 2027 at Stadium Australia, Sydney.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rugbyworldcup.com/en/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february",
+     "title": "Men's Rugby World Cup 2027 schedule revealed",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.final-time",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "The Rugby World Cup 2027 final is at Stadium Australia, Sydney, on 13 November 2027 with a 20:00 local kick-off; the semi-finals are on 5 and 6 November at 20:00 and the bronze final on 12 November at 19:45.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://experiences.rugbyworldcup.com/rwc2027/match-schedule",
+     "title": "RWC Experiences: match schedule",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.venues",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "Rugby World Cup 2027 uses eight stadiums in seven cities (Sydney has two): Stadium Australia 82,000, Sydney Football Stadium 42,500, Brisbane Stadium 52,500, Docklands Stadium 53,000, Perth Stadium 60,000, Adelaide Oval 53,000, Newcastle Stadium 30,000, North Queensland Stadium 25,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rugbyworldcup.com/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027",
+     "title": "Eight state-of-the-art venues across Australia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.sydney-matches",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "Stadium Australia hosts two pool matches, two quarter-finals, two semi-finals, the bronze final and the final; Sydney Football Stadium hosts three pool matches and two round of 16.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rugbyworldcup.com/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027",
+     "title": "Eight state-of-the-art venues across Australia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.brisbane-matches",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "Brisbane Stadium hosts six pool matches, two round of 16 and two quarter-finals (30 October 18:45 and 31 October 16:00).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rugbyworldcup.com/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027",
+     "title": "Eight state-of-the-art venues across Australia",
+     "kind": "official"
+    },
+    {
+     "url": "https://experiences.rugbyworldcup.com/rwc2027/match-schedule",
+     "title": "RWC Experiences: match schedule",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.super-sunday",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "On 17 October 2027 five pool matches are played in a single day, in Newcastle, Perth, Melbourne, Brisbane and Sydney.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rugbyworldcup.com/en/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february",
+     "title": "Men's Rugby World Cup 2027 schedule revealed",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.rwc2027.same-weekend",
+   "place": "Australia",
+   "topic": "place",
+   "claim": "The schedule stages two matches in the same city over the same weekend in all seven host cities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rugbyworldcup.com/en/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february",
+     "title": "Men's Rugby World Cup 2027 schedule revealed",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.syd.accor-stadium.transport",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Accor Stadium (Stadium Australia) says it is 30 minutes from the Sydney CBD and 15 minutes from Parramatta; Olympic Park station is a 5-minute walk; trains run from Lidcombe every 10-20 minutes on weekdays and every 10 minutes during events; extra express and limited-stop services run from Central and western line stations for selected major events.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.accorstadium.com.au/plan-your-visit/transport",
+     "title": "Accor Stadium: getting to the stadium",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.syd.olympic-park.hotels",
+   "place": "Australia",
+   "topic": "hotel",
+   "claim": "Accor Stadium's hotels page lists Pullman (180 m from the stadium, 218 rooms, Bacar restaurant), Novotel (two restaurants and bars) and ibis (180 m, the area's most affordable) at Sydney Olympic Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.accorstadium.com.au/plan-your-visit/accor_hotels_near_accor_stadium",
+     "title": "Accor Stadium: Accor hotels near the stadium",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "au.bne.suncorp.transport",
+   "place": "Australia",
+   "topic": "transport",
+   "claim": "Suncorp Stadium (Brisbane Stadium) is 1.4 km from the Brisbane CBD; Roma Street Station is about 1 km and Milton Station about 700 m from it; it describes itself as a public transport venue.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://suncorpstadium.com.au/plan-your-visit/getting-here",
+     "title": "Suncorp Stadium: getting here",
+     "kind": "official"
+    },
+    {
+     "url": "https://suncorpstadium.com.au/plan-your-visit/getting-here/public-transport",
+     "title": "Suncorp Stadium: public transport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rugby-world-cup-2027.html"
    ]
   },
   {
@@ -17026,6 +17242,7 @@
    "recheck_days": null,
    "note": "Fares from the airport's own pages; they say they can change without notice.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rio-carnival.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rio-new-years-eve.html"
    ]
@@ -17072,6 +17289,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rio-carnival.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rio-new-years-eve.html"
    ]
@@ -17118,6 +17336,7 @@
    "recheck_days": 30,
    "note": "The VFS portal (Cloudflare) blocked automated access, so the fee was confirmed only on the ministry pages (updated 10/04/2025 and 02/05/2024). Recheck on the portal before publishing.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rio-carnival.html"
    ]
   },
@@ -17370,19 +17589,20 @@
    "id": "br.rio.tourist-tax.none",
    "place": "Brazil",
    "topic": "tax",
-   "claim": "No tourist tax is charged on hotel stays in the city of Rio de Janeiro in October 2026; a bill for a R$15 'sustainable tourism fee' on visitors staying in the city was before the City Council's committees in June 2026, with no plenary vote scheduled.",
+   "claim": "The Rio de Janeiro City Council approved a tourist tax on 10 December 2026, sent to the mayor for signature or veto; not yet signed into law as of 14 December 2026. No official page was found confirming a tax in force, a rate or a start date, so none is stated.",
    "value": null,
    "sources": [
     {
-     "url": "https://temporealrj.com/taxa-de-turismo-sustentavel-camara-rio/",
-     "title": "Tempo Real RJ: Rio City Council weighs a sustainable tourism fee, 6 June 2026",
-     "kind": "secondary"
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
+     "title": "Agência Brasil: Rio City Council approves a tax on tourists",
+     "kind": "news"
     }
    ],
-   "checked": "2026-10-28",
-   "recheck_days": 60,
-   "note": "Negative finding from news reporting; the fee charged on Ilha Grande belongs to Angra dos Reis, a different municipality.",
+   "checked": "2026-12-14",
+   "recheck_days": 30,
+   "note": "Corrected from the 2026-10-28 fact (no tax, bill in committee): the Council approved the bill on 10 Dec 2026, awaiting the mayor. Reports differ on exemptions and the foreign-visitor rate; Camara.rio's own record was not found. Recheck for the mayor's signature.",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-rio-new-years-eve.html"
    ]
   },
@@ -18685,6 +18905,466 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-iguazu-falls-tour.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.dates",
+   "place": "Brazil",
+   "topic": "place",
+   "claim": "The FIFA Women's World Cup 2027 opens on Thursday 24 June 2027 at 16:00 local time at the Estádio do Maracanã in Rio de Janeiro, and the final is at the same stadium on Sunday 25 July 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inside.fifa.com/tournament-organisation/media-releases/womens-world-cup-brazil-2027-match-schedule-confirmed",
+     "title": "FIFA: match schedule confirmed following Final Draw",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/venues-named-stadium-guide",
+     "title": "FIFA: stadium guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.host-cities",
+   "place": "Brazil",
+   "topic": "place",
+   "claim": "FIFA lists eight stadiums in eight host cities: Mineirão (Belo Horizonte), Estádio Nacional (Brasília), Arena Castelão (Fortaleza), Beira-Rio (Porto Alegre), Arena de Pernambuco (São Lourenço da Mata, Recife), Maracanã (Rio de Janeiro), Arena Fonte Nova (Salvador) and Arena Itaquera (São Paulo); all stage at least seven matches; Belo Horizonte and Fortaleza join Rio and São Paulo for the quarter-finals; Brasília, Porto Alegre, Recife and Salvador host matches until the round of 16.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/venues-named-stadium-guide",
+     "title": "FIFA: stadium guide",
+     "kind": "official"
+    },
+    {
+     "url": "https://inside.fifa.com/organisation/media-releases/womens-world-cup-2027-brazil-maracana-match-schedule-unveiled",
+     "title": "FIFA: match schedule unveiled",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.rio-fixtures",
+   "place": "Brazil",
+   "topic": "place",
+   "claim": "The Maracanã stages Brazil v New Zealand (24 June), Japan v Netherlands (3 July), a quarter-final on 16 July, a semi-final on 21 July and the final on 25 July.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/venues-named-stadium-guide",
+     "title": "FIFA: stadium guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.saopaulo-fixtures",
+   "place": "Brazil",
+   "topic": "place",
+   "claim": "Arena Itaquera in São Paulo stages ten matches, including Brazil v DPR Korea on 29 June, a semi-final on 20 July and the bronze final on 24 July.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/venues-named-stadium-guide",
+     "title": "FIFA: stadium guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.brazil-group",
+   "place": "Brazil",
+   "topic": "place",
+   "claim": "Brazil play their group matches at the Maracanã on 24 June, at Arena Itaquera in São Paulo on 29 June and at the Estádio Nacional in Brasília on 4 July.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inside.fifa.com/organisation/media-releases/womens-world-cup-2027-brazil-maracana-match-schedule-unveiled",
+     "title": "FIFA: match schedule unveiled",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.tickets-playoff",
+   "place": "Brazil",
+   "topic": "price",
+   "claim": "FIFA's Visa presale opened on Monday 14 December 2026 at 10:00 local time, with two more sales phases to follow; three teams are placeholders until the play-off tournament, played from 23 February to 6 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inside.fifa.com/tournament-organisation/media-releases/womens-world-cup-brazil-2027-match-schedule-confirmed",
+     "title": "FIFA: match schedule confirmed following Final Draw",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.metro-rio-maracana",
+   "place": "Brazil",
+   "topic": "transport",
+   "claim": "MetrôRio's notice for a 2024 Maracanã match told ticket holders for gates A, B and C to alight at Maracanã (Line 2) and for gates D, E and F at São Cristóvão (Line 2), extended boarding at both for an hour after the match, and ran Line 2 only between Pavuna and Botafogo; no 2027 match-day plan was published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.metrorio.com.br/Novidades/PressReleases",
+     "title": "MetrôRio: press releases",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "The press release is on the first page of the listing today; it may scroll off. Station is named Rei Pelé - Maracanã on MetrôRio's station list.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.sp-line3",
+   "place": "Brazil",
+   "topic": "transport",
+   "claim": "Metro São Paulo's Line 3-Red lists the stations Corinthians-Itaquera, Carrão-Assaí Atacadista and Tatuapé, and its Tatuapé station is open 04:40 to 00:00; Corinthians-Itaquera is on Lines 3-Red and 11-Coral.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.metro.sp.gov.br/sua-viagem/linhas-estacoes/linha-3-vermelha/",
+     "title": "Metro São Paulo: Line 3-Red",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.metro.sp.gov.br/pt_BR/sua-viagem/linhas-estacoes/linha-3-vermelha/estacao-tatuape/",
+     "title": "Metro São Paulo: Tatuapé station",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "Station order and the seven-stop count come from the Metro's line list; count is ours.",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.sp-arena-access",
+   "place": "Brazil",
+   "topic": "transport",
+   "claim": "For the 2025 NFL match the Metro and CPTM said Corinthians-Itaquera (Lines 3-Red and 11-Coral) and Artur Alvim are the stations closest to the arena and that the Corinthians-Itaquera south footbridge leads directly to the stadium; no 2027 plan was published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.metro.sp.gov.br/pt_BR/2025/09/03/metro-te-leva-para-nfl/",
+     "title": "Metro São Paulo: the NFL match operation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-saionara",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Saionara Hotel: in Praça da Bandeira, Rua do Matoso 11; bedroom for one or two people with a double bed; Booking.com lists it 1.7 km from the Maracanã.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.saionarahotel.com.br/",
+     "title": "Hotel Saionara",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.booking.com/landmark/br/estadio-do-maracana.html",
+     "title": "Booking.com: hotels near Maracanã Stadium",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-vilagale",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Vila Galé Rio de Janeiro: Rua Riachuelo 124, Lapa; 292 rooms in the Collection wing and the Lapa Towers; outdoor pool and Satsanga Spa.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vilagale.com/pt-pt/hoteis-brasil/hoteis-rio-de-janeiro/vila-gale-rio-de-janeiro/",
+     "title": "Vila Galé Rio de Janeiro",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-asturias",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Windsor Asturias: three-star, 166 apartments, Rua Senador Dantas 14, a few minutes from Santos Dumont and metro and VLT stations; Ópera restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.windsorhoteis.com/hotel/windsor-asturias/",
+     "title": "Windsor Asturias",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-yoo2",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Yoo2 Rio de Janeiro: Tapestry Collection by Hilton, Praia de Botafogo 242, 143 apartments and suites, The Rooftop bar, Cariocally restaurant, views of the Sugarloaf and Corcovado.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://yoo2.com/pt/",
+     "title": "Yoo2 Rio de Janeiro",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-florida",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Windsor Florida: 422 apartments, Rua Ferreira Viana 81, a few metres from the Aterro do Flamengo, rooms for families.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.windsorhoteis.com/hotel/windsor-florida/",
+     "title": "Windsor Florida",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-palace",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Copacabana Palace (Belmond): Avenida Atlântica 1702; private area on Copacabana Beach; two Michelin-starred restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.belmond.com/en/hotels/south-america/brazil/copacabana-palace-rio-de-janeiro",
+     "title": "Copacabana Palace, Belmond",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-fasano",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Hotel Fasano Rio de Janeiro: Avenida Vieira Souto 80, Ipanema; 89 rooms in five categories; Philippe Starck project; infinity pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fasano.com.br/hotel/fasano-rio-de-janeiro/",
+     "title": "Hotel Fasano Rio de Janeiro",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-pestana",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Pestana Rio Atlântica: Avenida Atlântica 2964, 247 rooms, rooftop pool, Deck Bar, oceanfront Ocean Suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pestana.com/en/hotel/pestana-rio",
+     "title": "Pestana Rio Atlântica",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-mangotree",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Mango Tree Ipanema: hostel one block from Ipanema beach, 550 m from General Osório metro station; private rooms and dorms, garden, terrace, bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mangotreeipanema.com/",
+     "title": "Mango Tree Ipanema",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-intercity",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "Intercity Tatuapé: opposite the Metrô Tatuapé shopping mall, swimming pool, fitness centre, restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.intercityhoteis.com.br/en/hotel-sao-paulo/hotel-intercity-tatuape",
+     "title": "Intercity Tatuapé",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-ibis",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "ibis São Paulo Tatuapé: Rua Filipe Camarão 547, next to the metro; Wojo Spot work café.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://all.accor.com/hotel/9759/index.pt-br.shtml",
+     "title": "ibis São Paulo Tatuapé",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.hotel-melia",
+   "place": "Brazil",
+   "topic": "hotel",
+   "claim": "São Paulo Tatuapé Affiliated by Meliá: 1 km from Tatuapé metro station; outdoor rooftop pool; 4-star.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.melia.com/en/hotels/brazil/sao-paulo/hotel-sao-paulo-tatuape-by-melia",
+     "title": "São Paulo Tatuapé Affiliated by Meliá",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
+   ]
+  },
+  {
+   "id": "br.wwc2027.group-fixtures-other",
+   "place": "Brazil",
+   "topic": "place",
+   "claim": "FIFA's schedule release names England v Colombia in Belo Horizonte on 30 June and USA v Philippines in Porto Alegre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://inside.fifa.com/tournament-organisation/media-releases/womens-world-cup-brazil-2027-match-schedule-confirmed",
+     "title": "FIFA: match schedule confirmed following Final Draw",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-womens-world-cup-2027.html"
    ]
   },
   {
@@ -36680,7 +37360,9 @@
    "checked": "2026-12-03",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
   },
   {
    "id": "eg.entry.evisa-fees",
@@ -36698,7 +37380,9 @@
    "checked": "2026-12-03",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
   },
   {
    "id": "eg.entry.evisa-requirements",
@@ -36716,7 +37400,9 @@
    "checked": "2026-12-03",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
   },
   {
    "id": "eg.gem.non-transferable",
@@ -37376,6 +38062,266 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/best-esim-egypt-2026.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-nasa-path",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NASA's path table for the total solar eclipse of 2 August 2027 gives a greatest central-line duration of 06m23.2s at about 10:00 to 10:02 UT, with a path about 257 to 258 km wide near Egypt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2027Aug02Tpath.html",
+     "title": "NASA: Path of the Total Solar Eclipse of 2027 Aug 02",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-nriag-date-time",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NRIAG says that on Monday 2 August 2027, two minutes after one in the afternoon, the Moon will cover the Sun completely over Luxor for more than six minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nriag.sci.eg/luxoreclipse/",
+     "title": "NRIAG: Total Solar Eclipse 2027 in Luxor",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-contact-times",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NRIAG gives approximate local times over Luxor (UTC+3): partial eclipse begins 11:40, totality 13:01 to 13:08, maximum 13:05 with the Sun about 82 degrees high, partial eclipse ends 14:26.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nriag.sci.eg/luxoreclipse/conference/",
+     "title": "NRIAG: Solar Physics and Space Weather Conference 2027, Luxor",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-site-durations",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NRIAG's calculated durations of totality on 2 August 2027: Luxor 6 min 22 s, Qena (Dendera) 6 min 15 s, Marsa Alam 6 min 00 s, Siwa Oasis 5 min 29 s.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nriag.sci.eg/luxoreclipse/observation/",
+     "title": "NRIAG: Observe the 2 August 2027 Total Solar Eclipse",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-nriag-observation-prices",
+   "place": "Egypt",
+   "topic": "price",
+   "claim": "NRIAG's published observation prices for foreigners: Luxor Library US$ 200 (eclipse day only); Karnak US$ 500, Hatshepsut US$ 400, Dendera US$ 300, each plus the temple ticket; temple observation is in the outer courtyards; Qena University Guest House US$ 750 or 1,000 per night.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nriag.sci.eg/luxoreclipse/observation/",
+     "title": "NRIAG: Observe the 2 August 2027 Total Solar Eclipse",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-nriag-glasses",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NRIAG says safe eclipse glasses are available from it, not included in the observation price: paper US$ 4, plastic US$ 8 for foreigners.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nriag.sci.eg/luxoreclipse/observation/",
+     "title": "NRIAG: Observe the 2 August 2027 Total Solar Eclipse",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-cruise",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NRIAG's conference runs on the Queen of Sheba Nile cruise, sailing one way from Luxor to Aswan from 2 to 6 August 2027, with sessions on 3 to 5 August; its observation sites list has no Aswan entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nriag.sci.eg/luxoreclipse/conference/",
+     "title": "NRIAG: Solar Physics and Space Weather Conference 2027, Luxor",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-nasa-eye-safety",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "NASA's eye-safety guidance says the partial phases of a total eclipse are never safe to watch without special precautions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eclipse.gsfc.nasa.gov/SEhelp/safety.html",
+     "title": "NASA: Eye Safety During Solar Eclipses",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.eclipse-2027-heat-dust",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "Sky & Telescope says August temperatures regularly exceed 104°F (40°C) in parts of Egypt and that in Egypt and Libya dust and haze are more significant concerns than clouds.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://skyandtelescope.org/astronomy-news/plan-for-the-2027-eclipse-of-the-century-one-year-from-now/",
+     "title": "Sky & Telescope: Plan for the 2027 eclipse of the century",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.hotel.sonesta-st-george",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Sonesta St. George Hotel's own page lists a sweeping terrace with Nile views, a heated outdoor pool with a children's section and a poolside bar open 8:30 AM-6:00 PM on Corniche El Nile Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sonesta.com/sonesta-hotels-resorts/egy/luxor/sonesta-st-george-hotel-luxor",
+     "title": "Sonesta St. George Hotel: official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.hotel.steigenberger-nile-palace",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Nile Palace's own page lists 303 rooms and suites with balconies or terraces, its own boat dock and the international airport about 10 km away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-nile-palace-luxor",
+     "title": "Steigenberger Nile Palace: H Rewards",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.hotel.steigenberger-achti",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Resort Achti's own page describes eight acres of tropical gardens, two heated outdoor pools and about 11 km to the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-resort-achti-luxor",
+     "title": "Steigenberger Resort Achti: H Rewards",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
+   ]
+  },
+  {
+   "id": "eg.luxor.hotel.al-moudira",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Al Moudira's own page describes a honeycomb of 10 courtyards on the west bank of the Nile in Luxor and fifty-four suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.moudira.com/",
+     "title": "Al Moudira Hotel: official page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html"
    ]
   },
   {
@@ -76905,17 +77851,13 @@
      "url": "https://www.comune.milano.it/documents/20118/1016509/Tariffe%2B2026%2Bdecorrenza%2B1%C2%B0aprile%2B2026.pdf/d101078f-26b0-4446-d16b-787845b76bca",
      "title": "Comune di Milano: Imposta di soggiorno, tariffe 2026 dall'1/4/2026",
      "kind": "official"
-    },
-    {
-     "url": "https://www.confcommerciomilano.it/export/sites/unione/res-casa/doc/2025/Imposta-dal-1_4_26.pdf",
-     "title": "Copy of the Comune's albo pretorio document 'Ridefinizione delle tariffe per l'anno 2026' (Confcommercio Milano)",
-     "kind": "news"
     }
    ],
-   "checked": "2026-10-19",
+   "checked": "2026-12-14",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-milan.html"
    ]
   },
@@ -78607,6 +79549,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-on-lake-como.html"
    ]
   },
@@ -78727,6 +79670,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-on-lake-como.html"
    ]
   },
@@ -88668,15 +89612,17 @@
    },
    "sources": [
     {
-     "url": "https://www.comune.como.it/servizi/Imposta-di-soggiorno/",
-     "title": "Comune di Como: Imposta di soggiorno",
+     "url": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/Settore-14/Information-about-tourist-tax.pdf",
+     "title": "Comune di Como: Information about tourist tax",
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "recheck_days": null,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
   },
   {
    "id": "it.naples.tourist-tax",
@@ -90825,6 +91771,236 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-puglia.html"
+   ]
+  },
+  {
+   "id": "it.monza.gp-2027-dates",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Formula 1 Gran Premio d'Italia at Monza is round 15 of the 2027 calendar, on 3 to 5 September 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "title": "Formula 1: 2027 race calendar",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.lautomobile.aci.it/?p=49149",
+     "title": "L'Automobile (ACI): Formula 1 2027 calendar",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.gp-2027-sprint",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "Monza hosts the Sprint race for three consecutive seasons until 2029, so the 2027 Italian Grand Prix is a Sprint weekend.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lautomobile.aci.it/?p=49149",
+     "title": "L'Automobile (ACI): Formula 1 2027 calendar",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.gp-2026-dates",
+   "place": "Italy",
+   "topic": "place",
+   "claim": "The Autodromo's own Formula 1 page lists the 2026 Gran Premio d'Italia as 4 to 6 September 2026 and still shows the 2026 edition.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.monzanet.it/formula-1/",
+     "title": "Autodromo Nazionale Monza: Formula 1",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.trenord-2027-pending",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "Trenord's Grand Prix page says the offers for the 2026 edition are over and it is preparing for next year; no 2027 train offer is published yet.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trenord.it/giteintreno/esperienze/gran-premio-f1-monza/",
+     "title": "Trenord: Gran Premio F1 Monza",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.trenord-2026-tickets",
+   "place": "Italy",
+   "topic": "fare",
+   "claim": "In 2026 Trenord sold a 10 euro return ticket from any Milan station to Monza plus the Linea Nera shuttle to Gate G, and a 13 euro Trenord Day Pass from elsewhere in Lombardy, free for under-14s with the holder.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trenord.it/fileadmin/contenuti/TRENORD/3-News/Trenord_Informa/Comunicati_stampa/2026/Trenord_260828_CS_GP_Monza_2026.pdf",
+     "title": "Trenord press release, 28 August 2026",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.trenord-2026-extra-trains",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "In 2026 Trenord ran eight extra Milano Centrale to Monza trains on Saturday and Sunday, and on Sunday 21 direct Milano Porta Garibaldi to Biassono-Lesmo Parco trains (12 morning, 9 afternoon) with a 5 euro return ticket; the S7 ran until 22:30 on Saturday and Sunday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trenord.it/fileadmin/contenuti/TRENORD/3-News/Trenord_Informa/Comunicati_stampa/2026/Trenord_260828_CS_GP_Monza_2026.pdf",
+     "title": "Trenord press release, 28 August 2026",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.trenord-2026-lines",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "Trenord's 2026 release lists S7, S8, S11 Milano-Como, S9, R14 and RE80 Milano-Como-Lugano among regular services that reach the Autodromo; Biassono Lesmo Parco is the station nearest the circuit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trenord.it/fileadmin/contenuti/TRENORD/3-News/Trenord_Informa/Comunicati_stampa/2026/Trenord_260828_CS_GP_Monza_2026.pdf",
+     "title": "Trenord press release, 28 August 2026",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.trenord-2026-passengers",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "Trenord reported 43,500 passengers on its Grand Prix tickets in 2026, 21% more than in 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trenord.it/news/trenord-informa/comunicati-stampa/trenord-in-43500-al-gp-di-monza-con-i-biglietti-speciali/",
+     "title": "Trenord: 43,500 at the Monza GP",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.autodromo-station",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "The Autodromo's page puts Monza station 6.6 km from the circuit, reachable by bus or on foot; bus 204 serves Vedano (Gate A) and bus 221 Biassono (Gate B) from Corso Milano near the station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.monzanet.it/come-raggiungere-autodromo-monza/",
+     "title": "Autodromo Nazionale Monza: how to reach us",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.autodromo-metro",
+   "place": "Italy",
+   "topic": "transport",
+   "claim": "The Autodromo's page routes Milan metro line 1 to Sesto 1° Maggio FS, then bus Z221, which stops at Biassono-Vedano.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.monzanet.it/come-raggiungere-autodromo-monza/",
+     "title": "Autodromo Nazionale Monza: how to reach us",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "it.monza.tourist-tax",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Annex A to the Comune di Monza's tourist-tax regulation (version in force from 2022) is headed 2018 and lists EUR 2.50 at four stars and above, EUR 2.00 at three stars, EUR 1.50 at two and EUR 1.00 at one star, for at most 20 consecutive nights; it is not confirmed as the 2027 rate and the current rate must be checked on the comune's page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://municipium-images-production-autopilot.s3.eu-south-1.amazonaws.com/s3/4470/allegati/servizi/tributi-finanze-e-contravvenzioni/regolamento-imposta-di-soggiorno-vigente-dal-2022.pdf",
+     "title": "Comune di Monza: Regolamento imposta di soggiorno",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.comune.monza.it/it/servizi/imposta-di-soggiorno",
+     "title": "Comune di Monza: Imposta di soggiorno",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-italian-grand-prix.html"
    ]
   },
   {
@@ -161401,6 +162577,7 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/hotel-taxes-around-the-world-2026.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
@@ -161449,6 +162626,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
    ]
@@ -161525,6 +162703,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
@@ -161534,21 +162713,22 @@
    "id": "sg.hotel.pan-pacific-singapore",
    "place": "Singapore",
    "topic": "hotel",
-   "claim": "Pan Pacific Singapore has 790 rooms at Marina Square, linked to the Marina Square mall and the Suntec convention centre.",
+   "claim": "Pan Pacific Singapore says Promenade, Esplanade and City Hall stations are within walking distance and it has direct access to Suntec City, Marina Square, Millenia Walk and the Suntec convention centre (corrected from the ledger's room count, not found on the page).",
    "value": {
     "rooms": 790
    },
    "sources": [
     {
      "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-marina.html",
-     "title": "Pan Pacific Singapore",
+     "title": "sg.hotel.pan-pacific-singapore",
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-05",
+   "checked": "2026-12-14",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
    ]
@@ -161580,6 +162760,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
@@ -161678,6 +162859,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
    ]
@@ -161731,6 +162913,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore.html"
    ]
@@ -161997,6 +163180,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html"
    ]
   },
@@ -162037,6 +163221,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-chinese-new-year.html"
    ]
   },
@@ -162300,6 +163485,7 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html"
    ]
   },
@@ -162380,6 +163566,7 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html"
    ]
   },
@@ -162425,6 +163612,7 @@
    "recheck_days": 14,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html"
    ]
   },
@@ -162445,6 +163633,7 @@
    "recheck_days": 90,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-singapore-new-years-eve.html"
    ]
   },
@@ -163120,7 +164309,9 @@
    "checked": "2026-12-04",
    "recheck_days": 90,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
   },
   {
    "id": "sg.sentosa.oceanarium.official-prices",
@@ -163560,6 +164751,256 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/best-esim-singapore-2026.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2027.calendar",
+   "place": "Singapore",
+   "topic": "place",
+   "claim": "The Formula 1 Singapore Airlines Singapore Grand Prix 2027 is Round 18 on Formula 1's 2027 calendar, 8 to 10 October 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "title": "Formula 1: 2027 race calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2027.sessions",
+   "place": "Singapore",
+   "topic": "place",
+   "claim": "Formula 1 lists Singapore 2027 track-time sessions: Practice 1 8 Oct 17:30-18:30, Practice 2 8 Oct 21:00-22:00, Practice 3 9 Oct 17:30-18:30, Qualifying 9 Oct 21:00-22:00, Race 10 Oct 20:00 (listed to 22:00), time zone Asia/Singapore.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027/singapore",
+     "title": "Formula 1: Singapore Grand Prix 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2027.circuit",
+   "place": "Singapore",
+   "topic": "place",
+   "claim": "The Marina Bay Street Circuit is 4.927 km; the organiser lists 19 turns and 62 laps.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027/singapore",
+     "title": "Formula 1: Singapore Grand Prix 2027",
+     "kind": "official"
+    },
+    {
+     "url": "https://singaporegp.sg/fanzone/sgp-fast-facts/",
+     "title": "Singapore GP: fast facts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2027.tickets",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "The organiser's 2027 ticket page lists grandstands as 3-day products, processed on AXS, with prices in SGD including GST, from $438 (Stamford Grandstand) to $2,608 (Super Pit Grandstand) when read on 14 December 2026; its hospitality packages are 3-day only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://singaporegp.sg/en/tickets/general-tickets/grandstands/",
+     "title": "Singapore GP: 2027 tickets",
+     "kind": "official"
+    },
+    {
+     "url": "https://singaporegp.sg/en/tickets/",
+     "title": "Singapore GP: tickets (page data)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2027.circuit-map",
+   "place": "Singapore",
+   "topic": "place",
+   "claim": "The organiser's 2027 circuit map on its ticket page (information correct as of 5 October 2026) labels Promenade, Bayfront and Esplanade stations, Gates 1 to 8 and The Fullerton among its landmarks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://singaporegp.sg/en/tickets/general-tickets/grandstands/",
+     "title": "Singapore GP: grandstand tickets and circuit map",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2026.gate-stations",
+   "place": "Singapore",
+   "topic": "transport",
+   "claim": "LTA's 2026 table of nearest MRT stations to F1 gates: Gate 1 Nicoll Highway; Gate 2 Promenade; Gates 3A, 3B and 7 City Hall and Esplanade; Gates 4, 5 and 6 Raffles Place; Gate 8 Bayfront.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lta.gov.sg/content/dam/ltagov/news/press/2026/260904-transport-options-to-marina-centre-and-padang-area-AnnexA.pdf",
+     "title": "LTA: Annex A, transport options to Marina Centre and Padang area",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2026.road-closures",
+   "place": "Singapore",
+   "topic": "transport",
+   "claim": "For the 2026 race LTA said roads in Marina Centre and the Padang area would close over seven days, 7 to 13 October 2026, and urged ticket holders to take public transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/road-closure-and-transport-arrangements-f1-spore-grand-prix-26.html",
+     "title": "LTA: road closure and public transport arrangements, F1 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.gp.2026.trains",
+   "place": "Singapore",
+   "topic": "transport",
+   "claim": "For the 2026 race the last North-South and East-West Line trains left City Hall at 12.30am on 9 and 10 October and 12.45am on 11 October 2026; 2027 hours not announced when checked.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/road-closure-and-transport-arrangements-f1-spore-grand-prix-26.html",
+     "title": "LTA: road closure and public transport arrangements, F1 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.fare.ptc-2026",
+   "place": "Singapore",
+   "topic": "fare",
+   "claim": "Public Transport Council: from 26 December 2026 adult card fares rise 12 cents per journey up to 3.2 km and 13 cents above 3.2 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ptc.gov.sg/media-centre/newsroom/fare-review-exercise-2026/",
+     "title": "PTC: outcome of Fare Review Exercise 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.changi.taxi-city",
+   "place": "Singapore",
+   "topic": "fare",
+   "claim": "Changi Airport says a taxi from the arrival areas to the city takes about 30 minutes and costs between S$25 and S$45, all metered.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+     "title": "Changi Airport: leaving the airport",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.express-hours",
+   "place": "Singapore",
+   "topic": "transport",
+   "claim": "Sentosa's page gives Sentosa Express first train 7am and last train 12am; VivoCity Station gives access to and from HarbourFront MRT.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sentosa.com.sg/en/getting-around/",
+     "title": "Sentosa: getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
+   ]
+  },
+  {
+   "id": "sg.hotel.mandarin-oriental",
+   "place": "Singapore",
+   "topic": "hotel",
+   "claim": "Mandarin Oriental, Singapore is at 5 Raffles Avenue opposite Esplanade – Theatres on the Bay, within walking distance of Marina Square, Suntec City and Millenia Walk by its own account.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mandarinoriental.com/en/singapore/marina-bay",
+     "title": "sg.hotel.mandarin-oriental",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-singapore-grand-prix.html"
    ]
   },
   {
@@ -166812,6 +168253,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-cordoba-patios-festival.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-seville.html"
    ]
@@ -166863,6 +168305,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-seville.html"
    ]
   },
@@ -166883,6 +168326,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-seville.html"
    ]
   },
@@ -176020,6 +177464,146 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-benicassim-fib.html"
+   ]
+  },
+  {
+   "id": "es.eclipse-2027.path",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The total solar eclipse of 2 August 2027 crosses the Strait of Gibraltar west to east; totality covers Ceuta, Melilla, almost all of Cádiz province, much of Málaga province and the southernmost areas of Granada and Almería.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://astronomia.ign.es/en/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027",
+     "title": "IGN: Total solar eclipse, August 2, 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
+   ]
+  },
+  {
+   "id": "es.eclipse-2027.time",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The eclipse takes place in the morning, at around 10:50 official peninsular time; elsewhere in Spain it is partial with at least 70% obscuration; the next total eclipse visible from Spain is in 2053.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://astronomia.ign.es/en/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027",
+     "title": "IGN: Total solar eclipse, August 2, 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
+   ]
+  },
+  {
+   "id": "es.eclipse-2027.cadiz",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The IGN gives totality in Cádiz starting at 10:45 and lasting 2 minutes 54 seconds; Málaga starting at 10:48 for 1 minute 48 seconds; the longest in Spain is Ceuta at 4 minutes 48 seconds.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://astronomia.ign.es/en/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027",
+     "title": "IGN: Total solar eclipse, August 2, 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
+   ]
+  },
+  {
+   "id": "es.eclipse-2027.ign-table",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The IGN municipality table lists totality on 2 August 2027 for Tarifa 10:45:11 to 10:49:49 (4 min 38 s), Cádiz 10:45:26 to 10:48:21, El Puerto de Santa María 10:45:47 to 10:48:11, Jerez de la Frontera 10:46:27 to 10:47:49, Málaga 10:48:12 to 10:50:01, and no totality for Seville (partial, maximum 10:47:33).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://astronomia.ign.es/resources/informacion-astronomica/eclipses/tablas/eclipse-sol-02-08-2027-tabla.html",
+     "title": "IGN: eclipse data by municipality (table)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
+   ]
+  },
+  {
+   "id": "es.eclipse-2027.ign-advice",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The IGN advises visitors to plan the trip, leave in good time to avoid jams and, if staying overnight, to book their stay as soon as possible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eclipses.ign.es/recomendaciones-practicas.html",
+     "title": "IGN: practical recommendations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
+   ]
+  },
+  {
+   "id": "es.eclipse-2027.safety",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The IGN publishes safety precautions for observing the eclipse and tells readers to consult them.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://astronomia.ign.es/en/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027",
+     "title": "IGN: Total solar eclipse, August 2, 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
+   ]
+  },
+  {
+   "id": "es.bay-cadiz.catamaran-b042",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "The Bay of Cádiz consortium's line B-042 Cádiz to El Puerto de Santa María catamaran takes 30 minutes (08:00 Cádiz to 08:30 El Puerto, Monday to Friday) in the timetable from 21 September 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://siu.cmtbc.es/en/horarios_lineas_tabla.php?linea=15",
+     "title": "Consorcio de Transportes Bahía de Cádiz: line B-042",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-spain.html"
    ]
   },
   {
