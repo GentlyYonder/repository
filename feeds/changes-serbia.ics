@@ -8,4 +8,20 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Serb
  ia that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6c16279130830e8b@gentlyyonder.com
+DTSTAMP:20261214T180500Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Belgrade: Belgrade's residence tax rose from 160 to 240 dinars per 
+ person per day of stay.
+DESCRIPTION:Belgrade's residence tax is 240 dinars per day of stay from 15 
+ October 2026\, up from 160\; Belgrade is a first-category tourist place\, 
+ with a national range of 190 to 240 dinars\; children under 7 do not pay.\
+ n\nOfficial source: https://www.paragraf.rs/dnevne-vesti/131026/131026-ves
+ t7.html\nLast checked: 2026-12-14\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

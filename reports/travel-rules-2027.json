@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-13).",
- "count": 106,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-14).",
+ "count": 111,
  "changes": [
   {
    "date": "2027-01-01",
@@ -606,6 +606,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "fr.aix-en-provence.taxe-de-sejour-2027"
+  },
+  {
+   "date": "2027-01-04",
+   "when": null,
+   "country": "United States",
+   "place": "San Francisco",
+   "kind": "Transit fare",
+   "status": "scheduled",
+   "change": "SFMTA says select Muni fares increase on 4 January 2027.",
+   "claim": "SFMTA says select Muni fares increase effective 4 January 2027.",
+   "source": "https://www.sfmta.com/getting-around/muni/fares",
+   "source_kind": "operator",
+   "checked": "2026-12-14",
+   "fact": "us.sf.muni-fares-2027-change"
   },
   {
    "date": "2027-01-07",
@@ -1252,6 +1266,20 @@
    "fact": "es.ibiza.its-high-season-rate"
   },
   {
+   "date": "2027-05-17",
+   "when": null,
+   "country": "United States",
+   "place": "Frisco",
+   "kind": "Event",
+   "status": "scheduled",
+   "change": "The 2027 PGA Championship is listed for 17-23 May 2027 at PGA Frisco.",
+   "claim": "The 2027 PGA Championship is listed for 17-23 May 2027 at Fields Ranch East at PGA Frisco, Frisco, Texas.",
+   "source": "https://www.pgachampionship.com/",
+   "source_kind": "official",
+   "checked": "2026-12-14",
+   "fact": "us.tx.frisco.pga-championship-2027-dates"
+  },
+  {
    "date": "2027-06-01",
    "when": "June 2027",
    "country": "United Kingdom",
@@ -1294,6 +1322,20 @@
    "fact": "at.styria.naechtigungsabgabe-2027-06"
   },
   {
+   "date": "2027-06-01",
+   "when": null,
+   "country": "Spain",
+   "place": "Mallorca",
+   "kind": "Vehicle entry cap",
+   "status": "planned",
+   "change": "Regional parliament passed a law enabling a cap and fee on non-resident vehicles including hire cars; the regional government promises it from 1 June 2027 (news report).",
+   "claim": "Regional parliament passed (24 Nov 2026) a law letting the Consell cap non-resident vehicles incl. hire cars; PP promises start 1 June 2027 (Majorca Daily Bulletin report; planned, not in force).",
+   "source": "https://www.majorcadailybulletin.com/news/local/2026/11/24/147709/mallorca-approves-new-law-restricting-vehicles-entering-the-island-here-when-starts.html",
+   "source_kind": "news",
+   "checked": "2026-12-14",
+   "fact": "es.mallorca.vehicle-law"
+  },
+  {
    "date": "2027-06-05",
    "when": null,
    "country": "Spain",
@@ -1334,6 +1376,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "au.perisher.season-2027-dates"
+  },
+  {
+   "date": "2027-06-12",
+   "when": null,
+   "country": "Germany",
+   "place": "Kassel",
+   "kind": "Rail discount",
+   "status": "scheduled",
+   "change": "15% Deutsche Bahn discount on long-distance journeys to Kassel for documenta 16, 12 June to 19 September 2027.",
+   "claim": "In cooperation with Deutsche Bahn, visitors get a 15% discount on long-distance train journeys to Kassel (ICE, IC/EC) from 12 June to 19 September 2027.",
+   "source": "https://documentasixteen.com/visit/faq",
+   "source_kind": "official",
+   "checked": "2026-12-14",
+   "fact": "de.kassel.documenta-16-db-discount"
   },
   {
    "date": "2027-07-01",
@@ -1418,6 +1474,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "hu.sziget.2027.dates"
+  },
+  {
+   "date": "2027-08-29",
+   "when": null,
+   "country": "United States",
+   "place": "Black Rock City, Nevada",
+   "kind": "Event dates",
+   "status": "scheduled",
+   "change": "Burning Man's Black Rock City 2027 runs 29 August to 6 September 2027.",
+   "claim": "Black Rock City 2027 (Burning Man, theme Spellbound) runs 29 August to 6 September 2027 in the Nevada desert.",
+   "source": "https://burningman.org/black-rock-city/black-rock-city-2027/",
+   "source_kind": "official",
+   "checked": "2026-12-14",
+   "fact": "us.nv.burning-man.2027-dates"
   },
   {
    "date": "2027-09-01",
