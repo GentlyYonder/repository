@@ -3,7 +3,7 @@
  "version": "2026-12-13",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 30742,
+ "count": 30744,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -2029,10 +2029,11 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-13",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/melbourne-airport-to-city.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-melbourne-australian-open.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-melbourne-grand-prix.html"
    ]
@@ -4346,9 +4347,7 @@
    "checked": "2026-12-05",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-taronga-zoo-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "au.taronga.ticket-validity",
@@ -4371,9 +4370,7 @@
    "checked": "2026-12-05",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-taronga-zoo-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "au.taronga.entry-rules",
@@ -4431,9 +4428,7 @@
    "checked": "2026-12-05",
    "recheck_days": 14,
    "note": "Read in a browser on 2026-12-05; the checker cannot read it. Recheck by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "au.sydney.bridgeclimb-dynamic-pricing",
@@ -4571,9 +4566,7 @@
    "checked": "2026-12-12",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-sydney-harbour-bridgeclimb-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "au.phillip-island.penguin.gyg-20604",
@@ -27173,9 +27166,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "cn.shanghai-disney.age-bands",
@@ -27231,9 +27222,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "cn.shanghai-disney.real-name-id",
@@ -33512,9 +33501,7 @@
    "checked": "2026-10-13",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-prague.html"
-   ]
+   "pages": []
   },
   {
    "id": "hotel.prague.jalta",
@@ -44942,9 +44929,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-eiffel-tower-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "fr.paris.seine.bp.official-1hr",
@@ -46628,9 +46613,7 @@
    "checked": "2026-12-12",
    "recheck_days": 14,
    "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "fr.paris.moulin-rouge-19dec",
@@ -46648,9 +46631,7 @@
    "checked": "2026-12-05",
    "recheck_days": 14,
    "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-moulin-rouge-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "fr.par.bigbus.activation",
@@ -56856,9 +56837,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-europa-park-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "de.europapark.not-personalised-resale",
@@ -62454,9 +62433,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-hong-kong-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "hk.disneyland.tier1-price",
@@ -62474,9 +62451,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-hong-kong-disneyland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "hk.disneyland.tier-calendar",
@@ -80729,9 +80704,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-colosseum-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.rome.colosseum.price-full-experience",
@@ -80749,9 +80722,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-colosseum-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.rome.colosseum.release-window",
@@ -80909,9 +80880,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-vatican-museums-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.rome.vatican.refunds-validity",
@@ -80949,9 +80918,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-vatican-museums-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.rome.vatican.hours",
@@ -87138,9 +87105,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-uffizi-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.florence.uffizi.fare-afternoon",
@@ -87158,9 +87123,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-uffizi-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.florence.uffizi.nominal",
@@ -98931,9 +98894,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tokyo-disney-resort-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo-disney.no-refunds",
@@ -98976,9 +98937,7 @@
    "checked": "2026-11-16",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tokyo-disney-resort-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo-disney.premier-access-app",
@@ -99081,9 +99040,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.teamlab-planets.named-sellers",
@@ -99141,9 +99098,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.teamlab-planets.entry-hours",
@@ -99617,9 +99572,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-shibuya-sky-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.shibuya-sky.counter-price",
@@ -99637,9 +99590,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-shibuya-sky-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.shibuya-sky.release-window",
@@ -105157,9 +105108,7 @@
    "checked": "2026-12-12",
    "recheck_days": 14,
    "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.teamlab-borderless.hours-closures",
@@ -105297,9 +105246,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.skytree.age-bands",
@@ -105357,9 +105304,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.skytree.cancel-change",
@@ -105477,9 +105422,7 @@
    "checked": "2026-12-12",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.puroland.price-2026-12-19",
@@ -105497,9 +105440,7 @@
    "checked": "2026-12-12",
    "recheck_days": 14,
    "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-sanrio-puroland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.tokyo.puroland.reservation",
@@ -105677,9 +105618,7 @@
    "checked": "2026-12-12",
    "recheck_days": 14,
    "note": "Read in a browser on 2026-12-04/05; the page is rendered by script or its figures sit in images, so the automatic check cannot read the quote. Recheck by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.fujiq.one-day-adult-price",
@@ -105697,9 +105636,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.fujiq.afternoon-adult-price",
@@ -105717,9 +105654,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.fujiq.pass-no-refund",
@@ -105737,9 +105672,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-fuji-q-highland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "jp.fujiq.priority-pass-paused",
@@ -129776,6 +129709,24 @@
    ]
   },
   {
+   "id": "jp.sakura.jma-full-bloom-2021-2026",
+   "place": "Japan",
+   "topic": "stat",
+   "claim": "The Japan Meteorological Agency's table of cherry full-bloom dates gives each observation city's full-bloom date for 2021 to 2026 and its 1991-2020 normal (Tokyo: 22 March, 27 March, 22 March, 4 April, 30 March and 28 March; normal 31 March).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.data.jma.go.jp/sakura/data/sakura004_07.html",
+     "title": "Japan Meteorological Agency: cherry full-bloom dates, 2021-2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-13",
+   "recheck_days": null,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -132064,9 +132015,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-lotte-world-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "kr.seoul.lotte-world.refund-and-ticket-rules",
@@ -132084,9 +132033,7 @@
    "checked": "2026-11-19",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-lotte-world-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "kr.seoul.lotte-world.kkday-price-2026-12-16",
@@ -132204,9 +132151,7 @@
    "checked": "2026-11-28",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-everland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "kr.yongin.everland.ages",
@@ -132244,9 +132189,7 @@
    "checked": "2026-11-28",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-everland-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "kr.yongin.everland.1plus1",
@@ -132868,9 +132811,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-n-seoul-tower-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "kr.seoul.nst.under-36-months",
@@ -132948,9 +132889,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-n-seoul-tower-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "kr.seoul.llf-2027-parade",
@@ -134588,6 +134527,31 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-gyeongju-cherry-blossom.html"
+   ]
+  },
+  {
+   "id": "kr.ktx.seoul-busan-fare",
+   "place": "South Korea",
+   "topic": "fare",
+   "claim": "Since KTX and SRT were merged on 1 September 2026, KTX fares are 10% lower (matched to SRT); the Seoul-Busan KTX fare fell from 59,800 won to 54,400 won.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148970171",
+     "title": "Korea.kr policy briefing: KTX and SRT integrated booking from September",
+     "kind": "official"
+    },
+    {
+     "url": "https://view.asiae.co.kr/en/article/2026090210401778811",
+     "title": "Asia Economy: KTX and SRT launch integrated operations with a 10% fare reduction",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-13",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/how-much-does-south-korea-cost.html"
    ]
   },
   {
@@ -146614,9 +146578,7 @@
    "checked": "2026-11-25",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-van-gogh-museum-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.amsterdam.vangogh.iacc",
@@ -146654,9 +146616,7 @@
    "checked": "2026-11-25",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-van-gogh-museum-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.amsterdam.vangogh.audio-guide-price",
@@ -146674,9 +146634,7 @@
    "checked": "2026-11-25",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-van-gogh-museum-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.amsterdam.alf.dates",
@@ -147258,9 +147216,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.efteling.price-range",
@@ -147278,9 +147234,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-efteling-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.efteling.date-validity",
@@ -147378,9 +147332,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-heineken-experience-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.ams.heineken.age18",
@@ -147418,9 +147370,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-heineken-experience-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.keukenhof.2027.season",
@@ -162660,9 +162610,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-gardens-by-the-bay-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "sg.gbtb.resident-proof",
@@ -170333,9 +170281,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-siam-park-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.siampark.non-refundable",
@@ -170373,9 +170319,7 @@
    "checked": "2026-12-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-siam-park-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.siampark.twin-ticket",
@@ -170578,9 +170522,7 @@
    "checked": "2026-12-05",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.barcelona.lapedrera.entry.cancellation",
@@ -170618,9 +170560,7 @@
    "checked": "2026-12-05",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-la-pedrera-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.barcelona.lapedrera.entry.children",
@@ -174722,9 +174662,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-loro-parque-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.tenerife.loro-parque.terms-non-refundable",
@@ -174742,9 +174680,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-loro-parque-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.tenerife.loro-parque.delivery",
@@ -174822,9 +174758,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-loro-parque-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.tenerife.loro-parque.children",
@@ -174842,9 +174776,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-loro-parque-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "es.tenerife.loro-parque.train",
@@ -711390,9 +711322,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-jungfraujoch-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ch.jungfrau.seat-reservation",
@@ -717047,9 +716977,7 @@
    "checked": "2026-12-06",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-taipei-101-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "tw.taipei101.children-free",
@@ -724847,9 +724775,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-burj-khalifa-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.burj-gold-inclusions",
@@ -724867,9 +724793,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-burj-khalifa-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.burj-no-sunset-ticket",
@@ -724927,9 +724851,7 @@
    "checked": "2026-11-17",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-burj-khalifa-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.burj-under-3-free",
@@ -726028,9 +725950,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-dubai-hop-on-hop-off-bus.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.tourism-fee",
@@ -727203,9 +727123,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-ferrari-world-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.ferrari-world.id-or-card-at-entry",
@@ -727243,9 +727161,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-ferrari-world-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.ferrari-world.official-single-day-price",
@@ -727263,9 +727179,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-ferrari-world-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.ferrari-world.official-multi-park-prices",
@@ -727283,9 +727197,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-ferrari-world-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.ferrari-world.rides-count",
@@ -727428,9 +727340,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-img-worlds-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.imgworlds.concessions",
@@ -727448,9 +727358,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-img-worlds-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.imgworlds.kids-zone",
@@ -727468,9 +727376,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-img-worlds-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.imgworlds.sold-out",
@@ -727488,9 +727394,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-img-worlds-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.dubai.imgworlds.hours",
@@ -727928,9 +727832,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-warner-bros-world-abu-dhabi-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.warner-bros-world.multi-park-prices-aed",
@@ -727948,9 +727850,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-warner-bros-world-abu-dhabi-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.warner-bros-world.own-tickets-non-refundable-date-change",
@@ -727968,9 +727868,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-warner-bros-world-abu-dhabi-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "ae.abudhabi.warner-bros-world.dated-ticket-valid-on-date",
@@ -732501,9 +732399,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.london.wbstudio.packages-only",
@@ -732541,9 +732437,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.london.wbstudio.no-door-sales",
@@ -732631,9 +732525,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.london.wbstudio.ages",
@@ -732716,9 +732608,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-london-eye-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.lon.eye.refunds",
@@ -732741,9 +732631,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-london-eye-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.lon.eye.price-2026-12-12",
@@ -732766,9 +732654,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-london-eye-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.lon.eye.children-luggage",
@@ -732846,9 +732732,7 @@
    "checked": "2026-11-25",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tower-of-london-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.lon.tower.includes",
@@ -733086,9 +732970,7 @@
    "checked": "2026-11-25",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-windsor-castle-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.win.castle.festive-12-dec",
@@ -736070,9 +735952,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-westminster-abbey-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "uk.lon.abbey.timed-ticket",
@@ -743073,9 +742953,7 @@
    "checked": "2026-12-02",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-punta-del-este.html"
-   ]
+   "pages": []
   },
   {
    "id": "uy.pde.hotel.bravo",
@@ -754891,9 +754769,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-empire-state-building-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.esb.floors",
@@ -754996,9 +754872,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-empire-state-building-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.esb.am-pm",
@@ -755141,9 +755015,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-hollywood-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.ush.vip-rules",
@@ -755181,9 +755053,7 @@
    "checked": "2026-11-21",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-hollywood-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.totr.refund-reschedule",
@@ -755246,9 +755116,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.totr.price-from",
@@ -755266,9 +755134,7 @@
    "checked": "2026-11-22",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.totr.hours",
@@ -755466,9 +755332,7 @@
    "checked": "2026-11-25",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-summit-one-vanderbilt-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.rcxs.refund",
@@ -758550,9 +758414,7 @@
    "checked": "2026-12-07",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-new-york-hop-on-hop-off-bus.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.nyc.bigbus.routes",
@@ -775804,9 +775666,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-kennedy-space-center-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.fl.ksc.price-2day",
@@ -775824,9 +775684,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-kennedy-space-center-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.fl.ksc.1day-validity",
@@ -775844,9 +775702,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-kennedy-space-center-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.fl.ksc.2day-validity",
@@ -777089,9 +776945,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-busch-gardens-tampa-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.tampa.buschgardens.any-day",
@@ -777109,9 +776963,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-busch-gardens-tampa-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.tampa.buschgardens.change-policy",
@@ -777719,9 +777571,7 @@
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-discovery-cove-tickets.html"
-   ]
+   "pages": []
   },
   {
    "id": "us.fl.discovery-cove.sold-out-day-resort",

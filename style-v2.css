@@ -6103,6 +6103,45 @@ body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict p.gy-hold-when-own stron
 /* 25l. Translated editions (ops/i18n.py): the note under a translated title, and the language link on the English page */
 .gy-lang-note { margin: 10px 0 0; font: 500 .85rem/1.5 var(--sans); color: var(--ts-mute, #5B6576); max-width: 46rem; }
 .gy-lang-note a { color: var(--ts-ink, #172033); font-weight: 600; }
-html[lang="ja"] body { word-break: normal; overflow-wrap: anywhere; line-break: strict; }
+html[lang="ja"] body { word-break: normal; line-break: strict; }
 html[lang="ja"] :is(h1, h2, h3) { word-break: auto-phrase; }
 .article-meta .gy-lang-note { display: block; flex-basis: 100%; margin: 6px 0 0; }
+
+/* 25m. Operator review of the first translation (2026-12-14), for every guide.
+   Price tiers as small pills (green = comfortable, lilac = splurge); onward trips as a bulleted list with large bullets;
+   a small "See the N areas" button under the title; the method note and partner notes small; an area map. */
+.gy-tier-pill, .article .gy-tier .gy-tier-w { display: inline-block; padding: 1px 9px 2px; border-radius: 999px; border: 1px solid;
+  font: 600 .78rem/1.45 var(--sans); letter-spacing: 0; vertical-align: 1px; white-space: nowrap; }
+.gy-tier-pill[data-tier="budget"], .article .gy-tier[data-tier="budget"] .gy-tier-w { background: #E0F2FE; border-color: #BAE6FD; color: #075985; }
+.gy-tier-pill[data-tier="value"], .article .gy-tier[data-tier="good-value"] .gy-tier-w, .article .gy-tier[data-tier="value"] .gy-tier-w { background: #FEF3C7; border-color: #FDE68A; color: #92400E; }
+.gy-tier-pill[data-tier="comfortable"], .article .gy-tier[data-tier="comfortable"] .gy-tier-w { background: #DCFCE7; border-color: #BBF7D0; color: #166534; }
+.gy-tier-pill[data-tier="splurge"], .article .gy-tier[data-tier="splurge"] .gy-tier-w { background: #F3E8FF; border-color: #E9D5FF; color: #6B21A8; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict span.gy-tier-pill { color: inherit !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict span.gy-tier-pill[data-tier="comfortable"] { color: #166534 !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict span.gy-tier-pill[data-tier="splurge"] { color: #6B21A8 !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict span.gy-tier-pill[data-tier="budget"] { color: #075985 !important; }
+body:has(:is(.article-hero, .gy-arch-head)) .gy-verdict span.gy-tier-pill[data-tier="value"] { color: #92400E !important; }
+ul.gy-stay-pointer { list-style: none; margin: 14px 0 18px; padding: 0; }
+ul.gy-stay-pointer li { position: relative; margin: 0 0 10px; padding-left: 1.5em; font-style: normal; }
+ul.gy-stay-pointer li::before { content: ""; position: absolute; left: .2em; top: .55em; width: .62em; height: .62em; border-radius: 50%;
+  background: var(--ts-ink, #172033); }
+.article-meta .gy-partner-line, .article-meta .gy-areas-jump { display: block; flex-basis: 100%; }
+.article-meta .gy-partner-line { margin: 6px 0 0; font: 500 .8rem/1.5 var(--sans); color: var(--ts-mute, #5B6576); }
+.article-meta .gy-areas-jump { margin: 12px 0 0; }
+.article-meta .gy-areas-jump a { display: inline-block; padding: 7px 16px; border-radius: 999px; border: 1.5px solid var(--ts-ink, #172033);
+  font: 700 .9rem/1.3 var(--sans); color: var(--ts-ink, #172033); text-decoration: none; background: #fff; }
+.article-meta .gy-areas-jump a:hover { background: var(--ts-ink, #172033); color: #fff; }
+.article p.gy-method-note, .article p.gy-rates-note { font: 500 .82rem/1.55 var(--sans); color: var(--ts-mute, #5B6576); }
+.article p.gy-rates-note strong { color: var(--ts-ink, #172033); }
+figure.gy-area-map { margin: 22px 0 26px; }
+figure.gy-area-map img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--ts-line, #E5E7EB); background: #fff; }
+figure.gy-area-map figcaption { margin-top: 6px; font: 500 .8rem/1.4 var(--sans); color: var(--ts-mute, #5B6576); }
+/* the contents list lost its 01/02 counter (::before content: none) but kept its two-column grid, so the heading sat in
+   the 2em number column: Japanese wrapped one character a line, English spilled over. One column now. */
+.gy-toc-link, .article .gy-toc-link { grid-template-columns: minmax(0, 1fr) !important; }
+/* translated editions: the labels the stylesheet itself writes */
+html[lang="ja"] .article .gy-stay-pointer::before { content: "次の旅先の宿"; }
+html[lang="ja"] .article .gy-rates-note::before { content: "リンクについて"; }
+html[lang="ja"] .gy-hub-note::before { content: "選び方"; }
+html[lang="ja"] .gy-masthead-places::before { content: "行き先"; }
+.article .gy-tier[data-tier="comfortable-to-splurge"] .gy-tier-w { background: #EDE9FE; border-color: #DDD6FE; color: #5B21B6; }

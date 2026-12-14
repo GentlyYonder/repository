@@ -1121,14 +1121,14 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     }
     var p1 = hold.querySelector('.gy-hold-pick strong'), b1 = hold.querySelector('a.gy-hold-btn');
     var m1 = hold.querySelector('.gy-hold-meta');
-    if (p1 && b1) add(p1.textContent.trim(), b1.href, m1 && m1.textContent.trim(), '');
+    if (p1 && b1) add(p1.textContent.trim(), b1.href, m1 && m1.innerHTML.trim(), '');
     Array.prototype.forEach.call(document.querySelectorAll('.gy-quick-picks li'), function (li) {
       var n = li.querySelector('strong'), a = li.querySelector('a.gy-qp-rates') || li.querySelector('a.gy-hotel-name');
       var m = li.querySelector('.gy-qp-meta'), w = li.querySelector('.gy-qp-why');
       if (n && a) {
         var name = n.textContent.trim();
         if (seen[name]) { out.forEach(function (o) { if (o.name === name && !o.why && w) o.why = w.textContent.trim(); }); return; }
-        add(name, a.href, m && m.textContent.trim(), w && w.textContent.trim());
+        add(name, a.href, m && m.innerHTML.trim(), w && w.textContent.trim());
       }
     });
     /* fewer than three: the next hotels the guide names, in page order, with their table row's tier, area and "best for" */
@@ -1145,7 +1145,10 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
           return true;
         });
       });
-      var meta = [cell.tier, cell.area].filter(Boolean).join(' · ');
+      var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+      var tk = { 'budget': 'budget', 'good value': 'value', 'comfortable': 'comfortable', 'splurge': 'splurge' }[(cell.tier || '').toLowerCase().split(',')[0].trim()];
+      var tier = cell.tier ? (tk ? '<span class="gy-tier-pill" data-tier="' + tk + '">' + esc(cell.tier) + '</span>' : esc(cell.tier)) : '';
+      var meta = [tier, cell.area ? esc(cell.area) : ''].filter(Boolean).join(' · ');
       add(name, a.href, meta, cell['best for'] || '');
     });
     return out.slice(0, 3);
@@ -1189,7 +1192,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       box.appendChild(list);
       var note = document.createElement('p');
       note.className = 'gy-hold-live-note';
-      note.textContent = gyT('The list and its prices come live from the booking sites through our partner Stay22, which pays us a commission if you book, at no extra cost to you.', 'この一覧と料金は、提携先の Stay22 を通じて予約サイトから直接表示しています。ここから予約されると当サイトに手数料が入りますが、お支払いの金額は変わりません。');
+      note.textContent = gyT('The list and its prices come live from the booking sites through our partner Stay22. Booking through it never costs you anything extra.', 'この一覧と料金は、提携先の Stay22 を通じて予約サイトから直接表示しています。ここから予約しても、追加の費用は一切かかりません。');
       box.appendChild(note);
     }
     (when && when.nextSibling ? hold.insertBefore(box, when.nextSibling) : hold.appendChild(box));
@@ -1207,7 +1210,8 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       a.rel = 'nofollow sponsored noopener';
       a.setAttribute('data-pl', 'hold_card');
       var t = document.createElement('strong'); t.textContent = p.name; a.appendChild(t);
-      if (p.meta) { var m = document.createElement('span'); m.className = 'gy-hold-card-meta'; m.textContent = p.meta; a.appendChild(m); }
+      /* meta comes from our own markup (the tier pill and the area), so its HTML is kept */
+      if (p.meta) { var m = document.createElement('span'); m.className = 'gy-hold-card-meta'; m.innerHTML = p.meta; a.appendChild(m); }
       if (p.why) { var w = document.createElement('span'); w.className = 'gy-hold-card-why'; w.textContent = p.why; a.appendChild(w); }
       var go = document.createElement('span'); go.className = 'gy-hold-card-go';
       go.textContent = gyT('See prices for ' + sp, sp + 'の料金を見る'); a.appendChild(go);

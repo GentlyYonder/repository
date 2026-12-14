@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Illustrated map of the five Seoul areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<ellipse cx="380" cy="214" rx="42" ry="20" fill="#E7F0E3"/>
+<path d="M0,190 C90,215 150,262 250,300 S420,348 520,305 S660,318 760,290 S860,255 900,250" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round"/>
+<text x="470" y="332" font-size="17" fill="#1D4ED8" font-weight="600">Han River</text>
+<path d="M0,124 C60,142 100,164 142,176 S250,198 298,214" fill="none" stroke="#6B7280" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="8" y="84" font-size="14" fill="#4B5563">AREX to Incheon Airport</text>
+<ellipse cx="392" cy="160" rx="44" ry="38" transform="rotate(0 392 160)" fill="#FCE7F3" fill-opacity=".8" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="290" cy="72" rx="56" ry="34" transform="rotate(0 290 72)" fill="#DCFCE7" fill-opacity=".8" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="142" cy="176" rx="46" ry="38" transform="rotate(0 142 176)" fill="#FEF3C7" fill-opacity=".8" stroke="#D97706" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="318" cy="240" rx="72" ry="28" transform="rotate(38 318 240)" fill="#E0F2FE" fill-opacity=".8" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="600" cy="392" rx="150" ry="40" transform="rotate(-10 600 392)" fill="#F3E8FF" fill-opacity=".8" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="380" cy="212" r="5" fill="#111827"/>
+<text x="389" y="217" font-size="13" fill="#111827">N Seoul Tower</text>
+<circle cx="298" cy="214" r="5" fill="#111827"/>
+<text x="307" y="219" font-size="13" fill="#111827">Seoul Station</text>
+<rect x="256" y="93" width="273" height="30" rx="8" fill="#DB2777"/>
+<text x="392" y="114" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① Myeongdong &amp; City Hall</text>
+<rect x="118" y="11" width="345" height="30" rx="8" fill="#16A34A"/>
+<text x="290" y="32" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② Jongno, Insadong &amp; Gwanghwamun</text>
+<rect x="91" y="109" width="103" height="30" rx="8" fill="#D97706"/>
+<text x="142" y="130" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ Hongdae</text>
+<rect x="73" y="273" width="282" height="30" rx="8" fill="#0284C7"/>
+<text x="214" y="294" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ Seoul Station &amp; Itaewon</text>
+<rect x="490" y="433" width="219" height="30" rx="8" fill="#9333EA"/>
+<text x="600" y="454" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ Gangnam &amp; Jamsil</text>
+<text x="890" y="472" font-size="12" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>
