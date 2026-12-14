@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 894" role="img" aria-label="Illustrated map of the five Singapore areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="600" height="600"/></clipPath></defs>
+<rect width="600" height="894" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="600" height="600" fill="#FBFAF7"/>
+<path d="M-97.6,286.9 L64.0,339.3 L193.3,372.1 C231.0,374.3 263.4,360.1 290.3,352.4 C317.2,344.8 338.8,337.1 355.0,326.2 C371.1,315.3 374.4,295.6 387.3,286.9 C400.2,278.1 416.4,273.8 432.5,273.8 C448.7,273.8 470.3,290.2 484.3,286.9 C498.3,283.6 505.8,267.2 516.6,254.1 L548.9,208.2 L678.2,142.7 L678.2,798.2 L-97.6,798.2 L-97.6,286.9Z" fill="#DCEBFB"/>
+<path d="M384.1,277.1 C377.4,270.0 372.2,253.6 374.4,244.3 C376.5,235.0 388.1,223.2 397.0,221.3 C405.8,219.5 420.2,225.7 427.4,233.1 C434.6,240.6 442.5,257.0 440.3,265.9 C438.2,274.9 423.8,285.0 414.4,286.9 C405.1,288.7 390.7,284.2 384.1,277.1Z" fill="#DCEBFB"/>
+<path d="M96.3,424.6 C107.1,412.5 161.0,409.3 193.3,411.4 C225.6,413.6 268.7,427.8 290.3,437.7 C311.9,447.5 328.0,460.6 322.6,470.4 C317.2,480.3 290.3,494.5 258.0,496.7 C225.6,498.9 155.6,495.6 128.7,483.6 C101.7,471.5 85.6,436.6 96.3,424.6Z" fill="#FBFAF7"/>
+<path d="M377.6,231.2 C371.1,229.0 348.5,222.4 338.8,218.1 C329.1,213.7 327.5,208.2 319.4,204.9 C311.3,201.7 299.5,201.7 290.3,198.4 C281.1,195.1 268.7,187.5 264.4,185.3" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="398" cy="222" rx="46" ry="34" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="305" cy="199" rx="46" ry="34" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="239" cy="116" rx="46" ry="34" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="317" cy="283" rx="46" ry="34" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="226" cy="470" rx="46" ry="34" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="590" y="161" font-size="19" fill="#4B5563" text-anchor="end">Changi Airport →</text>
+<text x="398" y="233" font-size="32" font-weight="700" fill="#DB2777" text-anchor="middle">①</text>
+<text x="305" y="210" font-size="32" font-weight="700" fill="#16A34A" text-anchor="middle">②</text>
+<text x="239" y="127" font-size="32" font-weight="700" fill="#B45309" text-anchor="middle">③</text>
+<text x="317" y="294" font-size="32" font-weight="700" fill="#0284C7" text-anchor="middle">④</text>
+<text x="226" y="481" font-size="32" font-weight="700" fill="#9333EA" text-anchor="middle">⑤</text>
+</g>
+<line x1="0" y1="600" x2="600" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+<text x="22" y="654" font-size="28" font-weight="700" fill="#DB2777">①</text><text x="62" y="653" font-size="24" fill="#172033">Marina Bay &amp; Civic District</text>
+<text x="22" y="700" font-size="28" font-weight="700" fill="#16A34A">②</text><text x="62" y="699" font-size="24" fill="#172033">Singapore River</text>
+<text x="22" y="746" font-size="28" font-weight="700" fill="#B45309">③</text><text x="62" y="745" font-size="24" fill="#172033">Orchard Road</text>
+<text x="22" y="792" font-size="28" font-weight="700" fill="#0284C7">④</text><text x="62" y="791" font-size="24" fill="#172033">Chinatown &amp; Tanjong Pagar</text>
+<text x="22" y="838" font-size="28" font-weight="700" fill="#9333EA">⑤</text><text x="62" y="837" font-size="24" fill="#172033">Sentosa</text>
+<text x="592" y="884" font-size="16" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

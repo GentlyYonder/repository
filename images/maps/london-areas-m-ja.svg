@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 894" role="img" aria-label="このガイドで紹介するロンドンの5つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="600" height="600"/></clipPath></defs>
+<rect width="600" height="894" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="600" height="600" fill="#FBFAF7"/>
+<path d="M88.8,309.1 C105.4,292.4 165.7,284.9 188.2,290.9 C210.7,297.0 220.7,330.3 223.7,345.4 C226.7,360.5 228.4,374.1 206.0,381.7 C183.5,389.3 108.4,402.9 88.8,390.8 C69.3,378.7 72.3,325.7 88.8,309.1Z" fill="#E3EFD9"/>
+<path d="M46.3,681.2 L117.2,590.5 L170.5,554.2 C194.1,549.6 235.5,567.8 259.2,563.2 C282.8,558.7 301.8,545.1 312.4,526.9 C323.1,508.8 320.7,477.0 323.1,454.3 C325.4,431.6 324.3,408.9 326.6,390.8 C329.0,372.6 330.8,356.0 337.3,345.4 C343.8,334.8 352.1,330.3 365.7,327.2 C379.3,324.2 401.1,324.2 418.9,327.2 C436.6,330.3 458.5,339.3 472.1,345.4 C485.7,351.4 488.7,352.9 500.5,363.5 C512.3,374.1 524.2,408.9 543.1,408.9 C562.0,408.9 602.2,371.1 614.1,363.5" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="316" cy="300" rx="46" ry="34" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="390" cy="354" rx="46" ry="34" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="139" cy="463" rx="46" ry="34" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="476" cy="177" rx="46" ry="34" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="316" cy="128" rx="46" ry="34" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="3" stroke-dasharray="10 6"/>
+<circle cx="314" cy="403" r="6" fill="#111827"/><text x="324" y="408" font-size="19" fill="#111827">ビッグ・ベン</text>
+<circle cx="488" cy="359" r="6" fill="#111827"/><text x="478" y="364" font-size="19" fill="#111827" text-anchor="end">タワーブリッジ</text>
+<text x="224" y="495" font-size="21" fill="#1D4ED8" font-weight="600" text-anchor="middle">テムズ川</text>
+<text x="146" y="341" font-size="21" fill="#6B7280" font-weight="500" text-anchor="middle">ハイドパーク</text>
+<text x="316" y="311" font-size="32" font-weight="700" fill="#DB2777" text-anchor="middle">①</text>
+<text x="390" y="365" font-size="32" font-weight="700" fill="#16A34A" text-anchor="middle">②</text>
+<text x="139" y="474" font-size="32" font-weight="700" fill="#B45309" text-anchor="middle">③</text>
+<text x="476" y="188" font-size="32" font-weight="700" fill="#0284C7" text-anchor="middle">④</text>
+<text x="316" y="139" font-size="32" font-weight="700" fill="#9333EA" text-anchor="middle">⑤</text>
+</g>
+<line x1="0" y1="600" x2="600" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+<text x="22" y="654" font-size="28" font-weight="700" fill="#DB2777">①</text><text x="62" y="653" font-size="24" fill="#172033">コヴェント・ガーデン</text>
+<text x="22" y="700" font-size="28" font-weight="700" fill="#16A34A">②</text><text x="62" y="699" font-size="24" fill="#172033">サウスバンク・バンクサイド</text>
+<text x="22" y="746" font-size="28" font-weight="700" fill="#B45309">③</text><text x="62" y="745" font-size="24" fill="#172033">サウス・ケンジントン</text>
+<text x="22" y="792" font-size="28" font-weight="700" fill="#0284C7">④</text><text x="62" y="791" font-size="24" fill="#172033">ショーディッチ</text>
+<text x="22" y="838" font-size="28" font-weight="700" fill="#9333EA">⑤</text><text x="62" y="837" font-size="24" fill="#172033">キングス・クロス</text>
+<text x="592" y="884" font-size="16" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

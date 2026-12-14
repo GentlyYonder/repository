@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介する台北の5つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M161.3,514.7 C169.0,491.8 191.2,423.2 207.8,377.4 C224.4,331.6 252.0,285.8 260.9,240.0 C269.7,194.2 279.7,142.3 260.9,102.6 L148.0,1.9 L15.3,-103.4 L-170.5,-263.7" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1024.1,240.0 L791.8,185.1 L572.8,139.3 C508.6,136.2 453.3,169.8 406.9,166.7 C360.4,163.7 330.5,140.8 294.0,120.9 C257.5,101.1 229.9,73.6 187.9,47.7 C145.8,21.7 66.2,-21.0 41.8,-34.7" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="367" cy="272" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="274" cy="322" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="666" cy="359" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="526" cy="327" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="267" cy="40" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="573" cy="199" r="5" fill="#111827"/><text x="583" y="204" font-size="13" fill="#111827">松山空港</text>
+<text x="161" y="194" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">淡水河</text>
+<text x="10" y="202" font-size="13" fill="#4B5563" text-anchor="start">← 桃園空港</text>
+<rect x="296" y="208" width="143" height="30" rx="8" fill="#DB2777"/><text x="367" y="229" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① 台北駅・中山</text>
+<rect x="227" y="258" width="95" height="30" rx="8" fill="#16A34A"/><text x="274" y="279" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② 西門町</text>
+<rect x="626" y="295" width="79" height="30" rx="8" fill="#B45309"/><text x="666" y="316" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ 信義</text>
+<rect x="463" y="263" width="127" height="30" rx="8" fill="#0284C7"/><text x="526" y="284" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ 大安・東区</text>
+<rect x="228" y="74" width="79" height="30" rx="8" fill="#9333EA"/><text x="267" y="95" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ 北投</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

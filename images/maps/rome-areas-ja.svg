@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介するローマの6つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M315.7,-102.7 L338.1,23.8 L338.1,108.2 C330.7,131.0 306.4,145.1 293.4,160.9 C280.3,176.7 259.8,190.8 259.8,203.1 C259.8,215.4 282.2,224.2 293.4,234.7 C304.6,245.3 310.2,255.8 326.9,266.4 C343.7,276.9 377.3,287.5 394.1,298.0 C410.8,308.5 423.9,315.6 427.6,329.6 C431.4,343.7 423.9,363.0 416.4,382.4 L382.9,445.6 L338.1,530.0" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="372" cy="224" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="450" cy="150" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="595" cy="266" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="327" cy="330" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="226" cy="140" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="707" cy="219" rx="44" ry="30" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="586" cy="317" r="5" fill="#111827"/><text x="596" y="322" font-size="13" fill="#111827">コロッセオ</text>
+<circle cx="158" cy="190" r="5" fill="#111827"/><text x="168" y="195" font-size="13" fill="#111827">サン・ピエトロ大聖堂</text>
+<text x="450" y="388" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">テヴェレ川</text>
+<rect x="316" y="258" width="111" height="30" rx="8" fill="#DB2777"/><text x="372" y="279" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① 歴史地区</text>
+<rect x="331" y="86" width="239" height="30" rx="8" fill="#16A34A"/><text x="450" y="107" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② スペイン階段・トリデンテ</text>
+<rect x="540" y="202" width="111" height="30" rx="8" fill="#B45309"/><text x="595" y="223" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ モンティ</text>
+<rect x="247" y="364" width="159" height="30" rx="8" fill="#0284C7"/><text x="327" y="384" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ トラステヴェレ</text>
+<rect x="163" y="76" width="127" height="30" rx="8" fill="#9333EA"/><text x="226" y="97" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ プラーティ</text>
+<rect x="588" y="155" width="239" height="30" rx="8" fill="#E11D48"/><text x="707" y="176" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑥ テルミニ・エスクイリーノ</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

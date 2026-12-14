@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Illustrated map of the six Barcelona areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M363.0,646.0 L406.5,501.0 L476.1,392.2 C495.0,364.5 505.1,350.0 519.6,334.3 C534.1,318.5 548.6,300.4 563.1,298.0 C577.6,295.6 596.5,322.2 606.7,319.8 C616.8,317.3 616.8,296.8 624.1,283.5 C631.3,270.2 635.7,252.1 650.2,240.0 C664.7,227.9 686.4,223.1 711.1,211.0 C735.8,198.9 769.1,185.6 798.1,167.5 L885.2,102.2 L1102.7,-6.5 L1102.7,646.0 L363.0,646.0Z" fill="#DCEBFB"/>
+<path d="M188.9,356.0 C210.7,343.9 286.1,346.3 319.5,356.0 C352.8,365.7 389.1,397.1 389.1,414.0 C389.1,430.9 352.8,455.1 319.5,457.5 C286.1,459.9 210.7,445.4 188.9,428.5 C167.1,411.6 167.1,368.1 188.9,356.0Z" fill="#E3EFD9"/>
+<ellipse cx="346" cy="196" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="441" cy="266" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="526" cy="235" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="285" cy="117" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="579" cy="296" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="337" cy="327" rx="44" ry="30" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="445" cy="112" r="5" fill="#111827"/><text x="455" y="117" font-size="13" fill="#111827">Sagrada Família</text>
+<text x="668" y="342" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">Mediterranean</text>
+<text x="259" y="400" font-size="16" fill="#6B7280" font-weight="500" text-anchor="middle">Montjuïc</text>
+<rect x="179" y="181" width="119" height="30" rx="8" fill="#DB2777"/><text x="238" y="202" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① Eixample</text>
+<rect x="221" y="251" width="172" height="30" rx="8" fill="#16A34A"/><text x="307" y="271" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② Gothic Quarter</text>
+<rect x="471" y="171" width="110" height="30" rx="8" fill="#B45309"/><text x="526" y="191" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ El Born</text>
+<rect x="234" y="53" width="101" height="30" rx="8" fill="#0284C7"/><text x="285" y="74" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ Gràcia</text>
+<rect x="627" y="281" width="253" height="30" rx="8" fill="#9333EA"/><text x="753" y="302" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ Barceloneta &amp; Port Vell</text>
+<rect x="385" y="312" width="128" height="30" rx="8" fill="#E11D48"/><text x="449" y="333" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑥ Poble-sec</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介するバンコクの5つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M521.4,254.5 C528.9,250.5 558.9,250.5 566.4,254.5 C574.0,258.5 574.0,274.6 566.4,278.7 C558.9,282.7 528.9,282.7 521.4,278.7 C513.9,274.6 513.9,258.5 521.4,254.5Z" fill="#E3EFD9"/>
+<path d="M311.0,-69.3 L235.9,51.5 L190.8,124.0 C178.3,145.8 159.5,164.3 160.8,182.0 C162.0,199.7 178.3,214.2 198.3,230.3 C218.4,246.4 259.7,264.2 281.0,278.7 C302.3,293.2 317.3,302.8 326.0,317.3 C334.8,331.8 323.5,349.6 333.6,365.7 C343.6,381.8 361.1,399.5 386.1,414.0 C411.2,428.5 452.5,444.6 483.8,452.7 C515.1,460.7 558.9,460.7 574.0,462.3" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="687" cy="230" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="514" cy="192" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="334" cy="303" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="469" cy="298" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="213" cy="153" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="171" cy="172" r="5" fill="#111827"/><text x="181" y="177" font-size="13" fill="#111827">王宮</text>
+<text x="213" y="375" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">チャオプラヤー川</text>
+<text x="890" y="394" font-size="13" fill="#4B5563" text-anchor="end">スワンナプーム空港 →</text>
+<rect x="615" y="166" width="143" height="30" rx="8" fill="#DB2777"/><text x="687" y="187" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① スクンビット</text>
+<rect x="386" y="128" width="255" height="30" rx="8" fill="#16A34A"/><text x="514" y="148" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② サイアム・ラーチャプラソン</text>
+<rect x="262" y="239" width="143" height="30" rx="8" fill="#B45309"/><text x="334" y="260" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ リバーサイド</text>
+<rect x="517" y="283" width="191" height="30" rx="8" fill="#0284C7"/><text x="612" y="304" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ シーロム・サトーン</text>
+<rect x="166" y="89" width="95" height="30" rx="8" fill="#9333EA"/><text x="213" y="110" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ 旧市街</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

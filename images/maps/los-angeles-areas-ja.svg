@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介するロサンゼルスの6つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M-638.9,-231.4 L-97.1,160.8 L76.2,185.3 L184.6,209.8 C209.8,219.3 212.0,231.6 227.9,242.5 C243.8,253.3 266.5,265.6 279.9,275.1 C293.3,284.7 298.7,290.1 308.1,299.6 C317.5,309.2 326.5,320.1 336.2,332.3 C346.0,344.6 356.1,358.2 366.6,373.2 C377.0,388.1 389.7,408.6 399.1,422.2 L422.9,454.8 L444.6,585.5 L227.9,912.3 L-638.9,912.3 L-638.9,-231.4Z" fill="#DCEBFB"/>
+<ellipse cx="231" cy="234" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="298" cy="285" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="587" cy="93" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="498" cy="113" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="752" cy="180" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="445" cy="389" rx="44" ry="30" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="427" cy="353" r="5" fill="#111827"/><text x="437" y="358" font-size="13" fill="#111827">LAX（空港）</text>
+<text x="185" y="332" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">太平洋</text>
+<rect x="160" y="170" width="143" height="30" rx="8" fill="#DB2777"/><text x="231" y="191" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① サンタモニカ</text>
+<rect x="251" y="319" width="95" height="30" rx="8" fill="#16A34A"/><text x="298" y="340" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② ベニス</text>
+<rect x="523" y="29" width="127" height="30" rx="8" fill="#B45309"/><text x="587" y="49" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ ハリウッド</text>
+<rect x="394" y="147" width="207" height="30" rx="8" fill="#0284C7"/><text x="498" y="168" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ ウエスト・ハリウッド</text>
+<rect x="681" y="116" width="143" height="30" rx="8" fill="#9333EA"/><text x="752" y="137" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ ダウンタウン</text>
+<rect x="365" y="423" width="159" height="30" rx="8" fill="#E11D48"/><text x="445" y="444" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑥ エル・セグンド</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

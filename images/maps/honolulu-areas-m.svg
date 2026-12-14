@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" role="img" aria-label="Illustrated map of the four Honolulu areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="600" height="600"/></clipPath></defs>
+<rect width="600" height="848" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="600" height="600" fill="#FBFAF7"/>
+<path d="M-953.8,64.0 L-31.9,103.3 L78.7,152.5 C115.6,168.1 164.8,183.6 189.4,196.8 C214.0,209.9 210.3,217.2 226.2,231.2 C242.2,245.1 268.0,265.6 285.3,280.3 C302.5,295.1 317.8,303.3 329.5,319.7 C341.2,336.1 345.5,359.0 355.3,378.7 C365.1,398.3 373.1,419.6 388.5,437.7 C403.9,455.7 425.4,475.4 447.5,486.8 C469.6,498.3 496.7,508.1 521.2,506.5 L595.0,477.0 L1258.8,555.7 L1258.8,2030.7 L-953.8,2030.7 L-953.8,64.0Z" fill="#DCEBFB"/>
+<path d="M211.5,196.8 C226.2,200.4 273.0,209.7 300.0,218.4 C327.0,227.1 354.1,237.2 373.8,248.9 C393.4,260.5 410.6,281.6 418.0,288.2" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="325" cy="287" rx="46" ry="34" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="388" cy="369" rx="46" ry="34" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="249" cy="235" rx="46" ry="34" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="182" cy="152" rx="46" ry="34" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="3" stroke-dasharray="10 6"/>
+<circle cx="480" cy="438" r="6" fill="#111827"/><text x="470" y="443" font-size="19" fill="#111827" text-anchor="end">Diamond Head</text>
+<text x="211" y="438" font-size="21" fill="#1D4ED8" font-weight="600" text-anchor="middle">Pacific Ocean</text>
+<text x="330" y="187" font-size="21" fill="#1D4ED8" font-weight="600" text-anchor="middle">Ala Wai Canal</text>
+<text x="10" y="170" font-size="19" fill="#4B5563" text-anchor="start">← Airport</text>
+<text x="325" y="298" font-size="32" font-weight="700" fill="#DB2777" text-anchor="middle">①</text>
+<text x="388" y="380" font-size="32" font-weight="700" fill="#16A34A" text-anchor="middle">②</text>
+<text x="249" y="246" font-size="32" font-weight="700" fill="#B45309" text-anchor="middle">③</text>
+<text x="182" y="164" font-size="32" font-weight="700" fill="#0284C7" text-anchor="middle">④</text>
+</g>
+<line x1="0" y1="600" x2="600" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+<text x="22" y="654" font-size="28" font-weight="700" fill="#DB2777">①</text><text x="62" y="653" font-size="24" fill="#172033">Central Waikiki</text>
+<text x="22" y="700" font-size="28" font-weight="700" fill="#16A34A">②</text><text x="62" y="699" font-size="24" fill="#172033">Kapiolani Park &amp; Diamond Head</text>
+<text x="22" y="746" font-size="28" font-weight="700" fill="#B45309">③</text><text x="62" y="745" font-size="24" fill="#172033">Kalia Road &amp; Beach Walk</text>
+<text x="22" y="792" font-size="28" font-weight="700" fill="#0284C7">④</text><text x="62" y="791" font-size="24" fill="#172033">Ala Moana</text>
+<text x="592" y="838" font-size="16" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>
