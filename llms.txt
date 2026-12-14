@@ -21,6 +21,9 @@ Key facts for citation:
 - [Rule tables](https://gentlyyonder.com/tools/index.html): checked rules by country, each with official source and checked date, CC BY 4.0: [tourist taxes and VAT on your room, by city](https://gentlyyonder.com/tools/tourist-taxes.html), [duty-free allowances](https://gentlyyonder.com/tools/duty-free-allowances.html), [driving a hire car abroad](https://gentlyyonder.com/tools/driving-abroad-rules.html), [pet entry rules](https://gentlyyonder.com/tools/pet-travel-rules.html), [digital nomad visas](https://gentlyyonder.com/tools/digital-nomad-visas.html), [working holiday visas](https://gentlyyonder.com/tools/working-holiday-visas.html), [student visas](https://gentlyyonder.com/tools/student-visas.html), [short-term rental rules by city](https://gentlyyonder.com/tools/short-term-rental-rules.html), [park and site reservations](https://gentlyyonder.com/tools/park-and-site-reservations.html), [rail passes](https://gentlyyonder.com/tools/rail-pass-rules.html); JSON per table at https://gentlyyonder.com/api/v1/topics/<topic>.json
 - [MCP server](https://gentlyyonder.com/mcp/gentlyyonder_mcp.py): free, read-only tools (rule_changes, travel_rules, place_facts) over the same open data; setup at https://gentlyyonder.com/developers.html#mcp
 - [Report: Travel rules 2027](https://gentlyyonder.com/reports/travel-rules-2027.html): every tax, fee and entry change starting in 2027, with sources; CSV
+- [Tokyo minpaku tracker](https://gentlyyonder.com/tools/tokyo-minpaku-tracker.html): all 23 Tokyo wards, the minpaku (short-term rental) rule in force and where the next change stands (draft, public comment, bill, in force), each line from the ward's own page
+- [Gently Yonder Japan Minpaku Index](https://gentlyyonder.com/tools/japan-minpaku-market.html): active minpaku homes by city and ward, nights booked and guests from abroad, from every Japan Tourism Agency release
+- [How fast we record rule changes](https://gentlyyonder.com/rule-change-speed.html): each rule change, the date its official source gives and the day it entered our ledger
 - [Open data API](https://gentlyyonder.com/api/v1/index.json): JSON endpoints, one per country or city (every fact with source and checked date), plus changes.json and ticket-prices.json; CC BY 4.0
 - [Ticket price index](https://gentlyyonder.com/tools/ticket-prices.html): about 300 dated ticket and tour prices for 47 attractions, seller by seller (GetYourGuide, Viator, Tiqets, KKday, Klook), each with the visit date and the day read; CSV https://gentlyyonder.com/data/ticket-prices.csv, JSON https://gentlyyonder.com/data/ticket-prices.json; CC BY 4.0
 - [eSIM Finder](https://gentlyyonder.com/tools/esim-finder.html): data-size and provider recommendation
@@ -150,12 +153,14 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Songkran in Phuket, Phuket, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html): 13 to 15 April
 - [Takayama Spring Festival, Takayama, Japan](https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html): 14 to 15 April
 - [Ashikaga wisteria, Ashikaga, Japan](https://gentlyyonder.com/articles/where-to-stay-for-ashikaga-wisteria.html): mid April to mid May by the park’s calendar; 2027 dates not announced (typical window, not a fixed date)
+- [Fiesta San Antonio, San Antonio, USA](https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html): 15 to 25 April 2027, River Parade on Monday 19 April
 - [Chinese Grand Prix, Shanghai, China](https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html): 16 to 18 April
 - [Hirosaki Cherry Blossom Festival, Hirosaki, Japan](https://gentlyyonder.com/articles/where-to-stay-in-hirosaki-cherry-blossom.html): 16 April to 5 May
 - [Kakunodate cherry blossom, Kakunodate, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kakunodate-cherry-blossom.html): normally opens around 17 April and peaks around 22 April (typical window, not a fixed date)
 - [Boston Marathon, Boston, US](https://gentlyyonder.com/articles/where-to-stay-for-boston-marathon.html): Monday 19 April, Patriots' Day
 - [Madrid Open tennis, Madrid, Spain](https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html): 19 April to 2 May
 - [New Orleans Jazz Fest, New Orleans, USA](https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html): 22 to 25 April and 29 April to 2 May 2027
+- [Stagecoach, Indio, USA](https://gentlyyonder.com/articles/where-to-stay-for-stagecoach.html): 23 to 25 April 2027
 - [London Marathon, London, UK](https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html): Saturday 24 and Sunday 25 April; one race day per runner
 - [King's Day, Amsterdam, Netherlands](https://gentlyyonder.com/articles/where-to-stay-in-amsterdam-kings-day.html): King's Night Monday 26 April, King's Day Tuesday 27 April
 - [Italian Open tennis, Rome, Italy](https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html): 27 April to 16 May
@@ -171,6 +176,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Venice Architecture Biennale, Venice, Italy](https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html): 8 May to 21 November 2027
 - [Cannes Film Festival, Cannes, France](https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html): 11 to 22 May
 - [Eurovision, Burgas, Bulgaria](https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html): live shows 11, 13 and 15 May 2027
+- [EDC Las Vegas, Las Vegas, USA](https://gentlyyonder.com/articles/where-to-stay-for-edc-las-vegas.html): 14 to 16 and 21 to 23 May 2027
 - [Sanja Matsuri, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-for-sanja-matsuri.html): 14 to 16 May 2027
 - [Aoi Matsuri, Kyoto, Japan](https://gentlyyonder.com/articles/where-to-stay-for-aoi-matsuri.html): 15 May 2027, with the 16th as the rain date
 - [Kanda Matsuri, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-for-kanda-matsuri.html): Shinkosai listed for Saturday 15 May; 2027 dates not yet published (typical window, not a fixed date)
@@ -180,6 +186,8 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Canadian Grand Prix, Montreal, Canada](https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html): 20 to 23 May
 - [Vivid Sydney, Sydney, Australia](https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html): 28 May to 19 June 2027
 - [Isle of Man TT, Douglas, Isle of Man](https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html): 31 May to 12 June 2027
+- [COMPUTEX Taipei, Taipei, Taiwan](https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html): 1 to 4 June 2027
+- [Primavera Sound, Barcelona, Spain](https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html): 2 to 6 June 2027
 <!-- events:end -->
 
 ## Ticket comparisons (where to buy)

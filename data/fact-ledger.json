@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-13",
+ "version": "2026-12-14",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 30744,
+ "count": 30745,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -129724,6 +129724,25 @@
    "checked": "2026-12-13",
    "recheck_days": null,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.ota.str-amendment-2027",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "Ota ward has amended its minpaku ordinance: from 1 April 2027 the restricted areas and the restricted days change. The current standards apply to notifications made by 31 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.html",
+     "title": "Ota ward: private lodging business (minpaku)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-14",
+   "recheck_days": 60,
+   "note": "Page updated 14 Dec 2026; the ward posts the amendment points and an old/new comparison table (PDF).",
+   "city": "Ota",
    "pages": []
   },
   {

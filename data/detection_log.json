@@ -1,0 +1,26 @@
+{
+  "_doc": "How fast we record rule changes (ops/build_detection_page.py -> rule-change-speed.html). One entry per change whose source posted it on or after 30 November 2026, the day our daily checks of official pages began. source_date is the date the source itself gives (posting date, or the page's own update date when our earlier read shows the page without the change), with a verbatim quote; recorded is the day the fact first entered our ledger. Never add an entry whose source date we cannot quote. Changes announced before 30 November 2026 are not counted: they entered the ledger when we first built that topic.",
+  "since": "2026-11-30",
+  "entries": [
+    {
+      "fact": "cn.entry.visa-free-extended-2028",
+      "place": "China",
+      "change": "Visa-free entry for 49 countries extended to 31 December 2028",
+      "source_url": "https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm",
+      "source_date": "2026-12-01",
+      "source_date_kind": "posted",
+      "source_quote": "2026-12-01 17:53",
+      "recorded": "2026-12-04"
+    },
+    {
+      "fact": "jp.ota.str-amendment-2027",
+      "place": "Ota ward, Tokyo",
+      "change": "Amended minpaku ordinance: restricted areas and days change from 1 April 2027",
+      "source_url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.html",
+      "source_date": "2026-12-14",
+      "source_date_kind": "page updated (our read on 11 December showed the page without the change)",
+      "source_quote": "更新日：2026年12月14日",
+      "recorded": "2026-12-14"
+    }
+  ]
+}

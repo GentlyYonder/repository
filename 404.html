@@ -74,50 +74,6 @@
 <div class="gy-footer-legal"><p>Disclosure: some links on this site are affiliate links. If you book or buy through them we may earn a commission, at no extra cost to you; it never decides what we recommend. As an Amazon Associate, Gently Yonder earns from qualifying purchases.</p><p>© 2026 Gently Yonder · <a href="https://x.com/GentlyYonder">@GentlyYonder on X</a> · <a href="https://www.tiktok.com/@gentlyyonder">@gentlyyonder on TikTok</a></p></div>
 </footer>
 <!-- END site-footer -->
-<script>
-/* Tell us which old addresses people still reach, and guess the guide they
-   wanted from the words in the address. The same guide at a new address is
-   opened directly. */
-(function () {
-  var path = location.pathname;
-  if (window.gtag) gtag('event', 'page_not_found', { path: path });
-  var last = path.split('/').filter(Boolean).pop() || '';
-  var slug = decodeURIComponent(last).replace(/\.html?$/i, '').toLowerCase();
-  var STOP = ['to', 'in', 'of', 'the', 'and', 'for', 'vs', 'on', 'at', 'is', 'how', 'what', 'do', 'you', 'your', 'html', 'index', '404'];
-  var words = slug.split(/[^a-z0-9]+/).filter(function (w) { return w.length > 1 && STOP.indexOf(w) === -1; });
-  var input = document.querySelector('.gy-404 .gy-searchpage-input');
-  if (input && words.length) input.value = words.join(' ');
-  if (!words.length || !window.fetch) return;
-  fetch('/data/search-index.json').then(function (r) { return r.json(); }).then(function (idx) {
-    /* a word in the guide's own address counts double; ties go to the
-       address with fewer extra words */
-    var best = null, bestScore = 0, bestHits = 0, bestSlugHits = 0;
-    for (var i = 0; i < idx.docs.length; i++) {
-      var d = idx.docs[i];
-      var base = d.u.split('/').pop().replace(/\.html$/, '');
-      if (base === slug && '/' + d.u !== path) {
-        location.replace('/' + d.u + location.search + location.hash);
-        return;
-      }
-      var inUrl = ' ' + d.u.replace(/\.html$/, '').replace(/[^a-z0-9]+/g, ' ') + ' ';
-      var inKeys = ' ' + d.k + ' ';
-      var hits = 0, slugHits = 0;
-      for (var j = 0; j < words.length; j++) {
-        var w = ' ' + words[j] + ' ';
-        if (inUrl.indexOf(w) !== -1) { hits++; slugHits++; }
-        else if (inKeys.indexOf(w) !== -1) hits++;
-      }
-      var score = hits + slugHits - 0.01 * inUrl.split(' ').length;
-      if (score > bestScore) { best = d; bestScore = score; bestHits = hits; bestSlugHits = slugHits; }
-    }
-    if (!best || !bestSlugHits || bestHits < Math.max(2, Math.ceil(words.length / 2))) return;
-    var p = document.querySelector('.gy-404-guess');
-    var a = p.querySelector('a');
-    a.href = '/' + best.u;
-    a.textContent = best.t;
-    p.hidden = false;
-  }).catch(function () {});
-})();
-</script>
+<script defer src="/js/gy-404.js?v=aaa9229d"></script>
 </body>
 </html>
