@@ -8,4 +8,21 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Gree
  ce that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9bca1acf1654e030@gentlyyonder.com
+DTSTAMP:20261215T035633Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Corfu: Corfu airport runway operations are suspended from 20 to 28 
+ January 2027\, per Fraport Greece.
+DESCRIPTION:Fraport Greece's notice lists runway operations at Corfu airpor
+ t (CFU) as suspended from January 20\, 2027 to January 28\, 2027 for the c
+ omplete reconstruction of the runway\; other airport services within the t
+ erminals remain available.\n\nOfficial source: https://www.fraport-greece.
+ com/en/media-center/news1/2026/runway-construction-works-at-the-airports-o
+ f-corfu--cfu---mitile.html\nLast checked: 2026-12-15\nConfirm with the sou
+ rce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

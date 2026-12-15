@@ -8,4 +8,21 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Phil
  ippines that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9311b3127ab450a4@gentlyyonder.com
+DTSTAMP:20261215T035633Z
+DTSTART;VALUE=DATE:20250708
+DTEND;VALUE=DATE:20250709
+SUMMARY:El Nido: El Nido's Eco-Tourism Development Fee was raised by ordina
+ nce from PHP 200 to PHP 400 for visitors from outside Palawan.
+DESCRIPTION:The bulletin of the Eco-Tourism Development Fee Management Boar
+ d of El Nido states the fee as PHP 400 for visitors from outside Palawan (
+ students PHP 300)\, PHP 200 for visitors within Palawan (students PHP 100)
+ \, with bona fide residents of El Nido exempt.\n\nOfficial source: https:/
+ /elnidoetdf.wordpress.com/2025/12/24/new-eco-tourism-development-fee-ordin
+ ance-increases-fee-to-php-400/\nLast checked: 2026-12-15\nConfirm with the
+  source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

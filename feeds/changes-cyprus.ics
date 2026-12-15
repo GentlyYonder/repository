@@ -8,4 +8,35 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Cypr
  us that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:96eda58b17aa448d@gentlyyonder.com
+DTSTAMP:20261215T035633Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Cyprus: Cyprus Public Transport urban one-way fare is EUR 2.70 for 
+ a cash paper ticket and EUR 2.00 on a plastic anonymous card.
+DESCRIPTION:Cyprus Public Transport's ticketing policy effective from 3 Aug
+ ust 2026 sets the urban one-way fare at EUR 2.70 for a cash paper ticket a
+ nd EUR 2.00 on a plastic anonymous card.\n\nOfficial source: https://www.p
+ ublictransport.com.cy/cms/page/cash-tickets\nLast checked: 2026-12-15\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:465ea1a417fabf98@gentlyyonder.com
+DTSTAMP:20261215T035633Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Cyprus: Limassol Airport Express charges EUR 10 for an adult and EU
+ R 5 for a child aged 3 to 12 to either airport.
+DESCRIPTION:Limassol Airport Express charges EUR 10 for an adult and EUR 5 
+ for a child aged 3 to 12 between Limassol (Havouzas station) and each airp
+ ort\; the Larnaca-Paphos airport connection is EUR 15 per person\; tickets
+  are not sold online.\n\nOfficial source: https://limassolairportexpress.e
+ u/tickets/\nLast checked: 2026-12-15\nConfirm with the source before you t
+ ravel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

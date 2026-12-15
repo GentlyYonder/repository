@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-15).",
- "count": 117,
+ "count": 119,
  "changes": [
   {
    "date": "2027-01-01",
@@ -676,6 +676,20 @@
    "source_kind": "official",
    "checked": "2026-12-02",
    "fact": "ca.quebec.carnival-2027-effigy"
+  },
+  {
+   "date": "2027-01-20",
+   "when": null,
+   "country": "Greece",
+   "place": "Corfu",
+   "kind": "Airport runway closure",
+   "status": "scheduled",
+   "change": "Corfu airport runway operations are suspended from 20 to 28 January 2027, per Fraport Greece.",
+   "claim": "Fraport Greece's notice lists runway operations at Corfu airport (CFU) as suspended from January 20, 2027 to January 28, 2027 for the complete reconstruction of the runway; other airport services within the terminals remain available.",
+   "source": "https://www.fraport-greece.com/en/media-center/news1/2026/runway-construction-works-at-the-airports-of-corfu--cfu---mitile.html",
+   "source_kind": "operator",
+   "checked": "2026-12-15",
+   "fact": "gr.corfu.airport-runway"
   },
   {
    "date": "2027-01-21",
@@ -1460,6 +1474,20 @@
    "source_kind": "official",
    "checked": "2026-12-14",
    "fact": "de.kassel.documenta-16-db-discount"
+  },
+  {
+   "date": "2027-06-30",
+   "when": null,
+   "country": "Australia",
+   "place": "Hobart",
+   "kind": "Fare",
+   "status": "in-force",
+   "change": "Mona says Metro bus routes 510, 520, 522 and X20 to the museum are free until 30 June 2027.",
+   "claim": "Mona says Metro bus routes 510, 520, 522 and X20 pass the museum and are free until 30 June 2027.",
+   "source": "https://www.mona.net.au/visit/getting-here",
+   "source_kind": "operator",
+   "checked": "2026-12-15",
+   "fact": "au.tas.hobart.mona-metro-buses"
   },
   {
    "date": "2027-07-01",
