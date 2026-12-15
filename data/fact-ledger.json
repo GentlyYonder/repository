@@ -3,7 +3,7 @@
  "version": "2026-12-16",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 34394,
+ "count": 34438,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -158658,6 +158658,7 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/hotel-taxes-around-the-world-2026.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-kuala-lumpur.html"
    ]
   },
@@ -158682,6 +158683,7 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/hotel-taxes-around-the-world-2026.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-kuala-lumpur.html"
    ]
   },
@@ -158868,6 +158870,346 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-kuala-lumpur.html"
+   ]
+  },
+  {
+   "id": "my.thaipusam.2026-date",
+   "place": "Kuala Lumpur",
+   "topic": "place",
+   "claim": "Thaipusam fell on Sunday 1 February 2026, the same day as Federal Territory Day; public servants in Kuala Lumpur, Putrajaya and Labuan received Monday 2 February 2026 as the replacement holiday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://docs.jpa.gov.my/docs/akhbar/2026/siaran_media08012026.pdf",
+     "title": "Public Service Department media statement, 8 January 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.silver-chariot-2026-departure",
+   "place": "Kuala Lumpur",
+   "topic": "place",
+   "claim": "In 2026 the Thaipusam silver chariot procession began at about 9 pm on 30 January from the Sri Maha Mariamman Temple on Jalan Tun H.S. Lee, Kuala Lumpur, heading for the Sri Subramaniar Swamy Temple at Batu Caves.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mediaselangor.com/en/2026/01/341763",
+     "title": "Media Selangor, 31 January 2026",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.thaipusam-2026-return-procession",
+   "place": "Kuala Lumpur",
+   "topic": "place",
+   "claim": "Rapid KL notified that the 2026 Thaipusam return procession ran from the Batu Caves temple to the Sri Maha Mariamman Temple on Jalan Tun H.S. Lee from 3.00 pm on 2 February to 2.00 am on 3 February 2026, with road closures carried out in stages and delays expected.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://myrapid.com.my/info-makluman-awalan-gangguan-trafik-sambutan-perayaan-thaipusam/",
+     "title": "Rapid KL: traffic disruptions, Thaipusam procession",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.thaipusam-2026-bus-routes-affected",
+   "place": "Kuala Lumpur",
+   "topic": "transport",
+   "claim": "Rapid KL listed 15 bus routes (T120, 151, 170, 171, 173, 180, 190, 200, 201, 202, 220, 250, 251, 254 and 851) as affected by closures and diversions for the 2026 Thaipusam procession.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://myrapid.com.my/info-makluman-awalan-gangguan-trafik-sambutan-perayaan-thaipusam/",
+     "title": "Rapid KL: traffic disruptions, Thaipusam procession",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.thaipusam-2025-free-feeder-buses",
+   "place": "Kuala Lumpur",
+   "topic": "transport",
+   "claim": "For Thaipusam on 11 February 2025, Rapid Bus provided free feeder buses to Batu Caves, with 30 buses in Kuala Lumpur supporting 24-hour operation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://myrapid.com.my/rapid-bus-sedia-42-bas-perantara-percuma-sempena-perayaan-thaipusam-2025/",
+     "title": "Rapid Bus: free feeder buses for Thaipusam 2025",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.thaipusam-2026-komuter-plan",
+   "place": "Kuala Lumpur",
+   "topic": "transport",
+   "claim": "For Thaipusam 2026 KTMB ran Klang Valley Komuter round the clock for four days from 30 January with 609 planned trips, made Komuter free on 31 January and 1 February, and raised daily trips to Batu Caves from 98 to 216.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thestar.com.my/news/nation/2026/01/21/round-the-clock-train-service-for-thaipusam",
+     "title": "The Star: Round-the-clock train service for Thaipusam",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.batu-caves.thaipusam-2026-visitors-expected",
+   "place": "Kuala Lumpur",
+   "topic": "place",
+   "claim": "An estimated 2.5 million visitors were expected at Batu Caves during Thaipusam 2026, according to The Star.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thestar.com.my/news/nation/2026/01/21/round-the-clock-train-service-for-thaipusam",
+     "title": "The Star: Round-the-clock train service for Thaipusam",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.ktmb.komuter-batu-caves-line",
+   "place": "Kuala Lumpur",
+   "topic": "transport",
+   "claim": "KTMB describes KTM Komuter Lembah Klang as two routes, Pulau Sebang/Tampin to Batu Caves and Tanjung Malim to Pelabuhan Klang, with KL Sentral as the main interchange.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ktmb.com.my/komuter-lembah-klang/",
+     "title": "KTMB: Komuter Lembah Klang",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.ktmb.batu-caves-weekend-timetable-2026-11",
+   "place": "Kuala Lumpur",
+   "topic": "transport",
+   "claim": "KTMB publishes a Batu Caves to Pulau Sebang Komuter timetable for weekends and public holidays, effective 14 November 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ktmb.com.my/train-timetable/",
+     "title": "KTMB: train timetable",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.batu-caves.getting-there",
+   "place": "Kuala Lumpur",
+   "topic": "transport",
+   "claim": "Tourism Malaysia says visitors can take the KTM Komuter to Batu Caves station, about a 5-minute walk from the temple, or the U6 bus from the Titiwangsa Bus Terminal.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.malaysia.travel/explore/batu-caves",
+     "title": "Tourism Malaysia: Batu Caves",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.batu-caves.place",
+   "place": "Kuala Lumpur",
+   "topic": "place",
+   "claim": "Batu Caves is in Gombak, Selangor, and Tourism Malaysia describes its colourful stairs as 272 steps.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.malaysia.travel/explore/batu-caves",
+     "title": "Tourism Malaysia: Batu Caves",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.batu-caves.visit-tips",
+   "place": "Kuala Lumpur",
+   "topic": "place",
+   "claim": "Tourism Malaysia advises reaching Batu Caves before 8:00 AM to avoid the crowds during Thaipusam, and warns that monkeys are likely to be seen around the stairs and temple.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.malaysia.travel/explore/batu-caves",
+     "title": "Tourism Malaysia: Batu Caves",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.hilton-kl-sentral-location",
+   "place": "Kuala Lumpur",
+   "topic": "hotel",
+   "claim": "Hilton Kuala Lumpur, 3 Jalan Stesen Sentral, describes itself as next to the KL Sentral transport hub, 28 minutes from KLIA via high-speed train.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/kulhihi-hilton-kuala-lumpur/",
+     "title": "Hilton Kuala Lumpur",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.hie-city-centre-batu-caves-distance",
+   "place": "Kuala Lumpur",
+   "topic": "hotel",
+   "claim": "Holiday Inn Express Kuala Lumpur City Centre, 84 Jalan Raja Chulan, lists Batu Caves at 14.4 kilometres and a 3-minute walk to Raja Chulan Monorail Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kuala-lumpur/kulcc/hoteldetail",
+     "title": "Holiday Inn Express Kuala Lumpur City Centre",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.hotel-chinatown-2-address",
+   "place": "Kuala Lumpur",
+   "topic": "hotel",
+   "claim": "Hotel Chinatown 2 is at No. 70-72, Jalan Petaling, 50000 Kuala Lumpur, with standard, deluxe, triple and family room types listed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelchinatown2.com/",
+     "title": "Hotel Chinatown 2",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.ancasa-chinatown-location",
+   "place": "Kuala Lumpur",
+   "topic": "hotel",
+   "claim": "AnCasa Hotel Kuala Lumpur, Chinatown, Jalan Tun Tan Cheng Lock, describes itself as centrally located next to the bustling Chinatown, with 294 guest rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ancasahotels.com.my/ancasa-hotel-kuala-lumpur-chinatown",
+     "title": "AnCasa Hotel Kuala Lumpur, Chinatown",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
+   ]
+  },
+  {
+   "id": "my.kl.hotel-maya-klcc-location",
+   "place": "Kuala Lumpur",
+   "topic": "hotel",
+   "claim": "Hotel Maya Kuala Lumpur City Centre, 138 Jalan Ampang, describes itself as a 5 star hotel a few minutes walk from the Petronas Twin Towers.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelmaya.com.my/",
+     "title": "Hotel Maya Kuala Lumpur City Centre",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-thaipusam-batu-caves.html"
    ]
   },
   {
@@ -858180,6 +858522,291 @@
    ]
   },
   {
+   "id": "us.ca.pasadena.rose-parade-2027-date",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 138th Rose Parade presented by Honda is listed for 1 January 2027, 8 a.m. to 10 a.m., at Orange Grove Blvd and Colorado Blvd, Pasadena.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/rose-parade/",
+     "title": "Tournament of Roses: Rose Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.rose-parade-2027-route",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 5.5-mile route starts at Green Street and Orange Grove Blvd, goes north then east onto Colorado Blvd, then north on Sierra Madre Blvd to Villa Street.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/rose-parade/",
+     "title": "Tournament of Roses: Rose Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.rose-parade-2027-closures",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The route closes to vehicles from 10 p.m. on 31 December to 2 p.m. on 1 January, on Colorado Blvd from Orange Grove to Sierra Madre and Sierra Madre northbound to Paloma St.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/rose-parade/",
+     "title": "Tournament of Roses: Rose Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.rose-parade-metro-stations",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Tournament names Del Mar, Memorial Park, Lake and Allen stations on the Metro A Line as the best access to the parade route.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/rose-parade/",
+     "title": "Tournament of Roses: Rose Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.rose-parade-metrolink",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Tournament says Metrolink will run special early morning trains on five lines for the Rose Parade and Metro will provide regular bus service to areas near the parade.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/rose-parade/",
+     "title": "Tournament of Roses: Rose Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.rose-parade-parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The City advises parking before 6 a.m. near the route and says overnight street parking in Pasadena begins at noon the day before the parade, for that evening only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cityofpasadena.net/Transportation/Rose_Parade_Parking/",
+     "title": "City of Pasadena: Rose Parade Parking Information",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.floatfest-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Floatfest is open 1 January 1:30-5 p.m., 2 January 9 a.m.-5 p.m. (7-9 a.m. for seniors and disabled visitors) and 3 January 9 a.m.-4 p.m. 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/",
+     "title": "Tournament of Roses: Floatfest",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.floatfest-park-and-ride",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Six free Park-N-Ride locations serve Floatfest, including Metro Villa Station (149 N. Halstead St.) and the Caltech California Lot (1200 E. California Blvd.).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/",
+     "title": "Tournament of Roses: Floatfest",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.rose-bowl-game-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Rose Bowl Game site lists the game in Pasadena on 1 January 2027, with a College Football Playoff quarterfinal.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://rosebowlgame.com/",
+     "title": "Rose Bowl Game",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.tot-tbid",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Pasadena's City reporting form lists a 12.11% Transient Occupancy Tax and a 4.89% TBID tax (as of 7/1/24); the City says the TBID applies to all lodging businesses, including short-term rentals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cityofpasadena.net/finance/doing-business-with-the-city/tot-tbid/",
+     "title": "City of Pasadena: TOT and TBID reporting",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.cityofpasadena.net/planning/short-term-rental-regulations/",
+     "title": "City of Pasadena: Short-Term Rental Regulations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.visit-pasadena-hotel-list",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Visit Pasadena's places-to-stay page lists nine Pasadena hotels with addresses, including AC Hotel Pasadena, Hilton Pasadena, Westin Pasadena and Pasadena Hotel & Pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitpasadena.com/places-to-stay/",
+     "title": "Visit Pasadena: Places to Stay",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.pasadena.langham-huntington",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Langham Huntington, Pasadena is at 1401 South Oak Knoll Avenue; its site says it opened in 1914 and stands on 17 acres, with a spa, two outdoor pools and a tennis court.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.langhamhotels.com/en/the-langham/pasadena/",
+     "title": "The Langham Huntington, Pasadena",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.la.hotel-figueroa-downtown",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Figueroa is at 939 S. Figueroa Street, Los Angeles, with 268 rooms and suites over 14 floors.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.figueroahotel.com/",
+     "title": "Hotel Figueroa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
+   "id": "us.ca.la.hoxton-downtown",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Hoxton, Downtown LA is at 1060 S Broadway, Los Angeles, with 174 rooms and a rooftop pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thehoxton.com/los-angeles/downtown-la/",
+     "title": "The Hoxton, Downtown LA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html"
+   ]
+  },
+  {
    "id": "vn.vat-accommodation",
    "place": "Vietnam",
    "topic": "tax",
@@ -858212,6 +858839,7 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-da-nang.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-ho-chi-minh-city.html"
    ]
@@ -858220,19 +858848,20 @@
    "id": "vn.hanoi.airport-bus-86",
    "place": "Vietnam",
    "topic": "fare",
-   "claim": "Noi Bai airport bus route 86 to Hanoi Railway Station costs 50,000 VND a trip, departing 7:00 to 22:15.",
+   "claim": "Noi Bai airport bus route 86 to Hanoi Railway Station costs 50,000 VND a trip and runs every 30 minutes, 6:40 to 22:15.",
    "value": null,
    "sources": [
     {
-     "url": "https://noibaiairport.vn/en/public-transportations-nid1.html",
-     "title": "Noi Bai International Airport: transport to/from the airport",
+     "url": "https://noibaiairport.vn/en/transportation",
+     "title": "Noi Bai International Airport: to and from the airport",
      "kind": "official"
     }
    ],
-   "checked": "2026-10-17",
+   "checked": "2026-12-16",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858240,19 +858869,20 @@
    "id": "vn.hanoi.airport-bus-17-90",
    "place": "Vietnam",
    "topic": "fare",
-   "claim": "Noi Bai airport route 17 (to Long Bien, 5:10-22:00) and route 90 (to Kim Ma, 5:00-22:30) each cost 15,000 VND a trip.",
+   "claim": "Noi Bai airport route 17 (to Long Bien) runs 4:50 to 22:00 every 15 to 20 minutes and route 90 (to Hao Nam) 6:40 to 22:30 every 20 minutes; both charge 3,000 VND plus 450 VND a kilometre.",
    "value": null,
    "sources": [
     {
-     "url": "https://noibaiairport.vn/en/public-transportations-nid1.html",
-     "title": "Noi Bai International Airport: transport to/from the airport",
+     "url": "https://noibaiairport.vn/en/transportation",
+     "title": "Noi Bai International Airport: to and from the airport",
      "kind": "official"
     }
    ],
-   "checked": "2026-10-17",
+   "checked": "2026-12-16",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858385,7 +859015,7 @@
    "id": "vn.hanoi.hotel.la-siesta-classic-ma-may",
    "place": "Vietnam",
    "topic": "hotel",
-   "claim": "La Siesta Classic Ma May (formerly Hanoi La Siesta Hotel & Spa) opened in November 2014 with 65 rooms and suites, Moonlight Sky Bar, La Spa and gym, Red Bean Restaurant; the La Siesta site lists four Hanoi properties.",
+   "claim": "La Siesta Classic Ma May (formerly Hanoi La Siesta Hotel & Spa), 94 Ma May Street, opened in September 2014 as the first La Siesta hotel; its page lists Red Bean Ma May, Moonlight Sky Bar, La Spa and a fitness centre; the La Siesta site lists four Hanoi properties.",
    "value": null,
    "sources": [
     {
@@ -858399,10 +859029,11 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-17",
+   "checked": "2026-12-16",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858423,6 +859054,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858430,24 +859062,20 @@
    "id": "vn.hanoi.hotel.hanoi-backpackers",
    "place": "Vietnam",
    "topic": "hotel",
-   "claim": "Hanoi Backpackers Hostel & Rooftop Bar, 1 Hai Tuong lane / Ta Hien Street, offers 6-, 8- and 12-bed dorms, a 25 m2 Deluxe Double and a 30 m2 Family Room, and sells tours at its front desk.",
+   "claim": "Hanoi Backpackers Hostel & Rooftop Bar, No. 01 Hai Tuong Lane off Ta Hien Street, is on eleven floors with mixed dorms of 6, 8 and 12 beds, private doubles and a triple, breakfast on the 10th floor and the bar on the 11th.",
    "value": null,
    "sources": [
     {
-     "url": "https://hanoibackpackershostels.com/rooms.html",
-     "title": "Hanoi Backpackers Hostel: rooms",
-     "kind": "operator"
-    },
-    {
      "url": "https://hanoibackpackershostels.com/",
-     "title": "Hanoi Backpackers Hostel",
+     "title": "Hanoi Backpackers Hostel & Rooftop Bar",
      "kind": "operator"
     }
    ],
-   "checked": "2026-10-17",
+   "checked": "2026-12-16",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858473,6 +859101,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858493,6 +859122,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858507,12 +859137,18 @@
      "url": "https://lasiestahotels.com/lakeside/",
      "title": "La Siesta Premium Lakeside",
      "kind": "operator"
+    },
+    {
+     "url": "https://lasiestahotels.com/lakeside/location-map",
+     "title": "La Siesta Premium Lakeside: location",
+     "kind": "operator"
     }
    ],
    "checked": "2026-10-17",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858533,6 +859169,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858553,6 +859190,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858573,6 +859211,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858598,6 +859237,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858623,6 +859263,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -858643,6 +859284,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hanoi.html"
    ]
   },
@@ -860210,6 +860852,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hoi-an.html"
    ]
   },
@@ -860230,6 +860873,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hoi-an.html"
    ]
   },
@@ -860250,6 +860894,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-hoi-an.html"
    ]
   },
@@ -861149,6 +861794,271 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-phu-quoc.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.tet-2027-holiday",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "The Ministry of Home Affairs (notice 11483/TB-BNV, 9 October 2026) gives public employees seven consecutive days off for Tet 2027, Thursday 4 February to Wednesday 10 February 2027 (28th day of the 12th lunar month to the 5th day of the first lunar month): five statutory days plus two compensatory days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm",
+     "title": "Government policy portal (Chinhphu.vn): Tet and holiday calendar 2027",
+     "kind": "official"
+    },
+    {
+     "url": "https://en.baochinhphu.vn/viet-nam-announces-2027-public-holiday-schedule-111261012155048477.htm",
+     "title": "Government news portal: Viet Nam announces 2027 public holiday schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.tet-2027-first-day",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "The official 2027 Tet break ends on the fifth day of the first lunar month of Dinh Mui, which is 10 February 2027, so the first day of the lunar year is Saturday 6 February 2027 (calculated from the official dates; Hanoi's notice says five statutory days: two before Tet and three after).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-am-lich-nghi-le-quoc-khanh-2027-cua-ha-noi-119261016101131358.htm",
+     "title": "Government policy portal: Hanoi's Tet and National Day holiday 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.tet-2027-hanoi-notice",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "Hanoi People's Committee notice 1732/TB-UBND of 15 October 2026 gives Hanoi's public employees the same break, 4 to 10 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-am-lich-nghi-le-quoc-khanh-2027-cua-ha-noi-119261016101131358.htm",
+     "title": "Government policy portal: Hanoi's Tet and National Day holiday 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.tet-2027.private-options",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "For Tet 2027 private employers choose one of three options, from one day off at the end of the Year of the Horse and four at the start of the Year of the Goat, to three days and two.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/viet-nam-announces-2027-public-holiday-schedule-111261012155048477.htm",
+     "title": "Government news portal: Viet Nam announces 2027 public holiday schedule",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.fireworks-2026",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "Hanoi's plan 49/KH-UBND of 3 February 2026 set Tet fireworks at 33 points with 34 sites, for 15 minutes from 00:00 to 00:15 on 17 February 2026 (the night Tet began); 11 sites combined high and low fireworks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/cac-diem-ban-phao-hoa-tet-nguyen-dan-binh-ngo-2026-tai-ha-noi-119260206092417391.htm",
+     "title": "Government policy portal: Hanoi Tet 2026 fireworks, activities and free parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.fireworks-2026-sites",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "In 2026 two high fireworks sites were in Hoan Kiem ward (in front of the Ha Noi Moi newspaper building and in front of Hanoi Post Office), one at the Lac Long Quan garden in Tay Ho ward, and army engineers set fireworks on the surface of Hoan Kiem Lake, West Lake and Thong Nhat Park lake.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/cac-diem-ban-phao-hoa-tet-nguyen-dan-binh-ngo-2026-tai-ha-noi-119260206092417391.htm",
+     "title": "Government policy portal: Hanoi Tet 2026 fireworks, activities and free parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.flower-market-2026",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "The 2026 Old Quarter Spring Flower Market (Hang Luoc market) ran from 30 January to 20:00 on 16 February 2026, open 8:00 to 22:00 daily, on Hang Luoc, Hang Khoai, Hang Ruoi, Hang Ma and the Phung Hung mural street, with those streets closed to traffic.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thanglong.chinhphu.vn/ha-noi-ron-rang-cac-chuong-trinh-van-hoa-du-lich-chao-xuan-binh-ngo-2026-103260205104112298.htm",
+     "title": "Government portal (Thang Long): Hanoi spring programmes 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.flower-market-history",
+   "place": "Vietnam",
+   "topic": "history",
+   "claim": "The government portal says the Hang Luoc flower market dates from the 1920s.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thanglong.chinhphu.vn/cho-hoa-xuan-pho-co-2026-thu-hut-hon-30-nghin-luot-khach-tham-quan-mua-sam-103260216110236998.htm",
+     "title": "Government portal (Thang Long): Old Quarter Spring Flower Market 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.happy-tet-2026",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "The Hanoi Department of Tourism ran the Happy Tet programme from 6 to 10 February 2026 at the Thang Long Imperial Citadel, 19C Hoang Dieu, Ba Dinh ward; the organisers call it an annual event.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thanglong.chinhphu.vn/ha-noi-ron-rang-cac-chuong-trinh-van-hoa-du-lich-chao-xuan-binh-ngo-2026-103260205104112298.htm",
+     "title": "Government portal (Thang Long): Hanoi spring programmes 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.van-mieu-tet-2026",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "The Temple of Literature closed from 12:00 on 16 February 2026 (29 Tet), reopened on 17 February (the first day of Tet) and kept daily hours of 7:30 to 18:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/cac-diem-ban-phao-hoa-tet-nguyen-dan-binh-ngo-2026-tai-ha-noi-119260206092417391.htm",
+     "title": "Government policy portal: Hanoi Tet 2026 fireworks, activities and free parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.metro-tet-2026",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "Hanoi Metro lines 2A and 3.1 ran 5:30 to 2:00 on 16 February 2026 (29 Tet), 10:00 to 18:00 on the first day of Tet, 8:00 to 19:00 on the second and 6:00 to 20:00 on the third; fares were free from 14 to 22 February 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/cac-diem-ban-phao-hoa-tet-nguyen-dan-binh-ngo-2026-tai-ha-noi-119260206092417391.htm",
+     "title": "Government policy portal: Hanoi Tet 2026 fireworks, activities and free parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.bus-free-tet-2026",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "Hanoi made 128 subsidised bus routes free from 14 to 22 February 2026; the page does not list the routes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://xaydungchinhsach.chinhphu.vn/cac-diem-ban-phao-hoa-tet-nguyen-dan-binh-ngo-2026-tai-ha-noi-119260206092417391.htm",
+     "title": "Government policy portal: Hanoi Tet 2026 fireworks, activities and free parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
+   ]
+  },
+  {
+   "id": "vn.hanoi.walking-street-hours",
+   "place": "Vietnam",
+   "topic": "place",
+   "claim": "A 2023 government news portal report says the pedestrian zone around Hoan Kiem Lake is open every weekend from 7 p.m. on Friday to midnight on Sunday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/hoan-kiem-pedestrian-zones-to-open-throughout-national-day-holiday-111230830104031153.htm",
+     "title": "Government news portal: Hoan Kiem pedestrian zones (2023)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-16",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hanoi-tet.html"
    ]
   },
   {
