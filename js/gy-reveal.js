@@ -1,6 +1,14 @@
 /* Our CJ Booking.com North America deep link (advertiser 7864295, evergreen link 17293132; operator, 2026-12-14).
    Hotel links to one Booking.com property are sent through it at click time. Set to '' to switch it off. */
 var GY_CJ_BOOKING = 'https://www.jdoqocy.com/click-101769790-17293132';
+/* Booking.com United Kingdom on CJ (advertiser 4297311, joined 2026-12-15, 4% of a completed stay): readers whose
+   browser is set to a UK time zone go through the UK programme instead. Only the time zone is read. */
+var GY_CJ_BOOKING_UK = 'https://www.jdoqocy.com/click-101769790-12657360';
+window.gyUK = function () {
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  return /^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(tz);
+};
 /* Translated editions (ops/i18n.py): on a page whose <html lang> is ja, the strings this script writes are Japanese. */
 window.gyJa = document.documentElement.lang === 'ja';
 window.gyT = function (en, ja) { return window.gyJa && ja ? ja : en; };
@@ -235,11 +243,12 @@ window.gySaveTrip = function (box, dep) {
             bu.searchParams.set('group_adults', (sb && sb.a) || u.searchParams.get('adults') || 2);
             bu.searchParams.set('no_rooms', 1);
           }
-          var cj = new URL(GY_CJ_BOOKING);
+          var cjUK = GY_CJ_BOOKING_UK && window.gyUK && gyUK();
+          var cj = new URL(cjUK ? GY_CJ_BOOKING_UK : GY_CJ_BOOKING);
           cj.searchParams.set('url', bu.toString());
           cj.searchParams.set('sid', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_').slice(0, 64));
           a.href = cj.toString();
-          partner = u.pathname === '/allez/roam' ? 'booking-cj-area' : 'booking-cj';
+          partner = (u.pathname === '/allez/roam' ? 'booking-cj-area' : 'booking-cj') + (cjUK ? '-uk' : '');
         } else if (/(^|\.)stay22\.com$/.test(u.hostname) && /^\/allez\//.test(u.pathname)
                    && (!u.searchParams.has('campaign') || /^gentlyyonder-/.test(u.searchParams.get('campaign')))) {
           /* Stay22 (hotels, GetYourGuide) splits its stats by campaign; it wants _ not -.

@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-15).",
- "count": 125,
+ "count": 126,
  "changes": [
   {
    "date": "2027-01-01",
@@ -704,6 +704,20 @@
    "source_kind": "official",
    "checked": "2026-12-11",
    "fact": "jp.bunkyo.str-amend-2027"
+  },
+  {
+   "date": "2027-01-10",
+   "when": null,
+   "country": "United States",
+   "place": "Austin",
+   "kind": "Transit fare",
+   "status": "scheduled",
+   "change": "CapMetro Local single ride rises from US$1.25 to US$1.50 and the daily cap from US$2.50 to US$3.00 on 10 January 2027.",
+   "claim": "CapMetro Local fares (bus, Rapid) rise on 10 January 2027: single ride US$1.25 to US$1.50, daily cap US$2.50 to US$3.00; a second increase follows in January 2029.",
+   "source": "https://www.capmetro.org/fare/general-fares-overview/fare-increase",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "us.tx.austin.capmetro-local-fare-2027"
   },
   {
    "date": "2027-01-18",
