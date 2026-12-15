@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Azerbaijan: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Azer
+ baijan that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:282f35ad3b52cf55@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Baku: Baku Metro train services between 28 May and Nizami stations 
+ suspended since 15 August 2026\; works expected to take 10 to 11 months.
+DESCRIPTION:Baku Metro says train services between 28 May and Nizami statio
+ ns have been temporarily suspended since 15 August 2026 for line-separatio
+ n works\, and gives the connecting-tunnel works as expected to take 10 to 
+ 11 months\; Green Line trains run Darnagul to Nizami meanwhile.\n\nOfficia
+ l source: https://metro.gov.az/en/route-change\nLast checked: 2026-12-15\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

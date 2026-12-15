@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:13427b27bf7a46d0@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20230101
 DTEND;VALUE=DATE:20230102
 SUMMARY:Summit County\, Colorado: Unincorporated Summit County charges a 2%
@@ -23,8 +23,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ed7375981e1ec94a@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:Fort Worth: TEXRail ticket is $2 for a single ride or $4 for a day 
+ pass\, per Trinity Metro.
+DESCRIPTION:Since 15 September 2024 a TEXRail ticket is $2 for a single rid
+ e or $4 for a day pass\; the fare table lists TEXRail Local at $2.00 betwe
+ en Fort Worth and DFW Airport.\n\nOfficial source: https://ridetrinitymetr
+ o.org/about-texrail/\nLast checked: 2026-12-15\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5e9d2790cc2af5c8@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:Nashville: Davidson County added a 0.5% local transit surcharge on 
@@ -39,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b8228714114f53ac@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:Suffolk County\, New York: Suffolk County's combined sales tax rate
@@ -53,8 +68,25 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:55bf76e07622c03d@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Okaloosa County\, Florida: Okaloosa County's tourist development ta
+ x is 6% across the current district and\, from 1 March 2025\, the expanded
+  district.
+DESCRIPTION:Okaloosa County's tourist development tax is 6% in the current 
+ district and 6% in the expanded district (the rest of the county\, from 1 
+ March 2025)\; the Florida Department of Revenue's October 2026 rate table 
+ lists Okaloosa at 6%.\n\nOfficial source: https://okaloosaclerk.com/board-
+ services/tourist-development-tax/tourist-development-tax-faq/\nLast checke
+ d: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3ea0099d2cd2d6d1@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hawaii: Transient accommodations tax rises from 10.25% to 11%
@@ -67,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48a9d440cca59718@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Boulder: Boulder accommodations total 12.835% (7.50% city\, 2.90% s
@@ -83,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:79bb1c2040b04b89@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hawaii: State transient accommodations tax raised from 10.25% to 11
@@ -97,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8e5aee65bc0ed87@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Rhode Island: Rhode Island's local hotel tax rose from 1% to 2% on 
@@ -111,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:486d44ef10072cc6@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District charge at hotels of 10
@@ -132,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a368e98ad74839e@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District transaction charge app
@@ -149,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:12176c72e218823c@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Truckee: Truckee's tourism business improvement assessment returned
@@ -164,8 +196,37 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:5542da5198a15d9a@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Sturgeon Bay: Sturgeon Bay premier resort area tax of 0.5% listed a
+ s effective 1 July 2026.
+DESCRIPTION:The Wisconsin Department of Revenue lists the City of Sturgeon 
+ Bay with a 0.5% premier resort area tax\, effective 1 July 2026.\n\nOffici
+ al source: https://www.revenue.wi.gov/Pages/FAQS/pcs-premier.aspx\nLast ch
+ ecked: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66265192a1659633@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Burlington\, Vermont: Burlington's gross receipts tax rates from 1 
+ July 2026 are 4% for hotel/motel and 9% for short-term rental.
+DESCRIPTION:The City of Burlington's Clerk Treasurer page gives Gross Recei
+ pts tax rates\, as of 1 July 2026\, of 4% for Hotel/Motel and 9% for Short
+  Term Rental\; the tax is paid directly to the City of Burlington.\n\nOffi
+ cial source: https://www.burlingtonvt.gov/210/Gross-Receipts-Tax\nLast che
+ cked: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:af5cef683894e0ae@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Tusayan: Town hotel tax 4% plus 2% additional hotel/motel tax (6% i
@@ -180,8 +241,59 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bb0587b501ddb8c0@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Cleveland: Cuyahoga County combined sales and use tax rate is 8.00 
+ percent for 1 October to 31 December 2026 (quarterly table).
+DESCRIPTION:The Ohio Department of Taxation lists a combined sales and use 
+ tax rate of 8.00 percent for Cuyahoga County for 1 October to 31 December 
+ 2026.\n\nOfficial source: https://tax.ohio.gov/business/sales-and-use-tax/
+ rate-tables/by-county-q4-2026\nLast checked: 2026-12-15\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0f0f6effef6604ef@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Carmel-by-the-Sea: Measure M (2% increase\, 10% to 12%) was on the 
+ November 2026 ballot\; unofficial early returns about 70% in favour\, no c
+ ertified result found.
+DESCRIPTION:Bay City News reported on 16 September 2026 that Carmel-by-the-
+ Sea voters would decide Measure M in November\, raising the city's hotel t
+ ax rate from 10% to 12%\; on election night Local News Matters reported ab
+ out 70% in favour in unofficial early returns (no certified result found).
+ \n\nOfficial source: https://localnewsmatters.org/2026/09/16/monterey-coun
+ ty-carmel-by-the-sea-tax-measures/\nLast checked: 2026-12-15\nConfirm with
+  the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6291c28cd466c8ac@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Unincorporated Monterey County: Measure E (2% increase\, 10.5% to 1
+ 2.5%) was on the November 2026 ballot\; unofficial early returns about 70%
+  in favour\, no certified result found.
+DESCRIPTION:Bay City News reported that the hotel tax rate in unincorporate
+ d Monterey County was 10.5% and would rise to 12.5% if Measure E (November
+  2026) passed\; Local News Matters reported about 70% in favour in unoffic
+ ial early returns. The county's own tax pages could not be read with our t
+ ools.\n\nOfficial source: https://localnewsmatters.org/2026/09/16/monterey
+ -county-carmel-by-the-sea-tax-measures/\nLast checked: 2026-12-15\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:66e2168bd181d50c@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Park City Mountain: Winter 2026/27 operations are listed from 25 No
@@ -196,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbbd2d8be7866f5e@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Key West: Monroe County local tourist tax 5% plus 7.5% state and co
@@ -210,7 +322,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff67222d478398f4@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Frisco: Frisco's hotel report form lists a 7% hotel occupancy tax a
@@ -223,8 +335,56 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:c8a112c3b76242bc@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Hot Springs\, Arkansas: City advertising and promotion tax of 3% on
+  hotel and motel rooms within Hot Springs city limits.
+DESCRIPTION:Hot Springs' Advertising and Promotion Commission tax is 3%\, a
+ dded to the price of hotel\, motel or short-term (under 30 days) accommoda
+ tion within the city limits.\n\nOfficial source: https://www.hotsprings.or
+ g/site/assets/files/4933/fillable_reporting_form.pdf\nLast checked: 2026-1
+ 2-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4057ae249bbfaa4@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Arkansas: State tourism tax of 2% on lodging furnished to transient
+  guests.
+DESCRIPTION:Arkansas' tourism tax is 2% of gross receipts from certain sale
+ s and services\, including furnishing lodgings to transient guests.\n\nOff
+ icial source: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=sect
+ ion&titleID=26&chapterID=33&subChapterID=241&partID=971&subPartID=9372&sec
+ tionID=63102\nLast checked: 2026-12-15\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36541ffebcee8884@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Big Sur (Highway 1 near Point Sur): Full overnight closure 11 pm to
+  5 am on 17 December 2026\, then one-way traffic control from 18 December\
+ , per Caltrans.
+DESCRIPTION:Caltrans announced a full overnight closure of Highway 1 near P
+ oint Sur on Thursday 17 December 2026\, 11 pm to 5 am between Post Mile 54
+ .2 and 55.6\, then one-way reversing signalised traffic control through th
+ e southbound lane from 18 December.\n\nOfficial source: https://dot.ca.gov
+ /caltrans-near-me/district-5/d5-news/d5-news-12-10-2026-2\nLast checked: 2
+ 026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:61df862ade2d0075@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Dallas: DART adjusts schedules on 14 bus routes from Monday 21 Dece
@@ -238,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:49b484512cc80a37@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Philadelphia: Independence Hall lists an open house from 9:00 to 17
@@ -253,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:756dd721a617b868@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Zion National Park: The NPS winter schedule runs Zion Canyon and Sp
@@ -269,7 +429,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:145d74656aae4c81@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Tulsa: Tulsa proposes lifting its hotel tax from 5% to 9.9% from 20
@@ -284,7 +444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e309e568ffa62175@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Fort Lauderdale (Broward County): Broward County's discretionary sa
@@ -301,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8983212ffdbb7023@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Hatteras-Ocracoke ferry: One-way vehicle toll of $10 on the Hattera
@@ -318,8 +478,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:51143eccb60cdaa9@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Naples\, Florida: Collier County's Tourist Development Tax rises fr
+ om 5% to 6% for occupancy from 1 January 2027.
+DESCRIPTION:Collier County's Tourist Development Tax rate rises from 5% to 
+ 6% for short-term rental occupancy on or after 1 January 2027\, after vote
+ rs approved a 1% increase on 3 November 2026.\n\nOfficial source: https://
+ colliertaxcollector.com/tourist-development-tax/\nLast checked: 2026-12-15
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:83b05bf1c401c94d@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:San Francisco: SFMTA says select Muni fares increase on 4 January 2
@@ -331,8 +506,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:600405dd7363568c@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Austin: CapMetro Local single ride rises from US$1.25 to US$1.50 an
+ d the daily cap from US$2.50 to US$3.00 on 10 January 2027.
+DESCRIPTION:CapMetro Local fares (bus\, Rapid) rise on 10 January 2027: sin
+ gle ride US$1.25 to US$1.50\, daily cap US$2.50 to US$3.00\; a second incr
+ ease follows in January 2029.\n\nOfficial source: https://www.capmetro.org
+ /fare/general-fares-overview/fare-increase\nLast checked: 2026-12-15\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:30cf4f6dd854d7fc@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Boulder: The Sundance Film Festival is held in Boulder\, Colorado\,
@@ -348,7 +538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76b1b94c8a0386ac@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Savannah: The parade committee holds the celebration on 17 March\, 
@@ -362,7 +552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:78355e6b131dbe4e@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Savannah: Savannah Music Festival runs 2 to 17 April 2027\, per the
@@ -375,8 +565,25 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f3983436d9003fe1@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Portland\, Maine: Casco Bay Lines peak-season fares start on 17 Apr
+ il 2027: $16 adult and $8 child\, senior or disabled round trip to Peaks I
+ sland.
+DESCRIPTION:Casco Bay Lines peak-season passenger rates (17 April to 11 Oct
+ ober 2027) are $16 adult and $8 child\, senior or disabled for a round tri
+ p to Peaks Island and the other islands\; off-peak rates (13 October 2026 
+ to 16 April 2027) are $8 and $4.\n\nOfficial source: https://www.cascobayl
+ ines.com/portland-ferry-rates/passenger/\nLast checked: 2026-12-15\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06c1c1feef2614d6@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Alaska: Coastal Classic Adventure Class Anchorage to Seward is $133
@@ -390,7 +597,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8f544bf68044407d@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Frisco: The 2027 PGA Championship is listed for 17-23 May 2027 at P
@@ -403,8 +610,21 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f335e9468b831be2@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Monterey: MST's Monterey Trolley says daily service resumes on Satu
+ rday 22 May 2027.
+DESCRIPTION:MST's Monterey Trolley page says daily service resumes on Satur
+ day 22 May 2027.\n\nOfficial source: https://mst.org/routes/monterey-troll
+ ey/\nLast checked: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:36c9ec254d2110f1@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Atlanta: ESSENCE Festival of Culture 2027 runs Thursday 1 to Sunday
@@ -420,7 +640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff9526057f5ba9c@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Black Rock City\, Nevada: Burning Man's Black Rock City 2027 runs 2
@@ -434,7 +654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de7dd4f5c7dd6f10@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Washington\, DC: The 15.95% DC hotel sales tax rate is extended thr
@@ -449,7 +669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6a1676b595f0a560@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Fort Lauderdale: The Fort Lauderdale International Boat Show runs 2
@@ -463,7 +683,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7157ff50e7b764fb@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20301231
 DTEND;VALUE=DATE:20310101
 SUMMARY:Hawaii County: County surcharge of 0.5% (pass-on up to 4.7120%) run

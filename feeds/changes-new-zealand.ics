@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:5d3087ab8178bd06@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:Rotorua: Baybus adult fare within Rotorua rose to $2.60 with a Bee 
@@ -19,6 +19,21 @@ DESCRIPTION:Baybus adult fares from 20 July 2026: $2.60 within Rotorua on a
   Bee Card\, $3.20 cash.\n\nOfficial source: https://www.baybus.co.nz/news/
  new-bus-fares-july-2026\nLast checked: 2026-12-10\nConfirm with the source
   before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb5e1e2492a7d98@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Christchurch: Metro says Greater Christchurch bus and ferry fares c
+ hange on 15 February 2027.
+DESCRIPTION:Metro's standard bus fare is NZ$3.00 in December 2026 (standard
+  bus daily fare cap NZ$6 with Motu Move)\; the page says bus and ferry far
+ e changes come on 15 February 2027.\n\nOfficial source: https://www.metroi
+ nfo.co.nz/payments-and-fares/fares\nLast checked: 2026-12-15\nConfirm with
+  the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

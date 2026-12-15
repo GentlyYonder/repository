@@ -8,4 +8,20 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Bulg
  aria that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a028693f4f77ef02@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Sofia: Sofia's tourist tax is set in euros\, €0.51 to €1.53 per
+  night by star category\, from the date the euro was introduced.
+DESCRIPTION:Sofia Municipal Council Decision No. 1042 of 18 December 2025 s
+ ets the tourist tax per night of stay in euros: 0.51 (1 star)\, 0.77 (2)\,
+  1.02 (3)\, 1.28 (4)\, 1.53 (5 stars) in categorised class A and B places\
+ , and 0.51 in registered third-class (В) places.\n\nOfficial source: http
+ s://council.sofia.bg/documents/d/guest/r-1042-2025\nLast checked: 2026-12-
+ 15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

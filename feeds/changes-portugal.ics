@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Port
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ff317f421f2cedc5@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:Lisbon: Lisbon's municipal tourist tax is 4 euros per person per ni
+ ght\, up to 7 nights per stay\, for guests aged 13 or over.
+DESCRIPTION:Lisbon's municipal tourist tax is 4 euros per night\, up to 7 n
+ ights per person and stay\, charged per guest aged 13 or over in tourist e
+ stablishments and registered local accommodation.\n\nOfficial source: http
+ s://informacoeseservicos.lisboa.pt/servicos/detalhe/taxa-municipal-turisti
+ ca\nLast checked: 2026-12-16\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5982dad569dbeef7@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Funchal: Funchal's municipal tourist tax is reported to rise from 
@@ -26,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e0d44a588c2b22b@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Porto Moniz: Porto Moniz is reported to introduce a €2 per night 

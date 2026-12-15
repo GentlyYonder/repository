@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Armenia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Arme
+ nia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d1a5617fba286972@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Armenia: Consular fee schedule valid from 1 January 2026: visitor v
+ isa 3\,000 AMD (up to 21 days)\, 15\,000 AMD (up to 120 days).
+DESCRIPTION:Armenia's consular fee schedule valid from 1 January 2026 lists
+  a non-refundable visitor visa fee of 3\,000 AMD for up to 21 days and 15\
+ ,000 AMD for up to 120 days.\n\nOfficial source: https://www.mfa.am/en/fee
+ s/\nLast checked: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

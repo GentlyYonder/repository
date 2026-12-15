@@ -8,4 +8,21 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Roma
  nia that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9a9b9f81794bafa9@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bucharest: The city hall announced the tourist promotion tax stays 
+ at 10 lei per night in 2027\, in a draft resolution due for a council vote
+  in December 2026.
+DESCRIPTION:The city hall announced that the tourist promotion tax stays at
+  10 lei per night in 2027\; a draft resolution was to be voted by the Gene
+ ral Council in December.\n\nOfficial source: https://www.bucuresti.ro/arti
+ cole/document-ciucu-plafoneaza-taxele-si-impozitele-locale-proiectul-va-aj
+ unge-la-votul-consilierilor-generali-2486\nLast checked: 2026-12-15\nConfi
+ rm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

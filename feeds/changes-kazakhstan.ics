@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kazakhstan: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Kaza
+ khstan that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6d587929df8043ac@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Kazakhstan: Kazakhstan's standard VAT rate rose from 12% to 16% on 
+ 1 January 2026.
+DESCRIPTION:Kazakhstan's standard VAT rate is 16% from 1 January 2026\, up 
+ from 12%\; the Ritz-Carlton Almaty's own page gives the same notice to gue
+ sts.\n\nOfficial source: https://www.gov.kz/memleket/entities/kgd/press/ne
+ ws/details/1128796?lang=ru\nLast checked: 2026-12-15\nConfirm with the sou
+ rce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

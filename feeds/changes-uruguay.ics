@@ -9,8 +9,24 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Urug
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:a31d51a6b9fc9f1c@gentlyyonder.com
+DTSTAMP:20261215T174659Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Montevideo: Montevideo charges non-resident guests US$1 per person 
+ over 11 per night\, capped at US$5 per person per stay.
+DESCRIPTION:Montevideo's departmental decree sets a tourist tax of US$1 per
+  night per person over 11 in hotels and tourist properties\, capped at US$
+ 5 per person per stay\, payable by non-residents\, enforceable from 1 Octo
+ ber 2025.\n\nOfficial source: https://imnube.montevideo.gub.uy/share/s/mdt
+ 5j1ezTbicbF3nQhcRhA\nLast checked: 2026-12-15\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3b49e0e106337e50@gentlyyonder.com
-DTSTAMP:20261215T035633Z
+DTSTAMP:20261215T174659Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Uruguay: VAT reduction for non-resident tourists on restaurant meal
