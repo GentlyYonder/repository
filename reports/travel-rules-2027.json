@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-15).",
- "count": 119,
+ "count": 125,
  "changes": [
   {
    "date": "2027-01-01",
@@ -344,6 +344,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Romania",
+   "place": "Bucharest",
+   "kind": "Tourist or accommodation tax",
+   "status": "proposed",
+   "change": "The city hall announced the tourist promotion tax stays at 10 lei per night in 2027, in a draft resolution due for a council vote in December 2026.",
+   "claim": "The city hall announced that the tourist promotion tax stays at 10 lei per night in 2027; a draft resolution was to be voted by the General Council in December.",
+   "source": "https://www.bucuresti.ro/articole/document-ciucu-plafoneaza-taxele-si-impozitele-locale-proiectul-va-ajunge-la-votul-consilierilor-generali-2486",
+   "source_kind": "news",
+   "checked": "2026-12-15",
+   "fact": "ro.bucharest.tourist-tax-2027-draft"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "United States",
    "place": "Tulsa",
    "kind": "Tourist or accommodation tax",
@@ -382,6 +396,20 @@
    "source_kind": "news",
    "checked": "2026-12-15",
    "fact": "us.nc.ferry.hatteras-ocracoke-toll-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "United States",
+   "place": "Naples, Florida",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Collier County's Tourist Development Tax rises from 5% to 6% for occupancy from 1 January 2027.",
+   "claim": "Collier County's Tourist Development Tax rate rises from 5% to 6% for short-term rental occupancy on or after 1 January 2027, after voters approved a 1% increase on 3 November 2026.",
+   "source": "https://colliertaxcollector.com/tourist-development-tax/",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "us.fl.collier.tdt-2027-six-percent"
   },
   {
    "date": "2027-01-01",
@@ -494,6 +522,20 @@
    "source_kind": "operator",
    "checked": "2026-12-10",
    "fact": "za.tandatula.levy"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Germany",
+   "place": "Heidelberg",
+   "kind": "Castle ticket",
+   "status": "scheduled",
+   "change": "The Heidelberg Castle palace ticket rises from EUR 11 to EUR 12 for adults on 1 January 2027.",
+   "claim": "The castle's page lists the palace ticket (including the funicular, courtyard, Great Tun and German Apothecary Museum) at EUR 11 for adults until 31 December 2026 and EUR 12 (reduced EUR 6) from 1 January 2027.",
+   "source": "https://www.schloss-heidelberg.de/en/visitor-information",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "de.heidelberg.castle-ticket-2027"
   },
   {
    "date": "2027-01-01",
@@ -802,6 +844,20 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "tt.carnival.2027-dates"
+  },
+  {
+   "date": "2027-02-15",
+   "when": null,
+   "country": "New Zealand",
+   "place": "Christchurch",
+   "kind": "Bus fare",
+   "status": "scheduled",
+   "change": "Metro says Greater Christchurch bus and ferry fares change on 15 February 2027.",
+   "claim": "Metro's standard bus fare is NZ$3.00 in December 2026 (standard bus daily fare cap NZ$6 with Motu Move); the page says bus and ferry fare changes come on 15 February 2027.",
+   "source": "https://www.metroinfo.co.nz/payments-and-fares/fares",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "nz.christchurch.metro-fare-2026"
   },
   {
    "date": "2027-03-01",
@@ -1294,6 +1350,20 @@
    "fact": "jp.takayama.spring-festival.dates-2027"
   },
   {
+   "date": "2027-04-17",
+   "when": null,
+   "country": "United States",
+   "place": "Portland, Maine",
+   "kind": "Ferry fare",
+   "status": "scheduled",
+   "change": "Casco Bay Lines peak-season fares start on 17 April 2027: $16 adult and $8 child, senior or disabled round trip to Peaks Island.",
+   "claim": "Casco Bay Lines peak-season passenger rates (17 April to 11 October 2027) are $16 adult and $8 child, senior or disabled for a round trip to Peaks Island and the other islands; off-peak rates (13 October 2026 to 16 April 2027) are $8 and $4.",
+   "source": "https://www.cascobaylines.com/portland-ferry-rates/passenger/",
+   "source_kind": "operator",
+   "checked": "2026-12-15",
+   "fact": "us.me.portland.casco-bay-lines-fares-2027"
+  },
+  {
    "date": "2027-05-01",
    "when": null,
    "country": "Austria",
@@ -1362,6 +1432,20 @@
    "source_kind": "official",
    "checked": "2026-12-14",
    "fact": "us.tx.frisco.pga-championship-2027-dates"
+  },
+  {
+   "date": "2027-05-22",
+   "when": null,
+   "country": "United States",
+   "place": "Monterey",
+   "kind": "Transport",
+   "status": "scheduled",
+   "change": "MST's Monterey Trolley says daily service resumes on Saturday 22 May 2027.",
+   "claim": "MST's Monterey Trolley page says daily service resumes on Saturday 22 May 2027.",
+   "source": "https://mst.org/routes/monterey-trolley/",
+   "source_kind": "operator",
+   "checked": "2026-12-15",
+   "fact": "us.mst.trolley-2027"
   },
   {
    "date": "2027-06-01",
