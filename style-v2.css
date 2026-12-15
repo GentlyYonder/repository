@@ -6145,3 +6145,24 @@ html[lang="ja"] .article .gy-rates-note::before { content: "リンクについ�
 html[lang="ja"] .gy-hub-note::before { content: "選び方"; }
 html[lang="ja"] .gy-masthead-places::before { content: "行き先"; }
 .article .gy-tier[data-tier="comfortable-to-splurge"] .gy-tier-w { background: #EDE9FE; border-color: #DDD6FE; color: #5B21B6; }
+/* 26. Destination hubs (2026-12-15, ops/dest_hubs.py): Country > Destination pages grouped by intent.
+   The facts we check carry the highlighter on their date, the site's one signature for what we checked. */
+.gy-hub .gy-dhub-note { font: 400 .98rem/1.55 var(--sans); color: var(--ts-mute); margin: 0 0 14px; max-width: 70ch; }
+.gy-hub .gy-dhub-note a { color: var(--ts-ink); }
+.gy-hubfacts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 78ch; }
+.gy-hubfacts li { border: 1px solid var(--ts-line); border-radius: var(--ts-r); padding: 14px 16px; background: var(--ts-bg); overflow-wrap: anywhere; }
+.gy-hubfact-claim { display: block; font: 400 1.04rem/1.55 var(--serif); color: var(--ts-ink); }
+.gy-hubfact-meta { display: block; margin-top: 6px; font: 500 .86rem/1.45 var(--sans); color: var(--ts-mute); }
+.gy-hubfact-meta a { color: var(--ts-ink); text-decoration-color: var(--ts-line); }
+.gy-hub-areas { margin: 0 0 18px; padding-left: 1.4em; columns: 2 18rem; column-gap: 32px; font: 500 1rem/1.6 var(--sans); }
+.gy-hub-areas li { break-inside: avoid; margin-bottom: 4px; }
+.gy-hub-areas a { color: var(--ts-ink); }
+.gy-hub-events { list-style: none; margin: 0; padding: 0; max-width: 78ch; }
+.gy-hub-events li { padding: 10px 0; border-bottom: 1px solid var(--ts-line); font: 400 1rem/1.5 var(--sans); }
+.gy-hub-when { display: inline-block; min-width: 13em; font-weight: 600; color: var(--ts-ink); }
+.gy-hub-where { color: var(--ts-mute); font-size: .9rem; }
+.gy-hub-events a { color: var(--ts-ink); font-weight: 600; }
+.gy-hub-index { list-style: none; margin: 0; padding: 0; columns: 2 22rem; column-gap: 36px; font: 400 1rem/1.6 var(--sans); }
+.gy-hub-index li { break-inside: avoid; margin-bottom: 10px; }
+.gy-hub-index a { color: var(--ts-ink); }
+@media (max-width: 600px) { .gy-hub-when { display: block; min-width: 0; } }
