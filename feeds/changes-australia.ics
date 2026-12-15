@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:61e636d28844780b@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Rottnest Island: Single-day admission is A$21.50 per adult\, A$11 p
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:173bda95ead31a76@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Gold Coast: G:link trams run between Helensvale and Burleigh Heads 
@@ -38,8 +38,41 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:c4e1c928e6394c10@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Melbourne: Linkt Visitor's Pass covers CityLink and EastLink for up
+  to 30 days.
+DESCRIPTION:Linkt: a Visitor's Pass covers up to 30 days on all Melbourne t
+ oll roads\, needs a card and licence plate number\, covers CityLink trips 
+ up to 5 days ago and EastLink trips up to 3 days ago\, online opening fee 
+ $3.50\; a video matching fee applies.\n\nOfficial source: https://www.link
+ t.com.au/accounts-and-passes/passes/visitors-pass\nLast checked: 2026-12-1
+ 4\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:994c92b49081125e@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Melbourne: EastLink rental cars: buy a trip pass before travelling 
+ unless the rental firm covers tolls.
+DESCRIPTION:EastLink: for a rental vehicle check the rental company's toll 
+ program\; a trip pass must be bought before travelling on EastLink\, else 
+ the toll is charged to the rental company and on-charged with additional f
+ ees\; do not buy a pass if the car has a tag\; one pass is one trip in one
+  direction.\n\nOfficial source: https://www.eastlink.com.au/tolling-how-to
+ -pay/help-me-choose\nLast checked: 2026-12-14\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2e80c9d177a38939@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Victoria\, Australia: Half-price public transport across Victoria e
@@ -54,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ec21c84588a037c4@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Australia: Passenger Movement Charge to rise from $70 to $80 (the b
@@ -72,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:209823a67b92f385@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Thredbo: Thredbo's planned 2027 winter lift access runs 12 June to 
@@ -86,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef45e2ba7e85bf9e@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Perisher: Perisher's 2027 season is scheduled to run 12 June to 4 O

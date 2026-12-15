@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:711a7f731a1a1c2e@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20180101
 DTEND;VALUE=DATE:20180102
 SUMMARY:Ottawa: Ottawa charges a 6% Municipal Accommodation Tax on the room
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:26e9ab25eefafc0c@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Quebec City: The Quebec Winter Carnival's Effigy pass rises from $2
@@ -37,6 +37,21 @@ DESCRIPTION:The 2027 Carnival Effigy pass costs $29 plus tax until 17 Janua
   and under do not need one.\n\nOfficial source: https://carnaval.qc.ca/en/
  ticketing/effigy/\nLast checked: 2026-12-02\nConfirm with the source befor
  e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79dae1830553bb9e@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Niagara Falls\, Ontario: The city's Municipal Accommodation Tax ris
+ es from 4% to 5% of the total room rate on 1 April 2027.
+DESCRIPTION:The City of Niagara Falls\, Ontario\, charges a Municipal Accom
+ modation Tax of 4% of the total room rate from 1 April 2026\, rising to 5%
+  from 1 April 2027.\n\nOfficial source: https://niagarafalls.ca/property-h
+ ome-environment/property-tax-and-assessment/municipal-accommodation-tax/\n
+ Last checked: 2026-12-15\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

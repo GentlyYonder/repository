@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-14).",
- "count": 111,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-15).",
+ "count": 117,
  "changes": [
   {
    "date": "2027-01-01",
@@ -354,6 +354,34 @@
    "source_kind": "official",
    "checked": "2026-11-30",
    "fact": "us.tulsa.hotel-tax-2027-proposal"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "United States",
+   "place": "Fort Lauderdale (Broward County)",
+   "kind": "Sales surtax",
+   "status": "scheduled",
+   "change": "Broward County's discretionary sales surtax rises from 1% to 1.25% on 1 January 2027, which applies to hotel rent.",
+   "claim": "Broward County's discretionary sales surtax is 1% for calendar year 2026 and 1.25% for 2027, after a new 0.25% indigent care and trauma center surtax begins on 1 January 2027 and expires on 31 December 2031.",
+   "source": "https://floridarevenue.com/Forms_library/current/dr15dss_27.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "us.fl.broward.surtax"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "United States",
+   "place": "Hatteras-Ocracoke ferry",
+   "kind": "Ferry toll",
+   "status": "scheduled",
+   "change": "One-way vehicle toll of $10 on the Hatteras-Ocracoke ferry from 1 January 2027, per the Island Free Press report of the Board of Transportation's approval.",
+   "claim": "North Carolina's Board of Transportation approved a $10 one-way single-vehicle toll for the Hatteras-Ocracoke ferry; tolls are required on all state ferry routes from 1 January 2027 (reported by the Island Free Press; NCDOT's own page did not load).",
+   "source": "https://islandfreepress.org/outer-banks-news/n-c-board-of-transportation-approves-ferry-toll-rates-for-2027/",
+   "source_kind": "news",
+   "checked": "2026-12-15",
+   "fact": "us.nc.ferry.hatteras-ocracoke-toll-2027"
   },
   {
    "date": "2027-01-01",
@@ -1210,6 +1238,34 @@
    "fact": "es.barcelona.marathon-surcharge-2027"
   },
   {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Canada",
+   "place": "Niagara Falls, Ontario",
+   "kind": "Municipal accommodation tax",
+   "status": "scheduled",
+   "change": "The city's Municipal Accommodation Tax rises from 4% to 5% of the total room rate on 1 April 2027.",
+   "claim": "The City of Niagara Falls, Ontario, charges a Municipal Accommodation Tax of 4% of the total room rate from 1 April 2026, rising to 5% from 1 April 2027.",
+   "source": "https://niagarafalls.ca/property-home-environment/property-tax-and-assessment/municipal-accommodation-tax/",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "ca.on.niagara-falls.mat"
+  },
+  {
+   "date": "2027-04-02",
+   "when": null,
+   "country": "United States",
+   "place": "Savannah",
+   "kind": "Event date",
+   "status": "scheduled",
+   "change": "Savannah Music Festival runs 2 to 17 April 2027, per the festival's website.",
+   "claim": "The Savannah Music Festival's website gives its 2027 dates as 2 to 17 April 2027 and says tickets are on sale.",
+   "source": "https://savannahmusicfestival.org/",
+   "source_kind": "official",
+   "checked": "2026-12-15",
+   "fact": "us.ga.savannah.music-festival.2027"
+  },
+  {
    "date": "2027-04-14",
    "when": null,
    "country": "Japan",
@@ -1264,6 +1320,20 @@
    "source_kind": "official",
    "checked": "2026-12-10",
    "fact": "es.ibiza.its-high-season-rate"
+  },
+  {
+   "date": "2027-05-14",
+   "when": null,
+   "country": "United States",
+   "place": "Alaska",
+   "kind": "Rail fare",
+   "status": "scheduled",
+   "change": "Coastal Classic Adventure Class Anchorage to Seward is $133 adult, one way, for the 2027 season.",
+   "claim": "2027 Coastal Classic Adventure Class one-way fares: Anchorage to Seward $133 adult / $67 child; Anchorage to Girdwood $103 / $52.",
+   "source": "https://www.alaskarailroad.com/ride-a-train/fares",
+   "source_kind": "operator",
+   "checked": "2026-12-15",
+   "fact": "us.alaskarr.coastal-classic-2027-fares"
   },
   {
    "date": "2027-05-17",
@@ -1558,6 +1628,20 @@
    "source_kind": "official",
    "checked": "2026-12-07",
    "fact": "jp.kamakura.accommodation-tax-2027"
+  },
+  {
+   "date": "2027-10-27",
+   "when": null,
+   "country": "United States",
+   "place": "Fort Lauderdale",
+   "kind": "Event dates",
+   "status": "scheduled",
+   "change": "The Fort Lauderdale International Boat Show runs 27 to 31 October 2027.",
+   "claim": "The Fort Lauderdale International Boat Show returns on 27 to 31 October 2027; its venues include Bahia Mar.",
+   "source": "https://www.flibs.com/",
+   "source_kind": "operator",
+   "checked": "2026-12-15",
+   "fact": "us.fl.flibs.2027-dates"
   }
  ]
 }

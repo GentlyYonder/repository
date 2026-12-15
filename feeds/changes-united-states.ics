@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:13427b27bf7a46d0@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20230101
 DTEND;VALUE=DATE:20230102
 SUMMARY:Summit County\, Colorado: Unincorporated Summit County charges a 2%
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e9d2790cc2af5c8@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:Nashville: Davidson County added a 0.5% local transit surcharge on 
@@ -38,8 +38,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b8228714114f53ac@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Suffolk County\, New York: Suffolk County's combined sales tax rate
+  is 8¾ per cent on the state's list effective 1 March 2025.
+DESCRIPTION:Suffolk County's combined New York State and local sales and us
+ e tax rate is 8¾ per cent on the state's rates list effective 1 March 202
+ 5 (Publication 718\, 2/25).\n\nOfficial source: https://www.tax.ny.gov/pdf
+ /publications/sales/pub718.pdf\nLast checked: 2026-12-15\nConfirm with the
+  source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3ea0099d2cd2d6d1@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hawaii: Transient accommodations tax rises from 10.25% to 11%
@@ -52,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48a9d440cca59718@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Boulder: Boulder accommodations total 12.835% (7.50% city\, 2.90% s
@@ -68,7 +83,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:79bb1c2040b04b89@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hawaii: State transient accommodations tax raised from 10.25% to 11
@@ -82,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8e5aee65bc0ed87@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Rhode Island: Rhode Island's local hotel tax rose from 1% to 2% on 
@@ -96,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:486d44ef10072cc6@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District charge at hotels of 10
@@ -117,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a368e98ad74839e@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Chicago: A 1.5% Tourism Improvement District transaction charge app
@@ -133,8 +148,24 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12176c72e218823c@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Truckee: Truckee's tourism business improvement assessment returned
+  to 2% on 1 July 2026\, for a 14% total guest levy with the 12% TOT.
+DESCRIPTION:Town of Truckee: the total guest levy is 14%\, made up of a 12%
+  Transient Occupancy Tax and a 2% Truckee Tourism Business Improvement Dis
+ trict assessment (the assessment was 1.25% and was set to return to 2% on 
+ 1 July 2026).\n\nOfficial source: https://www.townoftruckee.gov/375/Transi
+ ent-Occupancy-Tax\nLast checked: 2026-12-15\nConfirm with the source befor
+ e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:af5cef683894e0ae@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Tusayan: Town hotel tax 4% plus 2% additional hotel/motel tax (6% i
@@ -149,8 +180,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:66e2168bd181d50c@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Park City Mountain: Winter 2026/27 operations are listed from 25 No
+ vember 2026 to 19 April 2027\, weather and conditions permitting.
+DESCRIPTION:Park City Mountain's hours page lists winter 2026/27 operations
+  from 25 November 2026 through 19 April 2027\, dependent on weather and co
+ nditions.\n\nOfficial source: https://www.parkcitymountain.com/explore-the
+ -resort/about-the-resort/hours-of-operation.aspx\nLast checked: 2026-12-15
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cbbd2d8be7866f5e@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Key West: Monroe County local tourist tax 5% plus 7.5% state and co
@@ -164,7 +210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff67222d478398f4@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Frisco: Frisco's hotel report form lists a 7% hotel occupancy tax a
@@ -178,7 +224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:49b484512cc80a37@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Philadelphia: Independence Hall lists an open house from 9:00 to 17
@@ -193,7 +239,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:756dd721a617b868@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Zion National Park: The NPS winter schedule runs Zion Canyon and Sp
@@ -209,7 +255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:145d74656aae4c81@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Tulsa: Tulsa proposes lifting its hotel tax from 5% to 9.9% from 20
@@ -223,8 +269,43 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e309e568ffa62175@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Fort Lauderdale (Broward County): Broward County's discretionary sa
+ les surtax rises from 1% to 1.25% on 1 January 2027\, which applies to hot
+ el rent.
+DESCRIPTION:Broward County's discretionary sales surtax is 1% for calendar 
+ year 2026 and 1.25% for 2027\, after a new 0.25% indigent care and trauma 
+ center surtax begins on 1 January 2027 and expires on 31 December 2031.\n\
+ nOfficial source: https://floridarevenue.com/Forms_library/current/dr15dss
+ _27.pdf\nLast checked: 2026-12-15\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8983212ffdbb7023@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hatteras-Ocracoke ferry: One-way vehicle toll of $10 on the Hattera
+ s-Ocracoke ferry from 1 January 2027\, per the Island Free Press report of
+  the Board of Transportation's approval.
+DESCRIPTION:North Carolina's Board of Transportation approved a $10 one-way
+  single-vehicle toll for the Hatteras-Ocracoke ferry\; tolls are required 
+ on all state ferry routes from 1 January 2027 (reported by the Island Free
+  Press\; NCDOT's own page did not load).\n\nOfficial source: https://islan
+ dfreepress.org/outer-banks-news/n-c-board-of-transportation-approves-ferry
+ -toll-rates-for-2027/\nLast checked: 2026-12-15\nConfirm with the source b
+ efore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:83b05bf1c401c94d@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:San Francisco: SFMTA says select Muni fares increase on 4 January 2
@@ -237,7 +318,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30cf4f6dd854d7fc@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Boulder: The Sundance Film Festival is held in Boulder\, Colorado\,
@@ -253,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76b1b94c8a0386ac@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Savannah: The parade committee holds the celebration on 17 March\, 
@@ -266,8 +347,36 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:78355e6b131dbe4e@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Savannah: Savannah Music Festival runs 2 to 17 April 2027\, per the
+  festival's website.
+DESCRIPTION:The Savannah Music Festival's website gives its 2027 dates as 2
+  to 17 April 2027 and says tickets are on sale.\n\nOfficial source: https:
+ //savannahmusicfestival.org/\nLast checked: 2026-12-15\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06c1c1feef2614d6@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Alaska: Coastal Classic Adventure Class Anchorage to Seward is $133
+  adult\, one way\, for the 2027 season.
+DESCRIPTION:2027 Coastal Classic Adventure Class one-way fares: Anchorage t
+ o Seward $133 adult / $67 child\; Anchorage to Girdwood $103 / $52.\n\nOff
+ icial source: https://www.alaskarailroad.com/ride-a-train/fares\nLast chec
+ ked: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8f544bf68044407d@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Frisco: The 2027 PGA Championship is listed for 17-23 May 2027 at P
@@ -281,7 +390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36c9ec254d2110f1@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Atlanta: ESSENCE Festival of Culture 2027 runs Thursday 1 to Sunday
@@ -297,7 +406,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff9526057f5ba9c@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Black Rock City\, Nevada: Burning Man's Black Rock City 2027 runs 2
@@ -311,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de7dd4f5c7dd6f10@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Washington\, DC: The 15.95% DC hotel sales tax rate is extended thr
@@ -325,8 +434,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6a1676b595f0a560@gentlyyonder.com
+DTSTAMP:20261214T231609Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Fort Lauderdale: The Fort Lauderdale International Boat Show runs 2
+ 7 to 31 October 2027.
+DESCRIPTION:The Fort Lauderdale International Boat Show returns on 27 to 31
+  October 2027\; its venues include Bahia Mar.\n\nOfficial source: https://
+ www.flibs.com/\nLast checked: 2026-12-15\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7157ff50e7b764fb@gentlyyonder.com
-DTSTAMP:20261214T180500Z
+DTSTAMP:20261214T231609Z
 DTSTART;VALUE=DATE:20301231
 DTEND;VALUE=DATE:20310101
 SUMMARY:Hawaii County: County surcharge of 0.5% (pass-on up to 4.7120%) run
