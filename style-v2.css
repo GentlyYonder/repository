@@ -6166,3 +6166,8 @@ html[lang="ja"] .gy-masthead-places::before { content: "行き先"; }
 .gy-hub-index li { break-inside: avoid; margin-bottom: 10px; }
 .gy-hub-index a { color: var(--ts-ink); }
 @media (max-width: 600px) { .gy-hub-when { display: block; min-width: 0; } }
+
+/* Booking.com hotel search box through CJ (ops/booking_widget.py, 2026-12-16). Booking.com's script makes its iframe
+   fill the box and sets the box's height once the form has loaded (360px or more); the reserved height lets the
+   lazy iframe start loading and keeps the page from jumping. isolation keeps the iframe's z-index under our nav. */
+.gy-bkw-frame { position: relative; isolation: isolate; min-height: 360px; margin-top: 12px; }

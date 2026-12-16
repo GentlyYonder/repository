@@ -1345,3 +1345,54 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     else if (/^Check rates at /.test(a.textContent.trim()) && !/ on Agoda$/.test(a.textContent)) a.textContent = a.textContent.trim() + ' on Agoda';
   });
 })();
+/* Booking.com hotel search box through CJ (operator, 2026-12-16; ops/booking_widget.py places the box on city hubs
+   and one-city articles). Booking.com's script loads only when the box nears the screen, with the city filled in.
+   North America link 17323532; readers in a UK time zone get the UK programme's link 17323125. A one-pixel image
+   from CJ counts the box as shown. Clicks inside it reach GA4 as affiliate_click, placement "bkw". */
+(function () {
+  var box = document.querySelector('.gy-bkw[data-bkw]');
+  if (!box) return;
+  /* Booking.com reads the widget's id from the box's own id (bookingAffiliateWidget_<id>), one per CJ link. */
+  var uk = window.gyUK && gyUK();
+  var link = uk ? '17323125' : '17323532';
+  var sel = 'bookingAffiliateWidget_' + (uk ? 'c848139d-9dab-4241-bf2e-93c7147e270d' : '18a018c8-4aa6-48fa-af33-b904bc49b3e6');
+  var frame = box.querySelector('.gy-bkw-frame');
+  if (!frame) return;
+  frame.id = sel;
+  var started = false;
+  function start() {
+    if (started) return;
+    started = true;
+    var s = document.createElement('script');
+    s.src = 'https://www.booking.com/affiliate/prelanding_sdk';
+    s.onload = function () {
+      try {
+        new Booking.AffiliateWidget({
+          iframeSettings: { selector: sel, responsive: true },
+          widgetSettings: {
+            destinationurloverride: 'http://www.jdoqocy.com/click-101769790-' + link + '?sid=',
+            ss: box.getAttribute('data-ss'),
+            languagecode: 'en'
+          }
+        });
+      } catch (e) {}
+    };
+    document.head.appendChild(s);
+    var px = new Image(1, 1);
+    px.src = 'https://www.tqlkg.com/image-101769790-' + link;
+  }
+  function check() {
+    var r = box.getBoundingClientRect();
+    if (r.top < innerHeight + 700 && r.bottom > -700) { start(); removeEventListener('scroll', check); }
+  }
+  addEventListener('scroll', check, { passive: true });
+  check();
+  addEventListener('blur', function () {
+    setTimeout(function () {
+      var el = document.activeElement;
+      if (el && el.tagName === 'IFRAME' && el.closest && el.closest('.gy-bkw') && window.gtag) {
+        gtag('event', 'affiliate_click', { partner: 'booking-cj-widget' + (link === '17323125' ? '-uk' : ''), page: location.pathname, placement: 'bkw', how: 'iframe' });
+      }
+    }, 0);
+  });
+})();
