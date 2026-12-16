@@ -166,7 +166,7 @@ window.gySaveTrip = function (box, dep) {
     if (!e.target.closest) return;
     if (e.type === 'auxclick' && e.button !== 1) return;   /* middle click opens a tab too */
     /* by rel, or by partner host: a partner link whose rel was forgotten must still be tagged and counted */
-    var a = e.target.closest('a[rel~="sponsored"], a[href*="tpx.lu/"], a[href*="stay22.com/allez/"], a[href*=".sjv.io/"]');
+    var a = e.target.closest('a[rel~="sponsored"], a[href*="tpx.lu/"], a[href*="stay22.com/allez/"], a[href*=".sjv.io/"], a[href*="go.ubigi.com/"]');
     if (a) {
       var partner = a.getAttribute('data-partner') || '';
       if (!partner) try { partner = new URL(a.href).hostname.replace(/^www\./, ''); } catch (err) {}
@@ -201,8 +201,8 @@ window.gySaveTrip = function (box, dep) {
         if (/(^|\.)(tpx\.lu|tp\.st|tp\.media)$/.test(u.hostname) && !u.searchParams.has('sub_id')) {
           u.searchParams.set('sub_id', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_'));
           a.href = u.toString();
-        } else if (/(^|\.)sjv\.io$/.test(u.hostname) && !u.searchParams.has('subId1')) {
-          /* Impact (Holafly) reports subId1-3; it wants letters and digits only */
+        } else if (/(^|\.)sjv\.io$|^go\.ubigi\.com$/.test(u.hostname) && !u.searchParams.has('subId1')) {
+          /* Impact (Holafly, Ubigi) reports subId1-3; it wants letters and digits only */
           u.searchParams.set('subId1', page.replace(/[^A-Za-z0-9]+/g, ''));
           u.searchParams.set('subId2', placement);
           a.href = u.toString();
@@ -280,6 +280,9 @@ window.gySaveTrip = function (box, dep) {
        (add_aeo.PICKERS, ops/add_finder.py, and the city list's "our area guide" links) */
     var pk = e.target.closest('.gy-picker a, .gy-cityfind a, .gy-city-rates-list a[href$=".html"]');
     if (pk && window.gtag) gtag('event', 'picker_click', { page: location.pathname, target: pk.getAttribute('href') });
+    /* an information page sending its reader to a booking guide (ops/add_bridge.py, 2026-12-16) */
+    var br = e.target.closest('.gy-bridge a');
+    if (br && window.gtag) gtag('event', 'bridge_click', { page: location.pathname, target: br.getAttribute('href') });
     /* since 2026-11-19 a hotel's name opens its checked Booking.com page (affiliate_click,
        placement 'hotelname'); "Hotel's own site", or a name with no Booking.com page, still
        opens the hotel's website: counts how much hotel intent leaves that way */
@@ -511,7 +514,7 @@ window.gySaveTrip = function (box, dep) {
    under a time-limited offer's bar, and can be closed for the visit. */
 (function () {
   if (!/esim|pocket-wifi|staying-connected|sim-card|roaming/.test(location.pathname)) return;
-  var BRANDS = { 'airalo.tpx.lu': 'Airalo', 'saily.tpx.lu': 'Saily', 'holafly.sjv.io': 'Holafly' };
+  var BRANDS = { 'airalo.tpx.lu': 'Airalo', 'saily.tpx.lu': 'Saily', 'holafly.sjv.io': 'Holafly', 'go.ubigi.com': 'Ubigi' };
   try { if (sessionStorage.getItem('gy_aff_bar') === '0') return; } catch (e) {}
   var main = document.getElementById('main');
   if (!main) return;

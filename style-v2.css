@@ -6171,3 +6171,14 @@ html[lang="ja"] .gy-masthead-places::before { content: "行き先"; }
    fill the box and sets the box's height once the form has loaded (360px or more); the reserved height lets the
    lazy iframe start loading and keeps the page from jumping. isolation keeps the iframe's z-index under our nav. */
 .gy-bkw-frame { position: relative; isolation: isolate; min-height: 360px; margin-top: 12px; }
+
+/* 25k. Booking bridge on information pages (ops/add_bridge.py, 2026-12-16): readers who landed on an information
+   page opened a booking guide 4 times in 243 views (GA4, 28 days); the homepage's photo cards do far better. So three
+   of the same cards sit under the verdict, to our own guides for the page's place or topic. */
+.gy-bridge { margin: 22px 0 28px; }
+.gy-bridge-h, .article .gy-bridge p.gy-bridge-h, main .gy-bridge p.gy-bridge-h { margin: 0 0 10px; font: 700 1.05rem/1.3 var(--sans); letter-spacing: -.01em; color: var(--ts-ink); }
+.gy-bridge .gy-scroll--grid { gap: 14px; }
+.article .gy-bridge .gy-pcard, .gy-bridge .gy-pcard { color: var(--ts-ink); text-decoration: none; }
+.gy-bridge .gy-pcard img { margin: 0; border-radius: 0; }
+.gy-bridge .gy-pcard-title { font-size: 1.02rem; }
+@media (max-width: 699px) { .gy-bridge .gy-scroll, .gy-bridge .gy-scroll--grid { grid-auto-columns: 64%; } }
