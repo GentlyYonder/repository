@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for New
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:fad769e67c5b346c@gentlyyonder.com
+DTSTAMP:20261216T105352Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:New Zealand: International Visitor Conservation and Tourism Levy of
+  NZD $100 per eligible person from 1 October 2024.
+DESCRIPTION:Immigration New Zealand says many tourists must pay an Internat
+ ional Visitor Conservation and Tourism Levy of NZD $100.\n\nOfficial sourc
+ e: https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/fe
+ es-processing-times-and-refunds/paying-the-international-visitor-levy/\nLa
+ st checked: 2026-12-16\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5d3087ab8178bd06@gentlyyonder.com
-DTSTAMP:20261215T194200Z
+DTSTAMP:20261216T105352Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:Rotorua: Baybus adult fare within Rotorua rose to $2.60 with a Bee 
@@ -24,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bb5e1e2492a7d98@gentlyyonder.com
-DTSTAMP:20261215T194200Z
+DTSTAMP:20261216T105352Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Christchurch: Metro says Greater Christchurch bus and ferry fares c

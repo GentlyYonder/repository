@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b76ea2b65909712a@gentlyyonder.com
-DTSTAMP:20261215T194200Z
+DTSTAMP:20261216T105352Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Masai Mara: Non-resident adult daily fee is USD 100 in the low seas
@@ -24,6 +24,21 @@ DESCRIPTION:Narok County Government's 2025/26 Masai Mara National Reserve p
  e: https://narok.go.ke/wp-content/uploads/2026/06/FS-25-26-MM-NC-FT-Final-
  SQ.pdf\nLast checked: 2026-12-12\nConfirm with the source before you trave
  l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52c7d94e89d90f4c@gentlyyonder.com
+DTSTAMP:20261216T105352Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Kenya: Most visitors staying under 12 months must hold Kenyan gover
+ nment-provided travel health insurance.
+DESCRIPTION:FCDO: from 5 October 2026 most visitors staying under 12 months
+  must hold Kenyan government-provided travel health insurance\; valid 90 d
+ ays\; foreign policies not accepted instead.\n\nOfficial source: https://w
+ ww.gov.uk/foreign-travel-advice/kenya/entry-requirements\nLast checked: 20
+ 26-12-16\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

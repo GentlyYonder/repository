@@ -8,4 +8,19 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Ecua
  dor that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fdab34a00812a4ed@gentlyyonder.com
+DTSTAMP:20261216T105352Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Ecuador: Ecuador declared a 90-day national emergency effective 13 
+ December due to El Niño\; heavy rain may disrupt flights and services in 
+ coastal provinces and the Galápagos Islands.
+DESCRIPTION:The FCDO page reports a 90-day national emergency effective fro
+ m 13 December due to El Niño\, with Galápagos named for weather disrupti
+ on.\n\nOfficial source: https://www.gov.uk/foreign-travel-advice/ecuador\n
+ Last checked: 2026-12-16\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
