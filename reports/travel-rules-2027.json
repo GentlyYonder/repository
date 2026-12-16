@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-15).",
- "count": 126,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-16).",
+ "count": 127,
  "changes": [
   {
    "date": "2027-01-01",
@@ -564,6 +564,20 @@
    "source_kind": "news",
    "checked": "2026-12-10",
    "fact": "pe.machu-picchu.fare-2027-mountain"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Inca Trail, Peru",
+   "kind": "Permit sales",
+   "status": "scheduled",
+   "change": "Continuous Inca Trail and Machu Picchu ticket sales up to 365 days ahead start 1 January 2027.",
+   "claim": "The Ministry of Culture began selling 2027 Inca Trail dates on 15 December 2026, in stages to 24 December, with continuous sales up to 365 days ahead from 1 January 2027.",
+   "source": "https://www.gob.pe/institucion/cultura/noticias/1485799-desde-el-15-de-diciembre-se-inicia-la-venta-de-boletos-de-ingreso-a-machupicchu-y-camino-inka-para-el-2027-segun-cronograma",
+   "source_kind": "official",
+   "checked": "2026-12-16",
+   "fact": "pe.incatrail.sales-2027"
   },
   {
    "date": "2027-01-01",
