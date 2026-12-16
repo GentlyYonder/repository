@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-16",
+ "version": "2026-12-17",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 1282,
+ "count": 1284,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -6150,6 +6150,34 @@
    "slot": "",
    "checked": "2026-12-16",
    "link": "https://viator.tpx.lu/uG35EB4G"
+  },
+  {
+   "attraction": "Kyoto Cherry Blossom Tour",
+   "city": "Osaka & Kyoto",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-kyoto-cherry-blossom-tour.html",
+   "product": "Small-group guided blossom walk, about 4 hours",
+   "seller": "Viator",
+   "price": "$94.76",
+   "currency": "USD",
+   "amount": 94.76,
+   "visit_date": "2027-04-02",
+   "slot": "",
+   "checked": "2026-12-17",
+   "link": "https://viator.tpx.lu/uyS57uC1"
+  },
+  {
+   "attraction": "Kyoto Cherry Blossom Tour",
+   "city": "Osaka & Kyoto",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-kyoto-cherry-blossom-tour.html",
+   "product": "Private car and driver-guide, 10 hours",
+   "seller": "GetYourGuide",
+   "price": "$880.66",
+   "currency": "USD",
+   "amount": 880.66,
+   "visit_date": "2027-04-02",
+   "slot": "",
+   "checked": "2026-12-17",
+   "link": "https://getyourguide.tpx.lu/JUVYSLmr"
   },
   {
    "attraction": "Kyoto Day Tour from Osaka",
