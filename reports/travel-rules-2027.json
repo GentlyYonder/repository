@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-16).",
- "count": 127,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-17).",
+ "count": 129,
  "changes": [
   {
    "date": "2027-01-01",
@@ -1350,6 +1350,20 @@
    "fact": "ca.on.niagara-falls.mat"
   },
   {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "France",
+   "place": "Giverny",
+   "kind": "Entry",
+   "status": "scheduled",
+   "change": "Claude Monet's house and gardens open for the 2027 season on 1 April (to 1 November), 10:00 to 18:00.",
+   "claim": "The Fondation Claude Monet's house and gardens are open every day from 1 April to 1 November 2027, 10:00 to 18:00, last admission 17:30.",
+   "source": "https://claudemonetgiverny.fr/en/useful-information/",
+   "source_kind": "official",
+   "checked": "2026-12-17",
+   "fact": "fr.giverny.fondation-season-2027"
+  },
+  {
    "date": "2027-04-02",
    "when": null,
    "country": "United States",
@@ -1782,6 +1796,20 @@
    "source_kind": "operator",
    "checked": "2026-12-15",
    "fact": "us.fl.flibs.2027-dates"
+  },
+  {
+   "date": "2027-12-31",
+   "when": null,
+   "country": "South Korea",
+   "place": "South Korea",
+   "kind": "Entry requirement",
+   "status": "in-force",
+   "change": "British nationals travelling visa-free are temporarily exempt from K-ETA until 31 December 2027, per UK FCDO.",
+   "claim": "The UK government says British nationals travelling visa-free to South Korea are temporarily exempt from requiring a K-ETA until 31 December 2027.",
+   "source": "https://www.gov.uk/foreign-travel-advice/south-korea/entry-requirements",
+   "source_kind": "official",
+   "checked": "2026-12-17",
+   "fact": "kr.entry.keta-uk"
   }
  ]
 }
