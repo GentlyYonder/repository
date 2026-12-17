@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-17).",
- "count": 132,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-18).",
+ "count": 133,
  "changes": [
   {
    "date": "2027-01-01",
@@ -1250,6 +1250,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "jp.yamagata.accommodation-tax"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Fuji Motosuko Resort",
+   "kind": "Entry",
+   "status": "planned",
+   "change": "2027 festival dates and fees not yet published; 2026 run was 11 April to 24 May with adult entry 1,000-1,300 yen.",
+   "claim": "Fuji Motosuko Resort lists the 2026 Fuji Shibazakura Festival as 11 April to 24 May, 8:00-16:00, adults 1,000-1,300 yen, children 500-700 yen, fee subject to change; 2027 dates not shown on 2026-12-18.",
+   "source": "https://www.fujimotosuko-resort.jp/en/",
+   "source_kind": "official",
+   "checked": "2026-12-18",
+   "fact": "jp.shibazakura.festival-2026"
   },
   {
    "date": "2027-04-01",

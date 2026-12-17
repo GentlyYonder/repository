@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-17",
+ "version": "2026-12-18",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 1595,
+ "count": 1597,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -314,7 +314,7 @@
    "link": "https://kkday.tpx.lu/6xLwDIXo"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Iquitos",
@@ -328,7 +328,7 @@
    "link": "https://getyourguide.tpx.lu/skUWWeql"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Iquitos",
@@ -342,7 +342,7 @@
    "link": "https://getyourguide.tpx.lu/4kAiEo4w"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Iquitos",
@@ -356,7 +356,7 @@
    "link": "https://getyourguide.tpx.lu/2nmJ2ZVP"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Iquitos",
@@ -370,7 +370,7 @@
    "link": "https://viator.tpx.lu/PjgU7XFJ"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Puerto Maldonado",
@@ -384,7 +384,7 @@
    "link": "https://getyourguide.tpx.lu/j3WvbQoy"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Puerto Maldonado",
@@ -398,7 +398,7 @@
    "link": "https://getyourguide.tpx.lu/RmeTiYIS"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Puerto Maldonado",
@@ -412,7 +412,7 @@
    "link": "https://getyourguide.tpx.lu/GAetROTX"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Puerto Maldonado",
@@ -426,7 +426,7 @@
    "link": "https://viator.tpx.lu/z2rh3je7"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Manaus",
@@ -440,7 +440,7 @@
    "link": "https://getyourguide.tpx.lu/lO2BxRoU"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Manaus",
@@ -454,7 +454,7 @@
    "link": "https://getyourguide.tpx.lu/0aeFUZsI"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Manaus",
@@ -468,7 +468,7 @@
    "link": "https://getyourguide.tpx.lu/nrsbhoST"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Manaus",
@@ -482,7 +482,7 @@
    "link": "https://viator.tpx.lu/p4qVZKTq"
   },
   {
-   "attraction": "Amazon Jungle Lodge Tour",
+   "attraction": "Amazon Jungle Tour",
    "city": "",
    "guide": "https://gentlyyonder.com/articles/where-to-book-amazon-jungle-tour.html",
    "product": "Manaus",
@@ -4106,6 +4106,34 @@
    "slot": "",
    "checked": "2026-12-03",
    "link": "https://viator.tpx.lu/CDe7QFsY"
+  },
+  {
+   "attraction": "Fuji Shibazakura Festival Tour from Tokyo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-fuji-shibazakura-tour.html",
+   "product": "Shared coach, Tokyo, festival plus Lake Kawaguchiko stops",
+   "seller": "Viator",
+   "price": "$55",
+   "currency": "USD",
+   "amount": 55.0,
+   "visit_date": "2027-04-25",
+   "slot": "",
+   "checked": "2026-12-18",
+   "link": "https://viator.tpx.lu/wUvjw1EF"
+  },
+  {
+   "attraction": "Fuji Shibazakura Festival Tour from Tokyo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-fuji-shibazakura-tour.html",
+   "product": "Private van, festival entry included",
+   "seller": "GetYourGuide",
+   "price": "€571.66",
+   "currency": "EUR",
+   "amount": 571.66,
+   "visit_date": "2027-04-25",
+   "slot": "",
+   "checked": "2026-12-18",
+   "link": "https://getyourguide.tpx.lu/DVFKaUU4"
   },
   {
    "attraction": "Galápagos Tour",
