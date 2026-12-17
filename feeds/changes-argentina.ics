@@ -8,4 +8,35 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Arge
  ntina that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0819bc68eb7f422c@gentlyyonder.com
+DTSTAMP:20261217T044852Z
+DTSTART;VALUE=DATE:20250529
+DTEND;VALUE=DATE:20250530
+SUMMARY:Argentina: Law requires entrants to declare they hold health insura
+ nce\; enforceable only once implementation is regulated (art. 123 bis).
+DESCRIPTION:Decree 366/2025 (Boletin Oficial\, 29 May 2025) replaced articl
+ e 34 of Argentina's Migration Law to require entrants to declare they hold
+  health insurance.\n\nOfficial source: https://www.argentina.gob.ar/normat
+ iva/nacional/decreto-366-2025-413297/texto\nLast checked: 2026-12-17\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f5600e6dda7ebc@gentlyyonder.com
+DTSTAMP:20261217T044852Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:Argentina: National-state hospitals ask foreign non-residents for i
+ nsurance or prior payment for non-emergency care.
+DESCRIPTION:Resolution 1066/2026 (published 11 August 2026) sets a procedur
+ e for foreigners without permanent residence at establishments run by the 
+ national state: valid insurance or prior payment for non-emergency care.\n
+ \nOfficial source: https://www.argentina.gob.ar/normativa/nacional/norma-4
+ 28778/texto\nLast checked: 2026-12-17\nConfirm with the source before you 
+ travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-17).",
- "count": 129,
+ "count": 132,
  "changes": [
   {
    "date": "2027-01-01",
@@ -930,6 +930,20 @@
    "fact": "za.sabisabi.sgr-levy"
   },
   {
+   "date": "2027-03-08",
+   "when": null,
+   "country": "Puerto Rico",
+   "place": "El Yunque National Forest",
+   "kind": "Recreation fee",
+   "status": "proposed",
+   "change": "Forest Service proposes a La Mina special recreation permit of $4 per person per day; not before six months after the 8 Sep 2026 notice, and not adopted.",
+   "claim": "USDA Forest Service Federal Register notice (published 8 Sep 2026) proposes a La Mina special recreation permit of $4 per person per day or $10 per person for 3 days; if approved, no earlier than six months after publication.",
+   "source": "https://www.federalregister.gov/d/2026-18240",
+   "source_kind": "official",
+   "checked": "2026-12-17",
+   "fact": "pr.elyunque.proposed-fees-2026"
+  },
+  {
    "date": "2027-03-16",
    "when": null,
    "country": "India",
@@ -1306,6 +1320,34 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "gb.cardiff.visitor-levy-rate"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Australia",
+   "place": "Great Barrier Reef",
+   "kind": "Marine park charge",
+   "status": "scheduled",
+   "change": "Full-day Environmental Management Charge rises from A$8.50 to A$9.00 per person per day.",
+   "claim": "From 1 April 2027 the Environmental Management Charge for full-day passengers rises by A$0.50 to A$9.00.",
+   "source": "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+   "source_kind": "official",
+   "checked": "2026-12-17",
+   "fact": "au.gbr.emc.fullday-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Australia",
+   "place": "Great Barrier Reef",
+   "kind": "Marine park charge",
+   "status": "scheduled",
+   "change": "Part-day Environmental Management Charge rises from A$4.25 to A$4.50 per person.",
+   "claim": "From 1 April 2027 the part-day Environmental Management Charge rises by A$0.25 to A$4.50.",
+   "source": "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+   "source_kind": "official",
+   "checked": "2026-12-17",
+   "fact": "au.gbr.emc.partday-2027"
   },
   {
    "date": "2027-04-01",

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cd91342b69e4840d@gentlyyonder.com
-DTSTAMP:20261216T105352Z
+DTSTAMP:20261217T044852Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:South Korea: K-ETA exemption for currently exempt countries extende
@@ -21,6 +21,21 @@ DESCRIPTION:Korea's Ministry of Justice has extended the temporary K-ETA ex
  pply for K-ETA voluntarily and the application fee is then charged.\n\nOff
  icial source: https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822\n
  Last checked: 2026-12-03\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea31b953bc14fd90@gentlyyonder.com
+DTSTAMP:20261217T044852Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:South Korea: British nationals travelling visa-free are temporarily
+  exempt from K-ETA until 31 December 2027\, per UK FCDO.
+DESCRIPTION:The UK government says British nationals travelling visa-free t
+ o South Korea are temporarily exempt from requiring a K-ETA until 31 Decem
+ ber 2027.\n\nOfficial source: https://www.gov.uk/foreign-travel-advice/sou
+ th-korea/entry-requirements\nLast checked: 2026-12-17\nConfirm with the so
+ urce before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

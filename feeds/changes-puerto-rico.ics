@@ -8,4 +8,21 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Puer
  to Rico that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2db5877fedfb4650@gentlyyonder.com
+DTSTAMP:20261217T044852Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:El Yunque National Forest: Forest Service proposes a La Mina specia
+ l recreation permit of $4 per person per day\; not before six months after
+  the 8 Sep 2026 notice\, and not adopted.
+DESCRIPTION:USDA Forest Service Federal Register notice (published 8 Sep 20
+ 26) proposes a La Mina special recreation permit of $4 per person per day 
+ or $10 per person for 3 days\; if approved\, no earlier than six months af
+ ter publication.\n\nOfficial source: https://www.federalregister.gov/d/202
+ 6-18240\nLast checked: 2026-12-17\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

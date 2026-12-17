@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d8f354f46d9a8a1f@gentlyyonder.com
-DTSTAMP:20261216T105352Z
+DTSTAMP:20261217T044852Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:China: Visa-free entry for 49 countries' passport holders extended 
@@ -25,6 +25,21 @@ DESCRIPTION:China's Ministry of Foreign Affairs announced on 1 December 202
  Official source: https://toronto.china-consulate.gov.cn/eng/zytzxx/202612/
  t20261202_12071291.htm\nLast checked: 2026-12-04\nConfirm with the source 
  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e182e6e24cf92fec@gentlyyonder.com
+DTSTAMP:20261217T044852Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:China: UK citizens can enter China visa free for up to 30 days unti
+ l 31 December 2028\, per FCDO
+DESCRIPTION:British citizens can enter China visa free for up to 30 days un
+ til 31 December 2028 for business\, tourism\, family or friend visits or t
+ ransit (FCDO summary).\n\nOfficial source: https://www.gov.uk/foreign-trav
+ el-advice/china/entry-requirements\nLast checked: 2026-12-17\nConfirm with
+  the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
