@@ -1417,11 +1417,11 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   fetch('https://gy-notify.gentlyyonder.workers.dev/v1/proof?p=' + encodeURIComponent(p))
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
-      if (!d || !(d.n >= 10) || v.querySelector('.gy-proof')) return;
+      if (!d || !(d.n >= 10) || v.querySelector('.gy-proof-readers')) return;
       var ja = /^ja/.test(document.documentElement.lang || '');
       var n = Number(d.n).toLocaleString(ja ? 'ja-JP' : 'en-GB');
       var el = document.createElement('p');
-      el.className = 'gy-proof';
+      el.className = 'gy-proof gy-proof-readers';
       el.innerHTML = '<span class="gy-proof-dot" aria-hidden="true"></span><span>' + (ja
         ? '過去' + (d.days || 30) + '日間で<strong>' + n + '人</strong>の読者が、このガイドから料金を確認しました'
         : '<strong>' + n + ' readers</strong> checked prices from this guide in the last ' + (d.days || 30) + ' days') + '</span>';
