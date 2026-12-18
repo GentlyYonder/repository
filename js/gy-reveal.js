@@ -1404,3 +1404,30 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     }, 0);
   });
 })();
+
+/* True reader counts under the verdict button (operator 2026-12-18: social proof that is true, in colour).
+   How many readers went on to a partner from this guide in the last 30 days, counted by our own analytics
+   (ops/reader_proof.py, daily, to the notify worker). Shown from 10 readers up. Never a live viewer count,
+   a stock count or another site's booking numbers. */
+(function () {
+  var v = document.querySelector('.article .gy-verdict');
+  if (!v || !window.fetch) return;
+  var p = location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
+  if (!/^\/(ja\/)?articles\/[a-z0-9-]+$/.test(p)) return;
+  fetch('https://gy-notify.gentlyyonder.workers.dev/v1/proof?p=' + encodeURIComponent(p))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !(d.n >= 10) || v.querySelector('.gy-proof')) return;
+      var ja = /^ja/.test(document.documentElement.lang || '');
+      var n = Number(d.n).toLocaleString(ja ? 'ja-JP' : 'en-GB');
+      var el = document.createElement('p');
+      el.className = 'gy-proof';
+      el.innerHTML = '<span class="gy-proof-dot" aria-hidden="true"></span><span>' + (ja
+        ? '過去' + (d.days || 30) + '日間で<strong>' + n + '人</strong>の読者が、このガイドから料金を確認しました'
+        : '<strong>' + n + ' readers</strong> checked prices from this guide in the last ' + (d.days || 30) + ' days') + '</span>';
+      var cta = v.querySelector('.gy-verdict-cta');
+      if (cta && cta.parentNode) cta.parentNode.insertBefore(el, cta.nextSibling); else v.appendChild(el);
+      if (window.gtag) gtag('event', 'proof_shown', { page: location.pathname, n: d.n });
+    })
+    .catch(function () {});
+})();
