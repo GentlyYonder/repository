@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-18).",
- "count": 133,
+ "count": 134,
  "changes": [
   {
    "date": "2027-01-01",
@@ -1390,6 +1390,20 @@
    "source_kind": "official",
    "checked": "2026-12-09",
    "fact": "es.barcelona.marathon-surcharge-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Spain",
+   "place": "Salou and Vila-seca, Catalonia",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Catalonia's tourist stay tax outside Barcelona rises from €1.80 to €2.40 per person per night at 4-star hotels on 1 April 2027.",
+   "claim": "Catalonia's tourist stay tax outside Barcelona: €4.50 (5-star) and €1.80 (4-star) per person per night from 1 April 2026 to 31 March 2027; €6.00 and €2.40 from 1 April 2027; max 7 stays per person; aged 16 or under exempt.",
+   "source": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/tributospropios/normativa/2026/impuesto-estancias-en-establecimientos-turisticos-cataluna-nuevo-formato-2026-14-7.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-18",
+   "fact": "es.catalonia.tourist-tax-2026"
   },
   {
    "date": "2027-04-01",
