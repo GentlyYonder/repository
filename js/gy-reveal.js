@@ -1075,6 +1075,11 @@ window.gySaveTrip = function (box, dep) {
   });
 })();
 /* Offline reading (PWA, 2026-12-01): register the service worker once the page has loaded. */
+/* Push reminders (2026-12-18, services/gy-notify): js/gy-push.js loads only on pages with a trip box or a
+   rule-change box, and asks for notification permission only when the reader presses its button. */
+if (document.querySelector('.gy-trip, [data-gy-push]')) {
+  var gyPushJs = document.createElement('script'); gyPushJs.src = '/js/gy-push.js'; gyPushJs.defer = true; document.head.appendChild(gyPushJs);
+}
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
 }
