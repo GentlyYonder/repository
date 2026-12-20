@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:dd604f155612e59b@gentlyyonder.com
-DTSTAMP:20261220T134824Z
+DTSTAMP:20261220T151853Z
 DTSTART;VALUE=DATE:20240701
 DTEND;VALUE=DATE:20240702
 SUMMARY:Cologne: Business stays taxed by the Kulturförderabgabe since 1 Ju
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b38e2539a8222f4d@gentlyyonder.com
-DTSTAMP:20261220T134824Z
+DTSTAMP:20261220T151853Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hannover: Beherbergungsteuer rates raised to a 3 euro tier from 25 
@@ -40,8 +40,55 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:983d9ce5d6f2786f@gentlyyonder.com
+DTSTAMP:20261220T151853Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Stuttgart: Stuttgart charges an overnight tax of €3 per person pe
+ r night.
+DESCRIPTION:Stuttgart charges an overnight tax of 3 euros per person per ni
+ ght from 1 July 2026\, for tourist and business stays.\n\nOfficial source:
+  https://www.stuttgart.de/rathaus/finanzen/steuern-und-abgaben/uebernachtu
+ ngssteuer\nLast checked: 2026-12-20\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12a672f6a68a69e7@gentlyyonder.com
+DTSTAMP:20261220T151853Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Kiel: Kiel charges 5 per cent of the net room price on overnight st
+ ays.
+DESCRIPTION:Kiel's accommodation tax took effect on 1 October 2026: 5 per c
+ ent of the net room price\; the hotel operator is the taxpayer.\n\nOfficia
+ l source: https://kiel.de/de/politik_verwaltung/service/uebernachtungssteu
+ er.php\nLast checked: 2026-12-20\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3bb86826ab9f11f@gentlyyonder.com
+DTSTAMP:20261220T151853Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Kiel: Kiel exempts bookings made before 1 October 2026 for travel u
+ p to 30 June 2027.
+DESCRIPTION:Kiel exempts bookings made before 1 October 2026 for travel up 
+ to 30 June 2027\; children are taxed\; operators may deduct flat meal amou
+ nts of €10 (breakfast) and €20 each (lunch\, dinner) per guest per day
+ \; parking and paid wifi are not part of the taxable price\; no tax is due
+  on cancellation fees.\n\nOfficial source: https://kiel.de/de/politik_verw
+ altung/service/uebernachtungssteuer.php\nLast checked: 2026-12-20\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d8db5495c5fc5532@gentlyyonder.com
-DTSTAMP:20261220T134824Z
+DTSTAMP:20261220T151853Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Heidelberg: The Heidelberg Castle palace ticket rises from EUR 11 t
@@ -56,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de2f745867bdd7ae@gentlyyonder.com
-DTSTAMP:20261220T134824Z
+DTSTAMP:20261220T151853Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Kassel: 15% Deutsche Bahn discount on long-distance journeys to Kas
