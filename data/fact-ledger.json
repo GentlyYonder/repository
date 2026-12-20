@@ -3,7 +3,7 @@
  "version": "2026-12-21",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 37441,
+ "count": 37448,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -179463,6 +179463,146 @@
    "note": "fix81: PDF read with markitdown; replaces 'Only a small minority identify exclusively with one religion', which the survey does not say (36% named one religion)",
    "pages": [
     "https://gentlyyonder.com/countries/japan/index.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.gyg-t329176",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide t329176 (MagicalTrip), 27 Mar 2027, USD 49.46 one adult, 10:00/11:00; private USD 216.38; free cancellation up to 24 h; pay later; 4.7 from 296 reviews; no vegan/gluten-free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/osaka-l1204/osaka-kuromon-market-food-walking-tour-6-stops-6-tastes-t329176/",
+     "title": "GetYourGuide: Osaka: Kuromon Market Food Walking Tour (6 stops, 6 tastes)",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.gyg-t329176-late",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide t329176: late arrivals cannot join, reschedule or receive a refund.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/osaka-l1204/osaka-kuromon-market-food-walking-tour-6-stops-6-tastes-t329176/",
+     "title": "GetYourGuide: Osaka: Kuromon Market Food Walking Tour (6 stops, 6 tastes)",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.viator-63670P11",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Viator 63670P11 (MagicalTrip), 27 Mar 2027: USD 50.56 group, 10:00/11:00, free cancellation before 10:00 on 26 Mar, reserve-now-pay-later until 25 Mar, private USD 227.52; 4.9 from 694 reviews (Viator & Tripadvisor); not wheelchair accessible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Osaka/Kuromon-Market-Food-Walking-Tour-in-Osaka/d333-63670P11",
+     "title": "Viator: Kuromon Market Food Walking Tour in Osaka (6 stops, 6 tastes)",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.gyg-t933977",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide t933977 (TripGuru Japan), 27 Mar 2027: small group USD 35.50 (struck USD 50.71), 11:00, free cancellation until 26 Mar, private USD 225.74; 4.7 from 7 reviews; includes wagyu, mochi, seafood cracker, takoyaki, gyoza, one matcha latte or equivalent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/osaka-l1204/osaka-kuromon-market-and-sennichimae-2-hour-food-tour-t933977/",
+     "title": "GetYourGuide: Osaka: Wagyu & Street Food Tour at Dotonbori, Kuromon, & more",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.tiqets-p1122050",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Tiqets p1122050 (TripGuru): from USD 45, 11:00, 2 h, max group 9, free cancel until 24 h; arrive 10 min early, guide waits max 10 min; March 2027 calendar showed no price on Saturdays incl. 27 Mar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/osaka-attractions-c28/tickets-for-kuromon-market-sennichimae-dotonbori-guided-food-tour-p1122050/",
+     "title": "Tiqets: Kuromon Market, Sennichimae & Dotonbori: Guided Food Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.kkday-117254",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday 117254 Osaka Market Food Tour: EUR 133.31 from-price, 3 h, 5 food stops, 1 drink; completed order cannot be cancelled; date calendar ended late Jan 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/117254",
+     "title": "KKday: Osaka Market Food Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.osaka.foodtour.kkday-266918",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday 266918 1-hour Kuromon food tour showed SOLD OUT on 21 Dec 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/266918",
+     "title": "KKday: Osaka: Food Tour at the Kuromon Market in 1 Hour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html"
    ]
   },
   {

@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-20",
+ "version": "2026-12-21",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 1817,
+ "count": 1822,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -13556,6 +13556,76 @@
    "slot": "",
    "checked": "2026-12-10",
    "link": "https://viator.tpx.lu/BuEpaIop"
+  },
+  {
+   "attraction": "Osaka Food Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html",
+   "product": "Small-group Kuromon Market food walk (MagicalTrip, 2 hours)",
+   "seller": "GetYourGuide",
+   "price": "$49.46",
+   "currency": "USD",
+   "amount": 49.46,
+   "visit_date": "2027-03-27",
+   "slot": "",
+   "checked": "2026-12-21",
+   "link": "https://getyourguide.tpx.lu/WhRaNSLh"
+  },
+  {
+   "attraction": "Osaka Food Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html",
+   "product": "Small-group Kuromon Market food walk (MagicalTrip, 2 hours)",
+   "seller": "Viator",
+   "price": "$50.56",
+   "currency": "USD",
+   "amount": 50.56,
+   "visit_date": "2027-03-27",
+   "slot": "",
+   "checked": "2026-12-21",
+   "link": "https://viator.tpx.lu/ussG2F2I"
+  },
+  {
+   "attraction": "Osaka Food Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html",
+   "product": "Kuromon, Sennichimae and Dotonbori wagyu tour (TripGuru, 2 hours)",
+   "seller": "GetYourGuide",
+   "price": "$35.50",
+   "currency": "USD",
+   "amount": 35.5,
+   "visit_date": "2027-03-27",
+   "slot": "",
+   "checked": "2026-12-21",
+   "link": "https://getyourguide.tpx.lu/f5oYB6SW"
+  },
+  {
+   "attraction": "Osaka Food Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html",
+   "product": "Private tour (MagicalTrip)",
+   "seller": "GetYourGuide",
+   "price": "$216.38",
+   "currency": "USD",
+   "amount": 216.38,
+   "visit_date": "2027-03-27",
+   "slot": "",
+   "checked": "2026-12-21",
+   "link": "https://getyourguide.tpx.lu/WhRaNSLh"
+  },
+  {
+   "attraction": "Osaka Food Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-osaka-food-tour.html",
+   "product": "Private tour (MagicalTrip)",
+   "seller": "Viator",
+   "price": "$227.52",
+   "currency": "USD",
+   "amount": 227.52,
+   "visit_date": "2027-03-27",
+   "slot": "",
+   "checked": "2026-12-21",
+   "link": "https://viator.tpx.lu/ussG2F2I"
   },
   {
    "attraction": "Otaru Day Trip from Sapporo",
