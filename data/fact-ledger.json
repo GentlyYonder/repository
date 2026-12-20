@@ -3,7 +3,7 @@
  "version": "2026-12-20",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 36824,
+ "count": 36905,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -10419,6 +10419,106 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-great-barrier-reef-liveaboard.html"
+   ]
+  },
+  {
+   "id": "au.population.erp-jun-2024-2026-12-20",
+   "place": "Australia",
+   "topic": "stat",
+   "claim": "The ABS estimated Australia's resident population at 27,204,809 on 30 June 2024.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/jun-2024",
+     "title": "ABS: National, state and territory population, June 2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces 'approximately 26 million (2024)'",
+   "pages": [
+    "https://gentlyyonder.com/countries/australia/index.html"
+   ]
+  },
+  {
+   "id": "au.population.density-jun-2024-2026-12-20",
+   "place": "Australia",
+   "topic": "stat",
+   "claim": "The ABS gives Australia's population density at June 2024 as 3.5 people per square kilometre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.abs.gov.au/statistics/people/population/regional-population/2023-24",
+     "title": "ABS: Regional population, 2023-24",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces 'roughly 3.4 people per km²'",
+   "pages": [
+    "https://gentlyyonder.com/countries/australia/index.html"
+   ]
+  },
+  {
+   "id": "au.gbr.aims-ltmp-2025-2026-12-20",
+   "place": "Australia",
+   "topic": "stat",
+   "claim": "AIMS's Long-Term Monitoring Program (report of 6 August 2025) recorded the largest annual declines in hard coral cover on record for the Northern and Southern Great Barrier Reef after the 2024 mass bleaching, Australia's fifth in eight years.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://gcrmn.net/2025/08/06/gbr-monitoring-2024/",
+     "title": "GCRMN: Substantial impacts from 2024 mass coral bleaching and cyclones reduce regional coral cover (summary of AIMS LTMP 2025, doi 10.25845/CS9T-0K11)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: aims.gov.au did not answer curl (timeout); GCRMN page reproduces the AIMS LTMP 2025 summary. Replaces 'half of coral cover lost since 1995' (not an AIMS LTMP finding)",
+   "pages": [
+    "https://gentlyyonder.com/countries/australia/index.html"
+   ]
+  },
+  {
+   "id": "au.compulsory-voting.idea-2026-12-20",
+   "place": "Australia",
+   "topic": "history",
+   "claim": "International IDEA names Belgium (1892), Argentina (1914) and Australia (1924) among the first countries to introduce compulsory voting.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.idea.int/data-tools/data/voter-turnout-database/compulsory-voting",
+     "title": "International IDEA: Compulsory Voting",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces 'one of approximately twenty countries with mandatory voting'; IDEA says an exact count is 'quite arbitrary'",
+   "pages": [
+    "https://gentlyyonder.com/countries/australia/index.html"
+   ]
+  },
+  {
+   "id": "au.kakadu.rock-art-age-2026-12-20",
+   "place": "Australia",
+   "topic": "history",
+   "claim": "Parks Australia says some rock paintings in Kakadu National Park are up to 20,000 years old.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parksaustralia.gov.au/kakadu/do/rock-art",
+     "title": "Parks Australia: Kakadu rock art",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces 'dates back at least 20,000 years' (the source says 'up to')",
+   "pages": [
+    "https://gentlyyonder.com/countries/australia/index.html"
    ]
   },
   {
@@ -41415,6 +41515,66 @@
    ]
   },
   {
+   "id": "cn.shanghai-disney.viator-1day-2027-04-10",
+   "place": "China",
+   "topic": "price",
+   "claim": "Viator, Sat 10 Apr 2027, read 20 Dec 2026: Shanghai Disneyland Park 1-Day, 1 adult US$139.00, free cancellation before 8:30 AM on Apr 9, 2027 (local time).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Shanghai/Shanghai-Disneyland-Park-Entry-Ticket/d325-5665875P26",
+     "title": "Viator, Shanghai Disneyland Park Entry Ticket With Transfer Options",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
+   ]
+  },
+  {
+   "id": "cn.shanghai-disney.gyg-1day-2027-04-10",
+   "place": "China",
+   "topic": "price",
+   "claim": "GetYourGuide, Sat 10 Apr 2027, read 20 Dec 2026: standard 1-day admission, 1 adult US$168.00, all taxes and fees included, cancel for free until Apr 9, reserve now and pay later.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/shanghai-l178/shanghai-disneyland-entry-ticket-with-optional-fast-pass-t1375521/",
+     "title": "GetYourGuide, Shanghai Disneyland: 1-Day or 2-Day Admission Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
+   ]
+  },
+  {
+   "id": "cn.shanghai-disney.kkday-1day-calendar-2026-12-20",
+   "place": "China",
+   "topic": "price",
+   "claim": "KKday dated 1-Day Ticket, read 20 Dec 2026: April 2027 greyed out, last bookable date seen 18 Jan 2027; no cancellation once the order is complete.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/7076-shanghai-disney-resort-ticket",
+     "title": "KKday, Shanghai Disneyland Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
+   ]
+  },
+  {
    "id": "co.nomad.income",
    "place": "Colombia",
    "topic": "visa-long",
@@ -66283,26 +66443,6 @@
    ]
   },
   {
-   "id": "fr.paris.seine.tiqets.dinner",
-   "place": "France",
-   "topic": "price",
-   "claim": "Tiqets' Bateaux Parisiens dinner cruise: 3-course dinner with drinks (1h15) at $108.63 and 4-course dinner with live music (2h30, from 20:30) at $126.19 for 12 December 2026, with wine or soft drinks, water and coffee included.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.tiqets.com/en/checkout/seine-river-dinner-cruise-by-bateaux-parisiens-g1134410/?selected_date=2026-12-12",
-     "title": "Seine River: Dinner Cruise by Bateaux Parisiens - Tiqets",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
    "id": "fr.paris.seine.gyg.bp",
    "place": "France",
    "topic": "place",
@@ -66323,86 +66463,6 @@
    ]
   },
   {
-   "id": "fr.paris.seine.gyg.bm",
-   "place": "France",
-   "topic": "place",
-   "claim": "GetYourGuide's Bateaux Mouches listing: one hour from the Alma bridge, valid 365 days, free cancellation, $18.65 on 12 December 2026.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/paris-l16/paris-seine-river-sightseeing-cruise-by-bateaux-mouches-t735394/",
-     "title": "Bateaux Mouches Sightseeing Cruise - GetYourGuide",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
-   "id": "fr.paris.seine.gyg.vdpn",
-   "place": "France",
-   "topic": "place",
-   "claim": "GetYourGuide's Vedettes du Pont Neuf listing: one hour from Pont Neuf, live guide in English and French, tours depart approximately every hour; eight departure times for 12 December.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/paris-l16/seine-river-sightseeing-guided-cruise-vedettes-du-pont-neuf-t1349437/",
-     "title": "Vedettes du Pont Neuf - GetYourGuide",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
-   "id": "fr.paris.seine.gyg.dinner",
-   "place": "France",
-   "topic": "price",
-   "claim": "GetYourGuide's Extime Travel dinner cruise: 6:45 pm sailing $95.44 (about 1h15, drinks excluded, coffee or tea after the meal) and 9:15 pm sailing $115.18 (two hours) on 12 December 2026; beef main +EUR 10; boards by the Musee d'Orsay.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/paris-l16/paris-3-course-dinner-cruise-on-the-river-seine-t53306/",
-     "title": "3-Course Gourmet Dinner Cruise - GetYourGuide",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
-   "id": "fr.paris.seine.viator.dinner",
-   "place": "France",
-   "topic": "price",
-   "claim": "Viator's Bateaux Parisiens dinner cruise for 12 December 2026: 8:30 pm Service Etoile $139.37 (check-in 7:45 pm, back at quay 11 pm), Window Service Premier $296.84, Privilege and Premier sold out; free cancellation before 8:30 pm on 11 December; smart casual; arrive 15 minutes early.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.viator.com/tours/Paris/Seine-River-Cruise-Bateaux-Parisiens-Sightseeing-Cruise-with-Dinner-and-Live-Music/d479-5836DINNERCRUISE",
-     "title": "Bateaux Parisiens Seine River Gourmet Dinner & Sightseeing Cruise - Viator",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
    "id": "fr.paris.seine.viator.vdp",
    "place": "France",
    "topic": "place",
@@ -66412,46 +66472,6 @@
     {
      "url": "https://www.viator.com/tours/Paris/Seine-River-Cruise-Sightseeing-with-Optional-Aperitif-or-Snack/d479-5636CRUISE",
      "title": "Seine River Guided Cruise by Vedettes de Paris - Viator",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
-   "id": "fr.paris.seine.kkday.bp",
-   "place": "France",
-   "topic": "place",
-   "claim": "KKday's Bateaux Parisiens listing: free cancellation up to 2 days in advance, no timeslot reservation, audio guide device behind seats inside, roof deck via boat Wi-Fi, $19.75 on 12 December 2026.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.kkday.com/en/product/3323-paris-seine-river-bateaux-parisiens-cruise-france",
-     "title": "Seine River Bateaux Parisiens Cruise - KKday",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-22",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
-   ]
-  },
-  {
-   "id": "fr.paris.seine.kkday.dinner",
-   "place": "France",
-   "topic": "place",
-   "claim": "KKday's Bateaux Parisiens lunch or dinner product: lunch 12:45 pm or dinner 6:15 pm or 8:30 pm, formal dress at night, boarding closes 15 minutes before departure, cancellation up to 2 days; from $85.62 on search results.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.kkday.com/en/product/121735-paris-seine-river-cruise-with-lunch-or-dinner-france",
-     "title": "Bateaux Parisiens Seine River Lunch or Dinner Cruise - KKday",
      "kind": "operator"
     }
    ],
@@ -75805,6 +75825,551 @@
    "note": "refresh79; replaces the Eurail Plus Pass sentence",
    "pages": [
     "https://gentlyyonder.com/articles/europe-rail-pass-worth-it-2026.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-tiqets-1park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets showed £86.04 for an adult 1-day, 1-park ticket on Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/marne-la-vallee-attractions-c702/tickets-for-disneyland-paris-admission-p1111509/",
+     "title": "Disneyland Paris: Admission Ticket (Tiqets)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-tiqets-2park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets showed £115.28 for an adult 1-day, 2-park ticket on Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/marne-la-vallee-attractions-c702/tickets-for-disneyland-paris-admission-p1111509/",
+     "title": "Disneyland Paris: Admission Ticket (Tiqets)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-tiqets-2day-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets showed £201.32 for an adult 2-day, 2-park ticket starting Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/marne-la-vallee-attractions-c702/tickets-for-disneyland-paris-admission-p1111509/",
+     "title": "Disneyland Paris: Admission Ticket (Tiqets)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.cancel-tiqets-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets' two-park ticket for 10 April 2027 said cancel for free until 72 hours before the visit date, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/marne-la-vallee-attractions-c702/tickets-for-disneyland-paris-admission-p1111509/",
+     "title": "Disneyland Paris: Admission Ticket (Tiqets)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-gyg-1park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide showed £86.04 for an adult 1-day, 1-park ticket on Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/paris-l16/disneyland-paris-2-parks-ticket-1-2-3-4-5-day-t395320/",
+     "title": "Disneyland Paris 1-Day Ticket (1 or 2 parks) (GetYourGuide)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-gyg-2park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide showed £115.28 for an adult 1-day, 2-park ticket on Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/paris-l16/disneyland-paris-2-parks-ticket-1-2-3-4-5-day-t395320/",
+     "title": "Disneyland Paris 1-Day Ticket (1 or 2 parks) (GetYourGuide)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-gyg-2day-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide showed £201.32 for an adult 2-day, 2-park ticket starting Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/paris-l16/disneylandr-234-day-ticket-t395319/",
+     "title": "Disneyland Paris 2/3/4-Day Ticket (GetYourGuide)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.cancel-gyg-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide's 1-day options for 10 April 2027 said cancel for free until 7 April, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/paris-l16/disneyland-paris-2-parks-ticket-1-2-3-4-5-day-t395320/",
+     "title": "Disneyland Paris 1-Day Ticket (1 or 2 parks) (GetYourGuide)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-viator-1park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator's main listing showed £91.75 for an adult 1-day, 1-park ticket on Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Paris/Disneyland-Paris-Parks-Admission-Tickets/d479-5307DISNEYMAGIC",
+     "title": "Disneyland Paris Parks Admission Tickets (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-viator-2park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator showed £117.46 for an adult 1-day, 2-park ticket on Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Paris/Disneyland-Paris-Parks-Admission-Tickets/d479-5307DISNEYMAGIC",
+     "title": "Disneyland Paris Parks Admission Tickets (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-viator-2day-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator showed £205.12 for an adult 2-day, 2-park ticket starting Saturday 10 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Paris/Disneyland-Paris-Parks-Admission-Tickets/d479-5307DISNEYMAGIC",
+     "title": "Disneyland Paris Parks Admission Tickets (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.price-viator-sep-1park-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator's separate 1-Day/1-Park listing showed £87.67 for Saturday 10 April 2027, with free cancellation before 7 April 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Marne-la-Vallee/Disneyland-Paris-1-Day-1-Park-Admission-Ticket/d5637-5307DISNEYVIP",
+     "title": "Disneyland Paris 1-Day/1-Park Admission Ticket (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.dlp.cancel-viator-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator's listing for 10 April 2027 said free cancellation before 7 April 2027 (local time), read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Paris/Disneyland-Paris-Parks-Admission-Tickets/d479-5307DISNEYMAGIC",
+     "title": "Disneyland Paris Parks Admission Tickets (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-disneyland-paris-tickets.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.tiqets.bp.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets' Bateaux Parisiens listing showed $19.20 for one adult on Saturday 27 March 2027, with free cancellation until 11:59 pm on Friday 26 March and rescheduling until 11:59 pm the day before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/checkout/tickets-for-sightseeing-cruise-on-the-seine-p973977/booking_details/?selected_date=2027-03-27",
+     "title": "Tiqets: Seine River: Cruise by Bateaux Parisiens (checkout, 27 March 2027)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.tiqets.com/en/things-to-do-in-paris-c66746/tickets-for-sightseeing-cruise-on-the-seine-p973977/?selected_date=2027-03-27",
+     "title": "Tiqets: Seine River: Cruise by Bateaux Parisiens",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.tiqets.bm.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets' Bateaux Mouches listing showed $18.14 for one adult on Saturday 27 March 2027, with free cancellation until 11:59 pm on Friday 26 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/checkout/tickets-for-seine-river-cruise-by-bateaux-mouches-p982823/booking_details/?selected_date=2027-03-27",
+     "title": "Tiqets: Seine River: Cruise by BATEAUX-MOUCHES (checkout, 27 March 2027)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.tiqets.dinner.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Tiqets' Bateaux Parisiens dinner cruises for 27 March 2027: the three-course dinner with drinks (1h15) at $105.62 and the four-course dinner with live music (2h30, from 20:30) from $122.69, with wine or soft drinks, mineral water and coffee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/checkout/seine-river-dinner-cruise-by-bateaux-parisiens-g1134410/?selected_date=2027-03-27",
+     "title": "Tiqets: Seine River: Dinner Cruise by Bateaux Parisiens",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.gyg.bp.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide's Bateaux Parisiens one-hour listing showed $19.20 for one adult on Saturday 27 March 2027, with reserve now and pay later and free cancellation until 26 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/paris-1-hour-seine-cruise-departing-from-the-eiffel-tower-t193940/?adults=1&currency=USD&date_from=2027-03-27",
+     "title": "GetYourGuide: Paris: 1-Hour Seine Cruise from the Eiffel Tower, 360 Views",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.gyg.bp.april-sept-2026-12-20",
+   "place": "France",
+   "topic": "place",
+   "claim": "GetYourGuide's Bateaux Parisiens listing says departures run every 30 minutes between 10:00 and 22:00 from April to September, and every hour between 10:30 and 21:30 from October to March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/paris-1-hour-seine-cruise-departing-from-the-eiffel-tower-t193940/?adults=1&currency=USD",
+     "title": "GetYourGuide: Paris: 1-Hour Seine Cruise from the Eiffel Tower, 360 Views",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.gyg.bm.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide's Bateaux Mouches listing showed $18.14 for one adult on Saturday 27 March 2027: one hour from the Pont de l'Alma, valid 365 days, reserve now and pay later, free cancellation until 26 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/paris-seine-river-sightseeing-cruise-by-bateaux-mouches-t735394/?adults=1&currency=USD&date_from=2027-03-27",
+     "title": "GetYourGuide: Paris: Bateaux Mouches Sightseeing Cruise on the Seine",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.gyg.vdpn.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide's Vedettes du Pont Neuf listing showed $18.14 for one adult on Saturday 27 March 2027 with 16 options, free cancellation until 26 March; the listing says tours depart approximately every hour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/seine-river-sightseeing-guided-cruise-vedettes-du-pont-neuf-t1349437/?adults=1&currency=USD&date_from=2027-03-27",
+     "title": "GetYourGuide: Seine River Sightseeing Guided Cruise by Vedettes du Pont Neuf",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.gyg.dinner.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "GetYourGuide's Extime Travel dinner cruise for 27 March 2027: the 6:45 pm sailing $92.82 (about 1h15, drinks excluded, coffee or tea after the meal) and the 9:15 pm sailing $112.02 (two hours); the beef main costs EUR 10 more; free cancellation until 26 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/paris-l16/paris-3-course-dinner-cruise-on-the-river-seine-t53306/?adults=1&currency=USD&date_from=2027-03-27",
+     "title": "GetYourGuide: Paris: 3-Course Gourmet Dinner Cruise on the Seine River",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.viator.bp.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator's Bateaux Parisiens sightseeing listing showed $19.57 for one traveller on Saturday 27 March 2027, with free cancellation before 26 March and reserve now, pay nothing until 24 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Paris/Bateaux-Parisiens-Seine-River-Sightseeing-Cruise/d479-5756SIGHTSEEING",
+     "title": "Viator: Paris Seine River Sightseeing Cruise with Commentary by Bateaux Parisiens",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.viator.vdp.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator's Vedettes de Paris listing for 27 March 2027: Guided Cruise $22.83, Champagne Cruise $34.79, Gourmand Cruise $29.35; Guided Cruise free cancellation before 10:45 am on 26 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Paris/Seine-River-Cruise-Sightseeing-with-Optional-Aperitif-or-Snack/d479-5636CRUISE",
+     "title": "Viator: Seine River Guided Cruise by Vedettes de Paris",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.viator.dinner.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "Viator's Bateaux Parisiens gourmet dinner cruise for 27 March 2027: 8:30 pm Service Etoile $135.57, Window Service Premier $288.75; Service Privilege free cancellation before 8:30 pm on 26 March; check-in at pontoon 5 or 7, dress code smart casual.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Paris/Seine-River-Cruise-Bateaux-Parisiens-Sightseeing-Cruise-with-Dinner-and-Live-Music/d479-5836DINNERCRUISE",
+     "title": "Viator: Bateaux Parisiens Seine River Gourmet Dinner and Sightseeing Cruise",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.kkday.bp.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "KKday's Bateaux Parisiens listing showed US$19.21 for an adult on Saturday 27 March 2027 (struck through from US$21.35), with instant confirmation and free cancellation up to 2 days in advance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/3323-paris-seine-river-bateaux-parisiens-cruise-france",
+     "title": "KKday: Seine River Bateaux Parisiens Cruise",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.kkday.bm.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "KKday's Bateaux Mouches listing showed US$18.14 for an adult on Saturday 27 March 2027 in its calendar, with free cancellation until 2 days before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/443052",
+     "title": "KKday: Seine River Cruise by Bateaux Mouches",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
+   ]
+  },
+  {
+   "id": "fr.paris.seine.kkday.dinner.price-2026-12-20",
+   "place": "France",
+   "topic": "price",
+   "claim": "KKday's Bateaux Parisiens lunch-or-dinner product for 27 March 2027: lunch cruise US$83.29 and 6:15 pm Service Etoile dinner US$112.75 for an adult; dinner at 6:15 pm or 8:30 pm; boarding gate closes 15 minutes before departure.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/121735-paris-seine-river-cruise-with-lunch-or-dinner-france",
+     "title": "KKday: Bateaux Parisiens Seine River Lunch or Dinner Cruise",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 27 March 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seine-river-cruise.html"
    ]
   },
   {
@@ -93730,6 +94295,46 @@
    ]
   },
   {
+   "id": "hk.disneyland.kkday-dated-2027-01-30-2026-12-20",
+   "place": "Hong Kong",
+   "topic": "price",
+   "claim": "KKday Dated 1-Day Ticket, Sat 30 Jan 2027, read 20 Dec 2026 in HKD: adult HK$779, child/senior HK$587; no cancellation once the order is complete.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en-hk/product/2301-hong-kong-disneyland-ticket",
+     "title": "KKday, Hong Kong Disneyland Admission Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-hong-kong-disneyland-tickets.html"
+   ]
+  },
+  {
+   "id": "hk.disneyland.gyg-dated-2027-01-30-2026-12-20",
+   "place": "Hong Kong",
+   "topic": "price",
+   "claim": "GetYourGuide 1-Day Dated Ticket, Sat 30 Jan 2027, read 20 Dec 2026: US$108.35 one adult, all taxes and fees included, cancel for free until Jan 29, reserve now and pay later, park hours 9:00 AM to 9:00 PM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/hong-kong-l174/hong-kong-disneyland-park-tickets-t194756/",
+     "title": "GetYourGuide, Hong Kong Disneyland Park Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-hong-kong-disneyland-tickets.html"
+   ]
+  },
+  {
    "id": "chains.hilton.third-party-no-points",
    "place": "Hotel chains",
    "topic": "price",
@@ -95056,26 +95661,6 @@
    "pages": []
   },
   {
-   "id": "hu.budapest.cruise.tiqets-1126957",
-   "place": "Hungary",
-   "topic": "price",
-   "claim": "Tiqets p1126957 Legenda evening cruise, 19 Dec 2026 selected, from USD 27.04; free cancellation until 24 hours before; wheelchair accessible.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.tiqets.com/en/things-to-do-in-budapest-c68199/tickets-for-budapest-danube-evening-sightseeing-cruise-audio-guide-1-drink-p1126957/",
-     "title": "Tiqets: Budapest: Danube Evening Sightseeing Cruise + Audio Guide + 1 Drink",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-12-04",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
-   ]
-  },
-  {
    "id": "hu.budapest.cruise.kkday-8964",
    "place": "Hungary",
    "topic": "price",
@@ -95112,46 +95697,6 @@
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
-  },
-  {
-   "id": "hu.budapest.cruise.viator-5808dinner",
-   "place": "Hungary",
-   "topic": "price",
-   "claim": "Viator 5808DINNER folk-show dinner cruise, 19 Dec 2026, A menu USD 78.39 per adult with 10% deal to 15 Dec; 19:00; free cancellation before 19:00 on 18 Dec; not wheelchair accessible; max 120.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.viator.com/tours/Budapest/Budapest-Danube-River-Dinner-Cruise/d499-5808DINNER",
-     "title": "Viator: Budapest Danube Cruise and Dinner Options, Live Music and Dance",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-12-12",
-   "recheck_days": 14,
-   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
-   ]
-  },
-  {
-   "id": "hu.budapest.cruise.tiqets-1132297",
-   "place": "Hungary",
-   "topic": "price",
-   "claim": "Tiqets p1132297 dinner cruise, 19 Dec 2026 selected, from USD 83.29; welcome drink and 4-course dinner; 2h-2h30.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.tiqets.com/en/things-to-do-in-budapest-c68199/tickets-for-budapest-danube-river-dinner-cruise-p1132297/",
-     "title": "Tiqets: Budapest: Danube Dinner Cruise",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-12-04",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
-   ]
   },
   {
    "id": "hu.customs.cash-declaration",
@@ -95622,6 +96167,131 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-hungarian-grand-prix.html"
+   ]
+  },
+  {
+   "id": "hu.budapest.cruise.gyg-105820-2026-12-20",
+   "place": "Hungary",
+   "topic": "price",
+   "claim": "GetYourGuide's Budapest one-hour evening sightseeing cruise showed $26.67 for one adult on Saturday 30 January 2027 at 4:20 PM, with free cancellation until 29 January and reserve now and pay later.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/budapest-l29/budapest-1-hour-evening-sightseeing-cruise-with-drink-t105820/?adults=1&currency=USD&date_from=2027-01-30",
+     "title": "GetYourGuide: Budapest: 1-Hour Evening Sightseeing Cruise with Drink",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 30 January 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
+   ]
+  },
+  {
+   "id": "hu.budapest.cruise.gyg-494832-2026-12-20",
+   "place": "Hungary",
+   "topic": "price",
+   "claim": "GetYourGuide's River Diva dinner cruise showed $105.62 for one adult on Saturday 30 January 2027 at 6:30 PM (2.5 hours), with free cancellation until 29 January and reserve now and pay later.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/budapest-l29/budapestpremium-dinner-cruise-live-music-unlimited-drinks-t494832/?adults=1&currency=USD&date_from=2027-01-30",
+     "title": "GetYourGuide: Budapest: Dinner Cruise with Live Music & Unlimited Drinks",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 30 January 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
+   ]
+  },
+  {
+   "id": "hu.budapest.cruise.viator-35015P1-2026-12-20",
+   "place": "Hungary",
+   "topic": "price",
+   "claim": "Viator's Budapest Danube River Sightseeing Night Cruise with Drink showed $27.18 for one traveller on Saturday 30 January 2027 at 4:20 PM, with free cancellation before 4:20 PM on 29 January and reserve now, pay nothing until 28 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Budapest/Legenda-Danube-Legend-Cruise-Budapest/d499-35015P1",
+     "title": "Viator: Budapest Danube River Sightseeing Night Cruise with Drink",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 30 January 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
+   ]
+  },
+  {
+   "id": "hu.budapest.cruise.viator-5808dinner-2026-12-20",
+   "place": "Hungary",
+   "topic": "price",
+   "claim": "Viator's Budapest Danube cruise and dinner for Saturday 30 January 2027 at 7:00 PM: \"A\" menu (pork) $85.88, \"B\" menu $85.88, goulash cruise $53.27, wine and dine tasting $135.89, free cancellation before 7:00 PM on 29 January; maximum 120 travellers, not wheelchair accessible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Budapest/Budapest-Danube-River-Dinner-Cruise/d499-5808DINNER",
+     "title": "Viator: Budapest Danube Cruise and Dinner Options, Live Music and Dance",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 30 January 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
+   ]
+  },
+  {
+   "id": "hu.budapest.cruise.tiqets-1126957-2026-12-20",
+   "place": "Hungary",
+   "topic": "price",
+   "claim": "Tiqets' Budapest Danube evening sightseeing cruise showed $26.67 for one adult on Saturday 30 January 2027 at 4:20 PM, with free cancellation until 4:19 PM on 29 January; listed as wheelchair accessible.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/checkout/tickets-for-budapest-danube-evening-sightseeing-cruise-audio-guide-1-drink-p1126957/booking_details/?selected_date=2027-01-30&selected_timeslot_id=16%3A20",
+     "title": "Tiqets: Budapest: Danube Evening Sightseeing Cruise + Audio Guide + 1 Drink (checkout)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.tiqets.com/en/things-to-do-in-budapest-c68199/tickets-for-budapest-danube-evening-sightseeing-cruise-audio-guide-1-drink-p1126957/",
+     "title": "Tiqets: Budapest: Danube Evening Sightseeing Cruise + Audio Guide + 1 Drink",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 30 January 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
+   ]
+  },
+  {
+   "id": "hu.budapest.cruise.tiqets-1132297-2026-12-20",
+   "place": "Hungary",
+   "topic": "price",
+   "claim": "Tiqets' Budapest Danube dinner cruise listing for Saturday 30 January 2027: the Dinner Cruise + 1 Drink + Live Music experience from $117.35 at 7:00 PM for groups of up to 10, with a 4-course dinner and welcome drink; the Danube River Dinner Cruise (from $82.15) showed its next date as Sunday 31 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/checkout/budapest-danube-dinner-cruise-g1132297/?selected_date=2027-01-30&selected_product=1127243",
+     "title": "Tiqets: Budapest: Danube Dinner Cruise",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read 2026-12-20 for Saturday 30 January 2027 (USD, one adult)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-budapest-danube-cruise.html"
    ]
   },
   {
@@ -97443,46 +98113,6 @@
    ]
   },
   {
-   "id": "is.icecave.gyg-182408",
-   "place": "Iceland",
-   "topic": "price",
-   "claim": "GetYourGuide 182408 Jokulsarlon crystal blue ice cave, 12 Dec 2026: USD 164.63 (9:30, 13:00); 4.4 from 642 reviews; free cancellation 24 h; under 6 not suitable.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/north-iceland-l32553/from-jokulsarlon-crystal-blue-ice-cave-t182408/",
-     "title": "GetYourGuide: From Jökulsárlón: Crystal Blue Ice Cave Super Jeep Tour",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-11-27",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
-   ]
-  },
-  {
-   "id": "is.icecave.gyg-88568",
-   "place": "Iceland",
-   "topic": "price",
-   "claim": "GetYourGuide 88568 Skaftafell blue ice cave and glacier hike, 12 Dec 2026: EUR 161.45 (9:00); 4.6 from 1,000 reviews; max 12 per guide; minimum age 8.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/vatnajoekull-national-park-l2246/vatnajokull-glacier-ice-caving-and-glacier-hiking-t88568/",
-     "title": "GetYourGuide: Skaftafell: Blue Ice Cave & Glacier Hike on Vatnajökull",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-11-27",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
-   ]
-  },
-  {
    "id": "is.icecave.gyg-603350",
    "place": "Iceland",
    "topic": "price",
@@ -97537,26 +98167,6 @@
    "pages": []
   },
   {
-   "id": "is.icecave.viator-50287P26",
-   "place": "Iceland",
-   "topic": "price",
-   "claim": "Viator 50287P26 Jokulsarlon crystal blue ice cave, 12 Dec 2026: EUR 150.00 (9:30); 4.3 from 182 reviews; max 14; free cancellation before 9:30 on 11 Dec.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.viator.com/tours/Skaftafell/Crystal-Blue-Ice-Cave-From-Jokulsarlon-Glacier-Lagoon/d25390-50287P26",
-     "title": "Viator: Crystal Blue Ice Cave - Super Jeep From Jökulsárlón Glacier Lagoon",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-11-27",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
-   ]
-  },
-  {
    "id": "is.icecave.viator-50287P20",
    "place": "Iceland",
    "topic": "price",
@@ -97573,46 +98183,6 @@
    "recheck_days": null,
    "note": "",
    "pages": []
-  },
-  {
-   "id": "is.icecave.viator-44046P51",
-   "place": "Iceland",
-   "topic": "price",
-   "claim": "Viator 44046P51 Katla ice cave meet in Vik (Southcoast Adventure), 12 Dec 2026: EUR 225.00 (10:00); 4.1 from 28 reviews; max 14.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.viator.com/tours/Vik/Katla-Ice-Cave/d25269-44046P51",
-     "title": "Viator: 3 Hours Katla Ice Cave Tour/Meet in Vík",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-11-27",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
-   ]
-  },
-  {
-   "id": "is.icecave.kkday-845016",
-   "place": "Iceland",
-   "topic": "price",
-   "claim": "KKday 845016 Jokulsarlon crystal blue ice cave, 12 Dec 2026: EUR 149.97 (09:30, 13:00); free cancellation up to 2 days; under 6 not suitable.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.kkday.com/en/product/845016",
-     "title": "KKday: From Jökulsárlón: Crystal Blue Ice Cave Super Jeep Tour｜Iceland",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-11-27",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
-   ]
   },
   {
    "id": "is.icecave.kkday-845045",
@@ -100586,6 +101156,206 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-blue-lagoon-tickets.html"
+   ]
+  },
+  {
+   "id": "is.icecave.gyg-182408-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide Jokulsarlon crystal blue ice cave, Sat 10 Apr 2027, 1 adult: EUR 150.00 (9:30, 13:00, 16:00); 4.4 from 649 reviews; free cancellation until 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/north-iceland-l32553/from-jokulsarlon-crystal-blue-ice-cave-t182408/",
+     "title": "From Jökulsárlón: Crystal Blue Ice Cave Super Jeep Tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.gyg-88568-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide Skaftafell blue ice cave and glacier hike, Sat 10 Apr 2027, 1 adult: EUR 161.45 (10:00, 12:30), discounted tour EUR 147.00 (9:00, 13:30); free cancellation until 9 April; minimum age 8.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/vatnajoekull-national-park-l2246/vatnajokull-glacier-ice-caving-and-glacier-hiking-t88568/",
+     "title": "Skaftafell: Blue Ice Cave & Glacier Hike on Vatnajökull",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.gyg-603350-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide Katla ice cave small group from Vik (Gravel Travel), Sat 10 Apr 2027, 1 adult: EUR 193.00 at 8:30; free cancellation until 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/vik-l32622/from-vik-katla-ice-cave-tour-t603350/",
+     "title": "From Vik: Katla Ice Cave Small-Group Tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.gyg-440186-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide Katla ice cave from Vik (Southcoast Adventure), Sat 10 Apr 2027, 1 adult: EUR 254.02 (8:30 to 15:00 starts); free cancellation until 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/vik-l32622/3h-katla-ice-cave-from-vik-t440186/",
+     "title": "From Vik: Myrdalsjokull glacier, Katla Ice Cave Tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.gyg-617259-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "GetYourGuide Katla ice cave and South Coast day tour from Reykjavik, Sat 10 Apr 2027, 1 adult: EUR 254.00 at 8:00; free cancellation until 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/vik-l32622/from-reykjavik-south-coast-and-katla-ice-cave-tour-t617259/",
+     "title": "From Reykjavik: Katla Ice Cave and South Coast Day Tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.viator-50287P26-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "Viator Jokulsarlon crystal blue ice cave, Sat 10 Apr 2027, 1 traveller: USD 163.07 at 9:30; free cancellation before 9:30 on 9 April; 4.3 from 182 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Skaftafell/Crystal-Blue-Ice-Cave-From-Jokulsarlon-Glacier-Lagoon/d25390-50287P26",
+     "title": "Crystal Blue Ice Cave - Super Jeep From Jökulsárlón Glacier Lagoon",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.viator-50287P20-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "Viator Katla ice cave super jeep from Vik (Troll Expeditions), Sat 10 Apr 2027, 1 traveller: USD 259.83 at 9:30; free cancellation before 9:30 on 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Vik/Ice-Cave-underneath-the-Volcano/d25269-50287P20",
+     "title": "Ice Cave by Katla Volcano Super Jeep Tour from Vik",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.viator-44046P51-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "Viator Katla ice cave meet in Vik (Southcoast Adventure), Sat 10 Apr 2027, 1 traveller: USD 244.61 at 8:30; free cancellation before 8:30 on 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Vik/Katla-Ice-Cave/d25269-44046P51",
+     "title": "3 Hours Katla Ice Cave Tour/Meet in Vík",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.kkday-845016-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "KKday Jokulsarlon crystal blue ice cave, Sat 10 Apr 2027, 1 adult: EUR 151.52 in the date calendar (09:30, 13:00); free cancellation until 2 days before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/845016",
+     "title": "Jökulsárlón Crystal Blue Ice Cave Super Jeep Tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
+   ]
+  },
+  {
+   "id": "is.icecave.kkday-845045-2027-04-10-2026-12-20",
+   "place": "Iceland",
+   "topic": "price",
+   "claim": "KKday Katla ice cave and South Coast day tour from Reykjavik, Sat 10 Apr 2027, 1 adult: EUR 256.58 in the date calendar (08:00); free cancellation until 2 days before.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/845045",
+     "title": "From Reykjavik: Katla Ice Cave and South Coast Day Tour",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-iceland-ice-cave-tour.html"
    ]
   },
   {
@@ -116530,26 +117300,6 @@
    ]
   },
   {
-   "id": "it.rome.colosseum.slots-14-dec",
-   "place": "Italy",
-   "topic": "place",
-   "claim": "On 2026-12-14 the standard ticket showed slots 8:30-15:15; 9:15 and 9:30 were closed or sold out and 15:15 showed 7 available (read 2026-11-16).",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://ticketing.colosseo.it/en/eventi/24h-colosseo-foro-romano-palatino/",
-     "title": "24h – COLOSSEUM, ROMAN FORUM, PALATINE – Parco Archeologico del Colosseo",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-11-16",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-colosseum-tickets.html"
-   ]
-  },
-  {
    "id": "it.rome.vatican.official-price",
    "place": "Italy",
    "topic": "price",
@@ -129982,6 +130732,26 @@
    ]
   },
   {
+   "id": "it.rome.colosseum.price-gyg-2026-12-20",
+   "place": "Italy",
+   "topic": "price",
+   "claim": "GetYourGuide's Colosseum, Forum, Palatine Hill entry and audio guide app listing showed $27.20 for one adult on Friday 8 January 2027, at 12:30 PM, taxes and fees included, non-refundable (read 20 December 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/rome-l33/rome-colosseum-forum-palatine-hill-entry-w-audio-guide-t696609/",
+     "title": "Rome: Colosseum, Forum, Palatine Hill Entry & Audioguide App - GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80; browser read, editor re-verifies",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-colosseum-tickets.html"
+   ]
+  },
+  {
    "id": "jm.gct.tourism",
    "place": "Jamaica",
    "topic": "tax",
@@ -138191,24 +138961,6 @@
    ]
   },
   {
-   "id": "jp.tokyo.teamlab-planets.price-2026-12-09",
-   "place": "Japan",
-   "topic": "price",
-   "claim": "Official store adult price for 9 Dec 2026 was JPY 3,800 (teen 2,800, child 4-12 1,500, Premium Pass 12,000); closed Thursday 3 December 2026.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://teamlabplanets.dmm.com/en/ticket",
-     "title": "teamLab Planets TOKYO Official Ticket Store",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-11-17",
-   "recheck_days": null,
-   "note": "",
-   "pages": []
-  },
-  {
    "id": "jp.tokyo.teamlab-planets.named-sellers",
    "place": "Japan",
    "topic": "place",
@@ -138282,46 +139034,6 @@
      "url": "https://teamlabplanets.dmm.com/en/ticket",
      "title": "teamLab Planets TOKYO Official Ticket Store",
      "kind": "official"
-    }
-   ],
-   "checked": "2026-11-17",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
-   ]
-  },
-  {
-   "id": "jp.tokyo.teamlab-planets.tiqets-terms",
-   "place": "Japan",
-   "topic": "price",
-   "claim": "Tiqets standard entry ticket: JPY 3,800 on 9 Dec 2026 (display currency; charged in USD), nonrefundable, no rescheduling.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.tiqets.com/en/tokyo-attractions-c72181/tickets-for-teamlab-planets-tokyo-p994769/",
-     "title": "Tiqets teamLab Planets Tokyo: Entry Ticket",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-17",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
-   ]
-  },
-  {
-   "id": "jp.tokyo.teamlab-planets.kkday-terms",
-   "place": "Japan",
-   "topic": "price",
-   "claim": "KKday general entry JPY 3,800 adult / 2,800 teen / 1,500 child on 9 Dec 2026; Premium Pass 12,000; no cancellation.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.kkday.com/en/product/22396-japan-teamlab-planets-tokyo-ticket",
-     "title": "KKday teamLab Planets TOKYO Toyosu Tickets",
-     "kind": "operator"
     }
    ],
    "checked": "2026-11-17",
@@ -144380,26 +145092,6 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-teamlab-borderless-tickets.html"
-   ]
-  },
-  {
-   "id": "jp.tokyo.skytree.official-price-19dec",
-   "place": "Japan",
-   "topic": "price",
-   "claim": "On the venue's English ticket calendar, Saturday 19 December 2026 showed a Tembo Deck adult ticket at JPY 2,800 and a Tembo Deck plus Tembo Galleria adult ticket at JPY 4,000.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://global-official-ticket.tokyo-skytree.jp/en/skytree/product/prod_agohhqeglr4lbgcgtigwuc5lta",
-     "title": "Tokyo Skytree E-ticket (calendar)",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-12-12",
-   "recheck_days": 14,
-   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
    ]
   },
   {
@@ -163619,10 +164311,8 @@
    ],
    "checked": "2026-12-12",
    "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-fuji-rock-festival.html"
-   ]
+   "note": "Removed from the Fuji Rock page 2026-12-20 (availability snapshot).",
+   "pages": []
   },
   {
    "id": "jp.yuzawa.bathing-tax",
@@ -173245,26 +173935,6 @@
    ]
   },
   {
-   "id": "jp.sakura.jmc-forecast-2027",
-   "place": "Japan",
-   "topic": "history",
-   "claim": "As of 17 Dec 2026 the Japan Meteorological Corporation's news page lists no 2027 sakura forecast; its first 2026 forecast was announced on 18 Dec 2025.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://n-kishou.com/corp/news/",
-     "title": "Japan Meteorological Corporation news",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-12-17",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-tokyo-cherry-blossom-tour.html"
-   ]
-  },
-  {
    "id": "jp.tokyo.sumida-cruise.gyg",
    "place": "Japan",
    "topic": "price",
@@ -174142,6 +174812,471 @@
    "note": "refresh79",
    "pages": [
     "https://gentlyyonder.com/articles/shinjuku-neighbourhood-guide.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo-disney.apr10-2027-price-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Tokyo Disney Resort's own calendar, read 20 December 2026, lists the adult 1-Day Passport at 10,900 yen for Saturday 10 April 2027 and 8,900 yen for 8 and 9 April; tickets go on sale two months ahead, so 10 April opens on 10 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tokyodisneyresort.jp/en/ticket/index/202704/",
+     "title": "Park Tickets, Tokyo Disney Resort (April 2027 calendar)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.tokyodisneyresort.jp/en/ticket/index/202612/",
+     "title": "Park Tickets, Tokyo Disney Resort",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-disney-resort-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo-disney.kkday-earlybird-13feb-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday's Early Bird 1-Day Passport (one park) showed adult 10,900 yen, teenager 9,000 yen and toddler 5,600 yen for Saturday 13 February 2027, free to cancel up to 3 days before, read 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/19252-tokyo-disney-resort-disneyland-disneysea",
+     "title": "Tokyo Disneyland & Tokyo DisneySea Tickets, KKday",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-disney-resort-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo-disney.gyg-13feb-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide priced the Tokyo Disneyland 1-Day Passport at US$71.10 for one adult on Saturday 13 February 2027, free cancellation until 30 January, read 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tokyo-l193/tokyo-disneyland-1-day-passport-t459174/",
+     "title": "Tokyo Disneyland 1-Day Passport, GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-disney-resort-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.usj.kkday-1day-6feb-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday showed an adult 1-Day Studio Pass at US$61.20 for Saturday 6 February 2027, read 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/2247-universal-studios-japan-ticket-osaka",
+     "title": "Universal Studios Japan (USJ) Tickets, KKday",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-japan-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.usj.kkday-2day-6feb-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday showed an adult 2-Day Pass at US$116.10 for Saturday 6 February 2027, read 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/2247-universal-studios-japan-ticket-osaka",
+     "title": "Universal Studios Japan (USJ) Tickets, KKday",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-japan-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.usj.kkday-express4-race-jaws-6feb-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday showed Express Pass 4 Race & JAWS from US$91.46 for Saturday 6 February 2027, read 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/18618-universal-studios-japan-express-pass-osaka",
+     "title": "Universal Studios Japan Express Pass, KKday",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-japan-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.usj.gyg-1day-6feb-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide showed a 1-Day Pass at US$61.82 and a 1.5-Day Pass at US$99.90 for Saturday 6 February 2027, with the 2-Day marked Unavailable, read 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/osaka-l1204/osaka-universal-studios-japan-e-ticket-t129258/",
+     "title": "Osaka: Universal Studios Japan Entry Ticket, GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-japan-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.price-kkday-2027-02-27-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "On KKday for Saturday 27 February 2027, one adult: Tembo Deck JPY 2,800 and Deck plus Tembo Galleria JPY 4,000, free cancellation up to 31 days before, a 30% fee 2 to 30 days before; the calendar ended on 28 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/10759-tokyo-skytree-observatory-advance-ticket-japan",
+     "title": "KKday: Tokyo Skytree Tickets | Tembo Deck & Galleria",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.price-gyg-2027-02-27-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "On GetYourGuide for Saturday 27 February 2027, one adult: Deck $17.31, combo $24.73, night view with a drink $21.64, morning view with drink and snack $22.26; free cancellation until 27 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tokyo-l193/tokyo-skytree-admission-ticket-t215997/",
+     "title": "GetYourGuide: Tokyo Skytree Observation Deck Admission ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.price-viator-2027-02-27-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "On Viator for Saturday 27 February 2027, one adult: Tembo Deck $20.42 and Deck plus Galleria $27.42; non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Tokyo/Tokyo-Skytree-Admission-Ticket/d334-293458P3",
+     "title": "Viator: Tokyo Skytree Admission Ticket with Tembo Deck and Galleria",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.price-tiqets-2027-02-27-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "On Tiqets for Saturday 27 February 2027 at 12:00 PM: adult Deck ticket $17.31 and child (6 to 14) $8.66; non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/tokyo-attractions-c72181/tickets-for-tokyo-skytree-p1012565/",
+     "title": "Tiqets: Tokyo Skytree: Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.skytree.morning-night-price-rise-2027-02-01",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "The venue says Morning View and Night Viewing ticket prices are revised up by 100 yen for admissions from Monday 1 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.tokyo-skytree.jp/ticket/",
+     "title": "Tickets & Prices [Official] TOKYO SKYTREE",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-tokyo-skytree-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-planets.official-price-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "teamLab's official ticket store showed an adult entrance price of JPY 3,600 (from) for Saturday 27 February 2027, with teenager JPY 2,800, child JPY 1,500 and Premium Pass JPY 12,000.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://teamlabplanets.dmm.com/en/ticket",
+     "title": "Select admission date and time - teamLab Planets TOKYO Official Ticket Store",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-planets.spring-season-2026-12-20",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "teamLab's ticket store says March tickets open in late December, shows closures on 14 January and 4 February 2027, and shorter hours of 8:00 to 20:30 from 31 December to 2 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://teamlabplanets.dmm.com/en/ticket",
+     "title": "Select admission date and time - teamLab Planets TOKYO Official Ticket Store",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-planets.tiqets-price-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Tiqets showed US$22 (rounded) for the standard teamLab Planets Tokyo entry ticket on Saturday 27 February 2027; nonrefundable, no rescheduling.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/tokyo-attractions-c72181/tickets-for-teamlab-planets-tokyo-p994769/",
+     "title": "Tiqets teamLab Planets Tokyo: Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (price from the booking calendar, browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-planets.kkday-price-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "KKday showed JPY 3,600 (from) for an adult on Saturday 27 February 2027, teenager 2,800, child 1,500, Premium Pass 12,000; no cancellation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/22396-japan-teamlab-planets-tokyo-ticket",
+     "title": "KKday teamLab Planets TOKYO Toyosu Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (calendar price browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.teamlab-planets.gyg-price-2026-12-20",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "GetYourGuide's entry-ticket listing showed adult prices of US$22.26 (8:30 pm) to US$29.67 (9:00 am) and US$9.27 for a child on Saturday 27 February 2027; non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tokyo-l193/tokyo-teamlab-planets-tokyo-digital-art-museum-entry-ticket-t260407/",
+     "title": "GetYourGuide Tokyo: teamLab Planets TOKYO Digital Art Museum Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read; editor re-verifies)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-teamlab-planets-tickets.html"
+   ]
+  },
+  {
+   "id": "jp.gujo.odori-schedule-2027-2026-12-20",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Gujo Hachiman Tourism Association's 2027 schedule runs 10 July to 4 September 2027, 30 nights, with all-night dances on 13, 14, 15 and 16 August.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gujohachiman.com/kanko/odori_schedule.html",
+     "title": "令和9年度（2027） 郡上おどり日程",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-gujo-odori.html"
+   ]
+  },
+  {
+   "id": "jp.sakura.jmc-forecast-2027-announced-2026-12-20",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Japan Meteorological Corporation announced its first 2027 sakura forecast on 17 December 2026, shown on its news page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://n-kishou.com/corp/news/",
+     "title": "Japan Meteorological Corporation news",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tokyo-cherry-blossom-tour.html"
+   ]
+  },
+  {
+   "id": "jp.sakura.jmc-2027-tokyo-dates-2026-12-20",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The Japan Meteorological Corporation's first 2027 forecast puts Tokyo first flowering around 19 March (5 days earlier than normal) and full bloom around 27 March (4 days earlier).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://n-kishou.com/corp/news-contents/sakura/",
+     "title": "Japan Meteorological Corporation, 2027 cherry blossom forecast",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-tokyo-cherry-blossom-tour.html"
+   ]
+  },
+  {
+   "id": "jp.tokyo.wup2025-rank-2026-12-20",
+   "place": "Japan",
+   "topic": "stat",
+   "claim": "The UN's World Urbanization Prospects 2025 counts about 33 million people in Tokyo, the third most populous city after Jakarta (nearly 42 million) and Dhaka (almost 40 million).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://news.un.org/en/story/2025/11/1166395",
+     "title": "UN News: Cities now home to nearly half of humanity: UN report (18 November 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces an uncited 'Greater Tokyo 37 million, largest metro area' line attributed to a non-existent 'WUP 2024 Revision'",
+   "pages": [
+    "https://gentlyyonder.com/countries/japan/index.html"
+   ]
+  },
+  {
+   "id": "jp.population.2024-estimate-2026-12-20",
+   "place": "Japan",
+   "topic": "stat",
+   "claim": "The Statistics Bureau of Japan's population estimate for 1 October 2024 gives a total population of 123.802 million, of whom 120.296 million are Japanese nationals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stat.go.jp/data/jinsui/2024np/index.html",
+     "title": "Statistics Bureau of Japan: Population Estimates (1 October 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces 'Yamato Japanese (around 97.5%)', which the cited Statistics Bureau does not report (it counts nationality, not ethnicity)",
+   "pages": [
+    "https://gentlyyonder.com/countries/japan/index.html"
+   ]
+  },
+  {
+   "id": "jp.religion.nhk-issp-2018-2026-12-20",
+   "place": "Japan",
+   "topic": "stat",
+   "claim": "In the NHK Broadcasting Culture Research Institute's 2018 ISSP survey on religion, 62% said they had no religion they practised (religion only at weddings and funerals excluded), 31% named Buddhism and 3% Shinto.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jstage.jst.go.jp/article/bunken/69/4/69_52/_pdf/-char/ja",
+     "title": "Kobayashi T., 日本人の宗教的意識や行動はどう変わったか, The NHK Monthly Report on Broadcast Research 69(4), 2019, pp. 52-72",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: PDF read with markitdown; replaces 'Only a small minority identify exclusively with one religion', which the survey does not say (36% named one religion)",
+   "pages": [
+    "https://gentlyyonder.com/countries/japan/index.html"
    ]
   },
   {
@@ -228381,26 +229516,6 @@
    ]
   },
   {
-   "id": "sg.sentosa.uss.gyg-listing",
-   "place": "Singapore",
-   "topic": "price",
-   "claim": "GetYourGuide 16 Dec 2026: [Super Peak] ticket S$89 adult, S$69 child, cancel free until 15 Dec.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/en-gb/universal-studios-singapore-l4045/universal-studios-singapore-entrance-ticket-t66117/",
-     "title": "GetYourGuide Universal Studios Singapore Entry Ticket",
-     "kind": "operator"
-    }
-   ],
-   "checked": "2026-11-19",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-singapore-tickets.html"
-   ]
-  },
-  {
    "id": "sg.sentosa.uss.tiqets-listing",
    "place": "Singapore",
    "topic": "price",
@@ -229924,6 +231039,26 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-universal-studios-singapore.html"
+   ]
+  },
+  {
+   "id": "sg.sentosa.uss.gyg-listing-2026-12-20",
+   "place": "Singapore",
+   "topic": "price",
+   "claim": "GetYourGuide for Saturday 13 March 2027, read on 20 December 2026: non-peak ticket S$70.00 adult (13+) and S$68.00 child (4-12), all taxes and fees included, cancel for free until 12 March; hours 10:00 to 19:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/universal-studios-singapore-entrance-ticket-t66117/",
+     "title": "Singapore: Universal Studios Singapore Entry Ticket - GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read, SGD selected in the site's currency menu; adult x1 + child age 5 x1 for 13 Mar 2027: S$70.00 + S$68.00)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-studios-singapore-tickets.html"
    ]
   },
   {
@@ -823189,6 +824324,146 @@
    ]
   },
   {
+   "id": "uk.london.wbstudio.price-viator-2026-12-20",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Viator showed £109 per adult for the Victoria studio ticket with return coach on Saturday 13 March 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/London/Warner-Bros-Studio-The-Making-of-Harry-Potter-with-Luxury-Round-Trip-Transport-from-London/d737-3858EE010",
+     "title": "Warner Bros. Studio Harry Potter Tour with Superior Transport from London (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.london.wbstudio.cancel-viator-2026-12-20",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "Viator's listing for 13 March 2027 said free cancellation before 09:00 on 10 March 2027 (local time) and reserve now, pay nothing until 9 March 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/London/Warner-Bros-Studio-The-Making-of-Harry-Potter-with-Luxury-Round-Trip-Transport-from-London/d737-3858EE010",
+     "title": "Warner Bros. Studio Harry Potter Tour with Superior Transport from London (Viator)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.london.wbstudio.price-gyg-2026-12-20",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "GetYourGuide showed £109 for an adult (ages 16 and above) on its Victoria Coach Station departure on Saturday 13 March 2027, and £113 on its Marble Arch departure, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/london-l57/warner-bros-studio-tour-london-the-making-of-harry-potter-t31392/",
+     "title": "London: Harry Potter Warner Bros Studio Tour with Transfers (GetYourGuide)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.london.wbstudio.cancel-gyg-2026-12-20",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "GetYourGuide's two options for 13 March 2027 each said cancel for free until 10 March, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/en-gb/london-l57/warner-bros-studio-tour-london-the-making-of-harry-potter-t31392/",
+     "title": "London: Harry Potter Warner Bros Studio Tour with Transfers (GetYourGuide)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.london.wbstudio.price-kkday-2026-12-20",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "KKday's date calendar showed £167.14 for an adult on its Victoria option on Saturday 13 March 2027, with no date offered after 19 March 2027, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/4979-england-warner-bros-studio-one-day-tour-making-of-harry-potter-uk",
+     "title": "England Warner Bros. Studio The Making of Harry Potter with shuttle bus from London (KKday)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.london.wbstudio.kkday-booking-start-2026-12-20",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "KKday's Victoria option said booking starts 2026-12-21, read on 20 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/4979-england-warner-bros-studio-one-day-tour-making-of-harry-potter-uk",
+     "title": "England Warner Bros. Studio The Making of Harry Potter with shuttle bus from London (KKday)",
+     "kind": "publisher"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "uk.london.wbstudio.house-spirit-2027",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The studio describes Hogwarts House Spirit, 23 January to 19 April 2027, as brand-new for 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wbstudiotour.co.uk/the-experience/whats-on/hogwarts-house-spirit/",
+     "title": "Hogwarts House Spirit | Studio Tour London",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
    "id": "undercover-tourist.wdw.2day-base",
    "place": "Undercover Tourist prices",
    "topic": "price",
@@ -839505,66 +840780,6 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-new-york-citypass.html"
-   ]
-  },
-  {
-   "id": "us.nyc.heli.heliny-19901",
-   "place": "United States",
-   "topic": "price",
-   "claim": "GetYourGuide 19901 (HeliNY), 28 Dec 2026, USD 272.19 / 301.10 / 404.96 per adult for 12-15 / 17-20 / 25-30 minute flights from Manhattan; free cancellation until 27 Dec; all heliport fees and taxes included; group limit 6.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-manhattan-sightseeing-helicopter-tour-t19901/",
-     "title": "GetYourGuide: NYC: Manhattan Sightseeing Helicopter Tour",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-12-07",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
-   ]
-  },
-  {
-   "id": "us.nyc.heli.charm-456488",
-   "place": "United States",
-   "topic": "price",
-   "claim": "GetYourGuide 456488 (Charm Aviation), 28 Dec 2026, USD 319.54 / 351.34 / 457.34 per adult for 12-15 / 17-20 / 25-30 minute flights; free cancellation until 27 Dec; heliport fees, taxes and fuel surcharges included; departs Downtown Manhattan Heliport Pier 6.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-helicopter-tour-of-the-big-apple-all-inclusive-t456488/",
-     "title": "GetYourGuide: NYC: Sightseeing Helicopter Tour",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-12-07",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
-   ]
-  },
-  {
-   "id": "us.nyc.heli.zip-15252",
-   "place": "United States",
-   "topic": "price",
-   "claim": "GetYourGuide 15252 (Zip Aviation), 28 Dec 2026, USD 299.00 (15 min) and 319.00 (20 min) per adult; boarding fee USD 40.00 per passenger listed as not included on flights before 1 March.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.getyourguide.com/new-york-city-l59/liberty-harbor-helicopter-adventure-t15252/",
-     "title": "GetYourGuide: NYC Helicopter Tour: Statue of Liberty & Skyline",
-     "kind": "secondary"
-    }
-   ],
-   "checked": "2026-12-07",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
    ]
   },
   {
@@ -903307,6 +904522,406 @@
    ]
   },
   {
+   "id": "us.nyc.summit.price-gyg-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On GetYourGuide for Saturday 10 April 2027, one adult: general ticket $54.44 at 8:00 am, Ascent ticket $76.21 at 8:30 am and Premium guided tour $162.22 at 9:00 am, each free to cancel until 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-summit-one-vanderbilt-tickets-t404501/",
+     "title": "GetYourGuide: NYC: SUMMIT One Vanderbilt Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-summit-one-vanderbilt-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.summit.price-tiqets-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Tiqets for Saturday 10 April 2027, one adult: the general ticket shows $56 for the date (rounded), free to cancel until 11:59 pm on Thursday 8 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/new-york-attractions-c260932/tickets-for-summit-one-vanderbilt-p1023033/",
+     "title": "Tiqets: SUMMIT One Vanderbilt: Entry Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-summit-one-vanderbilt-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.summit.price-viator-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Viator for Saturday 10 April 2027, one adult: the general ticket is $54.44 at 8:00 am and the Ascent ticket $76.22, with free cancellation before 8:00 am on 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/New-York-City/SUMMIT-One-Vanderbilt-Experience-Ticket/d687-77354P1",
+     "title": "Viator: SUMMIT One Vanderbilt Experience Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-summit-one-vanderbilt-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.summit.price-kkday-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On KKday for 10 April 2027 the adult price is $54.44 and the child (6 to 12) price $47.91, free to cancel up to two days in advance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en-us/product/127242-summit-one-vanderbilt-ticket-new-york",
+     "title": "KKday: SUMMIT One Vanderbilt Ticket | New York",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-summit-one-vanderbilt-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.totr.price-tiqets-adm-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Tiqets for Saturday 10 April 2027, one adult: general admission is $66.41 at 9:00 am, $56.62 at 2:00 pm and $45.73 at 11:00 pm, free to cancel until 11:59 pm on 8 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/new-york-attractions-c260932/tickets-for-top-of-the-rock-p974124/",
+     "title": "Tiqets: Top of the Rock: General Admission",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.totr.price-tiqets-all-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Tiqets for Saturday 10 April 2027, one adult: the all-inclusive pass is $103.43 at 9:00 am and $89.28 at 11:00 pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/new-york-attractions-c260932/tickets-for-top-of-the-rock-all-inclusive-pass-p1131524/",
+     "title": "Tiqets: Top of the Rock: All-Inclusive Pass",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.totr.price-gyg-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On GetYourGuide for Saturday 10 April 2027, one adult: general admission $45.73 at 11:00 pm, admission with The Beam or SKYLIFT $72.95 at 11:00 pm, the all-inclusive pass $89.28 at 11:00 pm and the VIP ticket $201.43 at 12:00 pm, each free to cancel until 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/new-york-city-top-of-the-rock-observation-deck-ticket-t37483/",
+     "title": "GetYourGuide: New York City: Top of the Rock Observation Deck Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.totr.price-viator-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Viator for Saturday 10 April 2027, one adult: timed admission $66.41, the all-inclusive pass $103.43, SKYLIFT or The Beam with admission $93.63 each, with free cancellation before 9:00 am on 9 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/New-York-City/Top-of-the-Rock-Observation-Deck-New-York/d687-3784TOPROCK",
+     "title": "Viator: Top of the Rock Observation Deck New York City Ticket",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.totr.price-kkday-2027-04-10-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On KKday the calendar shows a from price of $45.73 for admission on Saturday 10 April 2027, free to cancel up to two days in advance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en-us/product/4524-new-york-rockefeller-center-top-of-the-rock-ticket",
+     "title": "KKday: Top of the Rock Observation Deck Tickets",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-top-of-the-rock-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.kkday-1park-10apr-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On KKday's Universal Orlando listing, read on 20 December 2026, the 1-day 1-park adult ticket (Universal Studios Florida or Islands of Adventure) for Saturday 10 April 2027 showed US$160.69.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/4095-florida-universal-orlando-resort-ticket",
+     "title": "KKday Universal Orlando Resort Ticket (browser read, calendar April 2027)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.kkday-epic-10apr-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On KKday's Universal Orlando listing, read on 20 December 2026, the 1-day Epic Universe adult ticket for Saturday 10 April 2027 showed US$206.88.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/4095-florida-universal-orlando-resort-ticket",
+     "title": "KKday Universal Orlando Resort Ticket (browser read, calendar April 2027)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.kkday-p2p-10apr-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On KKday's Universal Orlando listing, read on 20 December 2026, the 1-day 2-parks (park-to-park) adult ticket for Saturday 10 April 2027 showed US$213.42, with free cancellation up to 2 days in advance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kkday.com/en/product/4095-florida-universal-orlando-resort-ticket",
+     "title": "KKday Universal Orlando Resort Ticket (browser read, calendar April 2027)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.tiqets-p2p-10apr-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Tiqets' Universal Orlando single-day park-to-park listing, read on 20 December 2026 with the currency set to USD, the price for Saturday 10 April 2027 showed $253 and the ticket was labelled nonrefundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tiqets.com/en/orlando-attractions-c79889/tickets-for-universal-orlando-single-day-park-to-park-tickets-p1031969/",
+     "title": "Tiqets Universal Orlando: Single Day Park-to-Park Ticket (browser read, USD calendar)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.viator-p2p-10apr-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Viator's Universal Orlando Park to Park listing (USA / Canada residents), read on 20 December 2026, the 1-day park-to-park option for 1 adult on Saturday 10 April 2027 showed USD 259.36, with the 6.5% Florida sales tax included and free cancellation before 9 Apr 2027 (local time).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-AU/tours/Orlando/Universal-Orlando-Park-to-Park-Tickets-USA-Canada-Residents/d663-3088_1D_UO",
+     "title": "Viator Universal Orlando Park to Park Tickets - USA / Canada Residents (browser read)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.viator-2day-10apr-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "On Viator's Universal Orlando Park to Park listing, read on 20 December 2026, the 2-Park 2-Day Park-to-Park option for 1 adult starting Saturday 10 April 2027 showed USD 405.76.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-AU/tours/Orlando/Universal-Orlando-Park-to-Park-Tickets-USA-Canada-Residents/d663-3088_1D_UO",
+     "title": "Viator Universal Orlando Park to Park Tickets - USA / Canada Residents (browser read)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.orlando.universal.volcano-bay-reopen-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Universal's tickets page, read again on 20 December 2026, still said Volcano Bay is temporarily closed with a planned reopening on or before 1 April 2027, dates subject to change.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
+     "title": "Universal Orlando Tickets, Packages, & Prices (browser read)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-buy-universal-orlando-tickets.html"
+   ]
+  },
+  {
+   "id": "us.nyc.heli.heliny-19901-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide 19901 (HeliNY), 10 Apr 2027, read 20 Dec 2026, USD 322.12 / 354.23 / 461.23 per adult for 12-15 / 17-20 / 25-30 minute flights from Manhattan and 354.93 for the 7:00 PM New Jersey flight; free cancellation until 9 Apr; all heliport fees and taxes included; limited to 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-manhattan-sightseeing-helicopter-tour-t19901/",
+     "title": "NYC: Manhattan Sightseeing Helicopter Tour - GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read, USD, adult x1, Saturday 10 April 2027)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nyc.heli.charm-456488-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide 456488 (Charm Aviation), 10 Apr 2027, read 20 Dec 2026, USD 319.54 (12-15 min, 10:00 AM) / 351.34 (17-20 min, 10:00 AM) / 457.34 (25-30 min, 11:30 AM) per adult; free cancellation until 9 Apr; heliport fees, taxes and fuel surcharges included; Downtown Manhattan Heliport at Pier 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/nyc-helicopter-tour-of-the-big-apple-all-inclusive-t456488/",
+     "title": "NYC: Sightseeing Helicopter Tour - GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read, USD, adult x1, Saturday 10 April 2027)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nyc.heli.zip-15252-2026-12-20",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide 15252 (Zip Aviation), 10 Apr 2027, read 20 Dec 2026, USD 299.00 (15 min) and 319.00 (20 min, 10:00 AM) per adult; free cancellation until 8 Apr; boarding fee USD 40.00 per passenger listed for flights before 1 March, booking fee included after 1 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-york-city-l59/liberty-harbor-helicopter-adventure-t15252/",
+     "title": "NYC Helicopter Tour: Statue of Liberty & Skyline - GetYourGuide",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "spring80 (browser read, USD, adult x1, Saturday 10 April 2027)",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-york-helicopter-tour.html"
+   ]
+  },
+  {
+   "id": "us.nyc.usopen.dates-2027-2026-12-20",
+   "place": "United States",
+   "topic": "place",
+   "claim": "usopen.org shows the 2027 US Open as 22 August to 12 September 2027, without separating qualifying from main-draw days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.usopen.org/index.html",
+     "title": "Official Site of the 2027 US Open Tennis Championships - A USTA Event",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-us-open-tennis.html"
+   ]
+  },
+  {
    "id": "uz.fcdo.visa-free-30",
    "place": "Uzbekistan",
    "topic": "entry",
@@ -908049,6 +909664,26 @@
    "note": "refresh79; adds to (does not replace) the undated price table, which could not be re-read",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-halong-bay-cruise.html"
+   ]
+  },
+  {
+   "id": "vn.population.census-2024-2026-12-20",
+   "place": "Vietnam",
+   "topic": "stat",
+   "claim": "Vietnam's 2024 mid-term census counted 101,112,656 people on 1 April 2024; the General Statistics Office says this ranks Vietnam third in Southeast Asia and 16th in the world.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/viet-nams-population-ranks-third-in-southeast-asia-111250107151701807.htm",
+     "title": "Viet Nam Government Portal: Viet Nam's population ranks third in Southeast Asia (7 January 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "fix81: replaces 'approximately 100 million ... fifteenth most populous', the rank not in the cited GSO source (GSO says 16th)",
+   "pages": [
+    "https://gentlyyonder.com/countries/vietnam/index.html"
    ]
   },
   {
