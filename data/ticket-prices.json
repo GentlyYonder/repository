@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-18",
+ "version": "2026-12-20",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 1703,
+ "count": 1706,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -13486,6 +13486,48 @@
    "slot": "",
    "checked": "2026-12-10",
    "link": "https://viator.tpx.lu/BuEpaIop"
+  },
+  {
+   "attraction": "Otaru Day Trip from Sapporo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-otaru-day-trip.html",
+   "product": "Shared day tour, English guide (Hill of the Buddha, canal, Mt. Tengu)",
+   "seller": "GetYourGuide",
+   "price": "$52.50",
+   "currency": "USD",
+   "amount": 52.5,
+   "visit_date": "2027-02-06",
+   "slot": "",
+   "checked": "2026-12-20",
+   "link": "https://getyourguide.tpx.lu/lPyidUGO"
+  },
+  {
+   "attraction": "Otaru Day Trip from Sapporo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-otaru-day-trip.html",
+   "product": "Small group (max 9), Chinese and Japanese driver",
+   "seller": "GetYourGuide",
+   "price": "$83.46",
+   "currency": "USD",
+   "amount": 83.46,
+   "visit_date": "2027-02-06",
+   "slot": "",
+   "checked": "2026-12-20",
+   "link": "https://getyourguide.tpx.lu/1gjiO9nY"
+  },
+  {
+   "attraction": "Otaru Day Trip from Sapporo",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-otaru-day-trip.html",
+   "product": "Private guided day by train, English",
+   "seller": "GetYourGuide",
+   "price": "$378.02",
+   "currency": "USD",
+   "amount": 378.02,
+   "visit_date": "2027-02-06",
+   "slot": "",
+   "checked": "2026-12-20",
+   "link": "https://getyourguide.tpx.lu/If24pzgz"
   },
   {
    "attraction": "Pamukkale Tour",
