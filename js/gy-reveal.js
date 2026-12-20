@@ -9,6 +9,14 @@ window.gyUK = function () {
   try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
   return /^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(tz);
 };
+/* Booking.com APAC on CJ (advertiser 7854081, evergreen link 17293139, 4%; operator 2026-12-20): readers whose browser is set
+   to an Asia-Pacific time zone go through the APAC programme. Only the time zone is read, as for the UK. */
+var GY_CJ_BOOKING_APAC = 'https://www.jdoqocy.com/click-101769790-17293139';
+window.gyAPAC = function () {
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  return /^(Australia\/|Asia\/(Tokyo|Seoul|Pyongyang|Shanghai|Chongqing|Harbin|Urumqi|Hong_Kong|Macau|Taipei|Singapore|Kuala_Lumpur|Kuching|Bangkok|Ho_Chi_Minh|Saigon|Hanoi|Phnom_Penh|Vientiane|Yangon|Rangoon|Manila|Jakarta|Makassar|Jayapura|Pontianak|Brunei|Dili|Kolkata|Calcutta|Colombo|Kathmandu|Katmandu|Dhaka|Thimphu|Karachi|Ulaanbaatar)$|Pacific\/(Auckland|Chatham|Fiji|Guam|Saipan|Port_Moresby|Noumea|Tahiti|Efate|Apia|Tongatapu|Palau|Majuro|Honiara)$|Indian\/Maldives$)/.test(tz);
+};
 /* Translated editions (ops/i18n.py): on a page whose <html lang> is ja, the strings this script writes are Japanese. */
 window.gyJa = document.documentElement.lang === 'ja';
 window.gyT = function (en, ja) { return window.gyJa && ja ? ja : en; };
@@ -221,6 +229,13 @@ window.gySaveTrip = function (box, dep) {
           }
           a.href = u.toString();
         } else if (GY_CJ_BOOKING && /(^|\.)stay22\.com$/.test(u.hostname)
+                   /* Stay22's LetMeAllez script takes over the links it stamped when the page loaded (sid22 / lmaID in the
+                      address): on the click it opens its own copy of the Stay22 link, and once the address is a CJ one it
+                      rebuilds it from the CJ link with our sid glued into the Booking.com address, which Booking.com answers
+                      with a 404 (a second tap on the same button, found 2026-12-20). Those links stay on Stay22, as they did
+                      before 2026-12-14; CJ takes the links the script does not manage (hold cards built after load, and
+                      browsers that block the script). */
+                   && (a.getAttribute('data-pl') === 'hold_card' || !(u.searchParams.has('sid22') || u.searchParams.has('lmaID')))
                    && ((u.pathname === '/allez/booking' && /^https:\/\/www\.booking\.com\/hotel\//.test(u.searchParams.get('link') || ''))
                        || (u.pathname === '/allez/roam' && u.searchParams.get('lat') && u.searchParams.get('lng')))) {
           /* Booking.com through CJ (operator, 2026-12-14): a link to one hotel's Booking.com page goes through our
@@ -244,11 +259,12 @@ window.gySaveTrip = function (box, dep) {
             bu.searchParams.set('no_rooms', 1);
           }
           var cjUK = GY_CJ_BOOKING_UK && window.gyUK && gyUK();
-          var cj = new URL(cjUK ? GY_CJ_BOOKING_UK : GY_CJ_BOOKING);
+          var cjAP = !cjUK && GY_CJ_BOOKING_APAC && window.gyAPAC && gyAPAC();
+          var cj = new URL(cjUK ? GY_CJ_BOOKING_UK : cjAP ? GY_CJ_BOOKING_APAC : GY_CJ_BOOKING);
           cj.searchParams.set('url', bu.toString());
           cj.searchParams.set('sid', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_').slice(0, 64));
           a.href = cj.toString();
-          partner = (u.pathname === '/allez/roam' ? 'booking-cj-area' : 'booking-cj') + (cjUK ? '-uk' : '');
+          partner = (u.pathname === '/allez/roam' ? 'booking-cj-area' : 'booking-cj') + (cjUK ? '-uk' : cjAP ? '-apac' : '');
         } else if (/(^|\.)stay22\.com$/.test(u.hostname) && /^\/allez\//.test(u.pathname)
                    && (!u.searchParams.has('campaign') || /^gentlyyonder-/.test(u.searchParams.get('campaign')))) {
           /* Stay22 (hotels, GetYourGuide) splits its stats by campaign; it wants _ not -.
@@ -868,8 +884,9 @@ window.gySaveTrip = function (box, dep) {
     + '<button type="button" data-act="forget">Forget this trip</button></p>';
   /* under the page's opening: an article's title block sits above <main>; the homepage's hero
      sits outside it and <main> starts far down, so the card goes straight after the hero there */
-  var hero = document.querySelector('.gy-masthead, .hero');
-  if (hero && !hero.closest('main')) hero.parentNode.insertBefore(card, hero.nextSibling);
+  var hero = document.querySelector('.gy-masthead, .hero'), vdt = document.querySelector('.article .gy-verdict');
+  if (vdt) vdt.parentNode.insertBefore(card, vdt.nextSibling);   /* under the verdict (2026-12-20): its button stays on the first screen */
+  else if (hero && !hero.closest('main')) hero.parentNode.insertBefore(card, hero.nextSibling);
   else { var host = document.querySelector('main') || document.body; host.insertBefore(card, host.firstChild); }
   function ev(name, extra) { if (window.gtag) gtag('event', name, Object.assign({ page: location.pathname, job: next[3] }, extra || {})); }
   ev('mytrip_view', { days: days });
@@ -1002,10 +1019,12 @@ window.gySaveTrip = function (box, dep) {
   /* Stay guides (2026-12-11): name the guide's #1 pick and offer its rates, as the best-earning hotel sites do
      (a "check rates" button beside a named pick), instead of a general area link. 28 days to 10 Dec: the bar
      earned 9 clicks; this measures the change (aff_view placement 'stickybar' below). */
-  var pick = main.querySelector('.gy-quick-picks li a.gy-hotel-name[rel~="sponsored"]');
+  /* the verdict's #1 pick when it has one (booking_hold.py chooses it), else the first linked quick pick */
+  var vpb = main.querySelector('.gy-verdict a.gy-hold-btn'), vpn = main.querySelector('.gy-verdict .gy-hold-pick strong');
+  var pick = vpb && vpn ? vpb : main.querySelector('.gy-quick-picks li a.gy-hotel-name[rel~="sponsored"]');
   if (pick) {
     src = pick;
-    bar.querySelector('.gy-aff-bar-tag').textContent = gyT('#1 pick: ', 'イチオシ：') + pick.textContent.replace(/\s+/g, ' ').trim();
+    bar.querySelector('.gy-aff-bar-tag').textContent = gyT('#1 pick: ', 'イチオシ：') + (vpb && vpn ? vpn : pick).textContent.replace(/\s+/g, ' ').trim();
     link.textContent = gyT('Check rates', '料金を見る');
     bar.classList.add('gy-aff-bar-pick');
   }
@@ -1144,7 +1163,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
 (function () {
   var form = document.querySelector('form.gy-hold-dates');
   if (!form) return;
-  var hold = form.parentNode;
+  var hold = form.closest('.gy-verdict') || form.parentNode;   /* the #1 pick sits above the text, the form below it */
   var when = hold.querySelector('.gy-hold-when');
   var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var W = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -1243,7 +1262,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       note.textContent = gyT('The list and its prices come live from the booking sites through our partner Stay22. Booking through it never costs you anything extra.', 'この一覧と料金は、提携先の Stay22 を通じて予約サイトから直接表示しています。ここから予約しても、追加の費用は一切かかりません。');
       box.appendChild(note);
     }
-    (when && when.nextSibling ? hold.insertBefore(box, when.nextSibling) : hold.appendChild(box));
+    (when && when.parentNode ? when.parentNode.insertBefore(box, when.nextSibling) : hold.appendChild(box));
   }
   function show(st) {
     if (!box) build();
@@ -1430,4 +1449,126 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (window.gtag) gtag('event', 'proof_shown', { page: location.pathname, n: d.n });
     })
     .catch(function () {});
+})();
+
+/* Your place first (operator 2026-12-20, after Trip.com: "enter Tokyo once and the homepage fills with Tokyo").
+   The destinations a reader reads about or searches for are kept in this browser only (localStorage gy_places,
+   the last five; nothing is sent anywhere). The homepage then opens with the latest one: where to stay there with
+   our first pick, its tours and tickets, its other guides, and the places near it (ops/dest_hubs.py writes
+   data/places/<key>.json). "Clear" forgets them. */
+(function () {
+  var KEY = 'gy_places';
+  function load() { try { var l = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(l) ? l : []; } catch (e) { return []; } }
+  function save(l) { try { localStorage.setItem(KEY, JSON.stringify(l.slice(0, 5))); } catch (e) {} }
+  function remember(k, n) {
+    if (!k || !/^[a-z0-9-]{2,60}$/.test(k)) return;
+    var l = load().filter(function (x) { return x && x.k !== k; });
+    l.unshift({ k: k, n: String(n || k).slice(0, 60) });
+    save(l);
+  }
+  window.gyRememberPlace = remember;
+  if (window.gyJa) return;   /* the place pages and their lists are in English */
+  var path = location.pathname;
+  /* a guide filed under a destination: its breadcrumb is Gently Yonder > Country > Destination > guide */
+  var cr = document.querySelectorAll('nav[aria-label="Breadcrumb"] a[href*="places/"]');
+  if (cr.length >= 2) {
+    var last = cr[cr.length - 1], m = (last.getAttribute('href') || '').match(/places\/([a-z0-9-]+)\.html$/);
+    if (m) remember(m[1], last.textContent.trim());
+  }
+  /* a destination hub itself (its own breadcrumb names the country) */
+  var hm = path.match(/\/places\/([a-z0-9-]+)\.html$/), lab = document.querySelector('.gy-arch-head .label');
+  if (hm && lab && /destination/i.test(lab.textContent) && cr.length >= 1) {
+    var h1 = document.querySelector('.gy-arch-head h1');
+    remember(hm[1], h1 ? h1.textContent.trim() : hm[1]);
+  }
+
+  /* the homepage */
+  var hero = document.querySelector('header.gy-h4-hero');
+  if (!hero || !window.fetch) return;
+  var esc = function (t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  var sec = null;
+  function card(href, title, img, kicker, extra) {
+    return '<article class="gy-h4-card"><a class="gy-h4-card-link" href="' + esc(href) + '">'
+      + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy" decoding="async" width="400" height="267">' : '<span class="gy-mine-noimg" aria-hidden="true"></span>')
+      + '<span class="gy-h4-kicker">' + esc(kicker) + '</span><span class="gy-h4-title">' + esc(title) + '</span></a>' + (extra || '') + '</article>';
+  }
+  function row(title, cards) {
+    return cards.length ? '<h3 class="gy-mine-h3">' + esc(title) + '</h3><div class="gy-h4-row gy-mine-row">' + cards.join('') + '</div>' : '';
+  }
+  function render(d, list) {
+    var n = d.n;
+    var chips = list.map(function (x, i) {
+      return '<button type="button" class="gy-mine-chip' + (x.k === d.k ? ' is-on' : '') + '" data-k="' + esc(x.k) + '">'
+        + esc(x.n) + (i === 0 ? ' <span>Recently viewed</span>' : '') + '</button>';
+    });
+    (d.near || []).forEach(function (x) {
+      if (!list.some(function (y) { return y.k === x[0]; }))
+        chips.push('<button type="button" class="gy-mine-chip" data-k="' + esc(x[0]) + '">' + esc(x[1]) + ' <span>' + esc(x[3]) + ' km</span></button>');
+    });
+    var stay = (d.stay || []).map(function (r, i) {
+      var extra = '';
+      if (i === 0 && d.pick && d.pick.h) {
+        extra = '<p class="gy-h4-pick">Our first pick: <strong>' + esc(d.pick.n) + '</strong></p>'
+          + '<a class="gy-h4-rate" data-pl="home_mine" href="' + esc(d.pick.h) + '" rel="nofollow sponsored noopener" target="_blank">Check rates</a>';
+      }
+      return card(r[0], r[1], r[2], 'Where to stay', extra);
+    });
+    var tours = (d.do || []).map(function (r) { return card(r[0], r[1], r[2], 'Tours and tickets'); });
+    var more = (d.more || []).map(function (r) { return card(r[0], r[1], r[2], r[3] || 'Guide'); });
+    var near = (d.near || []).map(function (x) { return card('places/' + x[0] + '.html', x[1], x[2], 'About ' + x[3] + ' km from ' + n); });
+    var html = '<div class="gy-section-head"><h2 id="gy-mine-h">' + esc(n) + ', picked up where you left off</h2>'
+      + '<button type="button" class="gy-mine-clear">Clear</button></div>'
+      + '<div class="gy-mine-chips" role="group" aria-label="Your places">' + chips.join('') + '</div>'
+      + row('Where to stay in ' + n, stay) + row('Tours and tickets in ' + n, tours) + row('More for ' + n, more)
+      + row('Near ' + n, near)
+      + '<p class="gy-mine-note">Kept in this browser only, from the guides you opened. <a href="' + esc(d.hub) + '">Everything on ' + esc(n) + '</a></p>';
+    if (!sec) {
+      sec = document.createElement('section');
+      sec.className = 'gy-h4-sec gy-mine';
+      sec.setAttribute('aria-labelledby', 'gy-mine-h');
+      hero.parentNode.insertBefore(sec, hero.nextSibling);
+      sec.addEventListener('click', function (e) {
+        var c = e.target.closest('.gy-mine-chip'), x = e.target.closest('.gy-mine-clear'), a = e.target.closest('a');
+        if (c) { show(c.getAttribute('data-k'), false); if (window.gtag) gtag('event', 'home_click', { block: 'mine_chip', target: c.getAttribute('data-k') }); }
+        else if (x) { try { localStorage.removeItem(KEY); } catch (er) {} sec.remove(); sec = null; if (window.gtag) gtag('event', 'home_click', { block: 'mine_clear' }); }
+        else if (a && window.gtag && !a.matches('[rel~="sponsored"]')) gtag('event', 'home_click', { block: 'mine', target: a.getAttribute('href') });
+      });
+    }
+    sec.innerHTML = html;
+  }
+  function show(k, first) {
+    fetch('data/places/' + encodeURIComponent(k) + '.json', { credentials: 'omit' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.n) return;
+        var list = load();
+        if (!first) { remember(d.k, d.n); list = load(); }
+        render(d, list);
+        if (first && window.gtag) gtag('event', 'home_mine_view', { place: d.k });
+      }).catch(function () {});
+  }
+  var l0 = load();
+  if (l0.length) show(l0[0].k, true);
+  /* the homepage search: a destination the reader picks or types is remembered too */
+  var form = hero.querySelector('form'), input = form && form.querySelector('input');
+  if (form && input) {
+    var idx = null;
+    var match = function (q) {
+      q = q.trim().toLowerCase();
+      if (!idx || q.length < 3) return null;
+      for (var k in idx) if (idx[k].toLowerCase() === q || k === q.replace(/\s+/g, '-')) return [k, idx[k]];
+      return null;
+    };
+    input.addEventListener('focus', function () {
+      if (idx) return;
+      fetch('data/places/index.json', { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { idx = d || {}; }).catch(function () {});
+    });
+    form.addEventListener('submit', function () { var m = match(input.value); if (m) remember(m[0], m[1]); });
+    form.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href*="places/"]');
+      var m2 = a && (a.getAttribute('href') || '').match(/places\/([a-z0-9-]+)\.html$/);
+      if (m2 && idx && idx[m2[1]]) remember(m2[1], idx[m2[1]]);
+    });
+  }
 })();
