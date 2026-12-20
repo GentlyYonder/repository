@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-18).",
- "count": 134,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-20).",
+ "count": 139,
  "changes": [
   {
    "date": "2027-01-01",
@@ -526,6 +526,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Spain",
+   "place": "Bilbao",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Bizkaia's tourist stay tax applies in Bilbao and every Bizkaia municipality from 1 January 2027, per person per night.",
+   "claim": "Norma Foral 3/2026 (BOB 26 June 2026) makes the tourist stay tax compulsory in all Bizkaia municipalities from 1 January 2027; at most 6 nights per person per continuous stay; under-18s exempt; stays booked before 5 February 2026 exempt; the accommodation operator is the taxpayer's substitute and files quarterly self-assessments.",
+   "source": "https://www.bizkaia.eus/es/impuesto-estancias-turisticas-municipios-territorio-historico-bizkaia",
+   "source_kind": "official",
+   "checked": "2026-12-20",
+   "fact": "es.bizkaia.tourist-tax-start-rules"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Germany",
    "place": "Heidelberg",
    "kind": "Castle ticket",
@@ -886,6 +900,20 @@
    "source_kind": "official",
    "checked": "2026-12-15",
    "fact": "nz.christchurch.metro-fare-2026"
+  },
+  {
+   "date": "2027-02-15",
+   "when": null,
+   "country": "United States",
+   "place": "Olympic National Park",
+   "kind": "Fee-free entrance days",
+   "status": "scheduled",
+   "change": "NPS lists five fee-free entrance days in 2027, starting 15 February.",
+   "claim": "National Park Service sites that charge an entrance fee are free to everyone on 15 February, 14 June, 25 August, 27 October and 11 November 2027.",
+   "source": "https://www.nps.gov/olym/planyourvisit/fees.htm",
+   "source_kind": "official",
+   "checked": "2026-12-20",
+   "fact": "us.nps.free-days-2027"
   },
   {
    "date": "2027-03-01",
@@ -1338,6 +1366,20 @@
   {
    "date": "2027-04-01",
    "when": null,
+   "country": "United Kingdom",
+   "place": "Wales",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Cardiff Council starts the Welsh visitor levy on 1 April 2027; GOV.WALES lists no other council charging.",
+   "claim": "In December 2026 GOV.WALES lists Cardiff Council as the council that will charge the visitor levy, from 1 April 2027, and lists no councils consulting.",
+   "source": "https://www.gov.wales/visitor-levy-accommodation-providers-steps/check",
+   "source_kind": "official",
+   "checked": "2026-12-20",
+   "fact": "gb.wales.visitor-levy-cardiff-only"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
    "country": "Australia",
    "place": "Great Barrier Reef",
    "kind": "Marine park charge",
@@ -1590,6 +1632,20 @@
   {
    "date": "2027-06-01",
    "when": null,
+   "country": "United States",
+   "place": "Hurricane Ridge",
+   "kind": "Summer shuttle",
+   "status": "planned",
+   "change": "Clallam Transit expects the Port Angeles to Hurricane Ridge shuttle to resume in summer 2027 (US$1 fare).",
+   "claim": "Clallam Transit's summer Hurricane Ridge shuttle from downtown Port Angeles costs US$1 per boarding, needs a park pass, and is expected to resume in summer 2027.",
+   "source": "https://www.clallamtransit.com/hurricaneridge",
+   "source_kind": "operator",
+   "checked": "2026-12-20",
+   "fact": "us.olympic.hurricane-ridge-bus"
+  },
+  {
+   "date": "2027-06-01",
+   "when": null,
    "country": "Austria",
    "place": "Styria",
    "kind": "Tourist or accommodation tax",
@@ -1670,6 +1726,20 @@
    "source_kind": "official",
    "checked": "2026-12-14",
    "fact": "de.kassel.documenta-16-db-discount"
+  },
+  {
+   "date": "2027-06-18",
+   "when": null,
+   "country": "Canada",
+   "place": "Jasper National Park",
+   "kind": "Park entry",
+   "status": "scheduled",
+   "change": "Free Parks Canada admission for Canadian citizens and permanent residents with the Canada Strong Pass from 18 June to 6 September 2027.",
+   "claim": "From 18 June to 6 September 2027 Canadian citizens and permanent residents get free admission to Parks Canada places with the Canada Strong Pass; regular fees apply to international visitors.",
+   "source": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees",
+   "source_kind": "official",
+   "checked": "2026-12-20",
+   "fact": "ca.jasper.canada-strong-pass"
   },
   {
    "date": "2027-06-30",

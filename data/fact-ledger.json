@@ -3,7 +3,7 @@
  "version": "2026-12-20",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 37043,
+ "count": 37210,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -28652,6 +28652,11 @@
      "url": "https://www.alberta.ca/tourism-levy.aspx",
      "title": "Government of Alberta: Tourism levy",
      "kind": "official"
+    },
+    {
+     "url": "https://www.alberta.ca/tourism-levy",
+     "title": "Government of Alberta: tourism levy",
+     "kind": "official"
     }
    ],
    "checked": "2026-10-30",
@@ -28659,7 +28664,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-calgary-stampede.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-banff.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-banff.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
    ]
   },
   {
@@ -36467,6 +36473,286 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-canadian-national-exhibition.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.open-closed",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parks Canada (page modified 2026-12-11) says virtually all trails and backcountry campgrounds and 77% of frontcountry campgrounds have reopened since the 2024 wildfire; Edith Cavell area and Maligne Canyon remain closed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parks.canada.ca/pn-np/ab/jasper/visit/ouvert-fermee-open-closed",
+     "title": "Parks Canada: what's open in Jasper National Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.cavell-road",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parks Canada December 2026 update: Cavell Road anticipated to open summer 2027; Maligne Canyon remains closed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parks.canada.ca/pn-np/ab/jasper/visit/ouvert-fermee-open-closed",
+     "title": "Parks Canada: what's open in Jasper National Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.info-centre",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "The Jasper Information Centre at 500 Connaught Drive is open year-round.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parks.canada.ca/pn-np/ab/jasper/visit/ouvert-fermee-open-closed",
+     "title": "Parks Canada: what's open in Jasper National Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.recovery",
+   "place": "Canada",
+   "topic": "history",
+   "claim": "Parks Canada says the 2024 wildfire brought significant impacts to the Jasper community and recovery is well underway, in partnership with the Municipality of Jasper.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parks.canada.ca/pn-np/ab/jasper/gestion-management/serviceimmobilier-realty/retablissement-recovery",
+     "title": "Parks Canada: Jasper recovery",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.visitors-below-prewildfire",
+   "place": "Canada",
+   "topic": "history",
+   "claim": "Parks Canada Year Two report: visitor estimates for 2025 remain below pre-wildfire levels, reflecting reduced availability of frontcountry campsites and commercial accommodations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.parks.canada.ca/pn-np/ab/jasper/gestion-management/serviceimmobilier-realty/retablissement-recovery/rapport-2026-report",
+     "title": "Parks Canada: Jasper Recovery Year Two Progress Report",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.entry-fee",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "Jasper daily admission: adult C$12.25, senior C$10.75, youth free, family/group C$24.50; Discovery Pass adult C$83.50.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees",
+     "title": "Parks Canada: Jasper fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.canada-strong-pass",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "From 18 June to 6 September 2027 Canadian citizens and permanent residents get free admission to Parks Canada places with the Canada Strong Pass; regular fees apply to international visitors.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees",
+     "title": "Parks Canada: Jasper fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.summer-crowds",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parks Canada: more than a million summer visitors; expect full parking lots 10 am-5 pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/foules-crowds",
+     "title": "Parks Canada: summer crowds",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.transit",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "Jasper Transit, a 24-person shuttle bus, has stops in the town of Jasper, Pyramid Lake Lodge, Jasper Park Lodge and Lake Annette; routes change by season.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/transit",
+     "title": "Parks Canada: Jasper Transit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.dmf",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "Tourism Jasper: Jasper's destination marketing fee is 3%, collected voluntarily by member businesses, each of which decides whether to remove it if challenged.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jasper.travel/about-tourism-jasper/destination-marketing-fee/",
+     "title": "Tourism Jasper: destination marketing fee",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.beckers-season",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Becker's Chalets 2027 season runs 7 May to 11 October 2027; 118 chalets in 23 styles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://beckerschalets.com/",
+     "title": "Becker's Chalets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.patricia-season",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Patricia Lake Bungalows 2027 season runs 7 May to 11 October; about 5 km from the town of Jasper.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.patricialakebungalows.com/",
+     "title": "Patricia Lake Bungalows",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.tekarra-reopening",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Tekarra Lodge gives a planned reopening on 20 May 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tekarralodge.com/",
+     "title": "Tekarra Lodge",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
+   ]
+  },
+  {
+   "id": "ca.jasper.municipality-recovery",
+   "place": "Canada",
+   "topic": "history",
+   "claim": "The Municipality of Jasper says it and Parks Canada are working together on plans to support residents and businesses on recovery and rebuilding.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.jasper-alberta.com",
+     "title": "Municipality of Jasper",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-jasper.html"
    ]
   },
   {
@@ -56762,7 +57048,9 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-cairo.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairo.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
    ]
   },
   {
@@ -56788,7 +57076,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-2027-solar-eclipse-luxor.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-cairo.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairo.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
    ]
   },
   {
@@ -57788,7 +58077,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-cairo.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairo.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
    ]
   },
   {
@@ -58649,6 +58939,671 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/travel-insurance-egypt.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.fcdo-south-sinai",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "The FCDO advises against all but essential travel to the northern part of South Sinai beyond the St Catherine-Nuweibaa road, except for the coastal areas along the west and east of the peninsula; it does not list Sharm el-Sheikh among the areas it advises against.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+     "title": "FCDO: Egypt travel advice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.fcdo-low-risk",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "The FCDO says travel to Red Sea tourist areas in the southern Sinai Peninsula is generally low risk and that security forces check vehicles and airports to protect resorts such as Sharm El Sheikh.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt/regional-risks",
+     "title": "FCDO: Egypt regional risks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.fcdo.regional-tension-2026-12",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "The FCDO's Egypt page says the Middle East context remains deeply unpredictable and the risk of sudden escalation is high.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+     "title": "FCDO: Egypt travel advice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.entry-stamp",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "For British passport holders arriving by air at Sharm El-Sheikh and staying fewer than 15 days at resorts in Sharm El Sheikh, Dahab, Nuweiba or Taba, no visa is needed: a free entry permission stamp is given on arrival; a visa is needed to travel outside the resorts or stay longer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements",
+     "title": "FCDO: Egypt entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.fcdo-diving",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "The FCDO's safety page says safety standards of Red Sea resort diving operators and boats vary considerably.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security",
+     "title": "FCDO: Egypt safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.alcazar",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Alcazar states 35,000 sqm of private beachfront, 3 heated pools, 46 m² Superior rooms and a 12.3 km distance to Sharm El Sheikh International Airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.steigenberger.com/en/hotels/all-hotels/egypt/sharm-el-sheikh/steigenberger-alcazar",
+     "title": "Steigenberger Alcazar",
+     "kind": "operator"
+    },
+    {
+     "url": "https://hrewards.com/en/steigenberger-alcazar-el-sheikh/location-direction",
+     "title": "Steigenberger Alcazar: location",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.movenpick",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Mövenpick Resort Sharm el Sheikh has 298 rooms and villas high above Naama Bay and is about 11 km from the airport, 10 to 15 minutes depending on traffic.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5.html",
+     "title": "Mövenpick Resort Sharm el Sheikh",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.movenpick.com/en/africa/egypt/sharm-el-sheikh/resort-sharm-el-sheikh/location/",
+     "title": "Mövenpick: location",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.sultan-gardens",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Sultan Gardens Resort states it is six kilometres from Sharm El-Sheikh International Airport and seven from the bazaars and nightlife of Naama Bay, with 520 rooms and suites and 220 metres of private beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sultangardens.com/",
+     "title": "Sultan Gardens Resort",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.sultangardens.com/contact-us",
+     "title": "Sultan Gardens: contact",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.baron-palms",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Baron Palms Sharm El Sheikh is an adults-only boutique hotel for guests aged 16 and over at Ras Nasrani Bay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://baronhotels.com/baron-palms-sharm-el-sheikh/",
+     "title": "Baron Palms Sharm El Sheikh",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.pickalbatros-hadaba",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Pickalbatros lists Albatros Sharm (4-star, 1 km private beach), Aqua Blu (450-metre promenade) and Aqua Park (more than 100 water slides and over 50 pools across both resorts) in Hadaba, Om El Seid.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pickalbatros.com/albatros-sharm-resort-sharm-el-sheikh",
+     "title": "Pickalbatros: albatros-sharm-resort-sharm-el-sheikh",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.pickalbatros.com/aqua-blu-resort-sharm-el-sheikh",
+     "title": "Pickalbatros: aqua-blu-resort-sharm-el-sheikh",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.pickalbatros.com/aqua-park-resort-sharm-el-sheikh",
+     "title": "Pickalbatros: aqua-park-resort-sharm-el-sheikh",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.sharm.pickalbatros-nabq-um-marikha",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Pickalbatros Laguna Vista (5-star, 24-hour all-inclusive) and Laguna Club are at Nabq Bay; Luxury Suites (5-star) is at Um Marikha Bay with access to an 18-hole golf course.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pickalbatros.com/laguna-vista-hotel-sharm-el-sheikh",
+     "title": "Pickalbatros: laguna-vista-hotel-sharm-el-sheikh",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.pickalbatros.com/laguna-club-resort-sharm-el-sheikh",
+     "title": "Pickalbatros: laguna-club-resort-sharm-el-sheikh",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.pickalbatros.com/luxury-suites-sharm-el-sheikh",
+     "title": "Pickalbatros: luxury-suites-sharm-el-sheikh",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-sharm-el-sheikh.html"
+   ]
+  },
+  {
+   "id": "eg.fcdo.areas-advice",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The UK FCDO's Egypt travel advice, still current at 20 December 2026, advises against all travel to parts of Egypt and all but essential travel to other parts; its list of those areas names the Egypt-Libya border, North Sinai, northern South Sinai, eastern Ismailiyah, the Western Desert and the Hala'ib Triangle and Bir Tawil Trapezoid and does not name the Red Sea resorts of Hurghada, El Gouna, Soma Bay or Makadi Bay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+     "title": "FCDO: Egypt travel advice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.fcdo.regional-tensions",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The FCDO's Egypt advice carries a regional note that the context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+     "title": "FCDO: Egypt travel advice",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.fcdo.resort-security-checks",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "The FCDO's regional-risks page says security forces carry out routine checks on vehicles and at airports to protect resorts such as Sharm El Sheikh, Hurghada and Marsa Alam.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt/regional-risks",
+     "title": "FCDO: Egypt regional risks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.fcdo.red-sea-diving-safety",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "The FCDO says the safety standards of Red Sea resort diving operators and boats vary considerably, and that shark attacks are rare but there have been attacks on tourists in the Red Sea region.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security",
+     "title": "FCDO: Egypt safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.airport-distance",
+   "place": "Egypt",
+   "topic": "transport",
+   "claim": "El Gouna's own site says Hurghada Airport is 25 minutes away (flights page) and gives the drive as 40 km, 30 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/visit-el-gouna/flights",
+     "title": "El Gouna: flights",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.hurghada.airport-flights",
+   "place": "Egypt",
+   "topic": "transport",
+   "claim": "El Gouna's site says Hurghada Airport has over 60 daily flights operated by 80 airlines from 160 cities.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/visit-el-gouna/flights",
+     "title": "El Gouna: flights",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.local-transport",
+   "place": "Egypt",
+   "topic": "transport",
+   "claim": "El Gouna's transportation page lists tuk-tuk operators, a shuttle boat connecting Downtown El Gouna with Zaytouna Island, and Go Bus services to and from the town.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/the-town/transportation",
+     "title": "El Gouna: transportation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.hurghada.hotel.aqua-magic",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Aqua Magic's own page says it has 394 rooms, an aqua park with water slides and a lazy river, nine restaurants and bars and a once-daily shuttle to the city centre; its location page gives Hurghada Airport at 6.0 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-aqua-magic-hurghada",
+     "title": "Steigenberger Aqua Magic",
+     "kind": "operator"
+    },
+    {
+     "url": "https://hrewards.com/en/steigenberger-aqua-magic-hurghada/location-direction",
+     "title": "Steigenberger Aqua Magic: location",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.hurghada.hotel.aldau",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger ALDAU Beach Hotel's own page says it is an all-suite hotel with 400 suites, 24-hour room service, a 5,000-square-metre pool landscape, a Pure Spa with heated pool and hamam and a 9-hole par 3 course.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada",
+     "title": "Steigenberger ALDAU Beach Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.hurghada.hotel.pure-lifestyle",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Pure Lifestyle's own page says it is an all-suite boutique hotel for adults with Swim-up and Jacuzzi Suites, every suite with a jacuzzi and private terrace or balcony, and a DJ music programme.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-pure-lifestyle-hurghada",
+     "title": "Steigenberger Pure Lifestyle",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.makadi.hotel.steigenberger-makadi",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Makadi's own page says it is adults-only with 83 rooms and 10 executive suites, a pool with pergola heated in winter, and a sandy beach with a daily shuttle; its location page gives Hurghada Airport at 30 km.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-makadi-safaga",
+     "title": "Steigenberger Makadi",
+     "kind": "operator"
+    },
+    {
+     "url": "https://hrewards.com/en/steigenberger-makadi-safaga/location-direction",
+     "title": "Steigenberger Makadi: location",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.soma-bay.hotel.movenpick",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Mövenpick's page for its Soma Bay resort says it is set within 15 hectares of landscaped grounds, only 45km south of Hurghada, at Km 49 Hurghada Safaga Hw, with adults-only swim-up rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.movenpick.com/en/africa/egypt/soma-bay/resort-soma-bay/overview/",
+     "title": "Mövenpick Waterpark Resort & Spa Soma Bay",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.sahl-hasheesh.hotel.pyramisa",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Pyramisa's Sahl Hasheesh page says the resort has a private beach length of 900 meters, 2 outdoor pools, a children's pool, a kid's club and four restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pyramisahotels.com/sahl-hasheesh-home",
+     "title": "Pyramisa Beach Resort Sahl Hasheesh",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.hotel.chedi",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "The Chedi El Gouna's page on El Gouna's site says it has 82 rooms and suites, a private beach and tropical-style pools, minutes from Abu Tig Marina; its FAQ gives about a 45-minute drive from the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/hotels/the-chedi-el-gouna-hotel",
+     "title": "El Gouna: The Chedi El Gouna",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.hotel.casa-cook",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Casa Cook El Gouna's page says it is a five-star adults-only (16+) beachfront hotel with 129 private residences including villas with private pools, a spa and a kitesurfing centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/hotels/casa-cook",
+     "title": "El Gouna: Casa Cook El Gouna",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.hotel.sultan-bey",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Sultan Bey Hotel's page says it is a four-star hotel on Kafr Island, the oldest part of town, with 115 rooms, a private beach and a swimming pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/hotels/sultan-bey-hotel",
+     "title": "El Gouna: Sultan Bey Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.hotel.ali-pasha",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Ali Pasha Hotel's page says it is a four-star hotel in Abu Tig Marina with 41 garden, pool and marina-view rooms and suites, two pools and breakfast included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/hotels/ali-pasha-hotel",
+     "title": "El Gouna: Ali Pasha Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.hotel.captains-inn",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Captain's Inn's page says it is a three-star hotel in Marina El Gouna with 48 rooms, each with a marina or courtyard view, and houses The Tap South Bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/hotels/captains-inn",
+     "title": "El Gouna: Captain's Inn",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.hotel.steigenberger-golf",
+   "place": "Egypt",
+   "topic": "hotel",
+   "claim": "Steigenberger Golf Resort El Gouna's own page lists buffet breakfast, 3 restaurants, 4 bars, a spa, two main pools, one of them heated in winter, and an 18-hole golf course designed by Gene Bates and Fred Couples.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hrewards.com/en/steigenberger-golf-resort-el-gouna",
+     "title": "Steigenberger Golf Resort El Gouna",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
+   ]
+  },
+  {
+   "id": "eg.el-gouna.sunshine",
+   "place": "Egypt",
+   "topic": "place",
+   "claim": "El Gouna's site describes the town as blessed with year-round sunshine, turquoise seas and blue skies.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.elgouna.com/visit-el-gouna",
+     "title": "El Gouna: visit",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hurghada.html"
    ]
   },
   {
@@ -240941,6 +241896,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-tenerife-carnival.html"
    ]
   },
@@ -241021,7 +241977,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-mallorca.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-mallorca.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
    ]
   },
   {
@@ -243727,6 +244684,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-gran-canaria.html"
    ]
   },
@@ -243747,6 +244705,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-gran-canaria.html"
    ]
   },
@@ -246231,7 +247190,9 @@
    "checked": "2026-12-12",
    "recheck_days": null,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
   },
   {
    "id": "es.menorca.its-low-season",
@@ -246249,7 +247210,9 @@
    "checked": "2026-12-12",
    "recheck_days": null,
    "note": "",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
   },
   {
    "id": "es.madrid.gp-2027.dates",
@@ -250034,6 +250997,1301 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-seville-alcazar-tickets.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.aste-nagusia-2027-dates",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The Tourism Euskadi calendar lists the Semana Grande (Aste Nagusia) of Bilbao 2027 as 21-29 August; the same page's body text is still the 2026 text (22-30 August).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tourism.euskadi.eus/en/calendar-events/semana-grande-of-bilbao/webtur00-evento/en/",
+     "title": "Tourism Euskadi: Semana Grande of Bilbao 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.aste-nagusia-opening-closing",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The festival opens after the txupinazo and opening speech with Marijaia at the balcony of the Arriaga Theatre, and closes with Marijaia burnt in the square of the Arriaga Theatre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tourism.euskadi.eus/en/calendar-events/semana-grande-of-bilbao/webtur00-evento/en/",
+     "title": "Tourism Euskadi: Semana Grande of Bilbao",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.aste-nagusia-music-2026",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The festival page's 2026 text says more than 100 free performances in 9 venues.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tourism.euskadi.eus/en/calendar-events/semana-grande-of-bilbao/webtur00-evento/en/",
+     "title": "Tourism Euskadi: Semana Grande of Bilbao",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-carlton",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Carlton: Plaza Elíptica 2, 48009 Bilbao; 140 rooms over 6 floors; celebrating 100 years of history.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hotelcarlton.es/en",
+     "title": "Hotel Carlton official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-miro",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Miró Bilbao: Alameda de Mazarredo 77, opposite the Guggenheim, designed by Antonio Miró; Master Suite 46 m².",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mirohotelbilbao.com/en",
+     "title": "Hotel Miró Bilbao official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-artist",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "The Artist Grand Hotel of Art: Alameda de Mazarredo 61, opposite the Guggenheim, with The Rooftop terrace and the restaurant Olio.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://hoteltheartist.com/",
+     "title": "The Artist Grand Hotel of Art official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-vincci-consulado",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Vincci Consulado de Bilbao 4*: C/ Alameda Mazarredo, 22, on the Paseo de Abandoibarra next to the estuary and adjacent to the Guggenheim.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.vinccihoteles.com/en/hotels/bilbao/vincci-consulado-de-bilbao",
+     "title": "Vincci Consulado de Bilbao official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-ilunion-abando",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "ILUNION Abando Bilbao 4*: Calle Colón de Larreátegui 9, opposite the Court of Justice, next to Abando Indalecio Prieto metro and train station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ilunionhotels.com/hoteles/ilunion-abando-bilbao",
+     "title": "ILUNION Abando Bilbao official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-petit-palace-arana",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Petit Palace Arana: Bidebarrieta Kalea 2, at the entrance to the Seven Streets, in front of the Arriaga Theatre; the building became the Hotel Arana in 1909.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.petitpalace.com/en/hotels/petit-palace-arana",
+     "title": "Petit Palace Arana official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.hotel-bilbao-plaza",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Bilbao Plaza: Paseo Campo Volantín 1, next to the Town Hall; its page says the Guggenheim and the Old Town are a 5-minute walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelbilbaoplaza.com/en",
+     "title": "Hotel Bilbao Plaza official site",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bizkaia.tourist-tax-ranges",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Bizkaia's Impuesto sobre Estancias Turísticas (Norma Foral 3/2026) sets per-person-per-night ranges within which each council fixes its rate: 5-star hotel €4.50-6.50, 4-star €3.50-5.50, 3-star €1.50-3.50, 2-star €1.00-2.50, 1-star and pensiones €0.75-1.75, apartamentos turísticos €1.50-3.50, whole viviendas de uso turístico €4.50-6.50; if a council has set no rate, the maximum applies.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bizkaia.eus/es/impuesto-estancias-turisticas-municipios-territorio-historico-bizkaia",
+     "title": "Diputación Foral de Bizkaia: Norma Foral 3/2026 del Impuesto sobre Estancias Turísticas (BOB 26 junio 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bizkaia.tourist-tax-start-rules",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Norma Foral 3/2026 (BOB 26 June 2026) makes the tourist stay tax compulsory in all Bizkaia municipalities from 1 January 2027; at most 6 nights per person per continuous stay; under-18s exempt; stays booked before 5 February 2026 exempt; the accommodation operator is the taxpayer's substitute and files quarterly self-assessments.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bizkaia.eus/es/impuesto-estancias-turisticas-municipios-territorio-historico-bizkaia",
+     "title": "Diputación Foral de Bizkaia: Norma Foral 3/2026 del Impuesto sobre Estancias Turísticas (BOB 26 junio 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.bilbao.airport-bus-a3247",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Aena lists Bizkaibus line A3247 between Bilbao Airport and Bilbao Termibus with stops at Gran Vía 79, Plaza Moyua and Alameda Recalde 11; from the airport 06:10 to 23:40 every 15 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aena.es/en/bilbao/getting-there/bus.html",
+     "title": "Aena: Bilbao Airport by bus",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-bilbao-semana-grande.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.no-tourist-tax",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "As of 20 December 2026 we found no tourist tax announced for Lanzarote; La Voz de Lanzarote reported on 21 May 2026 that there is still not enough consensus to introduce one, and Which? (16 April 2026) says rumours of blanket Canary Islands tourist taxes are not true.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lavozdelanzarote.com/en/ekonomus/tourism/tourist-tax-mogan-reaches-721769-euros-collected_243542_102.html",
+     "title": "La Voz de Lanzarote - Tourist Tax Mogán reaches 721,769 euros collected",
+     "kind": "news"
+    },
+    {
+     "url": "https://www.which.co.uk/news/article/tourist-tax-pay-enter-spain-portugal-greece-aesjR8e5mNUq",
+     "title": "Which? - Tourist taxes in 2026",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.mogan-levy",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Mogán, a municipality on Gran Canaria, charges a local tourist tax of 15 cents per person per night, in place since March 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lavozdelanzarote.com/en/ekonomus/tourism/tourist-tax-mogan-reaches-721769-euros-collected_243542_102.html",
+     "title": "La Voz de Lanzarote - Tourist Tax Mogán reaches 721,769 euros collected",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.climate",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Turismo Lanzarote says the island has a warm climate all year, an average annual temperature of about 21ºC, scarce rainfall and sun for practically the whole year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/plan-your-trip/climate/",
+     "title": "Turismo Lanzarote - Climate",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.climate-summer",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Turismo Lanzarote's monthly table gives an average temperature of 24.3ºC in July and 25.2ºC in August, and a water temperature of 21ºC in July and 22ºC in August.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/plan-your-trip/climate/",
+     "title": "Turismo Lanzarote - Climate",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.fiesta-carmen",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Turismo Lanzarote's summer fiestas guide (published July 2022) says the Virgen del Carmen day is 16 July, Lanzarote's celebrations usually last around two weeks in July, each municipal council sets its own programme and dates can vary; Puerto del Carmen and Playa Blanca are among the most vibrant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/spanish-fiestas-fiestas-spain/",
+     "title": "Turismo Lanzarote - The best fiestas to experience on your Lanzarote summer holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.fiesta-san-gines",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Turismo Lanzarote's summer fiestas guide (published July 2022) says the Fiesta de San Ginés in Arrecife lasts around two weeks in August, including 25 August, the saint's day and a bank holiday.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/spanish-fiestas-fiestas-spain/",
+     "title": "Turismo Lanzarote - The best fiestas to experience on your Lanzarote summer holiday",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.bus-161",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Intercity Lanzarote's line 161 runs from the airport to Puerto del Carmen, Puerto Calero, Yaiza and Playa Blanca and back.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arrecifebus.com/lineas/linea-161-aeropuerto-puerto-del-carmen-playa-blanca/",
+     "title": "Intercity Lanzarote - line 161",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.bus-22",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Intercity Lanzarote's line 22 is a circular route linking Arrecife with the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arrecifebus.com/lineas/22-arrecife-aeropuerto/",
+     "title": "Intercity Lanzarote - line 22",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.bus-1-6",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Intercity Lanzarote's line 1 links Arrecife and Costa Teguise, and line 6 links Arrecife with Playa Blanca via Playa Honda, Tías, Puerto del Carmen and Yaiza.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arrecifebus.com/lineas/1-arrecife-costa-teguise/",
+     "title": "Intercity Lanzarote - line 1",
+     "kind": "operator"
+    },
+    {
+     "url": "https://arrecifebus.com/lineas/6-arrecife-puerto-del-carmen-playa-blanca/",
+     "title": "Intercity Lanzarote - line 6",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.ferry-graciosa",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Líneas Romero describes its La Graciosa to Lanzarote crossing as a 25 to 30 minute trip and lists a Playa Blanca to Marina Rubicón ferry service.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lineasromero.com/en/",
+     "title": "Líneas Romero - ferries",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.lava-beach",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Turismo Lanzarote says Hotel Lava Beach, Calle Marte 6, Puerto del Carmen, opened in December 2018 on the seafront of Matagorda beach and has 154 rooms, the Oceana buffet and Aroma à la carte restaurants and a lounge bar on the roof.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/accommodation/hotel-lava-beach/",
+     "title": "Turismo Lanzarote - Hotel Lava Beach",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.plus-fariones",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Plus Fariones Suite Hotel, Calle Acatife 2, Puerto del Carmen, has 229 rooms, three outdoor swimming pools and direct access to the beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/accommodation/plus-fariones-suite-hotel/",
+     "title": "Turismo Lanzarote - Plus Fariones Suite Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.barcelo-teguise-beach",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Barceló Teguise Beach, Paseo Marítimo s/n, Costa Teguise, is an adults-only (minimum age 18) hotel with 305 rooms, 150 metres from Las Cucharas beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/accommodation/barcelo-teguise-beach/",
+     "title": "Turismo Lanzarote - Barceló Teguise Beach",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.sands-beach",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Sands Beach Resort, Avenida Islas Canarias 18, Costa Teguise, has its own private beach and a 25 m heated pool approved for international competitions.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/accommodation/hotel-sands-beach-resort/",
+     "title": "Turismo Lanzarote - Hotel Sands Beach Resort",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.sandos-papagayo",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Sandos Papagayo, Calle Las Acacias 6, Playa de Las Coloradas, is on the first line of Las Coloradas pebble beach opposite the Museo Atlántico, with all-inclusive board and an adults-only pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/accommodation/sandos-papagayo/",
+     "title": "Turismo Lanzarote - Sandos Papagayo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.paradisus-salinas",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Paradisus by Meliá Salinas Lanzarote, Avenida Islas Canarias s/n, Costa Teguise, is an adults-only hotel designed by Fernando Higueras and César Manrique.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://turismolanzarote.com/en/accommodation/hotel-paradisus-salinas-lanzarote/",
+     "title": "Turismo Lanzarote - Paradisus by Meliá Salinas Lanzarote",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.lanzarote.hotel.princesa-yaiza",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Princesa Yaiza Suite Hotel Resort, Avenida de Papagayo 22, Playa Blanca, is on Playa Dorada and has nine restaurants, the Capitan Park kids' area and a thalassotherapy centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.princesayaiza.com/en/",
+     "title": "Princesa Yaiza Suite Hotel Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-lanzarote.html"
+   ]
+  },
+  {
+   "id": "es.menorca.its-scope",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "The Balearic sustainable tourism tax has applied since 1 July 2016 to all stays in tourist accommodation in the Balearic Islands, including Menorca.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.caib.es/sites/oie/es/impost_turisme_sostenible",
+     "title": "Govern de les Illes Balears, OIE: Impuesto Turismo Sostenible",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.its-example",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "Our arithmetic: a couple, seven July nights, plain four-star hotel at EUR 3 = 2 x 7 x 3 = EUR 42; five-star or four-star superior at EUR 4 = EUR 56.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+     "title": "Ley 2/2016 del impuesto sobre estancias turísticas en las Illes Balears (texto consolidado, BOE)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.its-rise-rejected",
+   "place": "Spain",
+   "topic": "tax",
+   "claim": "On 15 December 2026 the Balearic Parliament rejected taking up a PSIB bill to raise the sustainable tourism tax (22 votes for, 27 against), so the law's rates stay as consolidated.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.democrata.es/illes-balears/el-parlament-rechaza-con-los-votos-del-pp-y-vox-tramitar-la-subida-del-its-propuesta-por-el-psib/",
+     "title": "Demócrata: El Parlament rechaza tramitar la subida del ITS",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.sant-joan-ciutadella",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The Sant Joan fiestas in Ciutadella centre on 23 and 24 June and start on the previous Sunday, the Dia des Be (2027: Sunday 20 June by our arithmetic; no 2027 programme found).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.illesbalears.travel/en/menorca/the-midsummer-fiestas-of-sant-joan-de-ciutadella",
+     "title": "Illes Balears tourism: The Midsummer Fiestas of Sant Joan de Ciutadella",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.bus-l01",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "TMSA line L01 Maó-Ciutadella takes 60 minutes over 45 km, fare Maó-Ciutadella 5.75 EUR; current timetable valid 1 Nov 2026 to 20 Jun 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tmsa.es/en/linea/601",
+     "title": "TMSA: line L01 Maó-Ciutadella",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.bus-l32",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "TMSA line L32 Maó-Son Bou takes 25 minutes over 21 km, fare 2.65 EUR.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tmsa.es/en/linea/632",
+     "title": "TMSA: line L32 Maó-Son Bou",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.bus-cala-galdana",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "TMSA line L51 Maó-Cala Galdana takes 50 minutes over 37 km, fare 4.45 EUR; line L52 Ciutadella-Cala Galdana takes 35 minutes over 25 km, fare 3.05 EUR.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tmsa.es/en/linea/651",
+     "title": "TMSA: line L51 Maó-Cala Galdana",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.tmsa.es/en/linea/652",
+     "title": "TMSA: line L52 Ciutadella-Cala Galdana",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.airport-bus-l10",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "A bus (line 10) leaves Maó bus station for Menorca airport every 30 minutes (every 60 minutes on winter Saturdays, Sundays and holidays); the trip takes a little over 10 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mou-tmenorca.com/Contingut.aspx?IdPub=8411",
+     "title": "Mou-T Menorca (Consell Insular): Bus aeroport",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.macarella-bus",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Consell Insular's Bus Macarella page lists a 2026 season from Ciutadella: 11 to 30 September 2026, 08:25 to 19:45 daily; single EUR 4.60, return EUR 8.40; no 2027 dates found.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mou-tmenorca.com/Contingut.aspx?IdPub=8415",
+     "title": "Mou-T Menorca (Consell Insular): Bus Macarella",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.menorca.seth-port-ciutadella-2027",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Seth Port Ciutadella's own page says its 2027 season opens on 25 March; 94 bedrooms at Passeig Marítim 36, Ciutadella.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sethotels.com/en/hotel/seth-port-ciutadella",
+     "title": "Set Hotels: Seth Port Ciutadella",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-menorca.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.airport.bus-lines",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "Fuerteventura Airport has island bus lines 3 (Puerto del Rosario, Caleta de Fuste, Las Salinas), 10 (Puerto del Rosario, Morro Jable) and 16 (Puerto del Rosario, Gran Tarajal), with timetables and fares on the Tiadhe website.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aena.es/en/fuerteventura/getting-there/bus.html",
+     "title": "Aena: Fuerteventura Airport, arriving by bus",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.airport.distances",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "The island tourism board gives airport distances: Corralejo 39 km / 40 min, Morro Jable 84 km / 1 h 15 min, Costa Calma 65 km / 60 min, Caleta de Fuste 8 km / 10 min.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/movilidad-por-la-isla/",
+     "title": "Patronato de Turismo de Fuerteventura: movilidad por la isla",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.airport.taxi-fares",
+   "place": "Spain",
+   "topic": "fare",
+   "claim": "The tourism board gives approximate taxi fares from the airport: Corralejo 40-50 euro, Morro Jable 85-95 euro, Costa Calma 55-65 euro.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/movilidad-por-la-isla/",
+     "title": "Patronato de Turismo de Fuerteventura: movilidad por la isla",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.tiadhe-network",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "The island bus network Tiadhe has 17 lines, and the island has almost 9 km of cycle lanes, per the tourism board.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/movilidad-por-la-isla/",
+     "title": "Patronato de Turismo de Fuerteventura: movilidad por la isla",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.car-high-season",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The tourism board recommends booking a hire car in advance, especially in high season.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/movilidad-por-la-isla/",
+     "title": "Patronato de Turismo de Fuerteventura: movilidad por la isla",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.climate.summer-normals",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "AEMET standard values for Fuerteventura Airport (1981-2010): mean temperature 24.0 C in July and 24.6 C in August, mean daily maximum 27.8 C in August, 0 mm rain in June-August, 294 sun hours in July and 289 in August.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C249I&k=coo",
+     "title": "AEMET: standard climate values, Fuerteventura Aeropuerto",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.sun-advice-daylight",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The tourism board advises avoiding the sun between 12:00 and 16:00 and renewing sun cream every 2 hours; in summer the sun rises at 7:00 and sets at 20:30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/clima/",
+     "title": "Patronato de Turismo de Fuerteventura: clima",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.lobos-ferry",
+   "place": "Spain",
+   "topic": "transport",
+   "claim": "A small ferry runs from Corralejo harbour to the Islote de Lobos natural park, about 15 minutes by boat; visitors are asked not to light fires outside permitted areas and to take special care in summer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/espacio-natural/parque-natural-islote-de-lobos/",
+     "title": "Patronato de Turismo de Fuerteventura: Parque Natural Islote de Lobos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.grandes-playas-corralejo",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "The Grandes Playas de Corralejo are nine km of beaches bordered by the largest dunes in the Canary Islands, reached by the FV-1; Burro beach has lifeguards and El Médano is mainly for kiteboarding and windsurfing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/playa/grandes-playas-de-corralejo/",
+     "title": "Patronato de Turismo de Fuerteventura: Grandes Playas de Corralejo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.playa-castillo",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Playa del Castillo in Caleta de Fuste is a safe beach of soft blond sand with calm water all year because it sits in a bay, 10 minutes from the airport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/playa/playa-del-castillo/",
+     "title": "Patronato de Turismo de Fuerteventura: Playa del Castillo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.costa-calma-beach",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Costa Calma beach is two km of white sand, partly protected from the wind by hotels and apartments, with lifeguards, sunbed hire and water sports.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/playa/costa-calma-jandia/",
+     "title": "Patronato de Turismo de Fuerteventura: Costa Calma",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.sotavento-lagoon",
+   "place": "Spain",
+   "topic": "place",
+   "claim": "Sotavento is about nine km long; sandbars 100 and 300 m from the shore create a three-km lagoon suited to learning windsurfing and kitesurfing.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fuerteventuraturismo.es/playa/sotavento/",
+     "title": "Patronato de Turismo de Fuerteventura: Sotavento",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.barcelo-corralejo-bay",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Barceló Corralejo Bay is a four-star adults-only (18+) hotel at Avenida Grandes Playas 12, Corralejo, with 241 rooms, 80 m from the beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.barcelo.com/en-es/barcelo-corralejo-bay/",
+     "title": "Barceló Corralejo Bay",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.barcelo-corralejo-sands",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Barceló Corralejo Sands is a four-star hotel at Calle La Acacia 1 in the centre of Corralejo, 300 m from the beach, with 156 rooms and suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.barcelo.com/en-es/barcelo-corralejo-sands/",
+     "title": "Barceló Corralejo Sands",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.riu-oliva-beach",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Riu Oliva Beach Resort is an all-inclusive three-star resort at Avda. Grandes Playas, Corralejo, with direct access to Corralejo Beach and 808 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.riu.com/en/hotel/spain/fuerteventura/hotel-riu-oliva-beach-resort/",
+     "title": "Hotel Riu Oliva Beach Resort",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.bluesea-corralejo-village",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "BLUESEA Corralejo Village is at Calle Marcelino Camacho Abad 3, Corralejo, 250 m from the beach, with a spa with sauna and jacuzzi, a gym and a miniclub.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.blueseahotels.com/en/hotels/fuerteventura/corralejo/bluesea-corralejo-village/",
+     "title": "BLUESEA Corralejo Village",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.barcelo-castillo",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Barceló Fuerteventura Castillo is a four-star hotel at Avenida del Castillo s/n, Caleta de Fuste, directly opposite Playa del Castillo, with three pools and a kids club.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.barcelo.com/en-es/barcelo-fuerteventura-castillo/",
+     "title": "Barceló Fuerteventura Castillo",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.bluesea-club-caleta-dorada",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "BLUESEA Club Caleta Dorada is an apartment complex at Calle Barrilla s/n, Caleta de Fuste, with several outdoor pools including a children's pool and a splash park with slides, less than a 10-minute walk from the beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.blueseahotels.com/en/hotels/fuerteventura/caleta-de-fuste/bluesea-club-caleta-dorada/",
+     "title": "BLUESEA Club Caleta Dorada",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.bluesea-puerto-caleta",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "BLUESEA Puerto Caleta is a complex of 91 apartments at Calle Alcalde Juan Évora Suárez 35, in the centre of Caleta de Fuste, 250 m from the beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.blueseahotels.com/en/hotels/fuerteventura/caleta-de-fuste/bluesea-puerto-caleta/",
+     "title": "BLUESEA Puerto Caleta",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.bluesea-golden-beach",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "BLUESEA Golden Beach in Costa Calma is a hotel at Avda. Jahn Reisen, 400 m from the beach, with modern rooms, swim-up rooms and suites, an outdoor pool and a kids club.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.blueseahotels.com/en/hotels/fuerteventura/costa-calma/bluesea-golden-beach/",
+     "title": "BLUESEA Golden Beach",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.riu-palace-calypso",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Riu Palace Calypso is an adults-only hotel on the beachfront of Morro Jable Beach, with a wellness centre and a padel court.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.riu.com/en/hotel/spain/fuerteventura/hotel-riu-palace-calypso/",
+     "title": "Hotel Riu Palace Calypso",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.riu-palace-jandia",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "Hotel Riu Palace Jandia is opposite Jandía beach, with a wellness centre, a gym and a fusion restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.riu.com/en/hotel/spain/fuerteventura/hotel-riu-palace-jandia/",
+     "title": "Hotel Riu Palace Jandia",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.ifa-altamarena",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "IFA Altamarena by Lopesan Hotels is at Avenida del Saladar 28, Jandía, right on Jandía Beach, with 238 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.lopesan.com/en/hotels/spain/fuerteventura/jandia/ifa-altamarena",
+     "title": "IFA Altamarena by Lopesan Hotels",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.fuerteventura.hotel.bluesea-jandia-luz",
+   "place": "Spain",
+   "topic": "hotel",
+   "claim": "BLUESEA Jandia Luz offers junior suites at Avda. El Saladar nº1, Jandía, 100 m from Jandía Beach, with a pool, solarium and buffet restaurant.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.blueseahotels.com/en/hotels/fuerteventura/playa-jandia/bluesea-jandia-luz/",
+     "title": "BLUESEA Jandia Luz",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
    ]
   },
   {
@@ -810621,6 +812879,7 @@
     "https://gentlyyonder.com/articles/where-to-stay-for-cheltenham-festival.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-notting-hill-carnival.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-royal-ascot.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-wimbledon.html"
    ]
@@ -810644,6 +812903,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-notting-hill-carnival.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-wimbledon.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-bath.html"
    ]
@@ -810666,7 +812926,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
-    "https://gentlyyonder.com/articles/where-to-stay-for-notting-hill-carnival.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-notting-hill-carnival.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
    ]
   },
   {
@@ -810687,7 +812948,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
-    "https://gentlyyonder.com/articles/where-to-stay-for-notting-hill-carnival.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-notting-hill-carnival.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
    ]
   },
   {
@@ -810707,7 +812969,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
    ]
   },
   {
@@ -810897,7 +813160,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
    ]
   },
   {
@@ -810917,7 +813181,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
    ]
   },
   {
@@ -810957,7 +813222,8 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html"
+    "https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
    ]
   },
   {
@@ -826145,6 +828411,616 @@
    "note": "spring80",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-harry-potter-studio-tour-tickets.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2027-date",
+   "place": "United Kingdom",
+   "topic": "history",
+   "claim": "Pride in London's website says the event is returning on 3 July 2027 (a Saturday).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/",
+     "title": "Pride in London: home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2026-route",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "For 2026 the organiser said the parade assembles on Park Lane, runs down Piccadilly, crosses Piccadilly Circus, passes through Haymarket and Trafalgar Square and disperses at Whitehall Place, from 12:00 to 18:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/rbl",
+     "title": "Pride in London: residents and businesses information 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2026-parade-timing",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The organiser's planning page says the march sets off from Hyde Park Corner at midday, a group takes about 120-180 minutes to complete the route and the whole parade takes 4-5 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/planning",
+     "title": "Pride in London: planning your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2026-stages",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "In 2026 five stages ran in Trafalgar Square, Golden Square, Leicester Square, Dean Street and Soho Square from 12:00 to 20:00; the Family Area is at Victoria Embankment Gardens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/rbl",
+     "title": "Pride in London: residents and businesses information 2026",
+     "kind": "official"
+    },
+    {
+     "url": "https://prideinlondon.org/stages-squares",
+     "title": "Pride in London: stages and squares",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2026-road-closures",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "For 2026 road closures began as early as 06:00 or 07:30 on Saturday 4 July, Soho stayed closed until 04:00 on Sunday 5 July, parking was suspended Friday to Sunday across Soho, Mayfair and the route, and Soho deliveries via Shaftesbury Avenue were permitted only until 11:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/rbl",
+     "title": "Pride in London: residents and businesses information 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2026-grandstands",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "In 2026 the organiser sold tickets for two grandstands, on Piccadilly (opening 11:00) and on Cockspur Street on the approach to Trafalgar Square.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/grandstands",
+     "title": "Pride in London: grandstands",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.2026-stations",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The organiser's 2026 travel page recommended Hyde Park Corner and Marble Arch (start), Green Park and Piccadilly Circus (core of the parade), Charing Cross and Embankment (Trafalgar Square) and Tottenham Court Road, Oxford Circus, Leicester Square and Covent Garden (Soho and squares); it strongly recommended leaving the car at home and said it provides no event parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/travel",
+     "title": "Pride in London: travel and getting there",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.pride-in-london.station-crowding",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The organiser's planning page warns that Oxford Circus and Piccadilly Circus often become entry-only or exit-only and can close temporarily because of crowding.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://prideinlondon.org/planning",
+     "title": "Pride in London: planning your visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.ritz",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Ritz London: 150 Piccadilly, W1J 9BR; it overlooks Green Park, and a suite offers views of Green Park through floor-to-ceiling windows.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.theritzlondon.com/",
+     "title": "The Ritz London",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.cafe-royal",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Hotel Café Royal: main entrance at 10 Air Street, W1B 5AB; a hotel on Regent Street where St James's, Mayfair and Soho converge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hotelcaferoyal.com/",
+     "title": "Hotel Café Royal",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hotelcaferoyal.com/contact/",
+     "title": "Hotel Café Royal: contact",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.haymarket-hotel",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Haymarket Hotel is open at 1 Suffolk Place, SW1Y 4HX, moments from Trafalgar Square, Piccadilly Circus and Regent Street, with an 18m pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.firmdale.com/hotels/london/haymarket-hotel/",
+     "title": "Firmdale: Haymarket Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.z-trafalgar",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Z Hotel Trafalgar is open at 53-59 Chandos Place, WC2N 4HS, with 121 rooms; Charing Cross station 2 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thezhotels.com/hotels/trafalgar/",
+     "title": "Z Hotels: Trafalgar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.soho-hotel",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Soho Hotel is open at 4 Richmond Mews, W1D 3DH, between Dean Street and Wardour Street; Tottenham Court Road 5 min walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.firmdale.com/hotels/london/the-soho-hotel/",
+     "title": "Firmdale: The Soho Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.z-soho",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Z Hotel Soho is open at 17 Moor Street, W1D 5AP; Leicester Square 4 minutes, Tottenham Court Road 5 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thezhotels.com/hotels/soho/",
+     "title": "Z Hotels: Soho",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.covent-garden-hotel",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Covent Garden Hotel is open at 10 Monmouth Street, WC2H 9HB, with 58 rooms.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.firmdale.com/hotels/london/covent-garden-hotel/",
+     "title": "Firmdale: Covent Garden Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.strand-palace-address",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "Strand Palace Hotel is open at 372 Strand, WC2R 0JJ, and says it has welcomed guests since 1909.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.strandpalacehotel.co.uk/",
+     "title": "Strand Palace Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.london.hoxton-holborn",
+   "place": "United Kingdom",
+   "topic": "hotel",
+   "claim": "The Hoxton, Holborn is open at 199-206 High Holborn, WC1V 7BD, with 220 bedrooms; Holborn Tube 2 min walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thehoxton.com/london/holborn/",
+     "title": "The Hoxton, Holborn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-pride-in-london.html"
+   ]
+  },
+  {
+   "id": "gb.snowdon-railway.2027-season",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Snowdon Mountain Railway 2027: traditional diesel service 24 March to 31 October 2027; heritage steam on selected dates from 3 May to 15 October 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://snowdonrailway.co.uk/plan-your-visit/",
+     "title": "Snowdon Mountain Railway - Plan your visit",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.snowdon-railway.hafod-eryri-2027",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Hafod Eryri, the summit visitor centre, is open 3 May to 24 October 2027, weather permitting, and stays closed on days when bad weather stops trains reaching the summit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://snowdonrailway.co.uk/plan-your-visit/",
+     "title": "Snowdon Mountain Railway - Plan your visit",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.snowdon-railway.wind-shortening",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "In high winds or severe conditions the Snowdon Mountain Railway may be unable to reach the summit and the journey can be shortened to Three Quarter Platform.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://snowdonrailway.co.uk/plan-your-visit/",
+     "title": "Snowdon Mountain Railway - Plan your visit",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.eryri.pen-y-pass-prebook-2027",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Pen y Pass car park is pay and display over the winter and returns to a pre-booking system at Easter 2027; between March and November planning how to get to Pen y Pass in advance is essential; drop-offs are allowed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eryri.gov.wales/visit/snowdon/pen-y-pass-car-park/",
+     "title": "Eryri National Park Authority - Pen y Pass Car Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.eryri.nant-peris-park-and-ride",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "Nant Peris car park (Eryri National Park Authority) lists a daily rate of 5.00 pounds in December 2026 and a park and ride to Pen y Pass.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eryri.gov.wales/visit/plan-your-visit/parking-in-eryri/",
+     "title": "Eryri National Park Authority - Parking in Eryri",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.eryri.sherpa-routes",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Sherpa'r Wyddfa routes: S1 from Betws-y-Coed, Caernarfon and Llanberis to Pen y Pass; S2 from Bangor; S4 from Porthmadog to Pen y Pass and Pont Bethania (Watkin Path); S3 from Caernarfon to Snowdon Ranger and Rhyd Ddu.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eryri.gov.wales/visit/plan-your-visit/snowdon-sherpa/",
+     "title": "Eryri National Park Authority - Sherpa'r Wyddfa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.eryri.busy-season",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The Eryri National Park Authority says popular areas such as Yr Wyddfa can get very busy during the summer months between April and September.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eryri.gov.wales/visit/plan-your-visit/snowdon-sherpa/",
+     "title": "Eryri National Park Authority - Sherpa'r Wyddfa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.festrail.2027-season-start",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The Ffestiniog and Welsh Highland Railways 2027 season begins on Saturday 20 March 2027, with 2027 tickets on sale from 16 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.festrail.co.uk/2027-tickets-now-on-sale/",
+     "title": "Ffestiniog & Welsh Highland Railways - 2027 Tickets Now On Sale",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.wales.visitor-levy-rates",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Where a Welsh council charges the visitor levy, the rate is 1.30 pounds per person per night for most accommodation and 0.75 pounds for hostel and bunkhouse shared rooms and tent pitches (not for under-18s).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.wales/visitor-levy-wales",
+     "title": "GOV.WALES - Visitor Levy in Wales",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.wales.visitor-levy-cardiff-only",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "In December 2026 GOV.WALES lists Cardiff Council as the council that will charge the visitor levy, from 1 April 2027, and lists no councils consulting.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.wales/visitor-levy-accommodation-providers-steps/check",
+     "title": "GOV.WALES - Check if your council charges the levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.conwy.visitor-levy-deferred",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Conwy County Borough Council's Full Council on 24 September 2026 approved postponing consideration of a visitor levy; the council says there are currently no plans to introduce one.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitconwy.org.uk/visitor-information/visitor-levy/",
+     "title": "Visit Conwy - Visitor Levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.gwynedd.visitor-levy-undecided",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Cyngor Gwynedd says it has not made a decision on a visitor levy and that a consultation period and 12 months' notice is required before a levy comes into effect locally.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gwynedd.llyw.cymru/en/Businesses/Tourism/Tourism-Levy-and-Registration-of-Visitor-Accommodation.aspx",
+     "title": "Cyngor Gwynedd - Tourism Levy and Registration of Visitor Accommodation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.conwy.rail-connections",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Visit Conwy says stations along the coast and in the Conwy Valley connect to North Wales, Chester, Manchester and beyond, and advises checking National Rail for timetables.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitconwy.org.uk/visitor-information/getting-around/railway/",
+     "title": "Visit Conwy - Railway",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
    ]
   },
   {
@@ -907876,6 +910752,576 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-state-fair-of-texas.html"
+   ]
+  },
+  {
+   "id": "us.olympic.entrance-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Olympic National Park entrance is US$30 per private vehicle, US$25 per motorcycle and US$15 per person on foot or bicycle, each valid for seven consecutive days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/fees.htm",
+     "title": "NPS Olympic fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.annual-pass",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "The Olympic National Park annual pass costs US$55.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/fees.htm",
+     "title": "NPS Olympic fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.no-cash",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Olympic National Park does not accept cash at its fee stations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/fees.htm",
+     "title": "NPS Olympic fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.nps.free-days-2027",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "National Park Service sites that charge an entrance fee are free to everyone on 15 February, 14 June, 25 August, 27 October and 11 November 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/fees.htm",
+     "title": "NPS Olympic fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.open-24h",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Olympic National Park is open 24 hours a day all year; June to September are the most popular months.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/hours.htm",
+     "title": "NPS Olympic operating hours and seasons",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.hurricane-ridge-parking",
+   "place": "United States",
+   "topic": "place",
+   "claim": "At Hurricane Ridge, when the car park is full traffic is metered at the Heart O' the Hills entrance station and waits can reach two hours; the NPS advises arriving before 10 am or after 2 pm on normal weekends.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/visiting-in-summer.htm",
+     "title": "NPS: visiting Olympic in summer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.hoh-parking",
+   "place": "United States",
+   "topic": "place",
+   "claim": "At the Hoh Rain Forest, from mid or late June the visitor centre car park can reach capacity by 10 am and there is no bypass lane for pass holders; the NPS suggests arriving before 10 am or after 5 pm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/visiting-in-summer.htm",
+     "title": "NPS: visiting Olympic in summer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.hurricane-ridge-day-lodge",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Hurricane Ridge Day Lodge burned down on 7 May 2023 and there is no gift shop or food service there.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/visiting-in-summer.htm",
+     "title": "NPS: visiting Olympic in summer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.hurricane-ridge-bus",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Clallam Transit's summer Hurricane Ridge shuttle from downtown Port Angeles costs US$1 per boarding, needs a park pass, and is expected to resume in summer 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.clallamtransit.com/hurricaneridge",
+     "title": "Clallam Transit: Hurricane Ridge",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.campground-reservations-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NPS lists 2027 campground reservation periods: Kalaloch 18 May to 21 September, Mora 21 May to 21 September and Hoh 26 June to 7 September.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/conditions.htm",
+     "title": "NPS Olympic alerts and conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.home-bases",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NPS suggests Port Angeles or Lake Crescent as a home base for Hurricane Ridge and Sol Duc, and the Forks area for the Hoh Rain Forest and the coast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/directions.htm",
+     "title": "NPS Olympic directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.lodging-in-park",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The NPS lists Kalaloch Lodge (year round), Lake Crescent Lodge, Log Cabin Resort and Sol Duc Hot Springs Resort as lodging inside Olympic National Park, with 2026 seasons for the last three.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/planyourvisit/lodging.htm",
+     "title": "NPS Olympic lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.olympic.concessioner",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Explor Olympic, LLC was selected to run lodging at Lake Crescent Lodge, Log Cabin Resort, Fairholme Store and Hurricane Ridge under a contract effective 1 February 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/olym/learn/news/explor-olympic-llc-selected-for-concession-contract-in-olympic-national-park.htm",
+     "title": "NPS news release: Explor Olympic selected",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.wa.lodging-tax-port-angeles-forks",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Washington's April to June 2026 lodging flyer lists a total lodging rate of 10.90 percent in Port Angeles and 10.60 percent in Forks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.wa.gov/sites/default/files/2026-02/Q226_Lodging_flyer.pdf",
+     "title": "Washington DOR lodging rates Q2 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-olympic-national-park.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Iowa State Fair 2027 runs 12 to 22 August 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/",
+     "title": "Iowa State Fair home page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.iowastatefair.org/visit/frequently-asked-questions/",
+     "title": "Iowa State Fair FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.future-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The Iowa State Fair lists 10 to 20 August 2028, 9 to 19 August 2029 and 8 to 18 August 2030.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/frequently-asked-questions/",
+     "title": "Iowa State Fair FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.location",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The fairgrounds are at East 30th Street and East University Avenue, 10 minutes east of downtown Des Moines; the mapping address is 3000 East Grand Avenue, Des Moines, IA 50317.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/directions/",
+     "title": "Iowa State Fair directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.i80-route",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "From the east the fair's directions say to take I-80 Exit 141, go south on Highway 65 to Exit 79, then west on East University Avenue about three miles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/directions/",
+     "title": "Iowa State Fair directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Parking in the A, B and C lots off University Avenue is $10, with a free Blue Line shuttle inside the lots.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/parking-park-ride/",
+     "title": "Iowa State Fair parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.dart-park-ride-2026",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "In 2026 DART Park & Ride shuttles ran from the 7th & Center Street and Iowa State Capitol lots to Gate 10, 8 a.m. to midnight, at $3 round trip for ages 10 and up; 2027 service is not yet published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/parking-park-ride/",
+     "title": "Iowa State Fair Park & Ride",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.southridge-bus-2026",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "In 2026 a free bus ran from Southridge Mall to Gate 10; 2027 service is not yet published.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/parking-park-ride/",
+     "title": "Iowa State Fair Park & Ride",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.rideshare",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Taxis, Uber and Lyft pull off near Gate 8 on Dean Avenue; ride-share vehicles are not allowed into Gate 8.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/parking-park-ride/",
+     "title": "Iowa State Fair parking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.tickets-2027",
+   "place": "United States",
+   "topic": "price",
+   "claim": "For 2027 the Flex Pass is $99 and single-day advance tickets are $11 (adult, 12 and up) and $7 (child, 6-11), sold until 11:59 p.m. on 11 August 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/buy-tickets/",
+     "title": "Iowa State Fair tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.grandstand-admission",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Grandstand tickets do not include Iowa State Fair admission.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/frequently-asked-questions/",
+     "title": "Iowa State Fair FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.camping",
+   "place": "United States",
+   "topic": "place",
+   "claim": "During the fair the campgrounds house more than 2,300 sites with full hook ups, and the fair points hotel-seekers to the Des Moines tourism office.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/visit/camping-lodging/",
+     "title": "Iowa State Fair camping and lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.iowa-state-fair.attendance-2026",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The 2026 Iowa State Fair drew a record 1,218,834 visits, with 130,654 on Saturday 22 August 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iowastatefair.org/about/fair-dates-attendance/",
+     "title": "Iowa State Fair attendance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.des-moines.rooms",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Catch Des Moines says Greater Des Moines has 13,000+ rooms and names Hotel Fort Des Moines, founded in 1919.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.catchdesmoines.com/places-to-stay/",
+     "title": "Catch Des Moines: where to stay",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.ia.des-moines.lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Des Moines, Altoona and Urbandale charge a 7% local hotel and motel tax plus the 5% Iowa state excise tax, 12% in total (table effective 1 July 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://revenue.iowa.gov/taxes/tax-guidance/property-tax/iowa-hotel-and-motel-tax",
+     "title": "Iowa Department of Revenue: hotel and motel tax",
+     "kind": "official"
+    },
+    {
+     "url": "https://revenue.iowa.gov/media/90/download?inline",
+     "title": "Iowa Department of Revenue: Jurisdiction and Rates (xlsx)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
    ]
   },
   {
