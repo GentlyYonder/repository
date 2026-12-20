@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-20",
+ "version": "2026-12-21",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 37210,
+ "count": 37441,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -27818,7 +27818,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-vancouver-cherry-blossom.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-vancouver.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-vancouver.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
    ]
   },
   {
@@ -36756,6 +36757,401 @@
    ]
   },
   {
+   "id": "ca.bc.victoria.hotel-taxes",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "A hotel room in the City of Victoria, BC carries 8% PST, 3% MRDT and 5% GST, and some hotels add a 1% Destination Marketing Fee; the 5% GST is charged on the purchase price, not on the PST or MRDT, so a C$200 room is C$232 before any fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/travel-tips/currency-taxes",
+     "title": "Destination Greater Victoria: Currency & Taxes",
+     "kind": "official"
+    },
+    {
+     "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/accommodation",
+     "title": "Government of British Columbia: Accommodation (PST and MRDT)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.bc.pst-accommodation-8",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "British Columbia charges 8% PST on short-term accommodation, plus an MRDT of up to 3% in participating areas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/accommodation",
+     "title": "Government of British Columbia: Accommodation (PST and MRDT)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.bc.mrdt.victoria-3-oak-bay-2",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "On the Government of British Columbia's MRDT location map, the City of Victoria's MRDT rate is 3% and the District of Oak Bay's is 2%, with no repeal date shown for either.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://municipal-regional-district-tax-map.apps.gov.bc.ca/layers/three-percent.geojson",
+     "title": "Government of British Columbia: MRDT location map, 3% layer",
+     "kind": "official"
+    },
+    {
+     "url": "https://municipal-regional-district-tax-map.apps.gov.bc.ca/layers/two-percent.geojson",
+     "title": "Government of British Columbia: MRDT location map, 2% layer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.bc.accommodation-tax.on-total-price",
+   "place": "Canada",
+   "topic": "tax",
+   "claim": "BC's PST and MRDT on accommodation are calculated on the total purchase price, including added fees such as booking, cleaning or resort fees.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/accommodation",
+     "title": "Government of British Columbia: Accommodation (PST and MRDT)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.bcferries-time",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "BC Ferries sails from Tsawwassen to Swartz Bay in 1 hour 35 minutes, and Swartz Bay is 30 minutes north of Victoria.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/plan-your-trip/getting-here-transportation",
+     "title": "Destination Greater Victoria: Getting Here & Transportation",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.tourismvictoria.com/faq",
+     "title": "Destination Greater Victoria: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.bcferries-fare-2026",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "In BC Ferries' fare index effective 8 April 2026, a Tsawwassen to Swartz Bay adult foot passenger pays C$21.00 at the terminal or prepaid and C$15.00 on a Saver fare; a standard vehicle up to 20 feet is C$89.00 at the terminal; a C$20 reservation fee is listed for booking ahead without prepaying.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bcferries.com/web_image/h66/hff/9077798305822.pdf",
+     "title": "BC Ferries fare index 26-02",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.clipper-seattle",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "The FRS Clipper foot-passenger ferry links Seattle and downtown Victoria in 2 hours 45 minutes (the tourism office's FAQ says 2 hours 30 minutes); its Victoria terminal is at 470 Belleville Street in the Inner Harbour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/plan-your-trip/getting-here-transportation",
+     "title": "Destination Greater Victoria: Getting Here & Transportation",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.tourismvictoria.com/faq",
+     "title": "Destination Greater Victoria: FAQ",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.clippervacations.com/directions-parking",
+     "title": "FRS Clipper: directions and parking",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.air-links",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "Harbour Air seaplanes link downtown Vancouver and downtown Victoria in 35 minutes, Helijet flies downtown Vancouver to James Bay in 35 minutes, and direct flights take 30 minutes from YVR and 55 minutes from SEA.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/plan-your-trip/getting-here-transportation",
+     "title": "Destination Greater Victoria: Getting Here & Transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.port-angeles-ferry",
+   "place": "Canada",
+   "topic": "transport",
+   "claim": "The Black Ball Ferry Lines service between Port Angeles and downtown Victoria takes 90 minutes and carries vehicles, pedestrians and cyclists.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/plan-your-trip/getting-here-transportation",
+     "title": "Destination Greater Victoria: Getting Here & Transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.yyj-bus",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "Victoria International Airport is served by BC Transit routes 70, 72, 87 and 88, and the fare from YYJ to downtown is C$6.00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.victoriaairport.com/to-from-yyj/ground-transportation/",
+     "title": "Victoria International Airport: ground transportation",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.climate",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Victoria has the mildest climate in Canada and an average rainfall of 592 millimetres, less than Vancouver or Seattle; summers are pleasantly warm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/faq",
+     "title": "Destination Greater Victoria: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.passport-us",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "A valid passport is required for travel to Canada from the US, and no tourist visa is required for stays under 180 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/faq",
+     "title": "Destination Greater Victoria: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.events-2027-winter",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "On 20 December 2026 the Tourism Victoria events calendar listed the Victoria Whisky Festival on 14-17 January 2027, the Dine Around Gala on 21 January 2027 and the Victoria Hot Chocolate Festival on 1-28 February 2027, and no summer 2027 events.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/events",
+     "title": "Destination Greater Victoria: Events calendar",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.clipper-whales-2027",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "FRS Clipper's homepage says its Seattle whale-watching cruises start in March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.clippervacations.com/",
+     "title": "FRS Clipper homepage",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.hotel.james-bay-inn",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Tourism Victoria describes the James Bay Inn at 270 Government Street as a 40-room Edwardian hotel by Beacon Hill Park with a café-restaurant, a pub, free parking, free Wi-Fi and a bicycle shelter; the hotel's page lists a 160 sq ft Petite Room as its most economical room.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tourismvictoria.com/accommodations/hotels-bbs/dmf-property/james-bay-inn-hotel-suites-cottage",
+     "title": "Tourism Victoria: James Bay Inn listing",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.jamesbayinn.com/rooms/",
+     "title": "James Bay Inn: rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.hotel.swans",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Swans Hotel at 506 Pandora Avenue is a 31-room boutique hotel in a building from 1913 at the base of Chinatown, with a penthouse with a rooftop patio overlooking the harbour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.swanshotel.com/",
+     "title": "Swans Hotel Victoria",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.hotel.abigails",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Abigail's Hotel at 906 McClure Street is an adult-only, 30-room property in a 1930s Tudor mansion, three short blocks from the Inner Harbour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.abigailshotel.com/",
+     "title": "Abigail's Hotel",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
+   "id": "ca.victoria.hotel.best-western-inner-harbour",
+   "place": "Canada",
+   "topic": "hotel",
+   "claim": "Best Western Plus Inner Harbour, 412 Quebec Street, lists a free breakfast buffet, rooms with private balconies, rooms and penthouse suites with kitchens, a seasonal outdoor heated pool, a sauna and an indoor jacuzzi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.victoriabestwestern.com/",
+     "title": "Best Western Plus Inner Harbour",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.victoriabestwestern.com/rooms/",
+     "title": "Best Western Plus Inner Harbour: rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-victoria-bc.html"
+   ]
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -37897,7 +38293,9 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-canton-fair.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-chinese-grand-prix.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chengdu.html",
@@ -39101,6 +39499,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-canton-fair.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chengdu.html",
@@ -39407,6 +39807,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-macau.html"
    ]
   },
@@ -39579,6 +39980,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html"
    ]
   },
@@ -39604,6 +40006,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html"
    ]
   },
@@ -39624,6 +40027,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html"
    ]
@@ -39646,6 +40050,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-canton-fair.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-chengdu.html",
@@ -39671,6 +40077,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html"
    ]
@@ -39713,6 +40120,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html"
    ]
@@ -39734,6 +40142,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-beijing.html"
    ]
@@ -41404,6 +41813,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html",
     "https://gentlyyonder.com/articles/where-to-stay-for-world-athletics-championships-2027.html"
    ]
   },
@@ -42290,6 +42700,561 @@
    "note": "spring80",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-shanghai-disneyland-tickets.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.nuo",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "NUO Resort Hotel (No.1 Sunrise Avenue, Tong Zhou District) has 400 rooms, a 5-minute walk to the park entrance, an indoor pool and NUO SPA, per the resort's page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/hotels/nuo-resort",
+     "title": "Universal Beijing Resort: NUO Resort Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.grand-hotel",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "The Universal Studios Grand Hotel is at No.2 Sunrise Avenue, Tong Zhou District, right at the entrance of Universal Studios Beijing; check-in after 16:00, check-out before 11:00 (NUO Resort Hotel's page: check-in at 16:00, check-out at 11:00).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/hotels/universal-studios-grand",
+     "title": "Universal Beijing Resort: The Universal Studios Grand Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.early-park-admission",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Guests of The Universal Studios Grand Hotel or NUO Resort Hotel get Early Park Admission to selected lands up to one hour before opening; limit one per hotel night; same physical government ID as at hotel check-in; valid park admission on the same or next day of check-in.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/Minion-themed-rooms",
+     "title": "Universal Beijing Resort: Early Park Admission terms",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.metro",
+   "place": "China",
+   "topic": "transport",
+   "claim": "Universal Resort Station connects Metro Line 7 and the Batong line; from Exit B, C or D it is about 7 minutes' walk to the CityWalk security check.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/ubrbasepage/ruhedaoda",
+     "title": "Universal Beijing Resort: Getting here",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.buses",
+   "place": "China",
+   "topic": "transport",
+   "claim": "The resort lists customised buses from Guomao, Sanlitun, Dongzhimen and other hubs, 7:00 to 20:40, and a nearby shuttle every 8 minutes within 6 km, 7:10-9:30 and 17:30-21:30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/ubrbasepage/ruhedaoda",
+     "title": "Universal Beijing Resort: Getting here",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.driving",
+   "place": "China",
+   "topic": "transport",
+   "claim": "The resort lies beside the East 6th Ring Road and the Beijing-Harbin Expressway, with parking for more than 10,000 vehicles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/ubrbasepage/ruhedaoda",
+     "title": "Universal Beijing Resort: Getting here",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.tickets-id",
+   "place": "China",
+   "topic": "entry",
+   "claim": "The resort's tickets page marks its tickets 'Purchase via our official platforms'; its park rules say guests present a physical government ID (passport for foreign citizens) and tickets are non-transferable and used by the same person.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/ubrbasepage/ruyuanxuzhi",
+     "title": "Universal Beijing Resort: Park rules",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.universalbeijingresort.com/en/tickets-offers",
+     "title": "Universal Beijing Resort: Tickets and offers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.park-hours-dec-2026",
+   "place": "China",
+   "topic": "place",
+   "claim": "The resort's park schedule (page and its schedule feed), read 2026-12-21, showed only 21-27 December 2026: Universal Studios Beijing 09:00-20:00 every day; CityWalk 07:00-21:30 on 21-24 December and 07:00-22:00 on 25-27 December; no 2027 hours. The page says all park hours are for reference only and may change on the day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/park-schedule",
+     "title": "Universal Beijing Resort: Park schedule",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.universalbeijingresort.com/en/api/ubr-schedule/list",
+     "title": "Universal Beijing Resort: park schedule feed (data behind the schedule page)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.beijing.hotel-hilton-tongzhou",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Hilton Beijing Tongzhou: No. 2 Building, 289 Xinhua Dongjie; its page says Universal Beijing Resort is less than seven kilometres away with a daily round-trip shuttle, and lists an indoor pool and 24-hour fitness centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/bjstohi-hilton-beijing-tongzhou/",
+     "title": "Hilton Beijing Tongzhou",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.beijing.hotel-crowne-tongzhou",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Crowne Plaza Beijing Tongzhou: No.35 Jingcai Street; adjacent to Qunfang Station of Subway Line 7; 335 guest rooms and suites; about a 10 minutes drive from Universal Beijing Resort.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/beijing/bjszt/hoteldetail",
+     "title": "Crowne Plaza Beijing Tongzhou (IHG)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.beijing.hotel-hie-tongzhou",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Holiday Inn Express Beijing Tongzhou: No.102 South Wansheng Street; next to Wansheng West Station (Metro Line 7); IHG says Universal Beijing Resort is just 5 metro stops away; free breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/beijing/bjsbt/hoteldetail",
+     "title": "Holiday Inn Express Beijing Tongzhou (IHG)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.beijing.line7-stations",
+   "place": "China",
+   "topic": "transport",
+   "claim": "Beijing Subway's station list shows Line 7 from Beijing West Railway Station through Zhushikou and Shuangjing to Universal Resort, and Wangfujing and Guomao in its Line 1 / Batong line list.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bjsubway.com/station/xltcx/",
+     "title": "Beijing Subway: station list",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.universal-beijing.hotel-rules-pets",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Both resort hotels prohibit pets other than trained guide dogs.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.universalbeijingresort.com/en/hotels/nuo-resort",
+     "title": "Universal Beijing Resort: NUO Resort Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-universal-beijing-resort.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.id-entry",
+   "place": "China",
+   "topic": "entry",
+   "claim": "Chimelong's notice says that from 24 November 2020 every park in the resort admits visitors by scanning a second-generation ID card; booked guests carry the original ID given at booking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/hengqinbayhotel/",
+     "title": "Chimelong Hengqin Bay Hotel page: ID entry notice",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.chimelong.com/zh/oceankingdom/",
+     "title": "Chimelong: Ocean Kingdom (notices and 'official booking' link)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.ocean-kingdom",
+   "place": "China",
+   "topic": "place",
+   "claim": "Chimelong Ocean Kingdom opened on 29 March 2014 with eight themed zones; its page read 2026-12-21 showed park hours 10:00-20:00 for 21 December 2026 (zones closing 19:30 or 20:00) and no 2027 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/oceankingdom/",
+     "title": "Chimelong Ocean Kingdom official page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.hengqin-bay-hotel",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Chimelong Hengqin Bay Hotel has 1,888 themed rooms, a 12,000 sq m Water World, a yacht service along the Fuxiang River to Ocean Kingdom; tel 0756-2998888; check-in after 15:00, check-out before 11:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/hengqinbayhotel/",
+     "title": "Chimelong Hengqin Bay Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.penguin-hotel",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Chimelong Penguin Hotel is next to Ocean Kingdom with up to 2,000 rooms; Hengqin Port is a 10-minute drive; Guangzhou South 1 hour by intercity rail; tel 0756-2993366.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/Penguinhotel/",
+     "title": "Chimelong Penguin Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.circus-hotel",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Chimelong Circus Hotel has 730 circus-themed family rooms in a European-town style; tel 0756-2993399.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/circushotel/",
+     "title": "Chimelong Circus Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.spaceship-hotel",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Chimelong Spaceship Hotel has 1,250 themed rooms and suites, an infinity pool on the 28th floor, and is closely connected to Chimelong Spaceship. Official hotline +86 756 299 8666; check-in after 15:00, check-out before 11:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/marinesciencehotel/",
+     "title": "Chimelong Spaceship Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.yinghai-apartments",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Chimelong Yinghai Apartments offers apartment-style stays with a 24-hour self-service laundry, gym and badminton court and a free shuttle; tel 0756-2993322.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/yinghaiapartments/",
+     "title": "Chimelong Yinghai Apartments",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.shuttle-times",
+   "place": "China",
+   "topic": "transport",
+   "claim": "Chimelong's shuttle page lists, for 1-31 December, the Hengqin Bay Hotel loop to Ocean Kingdom 08:30-21:30 (about 15-30 minutes), the Penguin Hotel to Ocean Kingdom a 3-5 minute walk and the Circus Hotel a 10-15 minute walk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/traffic/type_7.html",
+     "title": "Chimelong: in-resort shuttle buses",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.chimelong.from-hk-macau",
+   "place": "China",
+   "topic": "transport",
+   "claim": "Chimelong's page: from Hong Kong take a cross-border coach to the HZMB Zhuhai Port (about 45 minutes), then a taxi (about 40 minutes); from Macau exit via Hengqin Port, take a taxi, then walk or use the free shuttle.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chimelong.com/zh/traffic/type_4.html",
+     "title": "Chimelong: traffic guide for Hong Kong and Macau visitors",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "mo.hengqin-port.opening",
+   "place": "China",
+   "topic": "transport",
+   "claim": "The Macao SAR Government Information Bureau says the Hengqin Port opened to the public at 3pm on 18 August 2020 and the Lotus Flower Bridge Checkpoint closed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gcs.gov.mo/detail/en/G20HN0lkEt",
+     "title": "Macao GCS: Launching of the Macao area of the Hengqin Port",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "mo.hengqin-line.30-min",
+   "place": "China",
+   "topic": "transport",
+   "claim": "Macao Magazine (Government Information Bureau) says the Hengqin Line, two stations and 2.2 km from Lotus Station, cuts the journey from Macau to the Hengqin Port to about 30 minutes, about half the time of a bus transfer from the Lotus Line.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gcs.gov.mo/detail/en/M25BZYKHjc",
+     "title": "Macao Magazine: Game Changer, The Hengqin Line is Open",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.hengqin.hotel-doubletree",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "DoubleTree by Hilton Zhuhai Hengqin: No. 258 Haojiang Road, Hengqin; views of Macau, rooftop pool and bar, free parking; says Chimelong Ocean Kingdom is a 10-minute drive.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/zuhaidi-doubletree-zhuhai-hengqin/",
+     "title": "DoubleTree by Hilton Zhuhai Hengqin",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.hengqin.hotel-hgi",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Hilton Garden Inn Zhuhai Hengqin: Bld 2, Hengqin Int'l Innotech Ctr; Hengqin Port a 16-minute drive; Ocean Kingdom 13 km; description mentions a free shuttle bus; restaurant and swimming pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/mfmzhgi-hilton-garden-inn-zhuhai-hengqin/",
+     "title": "Hilton Garden Inn Zhuhai Hengqin",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "mo.macau.hotel.okura-cotai",
+   "place": "China",
+   "topic": "hotel",
+   "claim": "Hotel Okura Macau (Galaxy Macau, Cotai): 429 guest rooms (46 to 52 sqm), 59 suites, indoor heated pool with a view of Hengqin Island.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.galaxymacau.com/hotels/hotel-okura/",
+     "title": "Galaxy Macau: Hotel Okura Macau",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
    ]
   },
   {
@@ -87832,8 +88797,10 @@
     "https://gentlyyonder.com/articles/where-to-stay-in-athens.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-corfu.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-crete.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-naxos.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-rhodes.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-rhodes.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
    ]
   },
   {
@@ -92695,6 +93662,586 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-acropolis-tickets.html"
+   ]
+  },
+  {
+   "id": "gr.kos.airport-bus",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "Kos Airport's own page says transit bus service runs between the airport and Kos town, Mastichari, Kardamena and Kefalos, from a public bus stop 50 m from the terminal, with tickets bought from the driver.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kgs-airport.gr/en/category-detailed/ctg_id-298/nd_id-1050",
+     "title": "Kos Airport (KGS): By Public Bus",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.ktel-airport-schedule",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "KTEL Kos, at Kleopatras 7 in Kos Town, publishes airport timetables and asks passengers to check them often because the schedule may change continually.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-kos.gr/aerodromio/",
+     "title": "KTEL Kos: airport timetables",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.airport-distance",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The official Kos tourism site puts Kos International Airport about 23.5 km from Kos town, a 30 to 35 minute drive on the Kos to Kefalos road.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/kos-island/how-to-visit",
+     "title": "Kos Island Greece: How to visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.flights-season",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The official Kos tourism site says the airport links Kos with European countries daily from May to October and with Athens up to three times a day in summer, flights lasting about 35 minutes, falling to up to two a day in autumn and winter.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/kos-island/how-to-visit",
+     "title": "Kos Island Greece: How to visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.ferries",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "Kos main harbour (Mandraki) offers daily connections to Athens (Piraeus) and other Greek destinations, enhanced in spring and summer, and neighbouring islands including Rhodes, Symi, Leros, Kalymnos, Patmos and Leipsoi are linked daily by catamaran, per the official tourism site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/kos-island/how-to-visit",
+     "title": "Kos Island Greece: How to visit",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.summer-temperature",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "The official Kos tourism site says summer temperatures reach 35°C in July and August and winter temperatures drop to around 10°C from December to February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/kos-island",
+     "title": "Kos Island Greece: Kos Island",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.blue-flag",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "The official Kos tourism site says 12 of the island's coasts are labelled with the Blue Flag.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/beaches-in-kos-island",
+     "title": "Kos Island Greece: Beaches in Kos island",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.asklepieion",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "The official Kos tourism site lists the Asklepieion as open 08:00 to 20:00, last entry 19:30, entrance €15, 3.4 km south-west of Kos town; free entry for EU citizens up to 25 and non-EU citizens up to 18 with proof of identification.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/historical-monuments-and-museums/asclepieion",
+     "title": "Kos Island Greece: Asclepieion",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.island-transport",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The central bus stop is at 7 Kleopatras str. in Kos town with scheduled routes to Tigaki, Marmari, Kefalos, Mastichari, Kardamena and other settlements; Kos town buses reach Psalidi, Agios Fokas, Lambi, Alikarnassos and Platani; taxis start from Akti Kountouriotou.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/kos-island/getting-around",
+     "title": "Kos Island Greece: Getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.hippocratia",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "The official Kos tourism site names Hippocratia as the island's single cultural festival honouring its heritage and points to an events calendar; it states no 2027 dates.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/culture-and-events",
+     "title": "Kos Island Greece: Culture & events",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.island-size",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "The official Kos tourism site gives the island's size as 40 by 8 kilometres, 338 km from Athens.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kos.gr/kos-island",
+     "title": "Kos Island Greece: Kos Island",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.kos.hotel-distances",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Hotels' own pages give distances: Mitsis Norida 5 km to Kardamena town, 11 km to the airport and 32 km to the port; Blue Lagoon Village 10 km from the centre of Kefalos, 7 km from the airport and 30 km from Kos town; Astir Odysseus 5 km from the centre of Kos town and 22 km from the airport; Atlantica Belvedere 4 km from Kardamena village; Atlantica Marmari Beach 15 km from Kos town.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mitsis.com/en/hotels/norida-beach",
+     "title": "Mitsis Norida (hotel page)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://bluelagoonvillage.gr/en/",
+     "title": "Blue Lagoon Village (hotel page)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.astirodysseuskos.com/",
+     "title": "Astir Odysseus (hotel page)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.atlanticahotels.com/atlantica-belvedere-resort/",
+     "title": "Atlantica Belvedere (hotel page)",
+     "kind": "operator"
+    },
+    {
+     "url": "https://www.atlanticahotels.com/atlantica-marmari-beach/",
+     "title": "Atlantica Marmari Beach (hotel page)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-kos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.necca-nests-2024",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "NECCA reported on 30 August 2024 that more than 2,350 loggerhead nests had been recorded in Laganas Bay, in the National Marine Park of Zakynthos, by 27 August 2024, exceeding the 1995 maximum of 2,018, and that Zakynthos remains the second most important nesting site in the Mediterranean.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://necca.gov.gr/nea/neo-rekor-folion-caretta-sti-zakyntho/",
+     "title": "NECCA: Νέο ρεκόρ φωλιών της θαλάσσιας χελώνας Caretta caretta στη Ζάκυνθο (30 August 2024)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.necca-nesting-beaches-2022",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "In May 2022 NECCA's Zakynthos management unit organised clean-ups of the loggerhead nesting beaches of the Vasilikos and Kalamaki communities (Sekania, Dafni, Gerakas and two Kalamaki stretches).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://necca.gov.gr/nea-anakoinoseis-deltia-typou/ethniko-parko-zakynthou-prosklisi-gia-symmetochi-se-draseis-katharismou-ton-paralion-ootokias-tis-chelonas-caretta-caretta/",
+     "title": "NECCA: Zakynthos National Park nesting-beach clean-ups (19 May 2022)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.visitgreece-turtle-haven",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "Greece's tourism organisation describes Zakynthos as a vital haven for the loggerhead sea turtle (Caretta caretta) and the Mediterranean monk seal.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitgreece.gr/islands/ionian-islands/zakynthos/",
+     "title": "Visit Greece: Zakynthos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.nmp-management",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "The Management Body of the National Marine Park of Zakynthos was integrated into NECCA; NECCA's Management Unit of Zakynthos and Ainos National Parks and Protected Areas of the Ionian Islands is based in Zakynthos, and its area includes Natura 2000 site GR2210002, Laganas Bay (Cape Geraki to Keri) with the islets of Marathonisi and Pelouzo.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://necca.gov.gr/en/mdpp/management-unit-of-zakynthos-and-ainos-national-parks-and-protected-areas-of-the-ionian-islands/",
+     "title": "NECCA: Management Unit of Zakynthos and Ainos National Parks",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.ktel-tsilivi",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The Zakynthos KTEL's Tsilivi line lists a ticket price of €2.20 and departures from Solomos Square Monday to Saturday at 07:00, 10:00 and 14:30 and back at 07:30, 10:45 and 15:15, with no times in its weekend column.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-zakynthos.gr/en/local-itineraries_en/tsilivi-zakynthos/",
+     "title": "Zakynthos KTEL: Tsilivi-Zakynthos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.ktel-laganas",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The Zakynthos KTEL's Laganas line lists a ticket price of €2.20 and Monday-to-Saturday departures at 07:00, 10:00 and 15:00 and back at 07:15, 10:30 and 15:30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-zakynthos.gr/en/local-itineraries_en/laganas-zakynthos/",
+     "title": "Zakynthos KTEL: Laganas-Zakynthos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.ktel-kalamaki",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The Zakynthos KTEL's Kalamaki line lists Monday-to-Saturday departures at 06:45, 10:00 and 15:00 and back at 07:00, 10:45 and 15:45, ticket price 2.20.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-zakynthos.gr/en/local-itineraries_en/kalamaki-zakynthos/",
+     "title": "Zakynthos KTEL: Kalamaki-Zakynthos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.ktel-alykes",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The Zakynthos KTEL's Alykes line lists weekday departures at 06:45, 10:00, 12:00 and 15:00 and back at 07:20, 10:40, 12:40 and 15:40, ticket price €2.20.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-zakynthos.gr/en/local-itineraries_en/alikes-zakynthos/",
+     "title": "Zakynthos KTEL: Alikes-Zakynthos",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.ktel-porto-roma",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "The Zakynthos KTEL's Porto Roma (Vasilikos) line lists weekday departures at 06:45 and 14:30 and back at 07:20 and 15:15, ticket price €2.00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-zakynthos.gr/en/local-itineraries_en/zakynthos-vasilikos-porto-roma/",
+     "title": "Zakynthos KTEL: Zakynthos – Vasilikos-Porto Roma",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.ktel-seasonal-schedules",
+   "place": "Greece",
+   "topic": "transport",
+   "claim": "In December 2026 the Zakynthos KTEL's home page announced dated schedules for 15-28 June 2026, 29 June-2 August 2026 and September 2026, none for 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ktel-zakynthos.gr/en/",
+     "title": "Zakynthos KTEL: home page announcements",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.visitgreece-overview",
+   "place": "Greece",
+   "topic": "place",
+   "claim": "Greece's tourism organisation describes the Hora of Zakynthos as sprawling amphitheatrically at the head of Laganas Bay, rebuilt after the 1953 earthquake, and lists the flight from Athens as 1 hour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitgreece.gr/islands/ionian-islands/zakynthos/",
+     "title": "Visit Greece: Zakynthos",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.hotel.palatino",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Palatino Hotel: facts taken from the hotel's own page, read December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://palatinohotel.gr/",
+     "title": "Palatino Hotel (own page)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.hotel.strada-marina",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Strada Marina Hotel: facts taken from the hotel's own page, read December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stradamarina.gr",
+     "title": "Strada Marina Hotel (own page)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.hotel.zante-palace",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Zante Palace Hotel: facts taken from the hotel's own page, read December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.zantepalace.gr/",
+     "title": "Zante Palace Hotel (own page)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.hotel.aqua-bay",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Aqua Bay Hotel: facts taken from the hotel's own page, read December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.aquabayhotel.gr",
+     "title": "Aqua Bay Hotel (own page)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
+   ]
+  },
+  {
+   "id": "gr.zakynthos.hotel.zante-plaza",
+   "place": "Greece",
+   "topic": "hotel",
+   "claim": "Zante Plaza Hotel & Apartments: facts taken from the hotel's own page, read December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://zanteplazahotels.com/hotels/zante-plaza-hotel-apartments/",
+     "title": "Zante Plaza Hotel & Apartments (own page)",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-zakynthos.html"
    ]
   },
   {
@@ -187687,6 +189234,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-macau.html"
    ]
   },
@@ -187987,6 +189535,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-macau.html"
    ]
   },
@@ -188132,6 +189681,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-macau.html"
    ]
   },
@@ -824386,12 +825936,23 @@
      "url": "https://www.highland.gov.uk/news/article/17577/visitor-levy-consultation-extended-following-publication-of-economic-impact-assessment",
      "title": "Highland Council: Visitor Levy Consultation extended",
      "kind": "official"
+    },
+    {
+     "url": "https://www.highland.gov.uk/news/article/17606/highland-council-thanks-public-for-valuable-visitor-levy-consultation-contributions",
+     "title": "Highland Council news, 17 December 2026",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.highland.gov.uk/info/1457/tourism_and_visitor_attractions/1142/visitor_levy",
+     "title": "Highland Council: Proposed Visitor Levy for Highland",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-12",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html",
     "https://gentlyyonder.com/articles/where-to-stay-on-the-isle-of-skye.html"
    ]
   },
@@ -829021,6 +830582,236 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-snowdonia.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.fire-byelaw",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Between 1 April and 30 September each year, fires and barbecues are banned across the Cairngorms National Park under the Cairngorms National Park Fire Management Byelaw (2025); breaking it could mean a fine of up to £500.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cairngorms.co.uk/visiting/need-to-know/campfires-and-barbecues",
+     "title": "CNPA: Campfires and barbecues",
+     "kind": "official"
+    },
+    {
+     "url": "https://cairngorms.co.uk/our-work/wildfire-management",
+     "title": "CNPA: The new fire byelaw",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.fire-byelaw-gardens",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Fires and barbecues are allowed in people's gardens in the park, including at short term lets and holiday cottages, with extra caution at times of high fire risk.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cairngorms.co.uk/our-work/wildfire-management",
+     "title": "CNPA: The new fire byelaw",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.aberdeenshire.visitor-levy-survey",
+   "place": "United Kingdom",
+   "topic": "tax",
+   "claim": "Aberdeenshire Council ran a survey on a proposed visitor levy from 24 June to 22 July 2025; its engagement page describes no adopted scheme.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://engage.aberdeenshire.gov.uk/you-said-we-did/news_feed/aberdeenshire-visitor-levy",
+     "title": "Aberdeenshire Council: Aberdeenshire Visitor Levy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.braemar-gathering-2027",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "The Braemar Gathering is held on the first Saturday of September each year; the organiser has announced Saturday 4 September 2027; tickets on sale 1 February 2027; it starts at 9am and finishes around 5pm; no on-street parking in Braemar on the day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.braemargathering.org/",
+     "title": "Braemar Gathering",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.aviemore-adventurer",
+   "place": "United Kingdom",
+   "topic": "fare",
+   "claim": "The Stagecoach Aviemore Adventurer bus runs between Aviemore town centre and Cairngorm Mountain seven days a week; Visit Cairngorms lists adult fares of £3.20 single and £4.90 return, with bikes and skis carried free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitcairngorms.com/plan-your-visit/travel-getting-around/stagecoach-aviemore-adventurer-bus-service/",
+     "title": "Visit Cairngorms: Aviemore Adventurer",
+     "kind": "operator"
+    },
+    {
+     "url": "https://cairngorms.co.uk/visiting/plan-your-visit/travel-and-getting-around",
+     "title": "CNPA: Travel and getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.stations",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "Train stations in the Cairngorms National Park are at Blair Atholl, Dalwhinnie, Newtonmore, Kingussie, Aviemore and Carrbridge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cairngorms.co.uk/visiting/plan-your-visit/travel-and-getting-around",
+     "title": "CNPA: Travel and getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.snowroads",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The SnowRoads scenic route is a 90 mile journey from Blairgowrie to Grantown-on-Spey that links Braemar, Ballater and Tomintoul.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cairngorms.co.uk/visiting/plan-your-visit/travel-and-getting-around",
+     "title": "CNPA: Travel and getting around",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.summer-weather",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Visit Cairngorms says weather experts recommend early July to mid-August for the warmest weather, that these are typically the busiest months, that even July can be chilly, and that the longest day offers up to around 18 hours of daylight.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitcairngorms.com/plan-your-visit/about-the-cairngorms-national-park/climate-and-weather/",
+     "title": "Visit Cairngorms: Climate and weather",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorm-mountain.open-daily",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Cairngorm Mountain says it is open every day, weather permitting, through spring, summer, autumn and winter, and its mountain railway reaches the UK's highest restaurant and bar in just 8 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cairngormmountain.co.uk/",
+     "title": "Cairngorm Mountain",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.strathspey-railway.2027",
+   "place": "United Kingdom",
+   "topic": "transport",
+   "claim": "The Strathspey Railway runs Aviemore, Boat of Garten and Broomhill; its 2027 timetable and fares are available to view, with tickets expected to go on sale from 15 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.strathspeyrailway.co.uk/",
+     "title": "Strathspey Railway",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
+   ]
+  },
+  {
+   "id": "gb.cairngorms.wild-camping",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Wild camping is permitted in the Cairngorms National Park if done responsibly; the 1 April to 30 September fire ban applies.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://cairngorms.co.uk/visiting/need-to-know/wild-camping",
+     "title": "CNPA: Wild camping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-cairngorms.html"
    ]
   },
   {
@@ -857732,12 +859523,18 @@
      "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
      "title": "Pennsylvania Department of Revenue: tax rates",
      "kind": "official"
+    },
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax.html",
+     "title": "Sales, use and hotel occupancy tax, PA Department of Revenue",
+     "kind": "official"
     }
    ],
    "checked": "2026-12-10",
    "recheck_days": null,
    "note": "",
    "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-philadelphia.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-pittsburgh.html"
    ]
@@ -858673,6 +860470,7 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-park-city.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-salt-lake-city.html",
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html",
     "https://gentlyyonder.com/articles/where-to-stay-near-zion.html"
    ]
   },
@@ -911322,6 +913120,2976 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-iowa-state-fair.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.opening-day-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Cedar Point's Opening Day in 2027 is Saturday, May 1, 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/park-hours",
+     "title": "Cedar Point park hours and events",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.events-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The park lists 2027 dates for Barrels & Bites (June 4-27), Light Up the Point (July 3-4), Boardwalk Nights (July 16-August 15, excluding Tuesdays), Happy Friar's Fresh-Cut Fries Fest (September 10-12) and HalloWeekends (select days, September 16-October 31).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/park-hours",
+     "title": "Cedar Point park hours and events",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.early-entry",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Guests of the five Official Cedar Point Resorts get Early Entry to select rides and attractions up to 1 hour before the general public.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/resorts/hotel-breakers",
+     "title": "Hotel Breakers, Cedar Point",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.hotel-breakers",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hotel Breakers, at 1 Cedar Point Drive, Sandusky, has 669 guestrooms and suites and has operated since 1905.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/resorts/hotel-breakers",
+     "title": "Hotel Breakers, Cedar Point",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.castaway-bay",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Castaway Bay has 237 guest rooms and suites and a 38,000-square-foot indoor waterpark, and the park lists it one mile from Cedar Point.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/resorts/castaway-bay",
+     "title": "Castaway Bay, Cedar Point Resorts",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.express-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Cedar Point's Express Hotel is listed by the park as half a mile from Cedar Point, with two queen beds per room and a heated outdoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/resorts/cedar-point-express-hotel",
+     "title": "Cedar Point's Express Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.sawmill-creek",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sawmill Creek Resort has 239 guest rooms and suites, an 18-hole Tom Fazio-designed golf course and is listed by the park as 10 miles (10 minutes) from Cedar Point.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/resorts/sawmill-creek",
+     "title": "Sawmill Creek Resort",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.lighthouse-point",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Lighthouse Point has 156 cottage and cabin rentals and 145 RV campsites on Lake Erie, steps from the Cedar Point entrance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/resorts/lighthouse-point",
+     "title": "Lighthouse Point, Cedar Point",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.cedar-point.airport-distances",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Cedar Point's directions page gives Cleveland Hopkins as approximately 55 miles and Toledo Express as approximately 65 miles from Sandusky.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/cedarpoint/directions",
+     "title": "Cedar Point park map and directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.oh.erie.lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Erie County, Ohio levies a 4 percent lodging excise tax on rents paid by transient guests; a township or municipality may add its own tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://auditor.eriecounty.oh.gov/lodging-tax",
+     "title": "Erie County Auditor: lodging tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.oh.erie.sales-tax-2026q4",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Ohio's county rate table for 1 October to 31 December 2026 lists Erie County at 6.75 percent sales and use tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026",
+     "title": "Ohio Department of Taxation: sales and use tax rates by county, Q4 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-cedar-point.html"
+   ]
+  },
+  {
+   "id": "us.bryce.entrance-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Bryce Canyon entrance is US$35 per private vehicle, US$30 per motorcycle and US$20 per person without a vehicle; standard pass valid 7 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/fees.htm",
+     "title": "NPS Bryce Canyon fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.nonresident-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Non-US residents aged 16 and over pay a US$100 per person fee on top of the entrance fee unless admitted with an Annual or America the Beautiful Pass.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/fees.htm",
+     "title": "NPS Bryce Canyon fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.free-days-2027",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "The NPS lists 2027 fee-free days: February 15, June 14, August 25, October 27 and November 11.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/fees.htm",
+     "title": "NPS Bryce Canyon fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.shuttle-season",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The Bryce Canyon shuttle runs through the Bryce Amphitheater area from April through mid-October.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/shuttle.htm",
+     "title": "NPS Bryce Canyon shuttle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.shuttle-2026-schedule",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The 2026 shuttle ran April 3 to May 8 8:00 am-6:00 pm, May 9 to September 20 8:00 am-8:00 pm, September 21 to October 18 8:00 am-6:00 pm; buses about every 15 minutes. 2027 not posted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/shuttle.htm",
+     "title": "NPS Bryce Canyon shuttle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.shuttle-free-stops",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The shuttle is free with park admission; Stop 3 is the Best Western Plus Grand Hotel and Stop 4 the Best Western Plus Ruby's Inn; route takes about 50 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/shuttle.htm",
+     "title": "NPS Bryce Canyon shuttle",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.open-year-round",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The park is open year-round; roads are plowed and sanded after heavy storms and may close temporarily.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/directions.htm",
+     "title": "NPS directions to Bryce Canyon",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.airports",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Las Vegas and Salt Lake City are each about 270 miles from the park; Cedar City 80 miles, St. George 125 miles; no public transportation to the park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/brca/planyourvisit/directions.htm",
+     "title": "NPS directions to Bryce Canyon",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.lodge-2027",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Lodge at Bryce Canyon is the only lodging within the park; Main Lodge, Suites and motels operate March 12-November 7, 2027, cabins April 23-October 31, 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.visitbrycecanyon.com/stay/the-lodge-at-bryce-canyon",
+     "title": "The Lodge at Bryce Canyon",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.bryce.ruby-distance",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Ruby's Inn is 1.3 miles from the park entrance via UT-63, a 3-5 minute drive; seasonal shuttle to the Visitor Center in about 7-8 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rubysinn.com/rooms/",
+     "title": "Ruby's Inn rooms",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-bryce-canyon.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.entrance-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Mount Rainier private vehicle pass is US$30 (7 consecutive days), motorcycle US$25, per person on foot or bicycle US$15 (age 16+); annual park pass US$55.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+     "title": "NPS Mount Rainier fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.cashless",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Mount Rainier entrances and campgrounds take cashless payments only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+     "title": "NPS Mount Rainier fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.free-days-2027",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "NPS 2027 fee-free days: 15 Feb, 14 Jun, 25 Aug, 27 Oct, 11 Nov; timed entry or reservation fees may still apply.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+     "title": "NPS Mount Rainier fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.aba-pass",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "America the Beautiful annual pass: US$80 for US residents, US$250 for nonresidents.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+     "title": "NPS Mount Rainier fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.timed-entry-2026",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Mount Rainier will not implement timed entry reservations for any portion of the park in 2026 (release of 25 Feb 2026); the page says nothing about 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/learn/news/mount-rainier-national-park-will-not-require-timed-entry-reservations-in-2026.htm",
+     "title": "NPS news release 25 Feb 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.nisqually-road",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "SR 706 to the Nisqually Entrance is year-round; Longmire to Paradise closes nightly from 1 November through winter.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/directions.htm",
+     "title": "NPS directions to Mount Rainier",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.distances",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "NPS distances: Longmire to Paradise 12 miles 25 min; Paradise to Ohanapecosh 23 miles 45 min; White River Entrance to Sunrise 13 miles 45 min.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/directions.htm",
+     "title": "NPS directions to Mount Rainier",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.stevens-canyon-season",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Southeast access via SR 123 / Ohanapecosh is generally open from late May to early November; Stevens Canyon tunnel limit 12 ft 6 in.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/directions.htm",
+     "title": "NPS directions to Mount Rainier",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.fairfax-bridge",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Carbon River and Mowich Lake in the northwest are not accessible via SR 165 because of the closure of the Fairfax Bridge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/directions.htm",
+     "title": "NPS directions to Mount Rainier",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.gps-address",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "For GPS the NPS gives 39000 State Route 706 E, Ashford, WA 98304 for the Nisqually Entrance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/directions.htm",
+     "title": "NPS directions to Mount Rainier",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.inns",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "National Park Inn (Longmire, 25 rooms) is open year round; Paradise Inn (121 rooms) is generally open mid-May through early October.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/mora/planyourvisit/lodging.htm",
+     "title": "NPS Mount Rainier lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.mount-rainier.wa-lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Washington lodging businesses providing lodging for less than 30 days report transient rental income; tourism promotion area charges may apply in participating places (Q3 2025 flyer).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dor.wa.gov/sites/default/files/2025-05/Q3-25-LodgingFlyer.pdf",
+     "title": "WA Department of Revenue lodging flyer, Jul-Sep 2025",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-mount-rainier.html"
+   ]
+  },
+  {
+   "id": "us.indu.entrance-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Indiana Dunes National Park entrance is US$25 per private vehicle, US$20 per motorcycle and US$15 per person on foot or bicycle (16+), valid 7 days; annual pass US$45.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/fees.htm",
+     "title": "NPS Indiana Dunes fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.under16-free",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Visitors under 16 need no entrance pass at Indiana Dunes National Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/fees.htm",
+     "title": "NPS Indiana Dunes fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.state-park-separate",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Indiana Dunes National Park and Indiana Dunes State Park charge separately; none of the passes work between them.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/fees.htm",
+     "title": "NPS Indiana Dunes fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.fee-free-days-2027",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "The NPS lists 2027 fee-free days of 15 February, 14 June, 25 August, 27 October and 11 November.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/fees.htm",
+     "title": "NPS Indiana Dunes fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.beach-hours",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Unless posted otherwise, Indiana Dunes public use areas are open 6:00 am to 11:00 pm; West Beach and Porter Beach 6:00 am to 9:00 pm; Kemil Beach 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/hours.htm",
+     "title": "NPS Indiana Dunes hours",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.driving",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Park reached via I-94, the Indiana Toll Road, US 12 and 20 and SR 49; visitor center at 1215 SR-49, Porter; Toll Road exit 31 north, I-94 exit 26 north.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/directions.htm",
+     "title": "NPS Indiana Dunes directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.south-shore-stations",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The South Shore Railroad stops at four stations in the park (Dune Park, Beverly Shores, Ogden Dunes, Miller); only Dune Park allows bikes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/publictransportation.htm",
+     "title": "NPS Indiana Dunes public transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.dune-park-walks",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "From Dune Park station the NPS gives 1.33 miles to the visitor center and 1 mile to Indiana Dunes State Park on the Dunes Kankakee Trail.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/indu/planyourvisit/publictransportation.htm",
+     "title": "NPS Indiana Dunes public transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.southshore.route",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The South Shore Line runs between Millennium Station in Chicago and South Bend International Airport, with stops including Portage/Ogden Dunes, Dune Park, Beverly Shores and two in Michigan City.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mysouthshoreline.com",
+     "title": "South Shore Line",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.indu.state-park",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Indiana Dunes State Park is at 1600 N. 25 E., Chesterton, with 2,182 acres and more than three miles of Lake Michigan beach.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.in.gov/dnr/state-parks/parks-lakes/indiana-dunes-state-park/",
+     "title": "Indiana DNR: Indiana Dunes State Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.in.county-innkeepers-tax-porter",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Porter County, Indiana charges a 5 percent county innkeeper's tax on rooms rented for fewer than 30 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/county-innkeepers-tax/",
+     "title": "Indiana DOR: County Innkeeper's Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.in.county-innkeepers-tax-laporte",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "LaPorte County, Indiana charges a 5 percent county innkeeper's tax, applied in addition to state sales tax.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/county-innkeepers-tax/",
+     "title": "Indiana DOR: County Innkeeper's Tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.in.sales-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Indiana's state sales tax is seven percent.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/business-tax/sales-tax/",
+     "title": "Indiana DOR: Sales tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-indiana-dunes.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.entrance-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "New River Gorge National Park and Preserve charges no entrance fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/fees.htm",
+     "title": "NPS New River Gorge fees and passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.airport",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Charleston, WV, about 70 miles northwest of the park, is the closest major airport; some flights are at Beckley.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/directions.htm",
+     "title": "NPS directions and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.amtrak",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Amtrak's Cardinal stops at Hinton and Prince, with Thurmond a flag stop, three days a week; Greyhound has a terminal in Beckley.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/directions.htm",
+     "title": "NPS directions and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.visitor-centers",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NPS lists Canyon Rim Visitor Center at 162 Visitor Center Rd, Lansing, and Sandstone Visitor Center at 330 Meadow Creek Rd, Meadow Bridge.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/directions.htm",
+     "title": "NPS directions and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.highway-access",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Highway access is from Route 19 between Beckley and Hico and from I-64 between Mossy and Sandstone.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/directions.htm",
+     "title": "NPS directions and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.bridge-day-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The official Bridge Day website announces Bridge Day 2027 for 16 October 2027 and says it is held every third Saturday in October.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.officialbridgeday.com",
+     "title": "Official Bridge Day website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.bridge-day-rules",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NPS says pets, bicycles, carts and strollers are not permitted on the bridge during Bridge Day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/bridgeday.htm",
+     "title": "NPS Bridge Day",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.bridge-height",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The NPS says the New River Gorge Bridge spans the gorge 876 feet over the river.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/neri/planyourvisit/directions.htm",
+     "title": "NPS directions and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.quality-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Quality Inn New River Gorge, 103 Elliotts Way, Fayetteville, has free hot breakfast, free WiFi, an outdoor pool and tennis courts.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/west-virginia/fayetteville/quality-inn-hotels/wv401",
+     "title": "Quality Inn New River Gorge own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.comfort-inn-new-river",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Comfort Inn New River, 801 Mall Road, Oak Hill, offers a free hot breakfast, free WiFi and a fitness centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/west-virginia/oak-hill/comfort-inn-hotels/wv100",
+     "title": "Comfort Inn New River own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.econo-lodge-mt-hope",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Econo Lodge Mt. Hope - Beckley North, 127 Ontario Drive, Mt Hope, is pet-friendly with free WiFi, free parking and an indoor heated pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/west-virginia/mt-hope/econo-lodge-hotels/wv204",
+     "title": "Econo Lodge Mt. Hope own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.comfort-inn-beckley",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Comfort Inn Beckley, 134 Harper Park Drive, has a free hot breakfast and an exercise room and is within walking distance of restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/west-virginia/beckley/comfort-inn-hotels/wv070",
+     "title": "Comfort Inn Beckley own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.clarion-pointe-beckley",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Clarion Pointe Beckley, 300 Harper Park Drive, says whitewater rafting on the New River is 15 minutes away and Burning Rock Off-Road Park 10 minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/west-virginia/beckley/clarion-hotels/wv094",
+     "title": "Clarion Pointe Beckley own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.country-inn-beckley",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Country Inn & Suites by Radisson, Beckley, 2120 Harper Rd, is just off I-64 and near I-77, with Tamarack Marketplace just minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/west-virginia/beckley/country-inn-suites-hotels/wv198",
+     "title": "Country Inn & Suites Beckley own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.glade-springs",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Resort at Glade Springs, 255 Resort Dr, Daniels, offers 200 guest rooms from hotel rooms and suites to villas and lodges.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gladesprings.com/stay",
+     "title": "The Resort at Glade Springs own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.new-river-gorge.adventures-on-the-gorge",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Adventures on the Gorge, 219 Co Rte 60/5, Lansing, lists hotel-style cabins; the Kaymoor has a king-sized bed, private bathroom, deck and shared firepit.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.adventuresonthegorge.com/lodging/hotel-style-cabins",
+     "title": "Adventures on the Gorge own page",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-new-river-gorge.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.resorts-four",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hersheypark names four Official Resorts: The Hotel Hershey, Hershey Lodge, Hersheypark Camping Resort and Hershey Inn & Suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/stay-with-us",
+     "title": "Stay with us, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.resort-benefits",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Resort guests get a free front gate shuttle, up to 3 extra evening hours with Preview Plan and 1-hour early access with Sweet Start in summer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/stay-with-us/free-resort-benefits",
+     "title": "Free resort benefits",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.shuttle",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Guests of the Official Resorts get a free front gate shuttle to a resort drop-off steps from the front gate on park operating days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/plan-your-visit/directions-and-parking",
+     "title": "Directions and parking, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Park lots open 2 hours before the park opens, with no overnight parking; the park's address is 100 W. Hersheypark Dr., Hershey, PA 17033.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/plan-your-visit/directions-and-parking",
+     "title": "Directions and parking, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.2027-packages",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The resorts list 2027 Hersheypark packages for select dates from March 25 to September 6, 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/stay-with-us/resort-packages",
+     "title": "Packages and offers, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.2026-summer-season",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The previous summer public operating season ran May 21 through September 7, 2026, per the park's Sweet Start answer.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/plan-your-visit/hours",
+     "title": "Hours, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.2027-operating-days",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Hersheypark's 2027 operating-days calendar (PDF linked from its hours page) shades the park open on select days from March 26, 2027 and every day from May 27 through September 6, 2027; it prints no daily hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://files.uniform.global/p/4rqjlaIgTq-OB50VwU2dgA/_-RN1rHuSTe34nvlMB5SnQ-CCLOperatingCalendar.pdf",
+     "title": "Hersheypark 2027 Operating Days (calendar PDF)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.hersheypark.com/plan-your-visit/hours",
+     "title": "Hours, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.waterpark",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The water park is open Memorial Day to Labor Day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheypark.com/plan-your-visit/directions-and-parking",
+     "title": "Directions and parking, Hersheypark",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.hotel-hershey",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Hotel Hershey, 100 Hotel Road, has 326 rooms; guests of The Villas receive a continental breakfast and Hersheypark tickets for every day of the stay on public operating days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.thehotelhershey.com/accommodations/",
+     "title": "Accommodations, The Hotel Hershey",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thehotelhershey.com/accommodations/villas.php",
+     "title": "The Villas, The Hotel Hershey",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.hershey-lodge",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hershey Lodge, 325 University Drive, has 665 guest rooms and deluxe suites.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheylodge.com/accommodations/",
+     "title": "Accommodations, Hershey Lodge",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.inn-and-suites",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hershey Inn & Suites, 1300 West End Ave., Hummelstown, has 130 rooms, 7 family suites with bunk beds, an indoor pool, an arcade and a fitness center.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheyinnandsuites.com/",
+     "title": "Hershey Inn & Suites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.camping-resort",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hersheypark Camping Resort, 1200 Sweet St., Hummelstown, offers RV, cabin, tent and tiny-home accommodation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hersheyparkcamping.com/",
+     "title": "Hersheypark Camping Resort",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.days-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Days Inn by Wyndham Hershey, 350 West Chocolate Avenue, lists Hersheypark as only a half-mile away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/days-inn/hershey-pennsylvania/days-inn-hershey/overview",
+     "title": "Days Inn by Wyndham Hershey",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.super-8",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Super 8 by Wyndham Hershey Chocolate Avenue, 210 Hockersville Road, is located one mile from Hersheypark with free breakfast and WiFi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/super-8/hershey-pennsylvania/super-8-hershey-chocolate-ave/overview",
+     "title": "Super 8 by Wyndham Hershey Chocolate Avenue",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.howard-johnson",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Howard Johnson by Wyndham Hershey, 845 East Chocolate Avenue, is two miles from Hershey's Chocolate World with free daily breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/hojo/hershey-pennsylvania/howard-johnson-inn-hershey/overview",
+     "title": "Howard Johnson by Wyndham Hershey",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.travelodge",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Travelodge by Wyndham Hershey, 1043 East Chocolate Avenue, has a free parking spot per room and a seasonal indoor pool open April 18 to September 30.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/travelodge/hershey-pennsylvania/travelodge-hershey/overview",
+     "title": "Travelodge by Wyndham Hershey",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.hersheypark.central-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Central Hotel, 800 East Park Drive, Harrisburg, is a Best Western Premier with an indoor swimming pool and onsite dining.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://thecentralhotelharrisburg.com/",
+     "title": "The Central Hotel Harrisburg",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-hersheypark.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.2027-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "EAA AirVenture Oshkosh 2027 runs 26 July to 1 August 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure",
+     "title": "EAA AirVenture home page",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.eaa.org/airventure/EAA-AirVenture-Tickets",
+     "title": "EAA AirVenture tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.future-dates",
+   "place": "United States",
+   "topic": "place",
+   "claim": "EAA lists AirVenture as 24 to 30 July 2028 and 23 to 29 July 2029.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure",
+     "title": "EAA AirVenture home page",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.youth-free",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Ages 18 and under are admitted free to AirVenture 2027; weekly passes require an active EAA membership.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/EAA-AirVenture-Tickets",
+     "title": "EAA AirVenture tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.admission-includes",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Admission includes show areas, forums, daily air shows, Wednesday and Saturday night air shows and EAA Aviation Museum admission during the event.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/EAA-AirVenture-Tickets",
+     "title": "EAA AirVenture tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.parking",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "Advance daily parking is $21 on EAA's ticket page; on-site general parking is cash only.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/EAA-AirVenture-Tickets",
+     "title": "EAA AirVenture tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.camping",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Camp Scholler is a drive-in campground next to the grounds; EAA's ticket page lists a three-night minimum, about a 20 by 30 foot site, pre-purchased camping for EAA members.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/plan-your-eaa-airventure-trip/eaa-camping-and-lodging/camp-scholler",
+     "title": "EAA Camp Scholler",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.eaa.org/airventure/EAA-AirVenture-Tickets",
+     "title": "EAA AirVenture tickets",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.dormitories",
+   "place": "United States",
+   "topic": "place",
+   "claim": "EAA lists dormitories at UW-Oshkosh (2 miles), Ripon College (19 miles), Marian University (20 miles), UW-Fox Valley in Menasha (20 miles) and Lawrence University in Appleton (25 miles).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/plan-your-eaa-airventure-trip/eaa-camping-and-lodging/eaa-lodging",
+     "title": "EAA lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.airports",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "EAA lists nearby commercial airports: Appleton about 25 miles north, Green Bay about 60 miles north, Madison and Milwaukee about 90 miles, Chicago O'Hare about 175 miles.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/plan-your-eaa-airventure-trip/commercial-airports",
+     "title": "EAA nearby commercial airports",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.i41-routes",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "From the south take I-41 Exit 113 east (WI 26 / County Road N) and go 2 miles on Poberezny Road to general parking; from the north take Exit 116 west (WI 44).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/transportation",
+     "title": "EAA parking, shuttles and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.eaa-airventure.shuttles",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "EAA says to park in the first open lot and that it provides free shuttles to the gate.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.eaa.org/airventure/transportation",
+     "title": "EAA parking, shuttles and transportation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.state-lodging-sales-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Wisconsin hotel sales are subject to the 5% state sales and use tax; municipal room tax is set by each municipality.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.revenue.wi.gov/DOR%20Publications/pb219.pdf",
+     "title": "Wisconsin DOR: Hotels, Motels, and Other Lodging Providers",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.wi.oshkosh.bw-premier-waterfront",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Best Western Premier Waterfront Hotel & Convention Center, 1 N Main Street, Oshkosh, has 176 rooms on the Fox River with an indoor pool and fitness centre.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bestwestern.com/en_US/book/hotels-in-oshkosh/best-western-premier-waterfront-hotel-convention-center/propertyCode.50139.html",
+     "title": "Best Western Premier Waterfront Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-eaa-airventure-oshkosh.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.season-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Dollywood's 2027 season opens for Season Passholder Preview Day on 10 March 2027 and for all guests on 11 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dollywood.com/press/2027-season-preview",
+     "title": "Dollywood press release, 14 October 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.events-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Dollywood's 2027 festival dates: Flower & Food 7 May-20 June, Summer Celebration 26 June-8 August, Harvest 11 September-31 October, Christmas 5 November-2 January.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dollywood.com/press/2027-season-preview",
+     "title": "Dollywood press release, 14 October 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.splash-country-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Dollywood's Splash Country opens its 2027 season on Saturday 15 May, daily through Sunday 15 August, then weekends and select weekdays through 19 September.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dollywood.com/press/2027-season-preview",
+     "title": "Dollywood press release, 14 October 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.events-2027-boo-run",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Harvey's Boo Bash (separately ticketed) takes place on 1, 15, 22, 23, 29 and 30 October 2027; Run Dollywood races are 23-25 April, 24-26 September and 12-14 November 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dollywood.com/press/2027-season-preview",
+     "title": "Dollywood press release, 14 October 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.resort-perks",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Dollywood's DreamMore and HeartSong resorts state no added resort fees, complimentary self-parking, Wi-Fi and daily stayover service, and trolley transportation to the parks for guests with tickets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dollywood.com/resorts/accommodations/",
+     "title": "Dollywood resort accommodations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.resort-addresses",
+   "place": "United States",
+   "topic": "place",
+   "claim": "DreamMore Resort and Spa is at 2525 DreamMore Way and HeartSong Lodge & Resort at 1210 Dollywood Resorts Blvd., Pigeon Forge, TN 37863.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dollywood.com/resorts/accommodations/",
+     "title": "Dollywood resort accommodations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.dollywood.heartsong-rooms",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "HeartSong Lodge & Resort has 302 rooms and suites, many with balconies, and a four-story atrium lobby.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mypigeonforge.com/business/dollywoods-heartsong-lodge-resort/",
+     "title": "Pigeon Forge Department of Tourism: HeartSong",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.pigeon-forge.lodging-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Lodging properties in Pigeon Forge collect a 1 percent gross receipts tax and a 2.5 percent add-on tax applied to room rates.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mypigeonforge.com/wp-content/uploads/2026/04/2025-Lodging-Revenue.pdf",
+     "title": "Pigeon Forge Department of Tourism: 2025 lodging revenue report",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.pigeon-forge.trolley",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Pigeon Forge Mass Transit: Dollywood route $2.50 and Parkway routes $1, exact fare only; Dollywood route arrives every 15 minutes; trolley hours early March through December 8:00am-midnight.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mypigeonforge.com/planning/mass-transit-trolley",
+     "title": "Pigeon Forge Department of Tourism: mass transit trolley",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.pigeon-forge.black-fox-lodge",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Black Fox Lodge, 3171 Parkway, has 178 hotel rooms and suites with larger layouts, an outdoor pool with a water slide and an on-site restaurant and bar.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mypigeonforge.com/business/black-fox-lodge/",
+     "title": "Pigeon Forge Department of Tourism: Black Fox Lodge",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.pigeon-forge.courtyard",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Pigeon Forge, 120 Community Center Drive, has 137 guest rooms with private balconies, an outdoor pool with lazy river and an indoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mypigeonforge.com/business/courtyard-by-marriott-pigeon-forge/",
+     "title": "Pigeon Forge Department of Tourism: Courtyard",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.pigeon-forge.music-road-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Music Road Resort Hotel, 303 Henderson Chapel Road, has 163 rooms and suites with private balconies, two heated indoor pools and states no added resort fees.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mypigeonforge.com/business/music-road-hotel-convention-center/",
+     "title": "Pigeon Forge Department of Tourism: Music Road Resort Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.tn.sevierville.home2-suites",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Home2 Suites by Hilton Sevierville, 1406 Hurley Drive, says Dollywood and Dollywood Splash Country are 11 minutes away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/gktseht-home2-suites-sevierville/",
+     "title": "Hilton: Home2 Suites Sevierville",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-dollywood.html"
+   ]
+  },
+  {
+   "id": "us.oh.cuva.entrance-fee",
+   "place": "United States",
+   "topic": "fare",
+   "claim": "Cuyahoga Valley National Park charges no entrance fee and requires no entrance pass.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/cuva/planyourvisit/fees.htm",
+     "title": "NPS Cuyahoga Valley fees & passes",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.cuva.hours",
+   "place": "United States",
+   "topic": "place",
+   "claim": "The park is open every day of the year; some areas (Brandywine Falls, Ledges, Octagon, Kendall Lake, Happy Days South Parking Area, Kendall Hills area on Quick Road) close at dusk and the rest are open 24 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/cuva/planyourvisit/hours.htm",
+     "title": "NPS Cuyahoga Valley operating hours & seasons",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.cuva.camping",
+   "place": "United States",
+   "topic": "place",
+   "claim": "No camping is permitted in Cuyahoga Valley National Park; backcountry camping and staying overnight in parking lots are prohibited.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/cuva/planyourvisit/camping.htm",
+     "title": "NPS Cuyahoga Valley camping",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.cuva.inn-at-brandywine-falls",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The NPS lists the Inn at Brandywine Falls, 8230 Brandywine Road, Sagamore Hills, a six-room bed and breakfast built in 1848, as lodging within the park, open all year.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/cuva/planyourvisit/lodging.htm",
+     "title": "NPS Cuyahoga Valley lodging",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.cuva.boston-mill",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Boston Mill Visitor Center is at 6947 Riverview Road, Peninsula, Ohio 44264.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nps.gov/cuva/planyourvisit/directions.htm",
+     "title": "NPS Cuyahoga Valley directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.cvsr.boarding-stations",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "CVSR boarding stations: Rockside Station (7900 Old Rockside Rd., Independence), Peninsula Depot (1630 Mill Street West, Peninsula) and Akron Northside Station (27 Ridge St., Akron); complimentary parking near boarding locations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.cvsr.org/plan-your-visit/stations-maps",
+     "title": "Cuyahoga Valley Scenic Railroad: stations & maps",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.summit.lodging-excise-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Summit County's Lodging Excise Tax is currently 5.5 percent on lodging furnished to transient guests.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fiscaloffice.summitoh.net/lodging-excise-tax",
+     "title": "Summit County Fiscal Office: lodging excise tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.county-sales-tax-2026q4",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Ohio county sales and use tax rates for 1 October-31 December 2026: Cuyahoga 8.00 percent, Summit 6.75 percent; no county rate changes effective 1 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026",
+     "title": "Ohio Department of Taxation: sales and use tax rates by county, 1 October-31 December 2026",
+     "kind": "official"
+    },
+    {
+     "url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+     "title": "Ohio Department of Taxation: sales and use tax",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.richfield.quality-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Quality Inn & Suites Richfield is at 4742 Brecksville Rd., Richfield, where I-77 and I-80 meet, with free Wi-Fi and a free breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/ohio/richfield/quality-inn-hotels/oh330",
+     "title": "Choice Hotels: Quality Inn & Suites Richfield",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.stow.fairfield-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Fairfield by Marriott Inn & Suites Akron Stow, 4170 Steels Pointe, Stow, is off Route 8 near Hudson.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/cakas-fairfield-inn-and-suites-akron-stow/overview/",
+     "title": "Marriott: Fairfield Inn & Suites Akron Stow",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.akron.blu-tique",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "BLU-Tique, Akron, a Tribute Portfolio Hotel, 1 South Main Street, occupies the historic United 1 Building at Main and Market Streets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/caktx-blu-tique-akron-a-tribute-portfolio-hotel/overview/",
+     "title": "Marriott: BLU-Tique Akron",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.independence.embassy-suites",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Embassy Suites by Hilton Cleveland Rockside, 5800 Rockside Woods Boulevard, has two-room suites, a free made-to-order breakfast and an indoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/cleines-embassy-suites-cleveland-rockside/",
+     "title": "Hilton: Embassy Suites Cleveland Rockside",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.oh.akron.courtyard-downtown",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Akron Downtown, 41 Furnace Street, is in the Northside District with Cuyahoga Valley National Park behind the property.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/cakdt-courtyard-akron-downtown/overview/",
+     "title": "Marriott: Courtyard Akron Downtown",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-near-cuyahoga-valley.html"
+   ]
+  },
+  {
+   "id": "us.knotts.events-2027",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Knott's Berry Farm lists 2027 dates for PEANUTS Celebration (Saturdays and Sundays, Jan. 30 - Feb. 21, plus Presidents Day), Boysenberry Festival (March 12 - April 11), Ghost Town Alive! (select days, June 11 - August 29) and Summer Nights (select nights, June 11 - August 29).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/knotts/events",
+     "title": "Knott's Berry Farm events",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.merry-farm-2026-27",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Knott's Merry Farm runs November 20, 2026 to January 3, 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/knotts/events",
+     "title": "Knott's Berry Farm events",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.park-address",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Knott's Berry Farm's address is 8039 Beach Blvd, Buena Park, CA 90620.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/knotts/park-map-and-directions",
+     "title": "Knott's Berry Farm map and directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.airports",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The park's directions page gives 20 minutes from SNA and 30 minutes from LAX.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/knotts/park-map-and-directions",
+     "title": "Knott's Berry Farm map and directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.metrolink",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "The park's directions page says the Buena Park Metrolink station, at 8400 Lakeknoll Drive (at Dale Street), is only minutes from the park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/knotts/park-map-and-directions",
+     "title": "Knott's Berry Farm map and directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Knott's Hotel, at 7675 Crescent Ave, Buena Park, has 322 guest rooms, lists a free shuttle to the Disneyland parks (availability subject to change), and describes the park's front gate as 500 steps away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/knotts/knotts-hotel",
+     "title": "Knott's Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.doubletree-buena-park",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "DoubleTree by Hilton Buena Park, at 7000 Beach Blvd, says it is six miles from Disneyland and less than a mile from Knott's Berry Farm, with a complimentary 3-mile shuttle on a schedule and free parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/laxbndt-doubletree-buena-park/",
+     "title": "DoubleTree by Hilton Buena Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.hilton-buena-park",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hilton Buena Park Anaheim, at 6979 Brenner Avenue, lists a rooftop pool and Hilton Breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/snacshh-hilton-buena-park-anaheim/",
+     "title": "Hilton Buena Park Anaheim",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.courtyard-buena-park",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Anaheim Buena Park, at 7621 Beach Boulevard, describes a quieter stay than the Anaheim Resort area with no resort fees.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/snabp-courtyard-anaheim-buena-park/overview/",
+     "title": "Courtyard by Marriott Anaheim Buena Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.buena-park-grand",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "The Buena Park Grand Hotel & Suites, at 7762 Beach Boulevard, says it is within walking distance of Knott's Berry Farm.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/snabh-the-buena-park-grand-hotel-and-suites/overview/",
+     "title": "The Buena Park Grand Hotel & Suites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.days-inn-buena-park",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Days Inn by Wyndham Buena Park is at 7121 Beach Blvd, off I-5, with free Wi-Fi, free parking and an outdoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/days-inn/buena-park-california/days-inn-buena-park-knotts-berry-farm/overview",
+     "title": "Days Inn by Wyndham Buena Park",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.courtyard-theme-park-entrance",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Courtyard by Marriott Anaheim Theme Park Entrance, at 1420 South Harbor Boulevard, says it is an 8-minute walk from Disneyland Park, Disney California Adventure Park and Downtown Disney.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/snadt-courtyard-anaheim-theme-park-entrance/overview/",
+     "title": "Courtyard by Marriott Anaheim Theme Park Entrance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.sheraton-park-anaheim",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Sheraton Park Hotel at the Anaheim Resort is at 1855 South Harbor Boulevard, Anaheim, and lists five restaurants.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/snaps-sheraton-park-hotel-at-the-anaheim-resort/overview/",
+     "title": "Sheraton Park Hotel at the Anaheim Resort",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.disneyland-hotel",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Disneyland Hotel, at 1150 West Magic Way, Anaheim, has Adventure, Fantasy and Frontier towers, villas in the Discovery tower and two monorail waterslides, and is just steps from Downtown Disney District.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://disneyland.disney.go.com/hotels/disneyland-hotel/",
+     "title": "Disneyland Hotel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.knotts.grand-californian",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Disney's Grand Californian Hotel & Spa is at 1600 S. Disneyland Drive, Anaheim, and its page describes convenient proximity to Disney California Adventure Park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/",
+     "title": "Disney's Grand Californian Hotel & Spa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.ca.anaheim.tot",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "Anaheim's transient occupancy tax on hotel rooms is 15%: the City Attorney's impartial analysis of Measure J (dated July 26, 2022) calls it the current voter-approved rate, and a 2023 Beacon Economics fiscal analysis commissioned by the city says the TOT is a 15% charge on hotel room revenue.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ocvote.gov/fileadmin/user_upload/measures/gen2022/ANAH_J-LAYOUT.pdf",
+     "title": "City of Anaheim Measure J, impartial analysis by the City Attorney (Orange County Registrar of Voters, November 2022 election)",
+     "kind": "official"
+    },
+    {
+     "url": "https://local.anaheim.net/docs_agend/questys_pub/37773/37803/37805/37960/38017/Beacon%20Economics%20Report.pdf",
+     "title": "Beacon Economics fiscal impact analysis for the City of Anaheim (2023, city agenda document)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.events-2026",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Kings Island lists Opening Day on April 18, 2026, Grand Carnivale daily July 18 to August 2, 2026, Halloween Haunt Thursdays to Sundays September 25 to October 31, 2026, and WinterFest select nights November 27 to December 31, 2026; no 2027 season dates were listed in December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/kingsisland/events",
+     "title": "Kings Island events",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.address",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Kings Island's address is 6300 Kings Island Drive, Kings Island, OH 45034.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.sixflags.com/kingsisland/directions",
+     "title": "Kings Island directions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.hotel-package",
+   "place": "United States",
+   "topic": "place",
+   "claim": "Kings Island's Places to Stay link goes to a Kings Island + Hotel Package page that pairs a visit with a nearby hotel stay.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kings-island-packages.sixflags.com/dp/kings-island-hotel-package",
+     "title": "Kings Island + Hotel Package",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.great-wolf",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Great Wolf Lodge Cincinnati / Mason, at 2501 Great Wolf Drive, has 401 suites in 13 suite types, a 50,000-square-foot indoor water park at 84 degrees year-round, and says it is right next to Kings Island with a walking path to the park.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.greatwolf.com/mason/about-us",
+     "title": "About Great Wolf Lodge Cincinnati / Mason",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.great-wolf-waterpark",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Great Wolf Lodge Mason's 50,000-square-feet indoor water park is 84 degrees year-round.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.greatwolf.com/mason",
+     "title": "Great Wolf Lodge Cincinnati / Mason",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.baymont-mason",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Baymont by Wyndham Mason, at 2793 Waterpark Drive, lists free breakfast, free parking and an indoor pool, and says Kings Island is just a half mile away.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.wyndhamhotels.com/baymont/mason-ohio/baymont-inn-and-suites-mason/overview",
+     "title": "Baymont by Wyndham Mason",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.hampton-inn",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Hampton Inn Cincinnati-Kings Island is at 5323 Beach Blvd. and lists free hot breakfast and free Wi-Fi.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hilton.com/en/hotels/cvgkihx-hampton-cincinnati-kings-island/",
+     "title": "Hampton Inn Cincinnati-Kings Island",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.best-western-mason",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Best Western Mason Inn, at 9665 S Mason Montgomery Road, lists an indoor heated pool, a hot tub, complimentary hot breakfast and free parking, and easy access to Kings Island.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bestwestern.com/en_US/book/hotels-in-mason/best-western-mason-inn/propertyCode.36151.html",
+     "title": "Best Western Mason Inn",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.comfort-suites-mason",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Comfort Suites Mason near Kings Island, at 5457 Kings Center Drive, says it is just minutes from Kings Island, Beach Waterpark and the Lindner Family Tennis Center, and lists free hot breakfast.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/ohio/mason/comfort-suites-hotels/oh470",
+     "title": "Comfort Suites Mason near Kings Island",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.marriott-northeast",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Marriott Cincinnati Northeast, at 9664 S Mason Montgomery Road, lists an indoor pool, an outdoor pool, one restaurant, an M Club lounge and complimentary on-site parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/cvgne-marriott-cincinnati-northeast/overview/",
+     "title": "Marriott Cincinnati Northeast",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.residence-inn-mason",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Residence Inn by Marriott Cincinnati Northeast/Mason, at 2511 Kings Center Ct, is an all-suite hotel with an indoor pool and complimentary parking, located near Kings Island by its page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/cvgre-residence-inn-cincinnati-northeast-mason/overview/",
+     "title": "Residence Inn Cincinnati Northeast/Mason",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.springhill-mason",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "SpringHill Suites by Marriott Cincinnati Mason, at 7100 Stress Engineering Way, is an all-suite hotel near attractions including Kings Island, with an indoor pool and complimentary parking.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/cvgms-springhill-suites-cincinnati-mason/overview/",
+     "title": "SpringHill Suites Cincinnati Mason",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.kings-island.quality-inn-mason",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "Quality Inn Mason Near Kings Island, at 5589 Kings Mills Road, Bldg A, lists a free hot breakfast, free Wi-Fi and a seasonal outdoor pool.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.choicehotels.com/ohio/mason/quality-inn-hotels/oh860",
+     "title": "Quality Inn Mason Near Kings Island",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-20",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.oh.warren-county.sales-tax",
+   "place": "United States",
+   "topic": "tax",
+   "claim": "The Ohio Department of Taxation lists Warren County at 7.25% sales and use tax for October 1 to December 31, 2026, a county rate change effective October 1, 2026; its table gives 6.75% for July 1 to September 30, 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026",
+     "title": "Sales and Use Tax Rates by County - October 1, 2026 - December 31, 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
    ]
   },
   {

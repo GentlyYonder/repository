@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-20).",
- "count": 139,
+ "count": 141,
  "changes": [
   {
    "date": "2027-01-01",
@@ -916,6 +916,20 @@
    "fact": "us.nps.free-days-2027"
   },
   {
+   "date": "2027-02-15",
+   "when": null,
+   "country": "United States",
+   "place": "Mount Rainier National Park",
+   "kind": "Park entry",
+   "status": "scheduled",
+   "change": "NPS lists 15 Feb, 14 Jun, 25 Aug, 27 Oct and 11 Nov 2027 as fee-free entrance days.",
+   "claim": "NPS 2027 fee-free days: 15 Feb, 14 Jun, 25 Aug, 27 Oct, 11 Nov; timed entry or reservation fees may still apply.",
+   "source": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+   "source_kind": "official",
+   "checked": "2026-12-20",
+   "fact": "us.mount-rainier.free-days-2027"
+  },
+  {
    "date": "2027-03-01",
    "when": null,
    "country": "Japan",
@@ -1726,6 +1740,20 @@
    "source_kind": "official",
    "checked": "2026-12-14",
    "fact": "de.kassel.documenta-16-db-discount"
+  },
+  {
+   "date": "2027-06-14",
+   "when": null,
+   "country": "United States",
+   "place": "Indiana Dunes National Park",
+   "kind": "Park entry fee",
+   "status": "scheduled",
+   "change": "The NPS lists 2027 fee-free entrance days including 14 June and 25 August.",
+   "claim": "The NPS lists 2027 fee-free days of 15 February, 14 June, 25 August, 27 October and 11 November.",
+   "source": "https://www.nps.gov/indu/planyourvisit/fees.htm",
+   "source_kind": "official",
+   "checked": "2026-12-20",
+   "fact": "us.indu.fee-free-days-2027"
   },
   {
    "date": "2027-06-18",
