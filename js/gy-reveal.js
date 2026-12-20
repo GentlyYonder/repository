@@ -1505,6 +1505,15 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (!list.some(function (y) { return y.k === x[0]; }))
         chips.push('<button type="button" class="gy-mine-chip" data-k="' + esc(x[0]) + '">' + esc(x[1]) + ' <span>' + esc(x[3]) + ' km</span></button>');
     });
+    /* the trip planner (plan.html): the reader's saved plan for this place, or a way to make one */
+    function planLine(d) {
+      var pl = null;
+      try { pl = JSON.parse(localStorage.getItem('gy_plan') || 'null'); } catch (e) {}
+      var t = new Date(), td = t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+      if (pl && pl.p === d.k && pl.in >= td)
+        return '<p class="gy-mine-plan"><a class="gy-mine-plan-a" href="plan.html?p=' + esc(d.k) + '&in=' + esc(pl.in) + '&n=' + esc(pl.n) + '&a=' + esc(pl.a) + '">Open your ' + esc(d.n) + ' trip plan</a></p>';
+      return '<p class="gy-mine-plan"><a class="gy-mine-plan-a" href="plan.html?p=' + esc(d.k) + '">Plan your dates in ' + esc(d.n) + '</a>: the hotels to hold, what is on and what to book ahead.</p>';
+    }
     var stay = (d.stay || []).map(function (r, i) {
       var extra = '';
       if (i === 0 && d.pick && d.pick.h) {
@@ -1519,6 +1528,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     var html = '<div class="gy-section-head"><h2 id="gy-mine-h">' + esc(n) + ', picked up where you left off</h2>'
       + '<button type="button" class="gy-mine-clear">Clear</button></div>'
       + '<div class="gy-mine-chips" role="group" aria-label="Your places">' + chips.join('') + '</div>'
+      + planLine(d)
       + row('Where to stay in ' + n, stay) + row('Tours and tickets in ' + n, tours) + row('More for ' + n, more)
       + row('Near ' + n, near)
       + '<p class="gy-mine-note">Kept in this browser only, from the guides you opened. <a href="' + esc(d.hub) + '">Everything on ' + esc(n) + '</a></p>';
@@ -1571,4 +1581,82 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (m2 && idx && idx[m2[1]]) remember(m2[1], idx[m2[1]]);
     });
   }
+})();
+
+/* ---------------------------------------------------------------------------------------------------------------
+   Verdict A/B tests (operator 2026-12-20: "decide the verdict's words and colour by numbers").
+   Each browser is put in arm a or b of the running test once, at random, and keeps it (localStorage gy_ab), so a
+   reader sees one version on every page. GA4 gets two events per arm: ab_<test>_<arm>_view when the verdict's
+   button has been on screen (half of it, once per page) and ab_<test>_<arm>_click when a partner link in the
+   verdict is clicked. Event names, not parameters, carry the arm, so ops/ab_report.py can read them without a
+   custom dimension. Arm a is always the page as published. Both arms say only true things.
+   Test v1 (from 2026-12-21): the main button's words.
+     stay guides  a "Check rates at Park Hyatt Tokyo"        b "See prices and photos: Park Hyatt Tokyo"
+     tickets/tours a "Book ... on GetYourGuide"               b "See dates and prices on GetYourGuide"
+   (Booking.com's hotel page shows the hotel's photos and prices; a ticket listing shows its dates and prices.)
+   --------------------------------------------------------------------------------------------------------------- */
+(function () {
+  var TEST = 'v1';
+  var v = document.querySelector('.article .gy-verdict');
+  if (!v) return;
+  var btn = v.querySelector('a.gy-hold-btn[rel~="sponsored"]') || v.querySelector('a.gy-verdict-btn[rel~="sponsored"]');
+  if (!btn) return;
+  var label = (btn.textContent || '').trim(), b = null;
+  var m = label.match(/^Check rates at (.+)$/);
+  if (m) b = 'See prices and photos: ' + m[1];
+  else if ((m = label.match(/ on (GetYourGuide|Viator|Klook|KKday|Tiqets|Trip\.com|Headout|Musement|Civitatis|Undercover Tourist)$/))) b = 'See dates and prices on ' + m[1];
+  if (!b) return;                                   /* a button this test does not cover: no arm, no events */
+  var st = {};
+  try { st = JSON.parse(localStorage.getItem('gy_ab') || '{}') || {}; } catch (e) {}
+  if (st[TEST] !== 'a' && st[TEST] !== 'b') {
+    st[TEST] = Math.random() < 0.5 ? 'a' : 'b';
+    try { localStorage.setItem('gy_ab', JSON.stringify(st)); } catch (e) { return; }  /* no storage: no test */
+  }
+  var arm = st[TEST];
+  if (arm === 'b') {
+    btn.textContent = b;
+    /* the sticky bar copies the verdict button's words when it is built; keep them the same */
+    Array.prototype.forEach.call(document.querySelectorAll('.gy-aff-bar a[rel~="sponsored"]'), function (a) {
+      if ((a.textContent || '').trim() === label) a.textContent = b;
+    });
+  }
+  var kind = /gy-hold-btn/.test(btn.className) ? 'stay' : 'ticket';
+  function send(what) {
+    if (window.gtag) gtag('event', 'ab_' + TEST + '_' + arm + '_' + what, { ab_test: TEST, ab_arm: arm, ab_kind: kind, page: location.pathname });
+  }
+  var seen = false;
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting && !seen) { seen = true; send('view'); io.disconnect(); } });
+    }, { threshold: 0.5 });
+    io.observe(btn);
+  }
+  v.addEventListener('click', function (e) {
+    var a = e.target.closest('a[rel~="sponsored"]');
+    if (a) send('click');
+  });
+})();
+
+/* The trip planner box on information pages (ops/add_bridge.py plan_box, 2026-12-20): the place list for "Where",
+   no past arrival dates, and a GA4 count of plans started from an article. */
+(function () {
+  var fs = document.querySelectorAll('form.gy-planbox');
+  if (!fs.length) return;
+  var t = new Date(), td = t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+  Array.prototype.forEach.call(fs, function (f) {
+    if (f.elements['in']) f.elements['in'].min = td;
+    var dl = f.querySelector('datalist');
+    if (dl) {
+      var fill = function () {
+        if (dl.options.length) return;
+        fetch(f.getAttribute('action').replace(/plan\.html$/, 'data/places/index.json')).then(function (r) { return r.json(); }).then(function (j) {
+          dl.innerHTML = Object.keys(j).map(function (k) { return j[k]; }).sort().map(function (n) { return '<option value="' + n.replace(/"/g, '&quot;') + '">'; }).join('');
+        }).catch(function () {});
+      };
+      f.addEventListener('focusin', fill);
+    }
+    f.addEventListener('submit', function () {
+      if (window.gtag) gtag('event', 'planbox', { page: location.pathname, place: (f.elements.p && f.elements.p.value) || 'typed' });
+    });
+  });
 })();
