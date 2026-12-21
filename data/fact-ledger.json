@@ -3,7 +3,7 @@
  "version": "2026-12-21",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 37448,
+ "count": 37506,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -30271,7 +30271,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
@@ -30289,7 +30289,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
@@ -30307,7 +30307,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
@@ -30325,7 +30325,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
@@ -62153,7 +62153,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": []
@@ -116246,6 +116246,146 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-buy-guinness-storehouse-tickets.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.parade-start",
+   "place": "Ireland",
+   "topic": "entry",
+   "claim": "The parade begins at 12pm on Wednesday 17 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stpatricksfestival.ie/st-patricks-day-parade/",
+     "title": "St Patrick's Festival: St Patrick's Day Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.grandstand-sale",
+   "place": "Ireland",
+   "topic": "entry",
+   "claim": "Grandstand tickets for 2027 go on sale on 28 September 2026, sold through the festival's ticketing site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stpatricksfestival.ie/st-patricks-day-parade/",
+     "title": "St Patrick's Festival: St Patrick's Day Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.festival-dates",
+   "place": "Ireland",
+   "topic": "stat",
+   "claim": "The 2027 festival programme runs from Saturday 13 to Wednesday 17 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://stpatricksfestival.ie/st-patricks-day-parade/",
+     "title": "St Patrick's Festival: St Patrick's Day Parade",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.viator-5048",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "Viator's Literary Pub Crawl shows from US$25.03, minimum age 16, food and drinks not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/en-GB/tours/Dublin/Dublin-Literary-Pub-Crawl/d503-5048DUBLIT1",
+     "title": "Viator: Dublin Literary Pub Crawl",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.gyg-t307608",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "GetYourGuide t307608 on 17 Mar 2027: USD 44.83 at 18:00, 4 hours, samples included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dublin-l31/dublin-traditional-pub-walking-tour-t307608/",
+     "title": "GetYourGuide: Dublin: Traditional Pub Walking Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.gyg-t96594",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "GetYourGuide t96594 on 17 Mar 2027: USD 33.09 at 10:00, 45 minutes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dublin-l31/guided-tour-and-tastings-at-the-jameson-whisky-distillery-t96594/",
+     "title": "GetYourGuide: Dublin: Jameson Whiskey Distillery Tour with Tastings",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
+   ]
+  },
+  {
+   "id": "ie.dublin.stpatricks.gyg-t154665",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "GetYourGuide t154665 on 17 Mar 2027: drinks upgrade USD 137.94 at 10:30 or 11:30, over-18s.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/dublin-l31/dublin-historical-centre-food-tour-with-8-tastings-drinks-t154665/",
+     "title": "GetYourGuide: Dublin: Authentic Local Food Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
    ]
   },
   {
@@ -179606,6 +179746,186 @@
    ]
   },
   {
+   "id": "jp.kyoto.foodtour.gyg-t709139-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "The GetYourGuide Gion & Pontocho Food Tour showed $98.95 for one adult on 3 April 2027 at 5:30 PM.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/kyoto-l96826/kyoto-gion-pontocho-food-tour-with-13-dishes-t709139/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.gyg-t709139-incl",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "The GetYourGuide 13-dish tour includes two drinks and not extra drinks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/kyoto-l96826/kyoto-gion-pontocho-food-tour-with-13-dishes-t709139/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.gyg-t709139-diet",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The GetYourGuide listing says dietary requests need advance notice.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/kyoto-l96826/kyoto-gion-pontocho-food-tour-with-13-dishes-t709139/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.viator-5580936p6-diet",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The Viator four-eatery listing says it cannot cater for vegan or gluten-free options.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Kyoto/Kyoto-Gion-Food-Tour-with-13-dishes-at-4-Eateries/d332-5580936P6",
+     "title": "Viator listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.viator-63670p22-incl",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "The Viator brunch tour includes seven market tastings and a sit-down brunch.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Kyoto/Nishiki-Market-Breakfast-Walking-Food-Tour/d332-63670P22",
+     "title": "Viator listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.nishiki-manner",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "Nishiki Market asks visitors not to walk while eating.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kyoto-nishiki.or.jp/en/manner/",
+     "title": "Our requests to visitors",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.nishiki-length",
+   "place": "Japan",
+   "topic": "history",
+   "claim": "The market calls itself 390 metres long with 400 years of history.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kyoto-nishiki.or.jp/en/",
+     "title": "Kyoto Nishiki Market",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.nishiki-access",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "Nishiki Market is about 3 minutes on foot from Shijo Station (Karasuma Line).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kyoto-nishiki.or.jp/en/access/",
+     "title": "Access",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kyoto.foodtour.viator-63670p6-meet",
+   "place": "Japan",
+   "topic": "place",
+   "claim": "The Viator night foodie tour meets at the Izumo-no-Okuni statue outside Exit 5 of Gion-Shijo Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Kyoto/Kyoto-Night-Foodie-Tour/d332-63670P6",
+     "title": "Viator listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kyoto-food-tour.html"
+   ]
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -187243,6 +187563,166 @@
    "note": "refresh79; same event as kr.keta.exemption-2026 / kr.entry.keta-exemption-2027",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-seoul.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.gyg-t441936-price",
+   "place": "South Korea",
+   "topic": "price",
+   "claim": "The GetYourGuide night tour showed $83 per adult for 3 April 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seoul-l197/unique-seoul-palace-night-view-small-group-no-shopping-t441936/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.gyg-t441936-incl",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The GetYourGuide night tour includes all admission fees, a licensed guide and vehicle transfers.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seoul-l197/unique-seoul-palace-night-view-small-group-no-shopping-t441936/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.gyg-t441936-meet",
+   "place": "South Korea",
+   "topic": "place",
+   "claim": "The night tour meets at Hyehwa Station Exit 4 with a Tripper sign.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seoul-l197/unique-seoul-palace-night-view-small-group-no-shopping-t441936/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.viator-356476p1-end",
+   "place": "South Korea",
+   "topic": "place",
+   "claim": "The Viator night tour ends at Jogyesa Temple in front of Anguk Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Seoul/Seoul-Small-Group-Evening-Walking-Tour-Best-City-Night-View-and-palace/d973-356476P1",
+     "title": "Viator listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.gyg-t1288831-menu",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The GetYourGuide market tour ends with ssanghwa tea and a light dessert.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-gwangjang-market-food-tour-2-25-hours-with-insider-t1288831/",
+     "title": "GetYourGuide listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.viator-423589p21-menu",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The Viator market tour lists raw beef (yukhoe) and guide gratuities not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Seoul/Seoul-Street-Food-Walk-Taste-Gwangjang-Market-Delicacies/d973-423589P21",
+     "title": "Viator listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.seoul-gov-1905",
+   "place": "South Korea",
+   "topic": "history",
+   "claim": "Seoul city government says Gwangjang Market was founded in 1905.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.seoul.go.kr/generation-z-falls-in-love-with-gwangjang-market-from-delicious-street-food-to-trendy-pop-up-stores/",
+     "title": "Seoul Metropolitan Government",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
+   ]
+  },
+  {
+   "id": "kr.seoul.foodtour.seoul-gov-access",
+   "place": "South Korea",
+   "topic": "transport",
+   "claim": "The market is connected to Jongno 5-ga Station.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.seoul.go.kr/generation-z-falls-in-love-with-gwangjang-market-from-delicious-street-food-to-trendy-pop-up-stores/",
+     "title": "Seoul Metropolitan Government",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seoul-food-tour.html"
    ]
   },
   {
@@ -195547,7 +196027,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
@@ -209662,7 +210142,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "recheck_days": 14,
    "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
    "pages": [
@@ -253982,6 +254462,186 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-fuerteventura.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.mbf-length",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The Museo del Baile Flamenco says its show lasts 1 hour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://museodelbaileflamenco.com/en/faqs/",
+     "title": "Museo del Baile Flamenco: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.mbf-seating",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The Museo del Baile Flamenco says seats are not assigned.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://museodelbaileflamenco.com/en/faqs/",
+     "title": "Museo del Baile Flamenco: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.mbf-times",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "The Museo del Baile Flamenco lists shows at 17:00, 19:00 and 20:45.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://museodelbaileflamenco.com/en/faqs/",
+     "title": "Museo del Baile Flamenco: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.gyg-t336556",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "GetYourGuide's Casa de la Memoria listing says the show is not recommended for children under 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/casa-de-la-memoria-l54887/sevilha-show-de-flamenco-na-casa-de-la-memoria-t336556/",
+     "title": "GetYourGuide: Seville: Casa de la Memoria Flamenco Show",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.viator-68556p1",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "Viator's Casa de la Memoria listing shows from $26, 1 hour, 4.7 from 1,134 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Seville/Flamenco-Show-at-Casa-de-la-Memoria-Admission-Ticket/d556-68556P1",
+     "title": "Viator: Flamenco Show at Casa de la Memoria Admission Ticket",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.viator-68454p1",
+   "place": "Spain",
+   "topic": "entry",
+   "claim": "Viator's Los Gallos listing says tickets do not include drinks.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Seville/Flamenco-Show-Admission-Ticket-at-Los-Gallos/d556-68454P1",
+     "title": "Viator: Los Gallos Flamenco Show Admission Ticket",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.gyg-t408947",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "GetYourGuide t408947 on 24 Mar 2027: USD 26.69, shows 17:00, 19:00, 20:45, assigned seating.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seville-l48/seville-live-flamenco-dancing-show-ticket-at-the-theater-t408947/",
+     "title": "GetYourGuide: Teatro Flamenco Sevilla",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.gyg-t442499",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "GetYourGuide t442499 on 24 Mar 2027: USD 29.89 show only, 18:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seville-l48/sevilla-tablao-flamenco-las-setas-seville-t442499/",
+     "title": "GetYourGuide: Tablao Flamenco Las Setas",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
+   ]
+  },
+  {
+   "id": "es.seville.flamenco.gyg-t312898",
+   "place": "Spain",
+   "topic": "price",
+   "claim": "GetYourGuide t312898 on 24 Mar 2027: show USD 30.95, with museum USD 35.22; 4.8 from 7,079 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/seville-l48/seville-puro-flamenco-show-with-optional-museum-ticket-t312898/",
+     "title": "GetYourGuide: Puro Flamenco Show with Optional Museum Ticket",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-seville-flamenco-show.html"
    ]
   },
   {
@@ -794774,6 +795434,166 @@
    ]
   },
   {
+   "id": "ch.bernina.rhb-pano",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "The Bernina Express panoramic car needs a valid ticket and a mandatory seat reservation.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhb.ch/en/news/difference-bernina-express-regional-train/",
+     "title": "Rhaetian Railway: Bernina Express or regional train?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.rhb-regional",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "A voluntary regional-train seat reservation between St. Moritz and Tirano costs CHF 5.00 per person and route.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhb.ch/en/news/difference-bernina-express-regional-train/",
+     "title": "Rhaetian Railway: Bernina Express or regional train?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.rhb-unesco",
+   "place": "Switzerland",
+   "topic": "place",
+   "claim": "Both the Bernina Express and the regional trains pass through the UNESCO World Heritage site.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.rhb.ch/en/news/difference-bernina-express-regional-train/",
+     "title": "Rhaetian Railway: Bernina Express or regional train?",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.gyg-t523708",
+   "place": "Switzerland",
+   "topic": "transport",
+   "claim": "GetYourGuide's Tirano ticket is for the regional train and seats are not reserved.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tirano-l2126/from-tirano-bernina-red-train-ticket-to-st-moritz-t523708/",
+     "title": "GetYourGuide: From Tirano: Bernina Red Train Ticket to St. Moritz",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.gyg-t228559",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "GetYourGuide t228559 on 13 Feb 2027: panoramic carriage USD 207.08 at 9:00, standard carriage USD 149.44 at 8:00; free cancellation until 12 Feb.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/milan-l139/from-milan-st-moritz-and-panoramic-bernina-express-tour-t228559/",
+     "title": "GetYourGuide: From Milan: St. Moritz and Bernina Express Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.gyg-t838102",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "GetYourGuide t838102 on 13 Feb 2027: USD 148.37 at 7:00; 4.8 from 5,531 reviews.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/milan-l139/from-milan-bernina-train-guided-tour-to-st-moritz-t838102/",
+     "title": "GetYourGuide: From Milan to the Swiss Alps: Bernina Red Train & St. Moritz",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.viator-61082p49",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "Viator 61082P49 on 13 Feb 2027: USD 211.15 one adult, 9:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/St-Moritz/BERNINA-EXPRESS-With-Bus-From-Milan/d5013-61082P49",
+     "title": "Viator: From Milan: St. Moritz and Panoramic Bernina Express Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
+   "id": "ch.bernina.viator-45551p5",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "Viator 45551P5 on 13 Feb 2027: USD 173.06 one adult, 7:15 or 8:15.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Milan/TOUR-BERNINA-RED-TRAIN-AND-ST-MORITZ/d512-45551P5",
+     "title": "Viator: Bernina Red Train And St Moritz Tour from Milan",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-bernina-express-day-trip.html"
+   ]
+  },
+  {
    "id": "syd.nye.programme-2026",
    "place": "Sydney",
    "topic": "stat",
@@ -804075,6 +804895,346 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-thailand-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.gyg-t746660-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's Premium 4-Island longtail tour showed $36.14 for one adult on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/ao-nang-l89867/krabi-premium-4-island-day-trip-by-longtail-boat-t746660/",
+     "title": "Krabi: Premium 4-Island Day Trip by Longtail Boat with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.gyg-t746660-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The GetYourGuide longtail four-island listing includes the national park fee of 200 baht per person.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/ao-nang-l89867/krabi-premium-4-island-day-trip-by-longtail-boat-t746660/",
+     "title": "Krabi: Premium 4-Island Day Trip by Longtail Boat with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.gyg-t144153-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's Hong Islands speedboat tour showed $40.22 at 9:00 AM on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/krabi-l2174/krabi-hong-islands-day-trip-by-speedboat-with-lunch-t144153/",
+     "title": "Krabi: Hong Islands Day Trip by Speedboat with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.gyg-t144153-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The GetYourGuide Hong Islands listing lists national park fees as not included: 300 baht per adult, 150 baht per child.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/krabi-l2174/krabi-hong-islands-day-trip-by-speedboat-with-lunch-t144153/",
+     "title": "Krabi: Hong Islands Day Trip by Speedboat with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.viator-188931p12-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "Viator's 4 Islands speedboat tour from Ao Nang showed $38.92 for one adult at 9:00 am on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Krabi/4-Islands-Day-Tour-by-Speed-Boat-from-Ao-Nang-Krabi/d348-188931P12",
+     "title": "4 Islands Day Tour by Speed Boat from Ao Nang, Krabi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.viator-188931p12-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Viator four-island listing marks the park fee of 200 baht per adult and 100 baht per child as not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Krabi/4-Islands-Day-Tour-by-Speed-Boat-from-Ao-Nang-Krabi/d348-188931P12",
+     "title": "4 Islands Day Tour by Speed Boat from Ao Nang, Krabi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.viator-188931p10-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "Viator's Hong Islands speedboat tour showed $47.94 standard and $68.92 catamaran on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Krabi/Hong-Islands-One-Day-Tour-by-Speed-Boat-from-Ao-Nang-Krabi/d348-188931P10",
+     "title": "Hong Islands One Day Tour by Speed Boat from Ao Nang, Krabi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.viator-188931p10-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Viator Hong listing marks national park fees of 300 baht per adult and 100 baht per child as not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Krabi/Hong-Islands-One-Day-Tour-by-Speed-Boat-from-Ao-Nang-Krabi/d348-188931P10",
+     "title": "Hong Islands One Day Tour by Speed Boat from Ao Nang, Krabi",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.krabi.gyg-t746660-departures",
+   "place": "Thailand",
+   "topic": "transport",
+   "claim": "The GetYourGuide longtail tour has two departures, 8am and 10am, and meets at Nopparat Thara Pier if you skip pickup.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/ao-nang-l89867/krabi-premium-4-island-day-trip-by-longtail-boat-t746660/",
+     "title": "Krabi: Premium 4-Island Day Trip by Longtail Boat with Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-krabi-four-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.gyg-t191459-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's Love Andaman Similan day trip showed $96.91 (Khao Lak pickup) and $105.22 (Phuket pickup) at 8:00 AM on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/from-phuket-or-khaolak-similan-islands-day-trip-t191459/",
+     "title": "From Phuket or Khao Lak: Similan Islands Day Trip",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.gyg-t191459-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The GetYourGuide Love Andaman listing's Includes list names the national park entrance fee.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/from-phuket-or-khaolak-similan-islands-day-trip-t191459/",
+     "title": "From Phuket or Khao Lak: Similan Islands Day Trip",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.gyg-t176829-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "GetYourGuide's Early-Bird tour showed $119.50 (Khao Lak) and $131.16 (Phuket) with a 7:00 AM departure on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/similan-islands-early-bird-day-trip-from-phuketkhaolak-t176829/",
+     "title": "Similan Islands Early-Bird Tour From Phuket and Khao Lak!",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.gyg-t176829-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Early-Bird listing includes national park fees and notes that the fee is non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/phuket-l32123/similan-islands-early-bird-day-trip-from-phuketkhaolak-t176829/",
+     "title": "Similan Islands Early-Bird Tour From Phuket and Khao Lak!",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.viator-110534p300-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "Viator's Love Andaman Similan listing showed $107.20 (was $119.11) at 7:00 AM on 13 Feb 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Khao-Lak/Similan-Islands-Snorkeling-Day-Trip-By-Love-Andaman-From-Khao-Lak/d23786-110534P300",
+     "title": "Similan Islands Snorkeling Day Trip By Love Andaman From Khao Lak",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.viator-110534p300-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Viator Love Andaman listing marks the national park fee of 400 baht per adult and 200 baht per child as not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Khao-Lak/Similan-Islands-Snorkeling-Day-Trip-By-Love-Andaman-From-Khao-Lak/d23786-110534P300",
+     "title": "Similan Islands Snorkeling Day Trip By Love Andaman From Khao Lak",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.viator-9574p169-price",
+   "place": "Thailand",
+   "topic": "price",
+   "claim": "Viator's Fantastic Similan listing showed $92.20 at 9:00 AM on 13 Feb 2027, 9 hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Khao-Lak/Full-Day-Speedboat-Snorkeling-Tour-from-Khao-Lak/d23786-9574P169",
+     "title": "Similan Islands Snorkel Tour by Fantastic Similan Travel from Khao Lak",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
+   ]
+  },
+  {
+   "id": "th.similan.viator-9574p169-parkfee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Viator Fantastic Similan listing lists the National Park entrance fee as included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Khao-Lak/Full-Day-Speedboat-Snorkeling-Tour-from-Khao-Lak/d23786-9574P169",
+     "title": "Similan Islands Snorkel Tour by Fantastic Similan Travel from Khao Lak",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-21",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-similan-islands-tour.html"
    ]
   },
   {
