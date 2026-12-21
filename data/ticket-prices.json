@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Ticket Price Index",
- "version": "2026-12-21",
+ "version": "2026-12-22",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/tools/ticket-prices.html",
- "count": 1841,
+ "count": 1846,
  "prices": [
   {
    "attraction": "Northern Lights Tour in Abisko and Kiruna",
@@ -6332,6 +6332,76 @@
    "slot": "",
    "checked": "2026-12-03",
    "link": "https://getyourguide.tpx.lu/fs74petD"
+  },
+  {
+   "attraction": "Harbin Ice and Snow World Ticket or Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html",
+   "product": "Entry ticket only (standard adult)",
+   "seller": "GetYourGuide",
+   "price": "$69.00",
+   "currency": "USD",
+   "amount": 69.0,
+   "visit_date": "2027-01-20",
+   "slot": "",
+   "checked": "2026-12-22",
+   "link": "https://getyourguide.tpx.lu/aOeRFGto"
+  },
+  {
+   "attraction": "Harbin Ice and Snow World Ticket or Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html",
+   "product": "Entry ticket only (standard adult)",
+   "seller": "Viator",
+   "price": "$69.90",
+   "currency": "USD",
+   "amount": 69.9,
+   "visit_date": "2027-01-20",
+   "slot": "",
+   "checked": "2026-12-22",
+   "link": "https://viator.tpx.lu/PBmVD1gS"
+  },
+  {
+   "attraction": "Harbin Ice and Snow World Ticket or Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html",
+   "product": "Entry ticket plus English audio guide",
+   "seller": "GetYourGuide",
+   "price": "$103.90",
+   "currency": "USD",
+   "amount": 103.9,
+   "visit_date": "2027-01-20",
+   "slot": "",
+   "checked": "2026-12-22",
+   "link": "https://getyourguide.tpx.lu/zC7v3oZN"
+  },
+  {
+   "attraction": "Harbin Ice and Snow World Ticket or Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html",
+   "product": "Small-group evening tour, ticket and hotel pickup included",
+   "seller": "Viator",
+   "price": "$199.00",
+   "currency": "USD",
+   "amount": 199.0,
+   "visit_date": "2027-01-20",
+   "slot": "",
+   "checked": "2026-12-22",
+   "link": "https://viator.tpx.lu/ILHaE90Z"
+  },
+  {
+   "attraction": "Harbin Ice and Snow World Ticket or Tour",
+   "city": "",
+   "guide": "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html",
+   "product": "Private day tour with guide and pickup (ticket not included)",
+   "seller": "GetYourGuide",
+   "price": "$224.00",
+   "currency": "USD",
+   "amount": 224.0,
+   "visit_date": "2027-01-20",
+   "slot": "",
+   "checked": "2026-12-22",
+   "link": "https://getyourguide.tpx.lu/8YpsRjdg"
   },
   {
    "attraction": "Hawaiʻi Volcanoes National Park Tour",
