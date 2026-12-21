@@ -6392,3 +6392,20 @@ body:has(:is(.article-hero, .gy-arch-head)) .article .gy-verdict .gy-verdict-pro
 .gy-planbox-f .gy-planbox-q { flex: 2 1 200px; }
 .gy-planbox-f input, .gy-planbox-f select { font: 400 .95rem var(--sans); padding: 8px 10px; border: 1px solid #C9CED6; border-radius: 10px; background: #fff; color: var(--ink); min-height: 42px; width: 100%; box-sizing: border-box; }
 .gy-planbox-f button { font: 700 .95rem var(--sans); background: var(--ink); color: #fff; border: 0; border-radius: 999px; padding: 10px 18px; min-height: 42px; cursor: pointer; flex: 0 0 auto; }
+
+/* 27. Form fields on phones and tablets (operator's iPhone, 2026-12-21).
+   Safari on iOS zooms the page when a field under 16px takes focus, and the zoomed page then slides sideways: every
+   field a reader can type in or pick from is 16px there. iOS also draws a date field at its own width, over the field
+   beside it: it takes our box instead, with the date on the left like the other fields. */
+@media (max-width: 820px), (hover: none) and (pointer: coarse) {
+  input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=submit]):not([type=button]), select, textarea { font-size: 16px !important; }
+}
+.gy-planbox-f label, .gy-plan-f, .gy-map-dates label { min-width: 0; }
+.gy-planbox-f input, .gy-planbox-f select { min-width: 0; height: 44px; }
+/* WebKit ignores min-height on a select, so give every field of a form one height */
+.gy-plan-f input, .gy-plan-f select { min-width: 0; height: 46px; }
+.gy-map-dates input, .gy-map-dates select { height: 44px; box-sizing: border-box; }
+@supports (-webkit-touch-callout: none) {
+  input[type=date] { -webkit-appearance: none; appearance: none; max-width: 100%; box-sizing: border-box; }
+  input[type=date]::-webkit-date-and-time-value { text-align: left; }
+}
