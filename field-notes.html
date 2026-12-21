@@ -7,20 +7,20 @@
 <meta name="description" content="Short notes and photos from travellers who were just there: a closed entrance, a new fee, the queue at 9am. Every note is checked by our editors before it is published." />
 <link rel="canonical" href="https://gentlyyonder.com/field-notes.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css?v=a17e93f1" />
+<link rel="stylesheet" href="style-v2.css?v=c96047ce" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  var gyCfg = { anonymize_ip: true };
+  var gyCfg = { anonymize_ip: true }, gyOwn = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
   try {
     if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
     if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
-    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+    if (localStorage.getItem('gy_internal') === '1') gyOwn = true;
   } catch (e) {}
-  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+  if (!navigator.webdriver && !gyOwn) gtag('config', 'G-JRGK9CN3B1', gyCfg);
 </script>
 <!-- END GA4 -->
 </head>

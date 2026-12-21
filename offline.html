@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Offline | Gently Yonder</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/style-v2.css?v=a17e93f1"><!-- BEGIN favicon (managed by add_favicon.py) -->
+<title>Offline | Gently Yonder</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/style-v2.css?v=c96047ce"><!-- BEGIN favicon (managed by add_favicon.py) -->
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
 <link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
@@ -14,13 +14,13 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  var gyCfg = { anonymize_ip: true };
+  var gyCfg = { anonymize_ip: true }, gyOwn = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
   try {
     if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
     if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
-    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+    if (localStorage.getItem('gy_internal') === '1') gyOwn = true;
   } catch (e) {}
-  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+  if (!navigator.webdriver && !gyOwn) gtag('config', 'G-JRGK9CN3B1', gyCfg);
 </script>
 <!-- END GA4 -->
 <meta content="website" property="og:type"/><meta content="Offline" property="og:title"/><meta content="Gently Yonder" property="og:site_name"/><meta content="Offline" name="twitter:title"/><meta content="@GentlyYonder" name="twitter:site"/><meta content="https://gentlyyonder.com/images/gentlyyonder-og.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="You are offline" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="https://gentlyyonder.com/images/gentlyyonder-og.png" name="twitter:image"/><meta content="You are offline" name="twitter:image:alt"/><!-- BEGIN Impact UTT (managed by ops/add_impact.py) -->

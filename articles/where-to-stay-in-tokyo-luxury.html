@@ -21,7 +21,7 @@
 <meta content="Luxury Hotels in Tokyo (2027): 10 Stays by View, Area and Bath, and the Accommodation Tax" name="twitter:title"/>
 <meta content="Ten luxury Tokyo hotels by area, view and bath: Marunouchi, Nihonbashi, Akasaka and Shiba, a hot-spring ryokan tower, and how Tokyo's accommodation tax changes in April 2027." name="twitter:description"/>
 <meta content="@GentlyYonder" name="twitter:site"/>
-<link href="../style-v2.css?v=a17e93f1" rel="stylesheet"/>
+<link href="../style-v2.css?v=c96047ce" rel="stylesheet"/>
 <!-- JSON-LD: Article ────────────────────────────────────────── -->
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -136,13 +136,13 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  var gyCfg = { anonymize_ip: true };
+  var gyCfg = { anonymize_ip: true }, gyOwn = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
   try {
     if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
     if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
-    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+    if (localStorage.getItem('gy_internal') === '1') gyOwn = true;
   } catch (e) {}
-  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+  if (!navigator.webdriver && !gyOwn) gtag('config', 'G-JRGK9CN3B1', gyCfg);
 </script>
 <!-- END GA4 -->
 <!-- BEGIN Pinterest Rich Pin meta (managed by add_pinterest_meta.py) -->

@@ -5999,6 +5999,12 @@ li.gy-has-photo { overflow: hidden; }
   .gy-h4-card { flex: 0 0 74%; scroll-snap-align: start; }
 }
 @media (min-width: 641px) { .gy-h4-row > :nth-child(n+5) { display: none; } }
+/* four cards show: four across, or two by two, never three and an orphan (2026-12-21) */
+@media (min-width: 641px) { .gy-h4-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .gy-h4-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* the trip planner under the homepage search */
+.gy-h4-plan { margin-top: 22px; }
+.gy-h4-plan .gy-planbox { margin: 0; }
 /* 25f. Sticky bar on stay guides names the #1 pick (gy-reveal.js, 2026-12-11). The bar is light here, so dark text. */
 .gy-aff-bar-pick .gy-aff-bar-tag { flex: 1 1 auto; min-width: 0; color: var(--ts-ink); font: 600 .86rem/1.25 var(--sans);
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

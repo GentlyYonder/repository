@@ -10,7 +10,7 @@
 <meta property="og:title" content="Antwerp tourist tax 2026: rate, example and exemptions" />
 <meta property="og:description" content="Antwerp&#x27;s tax on overnight stays in tourist accommodation is EUR 3.20 per tourist per night for room-based lodging and EUR 1.20 for pitch-based lodging, excluding VAT; tourists under 12 are exempt." />
 <meta property="og:url" content="https://gentlyyonder.com/tools/tourist-tax/antwerp.html" />
-<link rel="stylesheet" href="../../style-v2.css?v=a17e93f1" />
+<link rel="stylesheet" href="../../style-v2.css?v=c96047ce" />
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Antwerp tourist tax 2026: rate, example and exemptions", "url": "https://gentlyyonder.com/tools/tourist-tax/antwerp.html", "dateModified": "2026-12-12", "description": "Antwerp's tax on overnight stays in tourist accommodation is EUR 3.20 per tourist per night for room-based lodging and EUR 1.20 for pitch-based lodging, excluding VAT; tourists under 12 are exempt.", "author": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com/"}, "publisher": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com/"}, "isBasedOn": ["https://www.antwerpen.be/product/belasting-op-overnachtingen-in-toeristische-logies"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is the tourist tax in Antwerp?", "acceptedAnswer": {"@type": "Answer", "text": "Antwerp's tax on overnight stays in tourist accommodation is EUR 3.20 per tourist per night for room-based lodging and EUR 1.20 for pitch-based lodging, excluding VAT; tourists under 12 are exempt."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Gently Yonder", "item": "https://gentlyyonder.com/"}, {"@type": "ListItem", "position": 2, "name": "Tourist taxes", "item": "https://gentlyyonder.com/tools/tourist-taxes.html"}, {"@type": "ListItem", "position": 3, "name": "Antwerp", "item": "https://gentlyyonder.com/tools/tourist-tax/antwerp.html"}]}]</script>
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
@@ -18,13 +18,13 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  var gyCfg = { anonymize_ip: true };
+  var gyCfg = { anonymize_ip: true }, gyOwn = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
   try {
     if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
     if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
-    if (localStorage.getItem('gy_internal') === '1') gyCfg.traffic_type = 'internal';
+    if (localStorage.getItem('gy_internal') === '1') gyOwn = true;
   } catch (e) {}
-  if (!navigator.webdriver) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+  if (!navigator.webdriver && !gyOwn) gtag('config', 'G-JRGK9CN3B1', gyCfg);
 </script>
 <!-- END GA4 -->
 </head>
