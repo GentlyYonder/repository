@@ -82,7 +82,7 @@
     h.push('<section class="gy-plan-head"><p class="gy-plan-kicker">' + T('Your trip', 'あなたの旅') + '</p><h2>' + esc(N) + (d.c && !JA ? ', ' + esc(d.c) : '') + '</h2>' +
       '<p class="gy-plan-when">' + esc(range) + ' · ' + (JA ? n + '泊 · 大人' + p.a + '名' + (lead > 0 ? ' · あと' + lead + '日' : '')
         : n + (n === 1 ? ' night' : ' nights') + ' · ' + p.a + (p.a === 1 ? ' adult' : ' adults') + (lead > 0 ? ' · ' + lead + (lead === 1 ? ' day' : ' days') + ' away' : '')) + '</p>' +
-      '<p class="gy-plan-tools"><button type="button" class="gy-plan-copy">' + T('Copy the link to this plan', 'このプランのリンクをコピー') + '</button> <a href="#gy-plan-form">' + T('Change place or dates', '行き先・日程を変える') + '</a></p></section>');
+      '<p class="gy-plan-tools"><a class="gy-plan-save" href="https://app.gentlyyonder.com/#/new?place=' + encodeURIComponent(p.p) + '&in=' + p.in + '&out=' + out_ + '">' + T('Save this trip in My trips', 'この旅をMy tripsに保存') + '</a> <button type="button" class="gy-plan-copy">' + T('Copy the link to this plan', 'このプランのリンクをコピー') + '</button> <a href="#gy-plan-form">' + T('Change place or dates', '行き先・日程を変える') + '</a></p></section>');
 
     /* 1. a room first: the guide's #1 pick, then two hotels in each area the guide compares */
     var s = [];

@@ -43,6 +43,25 @@
     + '<a class="gy-dock-go" href="' + APP + '" data-a="open">' + (ja ? T.go : "Open") + '</a>'
     + '<button type="button" class="gy-dock-x" aria-label="' + T.small + '">\u2212</button></div>';
 
+  /* On a guide filed under one place (its breadcrumb ends in places/<key>.html), "Open My trips" becomes "Save this
+     trip": the app opens a new trip with that place and, at the moment of the click, the dates the reader gave on a
+     hotel map or the event's nights (gyStayDates in gy-reveal.js). */
+  var where = "", crumbs = document.querySelectorAll('nav[aria-label="Breadcrumb"] a[href*="places/"]');
+  if (crumbs.length >= 2) {
+    var pm = (crumbs[crumbs.length - 1].getAttribute("href") || "").match(/places\/([a-z0-9-]+)\.html$/);
+    if (pm) where = pm[1];
+  }
+  if (!where) { var hm = location.pathname.match(/\/places\/([a-z0-9-]+)\.html$/); if (hm && crumbs.length >= 1) where = hm[1]; }
+  if (where && !ja) {
+    Array.prototype.forEach.call(el.querySelectorAll(".gy-dock-card .gy-dock-go"), function (a) { a.textContent = "Save this trip in My trips"; });
+    el.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[data-a="open"]');
+      if (!a) return;
+      var d = window.gyStayDates && window.gyStayDates();
+      a.href = APP + "#/new?place=" + encodeURIComponent(where) + (d ? "&in=" + d.in + "&out=" + d.out : "");
+    }, true);
+  }
+
   var shape = "";
   // the right edge of what the reader reads, so the card never covers it
   function contentRight() {
