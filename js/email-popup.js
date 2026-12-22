@@ -1,134 +1,103 @@
-/* Gently Yonder — email-capture card (MailerLite direct)
- * A quiet card that slides in at the corner of the page — no dark overlay, no
- * locked page, nothing between the reader and the article. (It was a
- * full-screen modal; a modal on a first visit reads as a content farm, and
- * affiliate-network reviewers judge exactly that.)
- * Fires once per visitor on scroll-depth >60% OR after a time delay,
- * whichever comes first. Dismissals are remembered for 30 days
- * (localStorage), so it never nags a returning reader.
+/* Gently Yonder: the My trips dock (operator 2026-12-22: "show the app on screen all the time, instead of the
+ * pre-flight checklist"). The file keeps its old name because add_email_popup.py and several page builders load it.
  *
- * The form POSTs straight to MailerLite's subscribe endpoint via a
- * hidden iframe (no CORS, no third-party script), then shows a success
- * state with the Pre-Flight Checklist PDF. Honest + on-brand
- * (navy/gold/cream, easy to dismiss, no fake urgency).
+ * Three shapes, chosen by the room the page leaves (styles: section 27 of style-v2.css):
+ *  - card: wide screens whose right margin holds it, from the first screen: a screenshot of the app and two links;
+ *  - tab:  a small "My trips" button in the corner, on narrower screens, or once the reader makes the card smaller;
+ *  - bar:  phones, a slim bar at the foot of the screen.
+ * The tab and the bar wait until the reader has scrolled past the first screen, so the verdict and its partner button
+ * keep the first screen to themselves, and the bar steps aside while another bar sits at the foot (the eSIM partner
+ * bar, an offer's last days). Only one thing is stored: whether the reader made it smaller (local storage).
  */
 (function () {
   "use strict";
-  // The injector stamps data-root with the correct relative climb to site
-  // root for this page's depth — robust across nesting and a domain move.
   var ME = document.currentScript;
   var ROOT = (ME && ME.getAttribute("data-root")) || "";
-  var SEEN_KEY = "tn_popup_seen_at";
-  var SUPPRESS_DAYS = 30;
-  var TIME_DELAY_MS = 45000;     // 45s
-  var SCROLL_TRIGGER = 0.6;      // 60% of page
-  var GUMROAD_FREE = "https://gentlyyonder.gumroad.com/l/preflight-checklist?wanted=true";  // 2026-11-30: list lives on Gumroad
-  var ML_ACTION = "https://assets.mailerlite.com/jsonp/2495161/forms/192338701516277591/subscribe";
-  var PDF_PATH = "downloads/travel-now-preflight-checklist.pdf"; // resolved below
+  if (/\/trips-app\.html$/.test(location.pathname)) return;
+  var APP = "https://app.gentlyyonder.com/", HOW = ROOT + "trips-app.html", KEY = "gy_dock_small";
+  var ja = document.documentElement.lang === "ja";
+  var T = ja
+    ? { h: "My trips", free: "無料・英語", p: "旅の予約・日付・費用をひとつの画面に。", go: "開く", how: "使い方", tab: "My trips", small: "小さくする", bar: "旅の予約・日付・費用をひとつに" }
+    : { h: "My trips", free: "free", p: "Every booking, date and cost of your trip on one screen, and what is still to book.", go: "Open My trips", how: "How it works", tab: "My trips", small: "Make this smaller", bar: "Your bookings, dates and costs in one place" };
+  var small = false;
+  try { small = localStorage.getItem(KEY) === "1"; } catch (e) {}
 
-  // Don't show if recently seen/dismissed/subscribed.
-  try {
-    var seen = parseInt(localStorage.getItem(SEEN_KEY) || "0", 10);
-    if (seen && (Date.now() - seen) / 86400000 < SUPPRESS_DAYS) return;
-  } catch (e) { /* localStorage blocked — show once this session via flag below */ }
-
-  var shown = false;
-  function markSeen() { try { localStorage.setItem(SEEN_KEY, String(Date.now())); } catch (e) {} }
-
-  function injectStyles() {
-    var css = ""
-      + "#tn-pop-ov{position:fixed;right:20px;bottom:20px;z-index:9990;width:360px;max-width:calc(100vw - 40px);"
-      + "opacity:0;transform:translateY(16px);transition:opacity .3s ease,transform .3s ease;pointer-events:none}"
-      + "#tn-pop-ov.tn-in{opacity:1;transform:none;pointer-events:auto}"
-      + "#tn-pop{background:#fffdf8;border:1px solid #e4dccd;border-top:2px solid #172033;border-radius:3px;"
-      + "box-shadow:0 10px 30px rgba(23,32,51,.12);padding:20px 20px 16px;position:relative;"
-      + "font-family:var(--sans,'Libre Franklin',Helvetica,Arial,sans-serif)}"
-      + "#tn-pop h2{margin:0 28px 6px 0;font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.22rem;"
-      + "line-height:1.25;letter-spacing:-.01em;color:#172033}"
-      + "#tn-pop p{margin:0 0 12px;color:#5b6576;font-size:.9rem;line-height:1.5}"
-      + "#tn-pop form{display:flex;gap:8px}"
-      + "#tn-pop .tn-mail{flex:1;min-width:0;border:1px solid #d7cbbb;border-radius:3px;padding:10px 14px;"
-      + "font:inherit;font-size:.92rem;color:#172033;background:#fbfaf7;outline:none}"
-      + "#tn-pop .tn-mail:focus{border-color:#b8945f}"
-      + "#tn-pop .tn-cta{border:0;border-radius:3px;background:#172033;color:#fff;padding:10px 16px;"
-      + "font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;white-space:nowrap}"
-      + "#tn-pop .tn-cta:hover{background:#26324a}"
-      + "#tn-pop .tn-cta[disabled]{opacity:.6;cursor:default}"
-      + "#tn-pop .tn-x{position:absolute;top:10px;right:10px;width:28px;height:28px;border:0;border-radius:50%;"
-      + "background:transparent;color:#5b6576;font-size:1.2rem;line-height:1;cursor:pointer}"
-      + "#tn-pop .tn-x:hover{background:#f6f2ea;color:#172033}"
-      + "#tn-pop .tn-note{margin:10px 0 0;color:#8a93a3;font-size:.74rem}"
-      + "#tn-pop .tn-ok{display:none}"
-      + "#tn-pop .tn-ok a{color:#8a6a3a;font-weight:700}"
-      + "@media (max-width:560px){#tn-pop-ov{right:8px;left:8px;bottom:8px;width:auto;max-width:none}"
-      // phones: same words, tighter type, so the card stays a strip rather than a panel
-      + "#tn-pop{padding:12px 14px 10px}#tn-pop h2{margin:0 26px 3px 0;font-size:1rem}"
-      + "#tn-pop p{margin:0 0 8px;font-size:.8rem;line-height:1.4}"
-      + "#tn-pop .tn-mail{padding:8px 10px;font-size:.88rem}#tn-pop .tn-cta{padding:8px 12px;font-size:.86rem}"
-      + "#tn-pop .tn-note{margin:6px 0 0;font-size:.7rem}#tn-pop .tn-x{top:6px;right:6px}"
-      // the weekly note stays in view; only the list of contents goes
-      + "#tn-pop .tn-long{display:none}}";
-    var s = document.createElement("style");
-    s.id = "tn-pop-style";
-    s.textContent = css;
-    document.head.appendChild(s);
+  function track(action, shape) {
+    if (typeof window.gtag === "function") window.gtag("event", "app_dock", { action: action, shape: shape });
   }
 
-  function close(overlay) {
-    markSeen();
-    overlay.classList.remove("tn-in");
-    setTimeout(function () { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); }, 250);
-    document.removeEventListener("keydown", onKey);
+  var el = document.createElement("aside");
+  el.className = "gy-dock";
+  el.setAttribute("aria-label", "My trips");
+  el.hidden = true;
+  el.innerHTML =
+    '<div class="gy-dock-card">'
+    + '<a class="gy-dock-shot" href="' + HOW + '" data-a="shot"><img src="' + ROOT + 'images/app/trip-thumb.webp" width="224" height="92" alt="My trips showing a sample trip to Rome" loading="lazy" decoding="async"></a>'
+    + '<p class="gy-dock-h"><strong>' + T.h + '</strong> <span>' + T.free + '</span></p>'
+    + '<p class="gy-dock-p">' + T.p + '</p>'
+    + '<p class="gy-dock-acts"><a class="gy-dock-go" href="' + APP + '" data-a="open">' + T.go + '</a><a class="gy-dock-how" href="' + HOW + '" data-a="how">' + T.how + '</a></p>'
+    + '<button type="button" class="gy-dock-x" aria-label="' + T.small + '">\u2212</button>'
+    + '</div>'
+    + '<a class="gy-dock-tab" href="' + APP + '" data-a="open">' + T.tab + '</a>'
+    + '<div class="gy-dock-bar"><a class="gy-dock-bar-t" href="' + HOW + '" data-a="how"><strong>' + T.h + '</strong> <span>' + T.bar + '</span></a>'
+    + '<a class="gy-dock-go" href="' + APP + '" data-a="open">' + (ja ? T.go : "Open") + '</a>'
+    + '<button type="button" class="gy-dock-x" aria-label="' + T.small + '">\u2212</button></div>';
+
+  var shape = "";
+  // the right edge of what the reader reads, so the card never covers it
+  function contentRight() {
+    var r = 0, list = document.querySelectorAll("main p, main h1, main h2, main table, main figure, article p, .gy-verdict");
+    for (var i = 0; i < list.length && i < 400; i++) {
+      var b = list[i].getBoundingClientRect();
+      if (b.width && b.right > r) r = b.right;
+    }
+    return r || window.innerWidth;
   }
-
-  var _overlay = null;
-  function onKey(e) { if (e.key === "Escape" && _overlay) close(_overlay); }
-
-  function show() {
-    if (shown) return;
-    // phones: never stack this over the partner bar at the foot of the screen (audit 2026-12-03)
-    if (window.innerWidth < 700 && document.querySelector('.gy-aff-bar:not([hidden])')) return;
-    shown = true;
-    injectStyles();
-    var root = ROOT;
-    var pdf = root + PDF_PATH;
-
-    var ov = document.createElement("div");
-    ov.id = "tn-pop-ov";
-    ov.setAttribute("role", "complementary");
-    ov.setAttribute("aria-label", "Get the free Gently Yonder pre-flight checklist");
-    ov.innerHTML =
-      '<div id="tn-pop">'
-      + '<button class="tn-x" aria-label="Close">&times;</button>'
-      + '<h2>The pre-flight checklist, free</h2>'
-      + '<p><span class="tn-long">Documents, eSIM, carry-on and the security rules people trip over. </span>'
-      + 'Two printable pages, free from our shop.</p>'
-      + '<a class="tn-cta" id="tn-pop-go" href="' + GUMROAD_FREE + '" target="_blank" rel="noopener" '
-      + 'style="display:inline-block;text-decoration:none;text-align:center">Get the free checklist &rarr;</a>'
-      + '<p class="tn-note">Free. We may send the odd travel-prep update; unsubscribe in one click.</p>'
-      + '</div>';
-    document.body.appendChild(ov);
-    _overlay = ov;
-    setTimeout(function () { ov.classList.add("tn-in"); }, 30);  // rAF stalls in background tabs
-
-    ov.querySelector(".tn-x").addEventListener("click", function () { close(ov); });
-    document.addEventListener("keydown", onKey);
-
-    // Submit posts to MailerLite in the hidden iframe; we swap to the
-    // success state locally (the response is cross-origin by design).
-    ov.querySelector("#tn-pop-go").addEventListener("click", function () {
-      markSeen();
-      if (window.gtag) gtag("event", "newsletter_signup", { source: "popup_gumroad" });
-      setTimeout(function () { close(ov); }, 300);
-    });
+  function otherBar() {
+    var list = document.querySelectorAll(".gy-aff-bar, .gy-promo-bar, .sticky-cta");
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i];
+      if (n.hidden || n === el) continue;
+      var s = getComputedStyle(n), b = n.getBoundingClientRect();
+      if (s.display !== "none" && s.visibility !== "hidden" && b.height > 0 && b.top < window.innerHeight) return Math.ceil(window.innerHeight - b.top);
+    }
+    return 0;
   }
-
-  // Triggers: time delay OR scroll depth, whichever first.
-  setTimeout(show, TIME_DELAY_MS);
-  function onScroll() {
-    var h = document.documentElement;
-    var scrolled = (window.scrollY + window.innerHeight) / (h.scrollHeight || 1);
-    if (scrolled >= SCROLL_TRIGGER) { show(); window.removeEventListener("scroll", onScroll); }
+  var wideRoom = false;
+  function measure() { wideRoom = window.innerWidth >= 1100 && window.innerWidth - contentRight() >= 240; }
+  function place() {
+    var phone = window.innerWidth < 768, past = window.scrollY > window.innerHeight * 0.9;
+    var next = wideRoom && !small ? "card" : phone && !small ? "bar" : "tab";
+    var under = otherBar();             // a partner bar at the foot: phones give way to it, wider screens sit above it
+    var show = next === "card" || (past && !(next === "bar" && under));
+    el.style.bottom = under && next !== "bar" ? under + 12 + "px" : "";
+    if (next !== shape) { el.className = "gy-dock gy-dock--" + next; shape = next; }
+    el.hidden = !show;
+    document.documentElement.classList.toggle("gy-dock-pad", show && next === "bar");
   }
-  window.addEventListener("scroll", onScroll, { passive: true });
+  var queued = false;
+  function soon() { if (!queued) { queued = true; requestAnimationFrame(function () { queued = false; place(); }); } }
+
+  el.addEventListener("click", function (e) {
+    var x = e.target.closest ? e.target.closest(".gy-dock-x") : null;
+    if (x) {
+      small = true;
+      try { localStorage.setItem(KEY, "1"); } catch (err) {}
+      track("small", shape); place();
+      return;
+    }
+    var a = e.target.closest ? e.target.closest("a[data-a]") : null;
+    if (a) track(a.getAttribute("data-a"), shape);
+  });
+
+  function start() {
+    document.body.appendChild(el);
+    measure(); place();
+    window.addEventListener("scroll", soon, { passive: true });
+    window.addEventListener("resize", function () { measure(); soon(); });
+    // partner scripts and late images move things after load
+    setTimeout(function () { measure(); place(); }, 1500);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
 })();
