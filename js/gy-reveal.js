@@ -1688,3 +1688,43 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     });
   });
 })();
+
+/* Homepage rows as carousels (operator 2026-12-22: "move them along every 6 seconds or so"). Each row of photo cards
+   (build_home.py, .gy-h4-row) shows four (two on mid screens) and moves on by one card every 6 seconds, back to the
+   start after the last. It waits while the pointer, the keyboard or a finger is on the row, runs only while the row is
+   on screen and the tab is open, and never moves by itself for readers who ask for reduced motion; the previous and
+   next buttons and a sideways swipe always work. */
+(function () {
+  var rows = document.querySelectorAll('.gy-h4-row');
+  if (!rows.length) return;
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  Array.prototype.forEach.call(rows, function (row) {
+    if (row.children.length < 5) return;
+    row.classList.add('is-reel');
+    var held = false, seen = false, until = 0;
+    function step() { var c = row.children[0]; return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(row).columnGap || getComputedStyle(row).gap || 0) : 0; }
+    function move(d) {
+      var end = row.scrollWidth - row.clientWidth - 2;
+      if (d > 0 && row.scrollLeft >= end) row.scrollTo({ left: 0, behavior: still ? 'auto' : 'smooth' });
+      else if (d < 0 && row.scrollLeft <= 2) row.scrollTo({ left: row.scrollWidth, behavior: still ? 'auto' : 'smooth' });
+      else row.scrollBy({ left: d * step(), behavior: still ? 'auto' : 'smooth' });
+    }
+    var head = row.parentNode.querySelector('.gy-section-head');
+    if (head) {
+      var b = document.createElement('span');
+      b.className = 'gy-reel-btns';
+      b.innerHTML = '<button type="button" aria-label="' + gyT('Previous', '前へ') + '">\u2039</button><button type="button" aria-label="' + gyT('Next', '次へ') + '">\u203a</button>';
+      b.children[0].addEventListener('click', function () { until = Date.now() + 12000; move(-1); });
+      b.children[1].addEventListener('click', function () { until = Date.now() + 12000; move(1); });
+      head.insertBefore(b, head.querySelector('.gy-section-more'));
+    }
+    row.addEventListener('mouseenter', function () { held = true; });
+    row.addEventListener('mouseleave', function () { held = false; });
+    row.addEventListener('focusin', function () { held = true; });
+    row.addEventListener('focusout', function () { held = false; });
+    row.addEventListener('touchstart', function () { until = Date.now() + 12000; }, { passive: true });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, { threshold: 0.4 }).observe(row);
+    else seen = true;
+    if (!still) setInterval(function () { if (seen && !held && !document.hidden && Date.now() > until) move(1); }, 6000);
+  });
+})();

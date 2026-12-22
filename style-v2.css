@@ -6486,3 +6486,13 @@ html.gy-dock-pad body { padding-bottom: 64px; }
   .gy-app-fig--p { grid-template-columns: 1fr; }
   .gy-app-fig--p img { max-width: 300px; }
 }
+/* homepage rows as carousels (gy-reveal.js, operator 2026-12-22): all cards in one sideways row, four (or two) in view */
+.gy-h4-row.is-reel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 18px; }
+.gy-h4-row.is-reel::-webkit-scrollbar { display: none; }
+.gy-h4-row.is-reel > * { display: flex !important; flex: 0 0 calc((100% - 18px) / 2); scroll-snap-align: start; }
+@media (min-width: 900px) { .gy-h4-row.is-reel > * { flex-basis: calc((100% - 54px) / 4); } }
+@media (max-width: 640px) { .gy-h4-row.is-reel { gap: 12px; } .gy-h4-row.is-reel > * { flex-basis: 74%; } }
+.gy-reel-btns { display: inline-flex; gap: 6px; margin-left: auto; margin-right: 14px; }
+.gy-reel-btns button { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--ts-line); background: #fff; color: var(--ts-ink);
+  font: 600 1.2rem/1 var(--sans); cursor: pointer; }
+.gy-reel-btns button:hover { background: var(--ts-soft); }
