@@ -168,6 +168,31 @@ window.gySaveTrip = function (box, dep) {
   });
 })();
 
+/* Hotel route test h1 (operator 2026-12-22, 8 days: until 30 Dec 2026 15:00 JST). CJ's Booking.com programmes gave 1
+   booking from 89 hotel clicks in 14-22 Dec, against about 7 in 100 through Stay22 before, so the same hotel links are
+   split between the two routes for the same days and pages. Both open the same Booking.com page on the reader's dates.
+   Each browser is put on one route once, at random, and keeps it (localStorage gy_ab, key h1: c = CJ, s = Stay22), so a
+   reader who comes back books through the route their first click used. Only links CJ would take are split
+   (gyHotelArm.s22 marks a Stay22-arm click for the campaign suffix _abs22 and the GA4 partner stay22-ab); after the
+   end date every reader goes through CJ again. Readout: GA4 affiliate_click booking-cj* vs stay22-ab*, CJ sales without
+   app_trips sids vs Stay22 bookings whose campaign ends in _abs22. */
+var GY_HOTEL_AB_END = Date.UTC(2026, 11, 30, 6);
+function gyHotelArm() {
+  gyHotelArm.s22 = false;
+  if (Date.now() >= GY_HOTEL_AB_END) return 'c';
+  var arm = gyHotelArm.pick();
+  gyHotelArm.s22 = arm === 's';
+  return arm;
+}
+gyHotelArm.pick = function () {
+  var st = {};
+  try { st = JSON.parse(localStorage.getItem('gy_ab') || '{}') || {}; } catch (e) {}
+  if (st.h1 !== 'c' && st.h1 !== 's') {
+    st.h1 = Math.random() < 0.5 ? 'c' : 's';
+    try { localStorage.setItem('gy_ab', JSON.stringify(st)); } catch (e) { return 'c'; }  /* no storage: no test */
+  }
+  return st.h1;
+};
 /* Revenue-funnel instrumentation: affiliate + newsletter clicks (aggregate only) */
 (function () {
   function onClick(e) {
@@ -203,6 +228,7 @@ window.gySaveTrip = function (box, dep) {
        * dashboard then splits clicks and bookings by it: which page and which
        * placement. It is added only on a real click, so a link a crawler
        * follows arrives without one, and untagged clicks are the bots. */
+      gyHotelArm.s22 = false;
       try {
         var u = new URL(a.href);
         var page = location.pathname.replace(/^\/(articles\/)?/, '').replace(/(\/index)?\.html$|\/$/, '') || 'home';
@@ -237,7 +263,8 @@ window.gySaveTrip = function (box, dep) {
                       browsers that block the script). */
                    && (a.getAttribute('data-pl') === 'hold_card' || !(u.searchParams.has('sid22') || u.searchParams.has('lmaID')))
                    && ((u.pathname === '/allez/booking' && /^https:\/\/www\.booking\.com\/hotel\//.test(u.searchParams.get('link') || ''))
-                       || (u.pathname === '/allez/roam' && u.searchParams.get('lat') && u.searchParams.get('lng')))) {
+                       || (u.pathname === '/allez/roam' && u.searchParams.get('lat') && u.searchParams.get('lng')))
+                   && gyHotelArm() !== 's') {
           /* Booking.com through CJ (operator, 2026-12-14): a link to one hotel's Booking.com page goes through our
              own CJ Booking.com programme (4% of a completed stay, credited within the click's session), so every
              stay counts toward the volume Booking.com sets for its Demand API. The programme takes readers from
@@ -270,7 +297,7 @@ window.gySaveTrip = function (box, dep) {
           /* Stay22 (hotels, GetYourGuide) splits its stats by campaign; it wants _ not -.
              Its LetMeAllez script stamps "gentlyyonder-<page>" on our links when the page
              loads, which hides the placement, so that stamp is replaced at click time. */
-          u.searchParams.set('campaign', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_'));
+          u.searchParams.set('campaign', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_') + (gyHotelArm.s22 ? '_abs22' : ''));
           /* Open the booking site on real dates, so it shows live prices and what is still
              free: the reader's own (given on a hotel map this visit), else the event's nights
              (add_aeo.why_now). Stay22 passes checkin/checkout on to the booking site. A link
@@ -282,6 +309,7 @@ window.gySaveTrip = function (box, dep) {
             if (st.a) u.searchParams.set('adults', st.a);
           }
           a.href = u.toString();
+          if (gyHotelArm.s22) partner = 'stay22-ab' + (u.pathname === '/allez/roam' ? '-area' : '');
         }
       } catch (err) {}
       if (window.gtag) gtag('event', 'affiliate_click', { partner: partner, page: location.pathname, placement: placement });
