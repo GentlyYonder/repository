@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b09a46bccc275d41@gentlyyonder.com
-DTSTAMP:20261221T122229Z
+DTSTAMP:20261223T115053Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Singapore: Adult card fares for buses and trains rise 12 cents up t
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0131db35a84f253@gentlyyonder.com
-DTSTAMP:20261221T122229Z
+DTSTAMP:20261223T115053Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Singapore: Changi departure fee starts rising S$3 a year from 1 Apr
@@ -36,7 +36,7 @@ DESCRIPTION:Changi Airport's Passenger Service and Security Fee for departi
   is normally added to the ticket price.\n\nOfficial source: https://www.ca
  as.gov.sg/resources/media-and-publication/newsroom/changi-airport-to-inves
  t-s3-billion-over-next-six-years-to-strengthen-singapores/\nLast checked: 
- 2026-11-30\nConfirm with the source before you travel.
+ 2026-12-23\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

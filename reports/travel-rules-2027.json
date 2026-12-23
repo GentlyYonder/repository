@@ -2,7 +2,7 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-20).",
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-23).",
  "count": 141,
  "changes": [
   {
@@ -86,7 +86,7 @@
    "claim": "Public transport across Victoria is half price for everyone from 1 June 2026 until 1 January 2027: the full-fare daily cap falls from $11.40 to $5.70. The discount covers trains, trams and buses but excludes SkyBus.",
    "source": "https://www.vic.gov.au/half-price-travel",
    "source_kind": "official",
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "fact": "mel.half-price-fares-2026"
   },
   {
@@ -226,7 +226,7 @@
    "claim": "Taito Ward will bar new private lodging in exclusively residential zones and school districts from 1 January 2027 (zero-day rule); the ward cites a July 2026 national technical advice.",
    "source": "https://www.city.taito.lg.jp/kenchiku/jutaku/eisei/jutakulaw/minpanku20180613_003.html",
    "source_kind": "official",
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "fact": "jp.taito.str-change-zero-day"
   },
   {
@@ -282,7 +282,7 @@
    "claim": "Rotterdam's 2027 budget asks overnight visitors for an extra EUR 1.50 per night, which the budget says would in practice become a rise of the logiesbelasting (visitor tax) rate from 6.5% to 8%, after further elaboration. The budget page states no start date.",
    "source": "https://www.watdoetdegemeente.rotterdam.nl/begroting-2027/paragrafen/lokale-heffingen/",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "nl.rotterdam.logiesbelasting-2027-proposal"
   },
   {
@@ -366,7 +366,7 @@
    "claim": "Tulsa, Oklahoma: a council ordinance would raise the city hotel tax from 5% to 9.9%, with an effective date of 1 January 2027, subject to voter approval.",
    "source": "https://www.cityoftulsa.org/apps/CouncilDocuments?item=50159",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "us.tulsa.hotel-tax-2027-proposal"
   },
   {
@@ -814,7 +814,7 @@
    "claim": "Six Okinawa municipalities (Motobu, Onna, Chatan, Miyakojima, Ishigaki, Nago) plan their own accommodation tax on top of the prefecture's, scheduled from February 2027. Where both apply, the prefecture takes 0.8% (up to 800 yen) and the municipality 1.2% (up to 1,200 yen), 2% in total; the prefectural tax alone is 2% (up to 2,000 yen).",
    "source": "https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.okinawa.municipal-tax-2027"
   },
   {
@@ -940,7 +940,7 @@
    "claim": "Shirahama (Wakayama) starts an accommodation tax on 1 March 2027, per person per night: under 10,000 yen 200 yen; 10,000 to under 20,000 yen 300 yen; 20,000 to under 50,000 yen 500 yen; 50,000 yen and over 1,000 yen. Under-12s, school-trip participants and people evacuated by disaster are exempt.",
    "source": "https://www.town.shirahama.wakayama.jp/soshiki/zeimu/kazei/gyomu/syukuhakuzei/3959.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.shirahama.accommodation-tax-2027"
   },
   {
@@ -954,7 +954,7 @@
    "claim": "Wakkanai City (northern Hokkaido) introduces an accommodation tax of 200 yen per guest per night from 1 March 2027, charged on top of the separate Hokkaido accommodation tax.",
    "source": "https://www.city.wakkanai.hokkaido.jp/kurashi/zeikin/shukuhakuzei/gaiyo.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.wakkanai.accommodation-tax-2027"
   },
   {
@@ -1164,7 +1164,7 @@
    "claim": "Kagoshima City plans to start an accommodation tax of 200 yen per person per night from 1 April 2027. School-trip pupils and their chaperones are exempt with a certificate given to the accommodation.",
    "source": "https://www.city.kagoshima.lg.jp/kan-senryaku/syukuhakuzei04.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.kagoshima.accommodation-tax-2027"
   },
   {
@@ -1178,7 +1178,7 @@
    "claim": "Tomakomai City (Hokkaido) taxes stays from 1 April 2027 at 3% of the room-only price per person per night; the Hokkaido tax is included inside that 3%. School-trip pupils and foreign diplomats on duty are exempt.",
    "source": "https://www.city.tomakomai.hokkaido.jp/kurashi/zeikin/shiminzei/syukuhakuzei/syukuhakuzeiseido.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.tomakomai.accommodation-tax-2027"
   },
   {
@@ -1318,7 +1318,7 @@
    "claim": "Changi Airport's Passenger Service and Security Fee for departing (origin/destination) passengers, S$46.40, stays unchanged until 31 March 2027 and then rises by S$3 a year for four years from 1 April 2027. It is normally added to the ticket price.",
    "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/changi-airport-to-invest-s3-billion-over-next-six-years-to-strengthen-singapores/",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "sg.changi.pssf-2027"
   },
   {
@@ -1346,7 +1346,7 @@
    "claim": "Wales introduces a national visitor levy for stays from 1 April 2027: 75p per person per night for shared hostel, bunkhouse, bothy or dormitory rooms and tent pitches, and £1.30 per person per night for all other accommodation. The 75p rate does not apply to children under 18.",
    "source": "https://www.gov.wales/visitor-levy-wales",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "gb.wales.visitor-levy-2027"
   },
   {
@@ -1556,7 +1556,7 @@
    "claim": "From 1 May 2027 Salzburg's overnight charges are EUR 3.50 general rate, EUR 1.10 mobility levy and EUR 0.05 fund levy per overnight stay: EUR 4.65 in total (our arithmetic); the host collects it; persons up to the completed 15th year of life are exempt.",
    "source": "https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung",
    "source_kind": "official",
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "fact": "at.salzburg.tax-2027-05-festival"
   },
   {
@@ -1640,7 +1640,7 @@
    "claim": "Oita Prefecture's accommodation tax takes effect on 1 June 2027, per person per night: under 5,000 yen (before consumption tax) 100 yen; 5,000 to under 20,000 yen 200 yen; 20,000 to under 100,000 yen 500 yen; 100,000 yen and over 2,000 yen. School-trip stays are not taxed.",
    "source": "https://www.pref.oita.jp/site/shukuhakuzei/system.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.oita.accommodation-tax-2027"
   },
   {
@@ -1934,7 +1934,7 @@
    "claim": "Kitahiroshima City (Hokkaido) plans to tax stays from 1 October 2027 at 3% of the room-only price per person per night, minus the Hokkaido accommodation tax, which is deducted from the city share.",
    "source": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00158839.html",
    "source_kind": "official",
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "fact": "jp.kitahiroshima.accommodation-tax-2027"
   },
   {
@@ -1948,7 +1948,7 @@
    "claim": "Kamakura City Assembly passed the Kamakura accommodation tax ordinance by majority on 30 September 2026; the city's 8 June 2026 proposal was a flat ¥300 per person per night with the tax starting in October 2027.",
    "source": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html",
    "source_kind": "official",
-   "checked": "2026-12-07",
+   "checked": "2026-12-23",
    "fact": "jp.kamakura.accommodation-tax-2027"
   },
   {
