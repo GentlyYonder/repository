@@ -50,7 +50,6 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Vienna Christmas markets, Vienna, Austria](https://gentlyyonder.com/articles/where-to-stay-in-vienna-christmas-market.html): Rathausplatz market 13 November to 26 December
 - [Edinburgh's Christmas, Edinburgh, UK](https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html): 14 November to 3 January: the market, the Big Wheel and the Starflyer
 - [Paris Christmas markets, Paris, France](https://gentlyyonder.com/articles/where-to-stay-in-paris-christmas.html): Tuileries market 14 November to 3 January
-- [Cologne Christmas markets, Cologne, Germany](https://gentlyyonder.com/articles/where-to-stay-in-cologne-christmas-market.html): 16 November to 23 December
 - [London Christmas, London, UK](https://gentlyyonder.com/articles/where-to-stay-in-london-christmas.html): Winter Wonderland 19 November to 3 January
 - [Nuremberg Christkindlesmarkt, Nuremberg, Germany](https://gentlyyonder.com/articles/where-to-stay-in-nuremberg-christmas-market.html): 27 November to 24 December
 - [Strasbourg Christmas Market, Strasbourg, France](https://gentlyyonder.com/articles/where-to-stay-in-strasbourg-christmas-market.html): 27 November to 24 December
@@ -97,17 +96,22 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Nice Carnival, Nice, France](https://gentlyyonder.com/articles/where-to-stay-in-nice-carnival.html): 9 to 28 February
 - [Berlinale, Berlin, Germany](https://gentlyyonder.com/articles/where-to-stay-for-berlinale.html): 10 to 21 February 2027
 - [Daytona 500, Daytona Beach, USA](https://gentlyyonder.com/articles/where-to-stay-for-daytona-500.html): Speedweeks 13 to 21 February 2027, race on Sunday 21 February
+- [Fête du Citron (Menton Lemon Festival), Menton, France](https://gentlyyonder.com/articles/where-to-stay-for-menton-lemon-festival.html): 13 to 28 February 2027
 - [Super Bowl LXI, Los Angeles, USA](https://gentlyyonder.com/articles/where-to-stay-in-los-angeles-super-bowl.html): 14 February at SoFi Stadium
 - [Basel Fasnacht, Basel, Switzerland](https://gentlyyonder.com/articles/where-to-stay-in-basel-fasnacht.html): 15 to 17 February 2027, from 04:00
+- [NBA All-Star, Phoenix, USA](https://gentlyyonder.com/articles/where-to-stay-for-nba-all-star-phoenix.html): 19 to 21 February 2027
 - [Adelaide Fringe, Adelaide, Australia](https://gentlyyonder.com/articles/where-to-stay-in-adelaide-fringe.html): 19 February to 21 March
 - [Six Nations in Cardiff, Cardiff, UK](https://gentlyyonder.com/articles/where-to-stay-for-six-nations-cardiff.html): Wales v Ireland 20 February, Wales v England 6 March 2027
 - [Taiwan Lantern Festival, Miaoli, Taiwan](https://gentlyyonder.com/articles/where-to-stay-for-taiwan-lantern-festival.html): 20 February to 7 March 2027, beside THSR Miaoli station in Houlong
 - [Indian Wells tennis, Indian Wells, USA](https://gentlyyonder.com/articles/where-to-stay-for-indian-wells-tennis.html): 28 February to 14 March 2027
 - [MWC Barcelona, Barcelona, Spain](https://gentlyyonder.com/articles/where-to-stay-for-mwc-barcelona.html): 1 to 4 March 2027
 - [Vancouver cherry blossom, Vancouver, Canada](https://gentlyyonder.com/articles/where-to-stay-in-vancouver-cherry-blossom.html): festival runs March to April 2027, exact dates not yet announced (typical window, not a fixed date)
+- [Crufts, Birmingham, UK](https://gentlyyonder.com/articles/where-to-stay-for-crufts.html): 4 to 7 March 2027
 - [Tokyo Marathon, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-for-tokyo-marathon.html): Sunday 7 March; Expo and bib pick-up 4 to 6 March
+- [Daytona Beach Bike Week, Daytona Beach, USA](https://gentlyyonder.com/articles/where-to-stay-for-daytona-bike-week.html): 5 to 14 March 2027
 - [Sydney Mardi Gras Parade, Sydney, Australia](https://gentlyyonder.com/articles/where-to-stay-in-sydney-mardi-gras.html): Saturday 6 March on Oxford Street
 - [Nyepi (Balinese Day of Silence) 2027, Bali, Indonesia](https://gentlyyonder.com/articles/where-to-stay-in-bali-nyepi.html): Eve of Nyepi Sunday 7 March, Nyepi Monday 8 March 2027, silence expected 06:00 to 06:00
+- [The Players Championship, Ponte Vedra Beach, USA](https://gentlyyonder.com/articles/where-to-stay-for-players-championship.html): 9 to 14 March 2027
 - [Bahrain Grand Prix, Sakhir, Bahrain](https://gentlyyonder.com/articles/where-to-stay-for-bahrain-grand-prix.html): 12 to 14 March 2027, the season opener
 - [Chicago St Patrick's Day, Chicago, USA](https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html): parade on 13 March
 - [St Patrick’s Festival, Dublin, Ireland](https://gentlyyonder.com/articles/where-to-stay-in-dublin-st-patricks-day.html): 13 to 17 March; parade on 17 March
@@ -141,6 +145,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Cherry blossom in Osaka, Osaka, Japan](https://gentlyyonder.com/articles/where-to-stay-in-osaka-cherry-blossom.html): usually opens around 27 March and peaks around 4 April (typical window, not a fixed date)
 - [Busan cherry blossom, Busan, South Korea](https://gentlyyonder.com/articles/where-to-stay-in-busan-cherry-blossom.html): normal first flowering 28 March; no 2027 forecast or festival dates (2026 festivals ran 3 to 5 April) (typical window, not a fixed date)
 - [Nara cherry blossom, Nara, Japan](https://gentlyyonder.com/articles/where-to-stay-in-nara-cherry-blossom.html): normally opens around 28 March and peaks around 4 April (typical window, not a fixed date)
+- [Star Wars Celebration, Los Angeles, USA](https://gentlyyonder.com/articles/where-to-stay-for-star-wars-celebration.html): 1 to 4 April 2027
 - [Yoshino cherry blossom, Yoshino, Japan](https://gentlyyonder.com/articles/where-to-stay-for-yoshino-cherry-blossom.html): usually early to mid April (typical window, not a fixed date)
 - [Australian Grand Prix, Melbourne, Australia](https://gentlyyonder.com/articles/where-to-stay-in-melbourne-grand-prix.html): 1 to 4 April
 - [Cherry blossom in Seoul, Seoul, South Korea](https://gentlyyonder.com/articles/where-to-stay-in-seoul-cherry-blossom.html): full bloom usually around 10 April; 2026 came early (typical window, not a fixed date)
@@ -155,6 +160,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Coachella, Indio, California, USA](https://gentlyyonder.com/articles/where-to-stay-for-coachella.html): 9 to 11 and 16 to 18 April
 - [Hong Kong Sevens, Hong Kong](https://gentlyyonder.com/articles/where-to-stay-for-hong-kong-sevens.html): 9 to 11 April
 - [Formula 1 Japanese Grand Prix, Suzuka, Japan](https://gentlyyonder.com/articles/where-to-stay-for-japanese-grand-prix.html): 9 to 11 April; tickets on sale 15 November
+- [Vinitaly, Verona, Italy](https://gentlyyonder.com/articles/where-to-stay-for-vinitaly.html): 11 to 14 April 2027
 - [Matsumoto cherry blossom, Matsumoto, Japan](https://gentlyyonder.com/articles/where-to-stay-in-matsumoto-cherry-blossom.html): normally opens around 11 April and peaks around 16 April (typical window, not a fixed date)
 - [Milan Design Week, Milan, Italy](https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html): 13 to 18 April 2027
 - [Songkran, Bangkok, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-bangkok-songkran.html): 13 to 15 April
@@ -171,6 +177,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Kakunodate cherry blossom, Kakunodate, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kakunodate-cherry-blossom.html): normally opens around 17 April and peaks around 22 April (typical window, not a fixed date)
 - [Boston Marathon, Boston, US](https://gentlyyonder.com/articles/where-to-stay-for-boston-marathon.html): Monday 19 April, Patriots' Day
 - [Madrid Open tennis, Madrid, Spain](https://gentlyyonder.com/articles/where-to-stay-for-madrid-open-tennis.html): 19 April to 2 May
+- [AQS QuiltWeek Paducah, Paducah, USA](https://gentlyyonder.com/articles/where-to-stay-for-quiltweek-paducah.html): 21 to 24 April 2027
 - [New Orleans Jazz Fest, New Orleans, USA](https://gentlyyonder.com/articles/where-to-stay-for-new-orleans-jazz-fest.html): 22 to 25 April and 29 April to 2 May 2027
 - [Stagecoach, Indio, USA](https://gentlyyonder.com/articles/where-to-stay-for-stagecoach.html): 23 to 25 April 2027
 - [London Marathon, London, UK](https://gentlyyonder.com/articles/where-to-stay-for-london-marathon.html): Saturday 24 and Sunday 25 April; one race day per runner
@@ -182,14 +189,17 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Golden Week 2027, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-in-tokyo-golden-week.html): 29 April to 5 May 2027 (Showa Day to Children's Day)
 - [Kentucky Derby, Louisville, US](https://gentlyyonder.com/articles/where-to-stay-for-kentucky-derby.html): Kentucky Oaks Friday 30 April, Derby Saturday 1 May
 - [Miami Grand Prix, Miami, USA](https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html): 30 April to 2 May
+- [Tulip Time Festival, Holland, USA](https://gentlyyonder.com/articles/where-to-stay-for-tulip-time-holland.html): 30 April to 9 May 2027
 - [Hakata Dontaku, Fukuoka, Japan](https://gentlyyonder.com/articles/where-to-stay-for-hakata-dontaku.html): 3 and 4 May each year (Monday and Tuesday in 2027)
 - [Córdoba Patios Festival, Córdoba, Spain](https://gentlyyonder.com/articles/where-to-stay-for-cordoba-patios-festival.html): 2027 dates not announced; 2026 ran 4 to 17 May (typical window, not a fixed date)
+- [Badminton Horse Trials, Badminton, UK](https://gentlyyonder.com/articles/where-to-stay-for-badminton-horse-trials.html): 5 to 9 May 2027
 - [Canadian Tulip Festival, Ottawa, Canada](https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html): 7 to 16 May
 - [Lotus Lantern Festival parade, Seoul, South Korea](https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html): parade on 8 May
 - [Venice Architecture Biennale, Venice, Italy](https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html): 8 May to 21 November 2027
 - [Cannes Film Festival, Cannes, France](https://gentlyyonder.com/articles/where-to-stay-for-cannes-film-festival.html): 11 to 22 May
 - [Eurovision, Burgas, Bulgaria](https://gentlyyonder.com/articles/where-to-stay-for-eurovision.html): live shows 11, 13 and 15 May 2027
 - [EDC Las Vegas, Las Vegas, USA](https://gentlyyonder.com/articles/where-to-stay-for-edc-las-vegas.html): 14 to 16 and 21 to 23 May 2027
+- [IIHF Ice Hockey World Championship, Düsseldorf and Mannheim, Germany](https://gentlyyonder.com/articles/where-to-stay-for-ice-hockey-world-championship.html): 14 to 30 May 2027
 - [Sanja Matsuri, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-for-sanja-matsuri.html): 14 to 16 May 2027
 - [Aoi Matsuri, Kyoto, Japan](https://gentlyyonder.com/articles/where-to-stay-for-aoi-matsuri.html): 15 May 2027, with the 16th as the rain date
 - [Expo 2027 Belgrade, Belgrade, Serbia](https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-belgrade.html): 15 May to 15 August 2027
@@ -200,15 +210,26 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Indy 500, Indianapolis, USA](https://gentlyyonder.com/articles/where-to-stay-for-indy-500.html): practice from 18 May, race Sunday 30 May 2027
 - [Canadian Grand Prix, Montreal, Canada](https://gentlyyonder.com/articles/where-to-stay-for-canadian-grand-prix.html): 20 to 23 May
 - [Soma Nomaoi, Minamisoma, Japan](https://gentlyyonder.com/articles/where-to-stay-for-soma-nomaoi.html): 2027 programme not announced; three days in late May (2026 ran 23 to 25 May) (typical window, not a fixed date)
+- [Preakness Stakes, Baltimore, USA](https://gentlyyonder.com/articles/where-to-stay-for-preakness-stakes.html): 22 and 23 May 2027, the Preakness on Sunday 23 May
+- [UEFA Europa League final, Frankfurt, Germany](https://gentlyyonder.com/articles/where-to-stay-for-europa-league-final.html): 26 May 2027
+- [Hay Festival, Hay-on-Wye, UK](https://gentlyyonder.com/articles/where-to-stay-for-hay-festival.html): 27 May to 6 June 2027
+- [ADAC 24h Nürburgring, Nürburg, Germany](https://gentlyyonder.com/articles/where-to-stay-for-nurburgring-24-hours.html): 27 to 30 May 2027
 - [Vivid Sydney, Sydney, Australia](https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html): 28 May to 19 June 2027
 - [Isle of Man TT, Douglas, Isle of Man](https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html): 31 May to 12 June 2027
 - [COMPUTEX Taipei, Taipei, Taiwan](https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html): 1 to 4 June 2027
 - [Primavera Sound, Barcelona, Spain](https://gentlyyonder.com/articles/where-to-stay-for-primavera-sound.html): 2 to 6 June 2027
 - [Belmont Stakes, Elmont, New York, USA](https://gentlyyonder.com/articles/where-to-stay-for-belmont-stakes-2027.html): festival 3 to 5 June 2027, race on Saturday 5 June
 - [Monaco Grand Prix, Monaco](https://gentlyyonder.com/articles/where-to-stay-for-monaco-grand-prix.html): 3 to 6 June; race Sunday 6 June, the first Monaco sprint weekend
+- [Rock am Ring, Nürburg, Germany](https://gentlyyonder.com/articles/where-to-stay-for-rock-am-ring.html): 4 to 6 June 2027
 - [Champions League final, Madrid, Spain](https://gentlyyonder.com/articles/where-to-stay-for-champions-league-final.html): 5 June
+- [Dark Mofo, Hobart, Australia](https://gentlyyonder.com/articles/where-to-stay-for-dark-mofo.html): 9 to 22 June 2027
+- [Download Festival, Castle Donington, UK](https://gentlyyonder.com/articles/where-to-stay-for-download-festival.html): 9 to 13 June 2027
 - [24 Hours of Le Mans, Le Mans, France](https://gentlyyonder.com/articles/where-to-stay-for-le-mans-24-hours.html): 9 to 13 June 2027, race starts on Saturday 12 June
+- [CMA Fest, Nashville, USA](https://gentlyyonder.com/articles/where-to-stay-for-cma-fest.html): 10 to 13 June 2027
 - [Verona Opera Festival, Verona, Italy](https://gentlyyonder.com/articles/where-to-stay-for-verona-opera-festival.html): 11 June to 11 September 2027
+- [documenta 16, Kassel, Germany](https://gentlyyonder.com/articles/where-to-stay-for-documenta-16.html): 12 June to 19 September 2027
+- [Santo António, Festas de Lisboa, Lisbon, Portugal](https://gentlyyonder.com/articles/where-to-stay-for-santo-antonio-lisbon.html): 12 and 13 June 2027
+- [Snowy Mountains ski season, Thredbo and Perisher, Australia](https://gentlyyonder.com/articles/where-to-stay-for-snowy-mountains-ski-season.html): planned season 12 June to 4 October 2027
 <!-- events:end -->
 
 ## Ticket comparisons (where to buy)
@@ -770,6 +791,57 @@ Each guide compares a city's areas first, then names hotels checked as open in S
 - [Where to Stay in Hakuba](https://gentlyyonder.com/articles/where-to-stay-in-hakuba.html): six areas of Hakuba Valley (Happo and Wadano, Echoland, Goryu and Hakuba47, Iwatake, Tsugaike, Norikura and Cortina) and 10 hotels (Hakuba Tokyu Hotel, Phoenix Hotel, Morino Lodge Hakuba, Courtyard by Marriott Hakuba, Hotel La Vigne Hakuba, Hotel Stelle Belle, B&D HAKUBA IWATAKE, Hotel Hakuba Berghaus, The Alps Hotel Hakuba from 15 December 2026, Hotel Green Plaza Hakuba); the 2026/27 season (ABLE Hakuba GORYU from 21 November 2026, Happo-one 1 December 2026 to 5 May 2027), the Hakuba Valley All-Mountain Day Pass (adult ¥11,100, child ¥6,400) against Happo-one's own ¥9,800 peak ticket, the accommodation taxes since 1 June 2026 (Hakuba Village ¥200 to ¥1,900 a person a night with Nagano's share; Otari Village only Nagano's ¥200), and Tokyo to Hakuba by Shinkansen and the Alpico bus (¥3,500 in winter)
 - [Where to Stay in Paris](https://gentlyyonder.com/articles/where-to-stay-in-paris.html): seven areas (Le Marais, Saint-Germain-des-Prés, the Latin Quarter, Louvre and Opéra, Eiffel Tower and Trocadéro, Montmartre, Canal Saint-Martin and Gare de l'Est) and 15 hotels from Le Pavillon de la Reine on Place des Vosges to Generator Paris; Paris's taxe de séjour from 1 January 2026 (per person a night: €8.45 at four-star, €5.53 three-star, €11.70 five-star, €15.93 palaces; under-18s exempt), the Louvre's €32 non-EEA price (€22 EEA), the CDG Express from 28 March 2027 (Gare de l'Est to CDG in 20 minutes, from €25), the RER B (about 30 minutes) and metro line 14 to Orly (about 25) on the €14 airport ticket, and ETIAS not yet in operation
 - [Where to Stay in New York](https://gentlyyonder.com/articles/where-to-stay-in-new-york.html): six areas (Midtown and Times Square, the Financial District, SoHo and Greenwich Village, Chelsea, the Upper West Side, Brooklyn) and 12 hotels from The Knickerbocker on Times Square to Ace Hotel Brooklyn; the hotel tax (8.875% sales tax, the city's 5.875% hotel room occupancy tax, a $2 city charge on rooms of $40 or more and the state's $1.50 unit fee: 14.75% plus $3.50 a room a night, so a $300 room costs $347.75), the AirTrain from JFK and to Newark ($8.75), the free Q70 bus from LaGuardia, the $3 subway fare, the Congestion Relief Zone charge on taxis ($0.75) and app cars ($1.50) at and below 60th Street, and two weeknights in February against mid-November at every hotel
+- [Where to Stay for the Festival Cervantino 2027](https://gentlyyonder.com/articles/where-to-stay-for-cervantino-guanajuato.html): October 2027 edition, four base areas, 10 hotels and Guanajuato's lodging tax.
+- [Where to Stay for Day of the Dead in Oaxaca 2027](https://gentlyyonder.com/articles/where-to-stay-for-day-of-the-dead-oaxaca.html): 2027 timing, cemetery nights, 10 hotels by area and Oaxaca's lodging tax.
+- [Where to Stay for Busan International Film Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-busan-film-festival.html): timing, four areas, ten hotels, getting to the Busan Cinema Center and the VAT.
+- [Where to Stay for Dark Mofo 2027](https://gentlyyonder.com/articles/where-to-stay-for-dark-mofo.html): 9-22 June 2027 dates, four Hobart areas, ten hotels, Mona ferry and the tax position.
+- [Where to Stay for Owara Kaze no Bon 2027](https://gentlyyonder.com/articles/where-to-stay-for-owara-kaze-no-bon.html): 1-3 September in Yatsuo, four base areas, late trains, 9 hotels and the tax.
+- [Where to Stay for Tokyo Game Show 2027](https://gentlyyonder.com/articles/where-to-stay-for-tokyo-game-show.html): 16-20 September at Makuhari Messe, four base areas, 10 hotels and the lodging tax.
+- [Where to Stay for Omagari Fireworks 2027](https://gentlyyonder.com/articles/where-to-stay-for-omagari-fireworks.html): 28 August date, four bases, late trains, 10 hotels and lodging taxes.
+- [Where to Stay for Nagaoka Fireworks 2027](https://gentlyyonder.com/articles/where-to-stay-for-nagaoka-fireworks.html): 2-3 August dates, station-area and Shinkansen bases, 10 hotels, bathing tax.
+- [Where to Stay for Sydney Marathon 2027](https://gentlyyonder.com/articles/where-to-stay-for-sydney-marathon.html): 29 August 2027, North Sydney start and Opera House finish, 10 hotels and bib collection.
+- [Where to Stay for Portuguese Grand Prix 2027](https://gentlyyonder.com/articles/where-to-stay-for-portuguese-grand-prix.html): 18 to 20 June 2027 at Portimão, with areas, 10 hotels, transport and lodging tax.
+- [Where to Stay for Santo António 2027](https://gentlyyonder.com/articles/where-to-stay-for-santo-antonio-lisbon.html): parade date, 2026 night transport, lodging tax and 9 hotels by area.
+- [Where to Stay for São João Porto 2027](https://gentlyyonder.com/articles/where-to-stay-for-sao-joao-porto.html): dates, the 2026 bridge and metro limits, lodging tax and 9 hotels by river bank.
+- [Where to Stay for Hellfest 2027](https://gentlyyonder.com/articles/where-to-stay-for-hellfest.html): Hellfest 17 to 20 June 2027, Clisson, Vallet and Nantes hotels, trains and tourist tax.
+- [Where to Stay for Fete du Citron 2027](https://gentlyyonder.com/articles/where-to-stay-for-menton-lemon-festival.html): Menton Lemon Festival 13 to 28 February 2027, bases, eight hotels, trains and tourist tax.
+- [Where to Stay for Ghent Festivities 2027](https://gentlyyonder.com/articles/where-to-stay-for-ghent-festivities.html): areas, nine hotels, night transport and lodging tax for 16-25 July 2027.
+- [Where to Stay for Ice Hockey World Championship 2027](https://gentlyyonder.com/articles/where-to-stay-for-ice-hockey-world-championship.html): Düsseldorf and Mannheim areas, nine hotels, arena transport and both lodging taxes for 14-30 May 2027.
+- [Where to Stay for the Nürburgring 24 Hours 2027](https://gentlyyonder.com/articles/where-to-stay-for-nurburgring-24-hours.html): 27-30 May dates, shuttle notes, the Ahr guest tax and 9 hotels.
+- [Where to Stay for Rock am Ring 2027](https://gentlyyonder.com/articles/where-to-stay-for-rock-am-ring.html): 4-6 June dates, Koblenz shuttle fares, the Koblenz guest tax and 10 hotels.
+- [Where to Stay for Europa League Final 2027](https://gentlyyonder.com/articles/where-to-stay-for-europa-league-final.html): 26 May 2027 in Frankfurt, routes to the stadium, lodging taxes and 9 hotels.
+- [Where to Stay for SPIEL Essen 2027](https://gentlyyonder.com/articles/where-to-stay-for-essen-spiel.html): 2027 dates, U11 and train routes, Essen's lodging tax and 9 hotels.
+- [Where to Stay for IFA Berlin 2027](https://gentlyyonder.com/articles/where-to-stay-for-ifa-berlin.html): 3 to 7 September 2027 dates, three areas, eight hotels, S-Bahn routes and the City Tax.
+- [Where to Stay for Lucca Comics & Games 2027](https://gentlyyonder.com/articles/where-to-stay-for-lucca-comics.html): 28 October to 1 November 2027 dates, four bases, eight hotels, trains and the tourist tax.
+- [Where to Stay for Umbria Jazz 2027](https://gentlyyonder.com/articles/where-to-stay-for-umbria-jazz.html): 9-18 July 2027 dates, 9 hotels in Perugia and Assisi, the Minimetrò and the lodging tax.
+- [Where to Stay for Vinitaly 2027](https://gentlyyonder.com/articles/where-to-stay-for-vinitaly.html): 11-14 April 2027 dates, free shuttles, 10 hotels and the lodging tax in Verona and Peschiera.
+- [Where to Stay for Street Parade Zurich 2027](https://gentlyyonder.com/articles/where-to-stay-for-zurich-street-parade.html): 14 August 2027 route and hours, 4 areas, 10 hotels, night transport until 4 am and the City Tax.
+- [Where to Stay for Art Basel 2027](https://gentlyyonder.com/articles/where-to-stay-for-art-basel.html): 17-20 June 2027 dates, three areas, 10 hotels, tram from the station and the CHF 4.20 guest tax.
+- [Where to Stay for Cannes Lions 2027](https://gentlyyonder.com/articles/where-to-stay-for-cannes-lions.html): 21-25 June dates, four base areas, ten hotels, airport transport and the tourist tax.
+- [Where to Stay for Paris Air Show 2027](https://gentlyyonder.com/articles/where-to-stay-for-paris-air-show.html): 14-20 June dates, free shuttles, four areas, ten hotels and the lodging tax.
+- [Where to Stay for Isle of Wight Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-isle-of-wight-festival.html): 17-20 June 2027 dates, Newport and seaside bases, ferries, shuttles and 10 hotels.
+- [Where to Stay for Goodwood Revival 2027](https://gentlyyonder.com/articles/where-to-stay-for-goodwood-revival.html): 17-19 September 2027 dates, the Chichester shuttle, VAT and 8 hotels.
+- [Where to Stay for Hay Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-hay-festival.html): 27 May to 6 June 2027, Hay, Brecon or Hereford, 8 hotels, buses and tax.
+- [Where to Stay for Badminton Horse Trials 2027](https://gentlyyonder.com/articles/where-to-stay-for-badminton-horse-trials.html): 5-9 May 2027 dates, 4 base areas, 10 hotels, transport and tax.
+- [Where to Stay for Download Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-download-festival.html): 2027 dates, airport, Derby and Nottingham hotels, shuttles and tax.
+- [Where to Stay for The Ashes 2027](https://gentlyyonder.com/articles/where-to-stay-for-the-ashes-2027.html): 2027 Test dates, bases for Lord's and Trent Bridge, routes and tax.
+- [Where to Stay for Crufts 2027](https://gentlyyonder.com/articles/where-to-stay-for-crufts.html): 4 to 7 March 2027 dates, NEC, Solihull, Birmingham and Coventry hotels, getting there and the lodging tax.
+- [Where to Stay for Invictus Games Birmingham 2027](https://gentlyyonder.com/articles/where-to-stay-for-invictus-games-birmingham.html): 10 to 17 July 2027 dates, NEC, city centre and Solihull hotels, getting there and the lodging tax.
+- [Where to Stay for AQS QuiltWeek Paducah 2027](https://gentlyyonder.com/articles/where-to-stay-for-quiltweek-paducah.html): 21-24 April 2027, riverfront, downtown and I-24 exit 4, 8 hotels and the lodging tax.
+- [Where to Stay for Preakness Stakes 2027](https://gentlyyonder.com/articles/where-to-stay-for-preakness-stakes.html): 23 May 2027 at Pimlico, four Baltimore-area bases, 10 hotels, transit and lodging tax.
+- [Where to Stay for Skagit Valley Tulip Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-skagit-valley-tulip-festival.html): April timing, four towns, 10 hotels and lodging tax.
+- [Where to Stay for Tulip Time 2027](https://gentlyyonder.com/articles/where-to-stay-for-tulip-time-holland.html): dates, parades, areas, 9 hotels in Holland, Michigan and the room tax.
+- [Where to Stay for Daytona Bike Week 2027](https://gentlyyonder.com/articles/where-to-stay-for-daytona-bike-week.html): 5 to 14 March 2027, three base areas, 10 hotels and the 12.5% lodging tax.
+- [Where to Stay for Sturgis Rally 2027](https://gentlyyonder.com/articles/where-to-stay-for-sturgis-rally.html): 6 to 15 August 2027, four base towns, 10 hotels and the Sturgis lodging tax.
+- [Where to Stay for New York Comic Con 2027](https://gentlyyonder.com/articles/where-to-stay-for-new-york-comic-con.html): 7 to 10 October 2027 at the Javits Center, hotels in Hudson Yards, Midtown West and Long Island City, and New York's room tax.
+- [Where to Stay for Gen Con 2027](https://gentlyyonder.com/articles/where-to-stay-for-gen-con.html): 5 to 8 August 2027 dates, skywalk-connected hotels, Mass Ave, airport picks and the 17% room tax in Indianapolis.
+- [Where to Stay for Dragon Con 2027](https://gentlyyonder.com/articles/where-to-stay-for-dragon-con.html): 2-6 September 2027 dates, host hotels, MARTA, shuttles and Atlanta lodging tax.
+- [Where to Stay for CMA Fest 2027](https://gentlyyonder.com/articles/where-to-stay-for-cma-fest.html): June 10-13 dates, areas, shuttles, 10 hotels and Nashville's hotel tax.
+- [Where to Stay for College World Series 2027](https://gentlyyonder.com/articles/where-to-stay-for-college-world-series.html): 2027 dates, the areas around Charles Schwab Field Omaha, 10 hotels and the lodging tax.
+- [Where to Stay for NBA All-Star 2027](https://gentlyyonder.com/articles/where-to-stay-for-nba-all-star-phoenix.html): 19-21 February 2027 in Phoenix, downtown, Tempe and Scottsdale, 10 hotels and each lodging tax.
+- [Where to Stay for The Players Championship 2027](https://gentlyyonder.com/articles/where-to-stay-for-players-championship.html): 9-14 March 2027 dates, Ponte Vedra, Jacksonville Beach and St. Augustine, 10 hotels and the lodging tax.
+- [Where to Stay for the US Open Golf 2027 at Pebble Beach](https://gentlyyonder.com/articles/where-to-stay-for-us-open-golf-pebble-beach.html): 17-20 June 2027, four areas, 10 hotels, 2019 shuttle background and the hotel tax.
+- [Where to Stay for Star Wars Celebration 2027](https://gentlyyonder.com/articles/where-to-stay-for-star-wars-celebration.html): 1-4 April 2027 at the Los Angeles Convention Center, three areas, 10 hotels, Metro routes and the hotel tax.
 - [Where to Stay Near Kings Island (2027)](https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html): Great Wolf Lodge, Mason chain hotels, 9 hotels, the park's published dates and Ohio's tax table.
 - [Where to Stay Near Knott's Berry Farm (2027)](https://gentlyyonder.com/articles/where-to-stay-for-knotts-berry-farm.html): Knott's Hotel, Beach Boulevard in Buena Park, Anaheim and the Disneyland Resort, 10 hotels, the park's 2027 event dates and the hotel tax.
 - [Where to Stay for Chimelong Ocean Kingdom (2027)](https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html): the five Chimelong resort hotels, Hengqin and Macau, 9 hotels, walking times and the border crossing.
@@ -1061,7 +1133,7 @@ Each guide compares a city's areas first, then names hotels checked as open in S
 - [Where to Stay for Paléo Festival Nyon 2027](https://gentlyyonder.com/articles/where-to-stay-for-paleo-festival.html): 19 to 25 July 2027 dates, Nyon, Geneva or Lausanne bases, 12 hotels and the tourist taxes.
 - [Where to Stay for Rock Werchter 2027](https://gentlyyonder.com/articles/where-to-stay-for-rock-werchter.html): the 1-4 July 2027 dates, the festival's train and shuttle via Leuven or Aarschot, three city taxes and 12 hotels.
 - [Where to Stay for Bregenz Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-bregenz-festival.html): the 2027 dates and lake-stage schedule, Lindau shuttle times, the guest tax, five bases and 12 hotels.
-- [Where to Stay for Glorious Goodwood 2027](https://gentlyyonder.com/articles/where-to-stay-for-glorious-goodwood.html): the 27 to 31 July 2027 dates, racecourse bus and taxi details, five bases and 12 hotels.
+- [Where to Stay for Glorious Goodwood 2027](https://gentlyyonder.com/articles/where-to-stay-for-glorious-goodwood.html): the 27 to 31 July 2027 dates, racecourse bus and taxi details, four bases and 11 hotels.
 - [Shiretoko Hotels for Summer 2027](https://gentlyyonder.com/articles/where-to-stay-in-shiretoko-summer.html): Five Lakes boardwalk and bear-season rules, cruise dates, Utoro and Rausu bases, 10 hotels and the bathing tax.
 - [Where to Stay for the Bayreuth Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-bayreuth-festival.html): the 2027 dates, Bayreuth's tax position, three bases and 8 hotels.
 - [Where to Stay for Mad Cool Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-mad-cool-festival.html): 7 to 10 July 2027 dates and prices, Metro line 3 and 2026 night shuttles to Villaverde, five bases and 12 Madrid hotels, no tourist tax.
@@ -1085,7 +1157,7 @@ Each guide compares a city's areas first, then names hotels checked as open in S
 - [Where to Stay for Henley Royal Regatta 2027](https://gentlyyonder.com/articles/where-to-stay-for-henley-royal-regatta.html): the 2027 dates, six bases from Henley to Oxford, the 20% VAT and 12 hotels.
 - [Where to Stay for the 24 Hours of Le Mans 2027](https://gentlyyonder.com/articles/where-to-stay-for-le-mans-24-hours.html): the 9 to 13 June 2027 dates, Le Mans's accommodation tax, five bases and 12 hotels.
 - [Where to Stay for the Austrian Grand Prix 2027](https://gentlyyonder.com/articles/where-to-stay-for-austrian-grand-prix.html): the 9 to 11 July 2027 race dates, the free Knittelfeld and Judenburg shuttles, Styria's accommodation tax, six bases and 12 hotels.
-- [Where to Stay for Goodwood Festival of Speed 2027](https://gentlyyonder.com/articles/where-to-stay-for-goodwood-festival-of-speed.html): the 15 to 18 July 2027 dates, gate and shuttle times, five bases and 11 hotels.
+- [Where to Stay for Goodwood Festival of Speed 2027](https://gentlyyonder.com/articles/where-to-stay-for-goodwood-festival-of-speed.html): the 15 to 18 July 2027 dates, gate and shuttle times, four bases and 10 hotels.
 - [Where to Stay for the Hungarian Grand Prix 2027](https://gentlyyonder.com/articles/where-to-stay-for-hungarian-grand-prix.html): the 30 July to 1 August 2027 dates and sessions, the HÉV and fan buses, Budapest's district tourist tax and 12 hotels.
 - [Where to Stay for the Spanish Grand Prix 2027](https://gentlyyonder.com/articles/where-to-stay-for-spanish-grand-prix.html): 10 to 12 September 2027 at Madring in Madrid, session days, transport, four areas, 12 hotels and Madrid's lack of a tourist tax.
 - [Where to Stay for the Belgian Grand Prix 2027](https://gentlyyonder.com/articles/where-to-stay-for-belgian-grand-prix.html): the 23 to 25 July 2027 dates and gate times, shuttles from Liège and Verviers, Spa-area stay tax and 12 hotels.

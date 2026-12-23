@@ -558,7 +558,7 @@ gyHotelArm.pick = function () {
    under a time-limited offer's bar, and can be closed for the visit. */
 (function () {
   if (!/esim|pocket-wifi|staying-connected|sim-card|roaming/.test(location.pathname)) return;
-  var BRANDS = { 'airalo.tpx.lu': 'Airalo', 'saily.tpx.lu': 'Saily', 'holafly.sjv.io': 'Holafly', 'go.ubigi.com': 'Ubigi' };
+  var BRANDS = { 'airalo.tpx.lu': 'Airalo', 'saily.tpx.lu': 'Saily', 'holafly.sjv.io': 'Holafly', 'simbyellc.sjv.io': 'Simbye', 'go.ubigi.com': 'Ubigi' };
   try { if (sessionStorage.getItem('gy_aff_bar') === '0') return; } catch (e) {}
   var main = document.getElementById('main');
   if (!main) return;
