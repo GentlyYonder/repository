@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-21",
+ "version": "2026-12-23",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 37506,
+ "count": 37521,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -2231,7 +2231,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-29",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -2251,7 +2251,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-29",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -2271,7 +2271,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-29",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -2351,7 +2351,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-29",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -2393,7 +2393,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Programme is a visitor stay, not a visa.",
    "pages": []
@@ -2413,7 +2413,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "US page only; other national sites differ.",
    "pages": []
@@ -2495,7 +2495,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -2736,7 +2736,7 @@
    "id": "au.melbourne.fares.half-price-2026-27",
    "place": "Australia",
    "topic": "fare",
-   "claim": "Until 1 January 2027 Victorian trains, trams and buses are half price: myki Money full fare two hours Zones 1+2 is $2.85 and the daily cap is $5.70 (before the discount, $11.40); SkyBus is excluded; the Victorian Government page mentions no extension beyond 1 January 2027.",
+   "claim": "Until 1 January 2027 Victorian trains, trams and buses are half price: myki Money full fare two hours Zones 1+2 is $2.85 and the daily cap is $5.70 (before the discount, $11.40); SkyBus is excluded.",
    "value": null,
    "sources": [
     {
@@ -2755,7 +2755,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-30",
+   "checked": "2026-12-23",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -4374,9 +4374,9 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 30,
-   "note": "Recheck in December 2026 for the fares that apply from 1 January 2027.",
+   "note": "",
    "city": "Melbourne",
    "pages": [
     "https://gentlyyonder.com/articles/getting-around-melbourne.html",
@@ -4396,13 +4396,37 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-10-12",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "city": "Melbourne",
    "pages": [
     "https://gentlyyonder.com/articles/getting-around-melbourne.html",
     "https://gentlyyonder.com/articles/melbourne-airport-to-city.html"
+   ]
+  },
+  {
+   "id": "mel.fares-from-2027-01-02",
+   "place": "Australia",
+   "topic": "fare",
+   "claim": "From 2 January 2027 public transport fares in Victoria are capped at $11.60 a day full fare ($5.80 concession), and $8.40 a day on weekends and public holidays ($4.20 concession). Travel is free all day on Christmas Day and from 6pm on New Year's Eve until 6am on New Year's Day. The notice does not give the two-hour fare.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change",
+     "title": "Transport Victoria: annual fare change and end of half-price fares",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Melbourne",
+   "pages": [
+    "https://gentlyyonder.com/articles/getting-around-melbourne.html",
+    "https://gentlyyonder.com/articles/melbourne-airport-to-city.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-melbourne-australian-open.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-melbourne-grand-prix.html"
    ]
   },
   {
@@ -13676,7 +13700,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -17487,7 +17511,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -20424,7 +20448,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Press reports said the waiver was due to end 31 Aug 2027 before this extension.",
    "pages": [
@@ -21590,7 +21614,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Ash Wednesday 10 February is the editors' arithmetic from the Tuesday.",
    "pages": [
@@ -21621,7 +21645,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -21641,7 +21665,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -21736,7 +21760,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -21781,7 +21805,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 7,
    "note": "Re-checked 2026-11-03: unchanged; LIESA still says the popular stands (Sectors 12 and 13) sale will be announced.",
    "pages": [
@@ -22095,7 +22119,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The VFS portal (Cloudflare) blocked automated access, so the fee was confirmed only on the ministry pages (updated 10/04/2025 and 02/05/2024). Recheck on the portal before publishing.",
    "pages": [
@@ -22873,7 +22897,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -26158,7 +26182,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -26176,7 +26200,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -43255,6 +43279,111 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-chimelong-ocean-kingdom.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.iceworld.adult-price",
+   "place": "China",
+   "topic": "price",
+   "claim": "The standard adult ticket for the 28th Harbin Ice and Snow World is RMB 328 from 24 December 2026 (RMB 298 from 16 to 23 December).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.harbin.gov.cn/haerbin/c104464/202612/c01_1163311.shtml",
+     "title": "Harbin Ice and Snow World to Open on December 16 Limited-Time Ticket Offer",
+     "kind": "official"
+    },
+    {
+     "url": "https://ice.hrbicesnow.com",
+     "title": "哈尔滨冰雪大世界 ticket policy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-22",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.iceworld.opening",
+   "place": "China",
+   "topic": "entry",
+   "claim": "The 28th Harbin Ice and Snow World opened at 10:00 on 16 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.harbin.gov.cn/haerbin/c104464/202612/c01_1163311.shtml",
+     "title": "Harbin Ice and Snow World to Open on December 16 Limited-Time Ticket Offer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-22",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.iceworld.platforms",
+   "place": "China",
+   "topic": "entry",
+   "claim": "The city government lists WeChat mini-program, Douyin, Meituan, Ctrip, Tongcheng, Damai, Maoyan, Alipay mini-program and other platforms for advance tickets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.harbin.gov.cn/haerbin/c104464/202612/c01_1163311.shtml",
+     "title": "Harbin Ice and Snow World to Open on December 16 Limited-Time Ticket Offer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-22",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.iceworld.concession",
+   "place": "China",
+   "topic": "price",
+   "claim": "The park lists a RMB 240 concession ticket for children over 6 or over 1.2 m, students aged 24 and under, disabled visitors and Harbin residents, with originals checked on entry.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ice.hrbicesnow.com",
+     "title": "哈尔滨冰雪大世界 ticket policy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-22",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html"
+   ]
+  },
+  {
+   "id": "cn.harbin.iceworld.free-entry",
+   "place": "China",
+   "topic": "entry",
+   "claim": "Children 1.2 m or under or aged 6 and under enter free with a ticketed adult; visitors 65 and over enter free with original ID; some free tickets must be claimed in the park's WeChat store, 2,000 a day.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ice.hrbicesnow.com",
+     "title": "哈尔滨冰雪大世界 ticket policy",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-22",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-harbin-ice-festival-tour.html"
    ]
   },
   {
@@ -65215,7 +65344,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -67660,7 +67789,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Theme not published on the official pages I read (a third-party listing mentions 'Douce France', not used).",
    "pages": [
@@ -67775,7 +67904,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -79462,7 +79591,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -79480,7 +79609,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -79498,7 +79627,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -82269,7 +82398,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -95638,7 +95767,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 7,
    "note": "Re-checked 2026-11-03: the 7 Sept 2026 notice stands; programme and start time not yet published.",
    "pages": [
@@ -95733,7 +95862,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Opening hours for 2027 not published; recheck late January.",
    "pages": [
@@ -95753,7 +95882,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -95778,7 +95907,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -95808,7 +95937,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Last year's arrangements; recheck for 2027 notices in early February.",
    "pages": [
@@ -95828,7 +95957,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -112780,7 +112909,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Recheck in January 2027 for the full programme.",
    "pages": [
@@ -112805,7 +112934,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -112825,7 +112954,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -112845,7 +112974,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -112865,7 +112994,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -112990,7 +113119,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113015,7 +113144,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113035,7 +113164,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113055,7 +113184,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113075,7 +113204,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113115,7 +113244,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113155,7 +113284,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113175,7 +113304,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113195,7 +113324,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113215,7 +113344,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113235,7 +113364,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -113255,7 +113384,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -118270,7 +118399,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -118791,7 +118920,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Recheck from February 2027 for the 2027 programme (the 2026 notice came 22 days before Palm Sunday).",
    "pages": [
@@ -118811,7 +118940,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Absence claim: recheck.",
    "pages": [
@@ -118841,7 +118970,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Third-party guides say the Square is open without a ticket for Palm Sunday, Easter Mass and Urbi et Orbi; no official statement found, so the article does not say it.",
    "pages": [
@@ -118906,7 +119035,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Mayor has publicly asked for more room to raise the tax (press, not an official rate change); recheck before publishing.",
    "pages": [
@@ -121102,7 +121231,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -135061,7 +135190,7 @@
    "id": "it.rome.colosseum.price-gyg-2026-12-20",
    "place": "Italy",
    "topic": "price",
-   "claim": "GetYourGuide's Colosseum, Forum, Palatine Hill entry and audio guide app listing showed $27.20 for one adult on Friday 8 January 2027, at 12:30 PM, taxes and fees included, non-refundable (read 20 December 2026).",
+   "claim": "GetYourGuide's Colosseum, Forum, Palatine Hill entry and audio guide app listing showed $27.28 for one adult on Friday 8 January 2027, at 12:30 PM, taxes and fees included, non-refundable (read 23 December 2026).",
    "value": null,
    "sources": [
     {
@@ -135070,7 +135199,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-20",
+   "checked": "2026-12-23",
    "recheck_days": null,
    "note": "spring80; browser read, editor re-verifies",
    "pages": [
@@ -136224,7 +136353,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-23",
    "recheck_days": 45,
    "note": "The shop still showed 2025-26 prices on 6 October 2026; when the 2026-27 local prices appear, update the guide and this fact. The pass covers Hirafu and HANAZONO only, not the All Mountain Pass or the shuttle. The discount began in 2023/24 at ¥4,700 against ¥7,800 for a common day pass (Kutchan newsletter).",
    "pages": [
@@ -137372,7 +137501,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Add the festival dates if the Gaien announces them.",
    "pages": [
@@ -137711,7 +137840,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Re-checked 2026-10-26: Goryu's announcement still gives 21 November.",
    "pages": [
@@ -137756,7 +137885,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Re-checked 2026-10-26: the hotel's site says grand opening on 15 December 2026, reservations accepted.",
    "pages": [
@@ -139593,7 +139722,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Recheck late Dec for the 2026/27 gate hours.",
    "pages": [
@@ -139623,7 +139752,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -139763,7 +139892,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Original Tokyo Metro page now 404s; Toei page blocks scripted access. Read via Wayback copies.",
    "pages": [
@@ -139848,7 +139977,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -139873,7 +140002,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -140198,7 +140327,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -140278,7 +140407,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -140401,7 +140530,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -141174,7 +141303,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -145004,7 +145133,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Purchases up to 31 October 2026 follow the earlier tax-exempt system (JTA page).",
    "pages": []
@@ -145052,7 +145181,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -145106,7 +145235,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -145126,7 +145255,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Rate rows were taken from the page's table as returned by the fetch tool.",
    "pages": []
@@ -145144,7 +145273,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -145162,7 +145291,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The 'Hokkaido tax included in the 3%' detail came from the fetch tool's reading of the page.",
    "pages": []
@@ -145180,7 +145309,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Rate rows came from the page's table as returned by the fetch tool. Oita's earlier plan was January 2027; the page now gives 1 June 2027.",
    "pages": [
@@ -145200,7 +145329,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -145223,7 +145352,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The 1 Feb 2027 date on the page is the prefectural start; municipal start dates (also 1 Feb 2027, 'planned') come from Ministry of Internal Affairs consent notices that we could not read as text. The 0.8%/800-yen prefectural split is from the fetch tool's summary of the first page.",
    "pages": []
@@ -146081,7 +146210,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "city": "Taito",
@@ -146102,7 +146231,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "city": "Taito",
@@ -146123,7 +146252,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "city": "Shibuya",
@@ -147228,18 +147357,28 @@
    "id": "jp.mt-fuji.reserve-reservation",
    "place": "Japan",
    "topic": "place",
-   "claim": "Mount Fuji climbers register and reserve through a web system; this is separate from any mountain hut booking.",
+   "claim": "On Mount Fuji's Yoshida trail a web reservation was optional in the 2026 season; the Shizuoka trails (Subashiri, Gotemba, Fujinomiya) required registration in advance. Neither books a mountain hut.",
    "value": {
-    "text": "Web registration required; hut booked separately"
+    "text": "Yoshida trail: optional. Shizuoka trails: registration required. Huts booked separately"
    },
    "sources": [
+    {
+     "url": "https://www.fujisan-climb.jp/en/yamanashi-notice/",
+     "title": "Mt. Fuji climbing official website: Yamanashi notice",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.fujisan-climb.jp/en/shizuoka-notice/",
+     "title": "Mt. Fuji climbing official website: Shizuoka notice",
+     "kind": "official"
+    },
     {
      "url": "https://www.fujisan-climb.jp/en/things-to-know-before-climbing",
      "title": "Mt. Fuji climbing official website: things to know before climbing",
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 90,
    "note": "",
    "site": "Mount Fuji",
@@ -150209,7 +150348,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -190534,7 +190673,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": []
@@ -207328,7 +207467,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Archive is the 2024-25 version; GVB's 2025-26 version could not be read.",
    "pages": [
@@ -208015,7 +208154,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Budget document; the 1 Jan 2027 date is the budget year, not a stated start. Re-check for the adopted ordinance.",
    "pages": []
@@ -217843,7 +217982,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -232318,7 +232457,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -233985,7 +234124,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -234010,7 +234149,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -234048,7 +234187,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -234170,7 +234309,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-23",
    "recheck_days": 60,
    "note": "",
    "pages": [
@@ -234490,7 +234629,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The page gave no final amount; four S$3 steps from S$46.40 would reach S$58.40 from April 2030 (our arithmetic).",
    "pages": []
@@ -241655,7 +241794,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Recheck for 2027 timetables and itineraries (Consejo) from January.",
    "pages": [
@@ -241675,7 +241814,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The page shows no publication date.",
    "pages": [
@@ -241720,7 +241859,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Guide is the 2026 edition; the route is described as fixed and unalterable.",
    "pages": [
@@ -241740,7 +241879,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -241815,7 +241954,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Absence claim; no BOJA search done. Re-opened the Junta page in Nov 2026: same four taxes.",
    "pages": [
@@ -241900,7 +242039,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "tussam.es is behind a Cloudflare challenge; fares are Aena's.",
    "pages": [
@@ -241920,7 +242059,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Aena's page also contradicts itself on luggage supplements; not used.",
    "pages": [
@@ -241940,7 +242079,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -241960,7 +242099,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -241980,7 +242119,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242000,7 +242139,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242020,7 +242159,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242040,7 +242179,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242060,7 +242199,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242080,7 +242219,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242100,7 +242239,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242120,7 +242259,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -242140,7 +242279,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -795651,7 +795790,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Re-checked 2026-10-26: Opera House Forecourt free tickets still from 10am 26 December.",
    "pages": [
@@ -795691,7 +795830,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -800923,7 +801062,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -800989,7 +801128,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -815201,7 +815340,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -815226,7 +815365,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 3,
    "note": "Recheck for the second batch date and any sold-out notice; update the booking wording.",
    "pages": [
@@ -815291,7 +815430,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 7,
    "note": "Replace with TfL's 2026 plan when published.",
    "pages": [
@@ -815316,7 +815455,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -817072,7 +817211,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-04",
+   "checked": "2026-12-23",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -817157,7 +817296,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-04",
+   "checked": "2026-12-23",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -817177,7 +817316,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-04",
+   "checked": "2026-12-23",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -819019,7 +819158,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "Amounts (75p, £1.30) were read from the fetched gov.wales page by the fetch tool; re-quote the exact rate sentence on next recheck. Councils may only start on 1 April or 1 October.",
    "pages": []
@@ -839151,7 +839290,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -839171,7 +839310,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-01",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -839685,7 +839824,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The state FAQ lists the Stadium and Exposition District tax for rooms at 10 or more rooms, while the city table gives 17% for nine or fewer rooms; the two were not reconciled, so the text tells readers to check a small property's bill.",
    "pages": [
@@ -839706,7 +839845,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -843759,7 +843898,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -843779,7 +843918,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "",
    "pages": [
@@ -845567,7 +845706,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-23",
    "recheck_days": 30,
    "note": "The page gives no election date; check whether voters approved it.",
    "pages": []
@@ -867682,7 +867821,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-23",
    "recheck_days": 14,
    "note": "Recheck for a 2027 street plan; update the closures paragraph when it appears.",
    "pages": [
@@ -917390,6 +917529,186 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-kings-island.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.date",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "Fat Tuesday is 9 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/",
+     "title": "NewOrleans.com: Mardi Gras guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.season",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "Carnival 2027 runs from 6 January to 9 February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/",
+     "title": "NewOrleans.com: Mardi Gras guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.gyg-t703389",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide second line tour on 7 Feb 2027: USD 20.00 at 11:30 or 14:00, free cancellation until 6 Feb.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-orleans-l370/second-line-tour-music-experience-t703389/",
+     "title": "GetYourGuide: Second Line Tour & Music Experience",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.viator-186622p5",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Viator second line tour by Treme Luxury Experience on 7 Feb 2027: USD 30.00, non-refundable.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/New-Orleans/Nola-Culture-Second-Line-Tour-and-Music-Experience/d675-186622P5",
+     "title": "Viator: New Orleans Culture Second Line Tour in NOLA",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.gyg-t1425279",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide neighbourhoods walk on 6 Feb 2027: USD 62.00 at 20:00, maximum 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-orleans-l370/new-orleans-neighborhoods-and-culture-guided-walking-tour-t1425279/",
+     "title": "GetYourGuide: Neighborhoods and Culture Guided Walking Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.viator-5712055p1",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Viator Balcony Hopper on 6 Feb 2027: USD 1,050.00 for one adult at 13:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/New-Orleans/The-Balcony-Hopper-Two-Balcony-Parties-One-Day/d675-5712055P1",
+     "title": "Viator: New Orleans Mardi Gras Balcony Hopper Experience",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.second-line-sunday",
+   "place": "United States",
+   "topic": "stat",
+   "claim": "Second line parades are usually on Sunday afternoons.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-orleans-l370/second-line-tour-music-experience-t703389/",
+     "title": "GetYourGuide: Second Line Tour & Music Experience",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.viator-52219p1",
+   "place": "United States",
+   "topic": "price",
+   "claim": "Viator French Quarter walk by Lucky Bean Tours on 6 Feb 2027: USD 32.00 for one adult at 10:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/New-Orleans/French-Quarter-Sights-and-Stories-Walking-Tour/d675-52219P1",
+     "title": "Viator: French Quarter Historical Sights and Stories Walking Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
+   ]
+  },
+  {
+   "id": "us.neworleans.mardigras.gyg-t105008",
+   "place": "United States",
+   "topic": "price",
+   "claim": "GetYourGuide French Quarter walk by Lucky Bean Tours on 6 Feb 2027: USD 33.00 at 10:00, 13:00 or 16:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/new-orleans-l370/french-quarter-walking-and-storytelling-tour-t105008/",
+     "title": "GetYourGuide: French Quarter Walking and Storytelling Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-23",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-new-orleans-mardi-gras-tour.html"
    ]
   },
   {
