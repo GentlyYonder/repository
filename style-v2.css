@@ -6520,6 +6520,9 @@ html.gy-dock-pad body { padding-bottom: 64px; }
 .gy-allin-row > :first-child { grid-column: 1 / -1; }
 .gy-hub > .gy-allin-box { max-width: 1000px; margin: 8px auto 34px; }
 .gy-allin-q { margin: 0 0 14px; font: 700 1.2rem/1.35 var(--sans); text-align: center; }
+.gy-allin-d { margin: 10px auto 0; max-width: 62ch; text-align: center; font: 400 1rem/1.5 var(--sans); }
+.gy-allin-d summary { display: inline-block; padding: 6px 4px; cursor: pointer; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.gy-allin-d p { margin: 4px 0 0; font: inherit; }
 .gy-allin-h3 { margin: 38px 0 16px; font: 700 1.35rem/1.25 var(--sans); }
 .gy-allin-reel > .gy-allin-card { flex-direction: column; justify-content: flex-start; }
 .gy-allin-card .gy-allin-b { min-height: 46px; font-size: 1rem; }
