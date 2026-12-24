@@ -1044,6 +1044,13 @@ gyHotelArm.pick = function () {
     + '<button type="button" aria-label="Hide this bar">×</button>';
   var link = bar.querySelector('a');
   link.textContent = src.textContent.replace(/\s+/g, ' ').trim().replace(/^See hotels around /, 'Hotels near ');
+  /* "Check the summit tour on Tiqets" (2026-12-24): the seller stands beside the button, so the button is never cut off */
+  var on = link.textContent.match(/^(.*\S) on ([A-Z][\w.]*(?: [A-Z]?[\w.]+)?)$/);
+  if (on && !window.gyJa) {
+    link.textContent = on[1].length <= 24 ? on[1] : 'Check prices';
+    var tg = bar.querySelector('.gy-aff-bar-tag'); tg.textContent = on[2];
+    tg.appendChild(document.createElement('small')).textContent = 'partner link';
+  }
   /* Stay guides (2026-12-11): name the guide's #1 pick and offer its rates, as the best-earning hotel sites do
      (a "check rates" button beside a named pick), instead of a general area link. 28 days to 10 Dec: the bar
      earned 9 clicks; this measures the change (aff_view placement 'stickybar' below). */
@@ -1124,8 +1131,26 @@ gyHotelArm.pick = function () {
 /* Offline reading (PWA, 2026-12-01): register the service worker once the page has loaded. */
 /* Push reminders (2026-12-18, services/gy-notify): js/gy-push.js loads only on pages with a trip box or a
    rule-change box, and asks for notification permission only when the reader presses its button. */
-if (document.querySelector('.gy-trip, [data-gy-push]')) {
+if (document.querySelector('.gy-trip, [data-gy-push], [data-datewatch]')) {
   var gyPushJs = document.createElement('script'); gyPushJs.src = '/js/gy-push.js'; gyPushJs.defer = true; document.head.appendChild(gyPushJs);
+}
+/* Phones: the header's row of sections steps aside while reading down and returns on the way up (2026-12-24, section 29) */
+(function () {
+  var nav = document.querySelector('.gy-topnav'), last = window.scrollY, wait = false;
+  if (!nav || !window.matchMedia || !matchMedia('(max-width: 680px)').matches) return;
+  addEventListener('scroll', function () {
+    if (wait) return; wait = true;
+    requestAnimationFrame(function () {
+      wait = false; var y = window.scrollY;
+      if (Math.abs(y - last) < 8) return;
+      nav.classList.toggle('gy-nav-tight', y > last && y > 160); last = y;
+    });
+  }, { passive: true });
+  nav.addEventListener('focusin', function () { nav.classList.remove('gy-nav-tight'); });
+})();
+/* Coming back to a trip (2026-12-24): the calendar offer, "where you left off" and the not-yet-announced dates */
+if (/\/articles\//.test(location.pathname) && !window.gyJa) {
+  var gyKeepJs = document.createElement('script'); gyKeepJs.src = '/js/gy-keep.js'; gyKeepJs.defer = true; document.head.appendChild(gyKeepJs);
 }
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });

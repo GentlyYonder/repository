@@ -131,4 +131,11 @@
     var key = place ? 'place:' + place : 'rules';
     render(box, key, T.rulesOff, T.rulesOnText, '', function () { return { topics: [key] }; });
   });
+  /* dates not announced yet (ops/add_datewatch.py): one alert when they are, then the browser is taken off that list */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-datewatch]'), function (box) {
+    var id = box.getAttribute('data-datewatch'); if (!/^[a-z0-9-]{2,70}$/.test(id)) return;
+    var holder = document.createElement('div'); box.appendChild(holder); box.hidden = false;
+    render(holder, 'event:' + id, 'Tell me when they are out', 'One alert on this device when the dates are out.', 'One alert on this device. No email, no sign-up.',
+      function () { return { topics: ['event:' + id] }; });
+  });
 })();

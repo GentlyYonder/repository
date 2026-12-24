@@ -19,8 +19,8 @@
    Every colour, font, radius and shadow a page uses comes from here. Add or change a token HERE, never in a new :root. */
 :root {
   /* Type */
-  --serif: "Newsreader",Georgia,"Times New Roman",serif;
-  --sans: "Libre Franklin","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif: "Newsreader","NR Georgia",Georgia,"Times New Roman",serif;
+  --sans: "Libre Franklin","LF Arial","LF Roboto","Helvetica Neue",Helvetica,Arial,sans-serif;
   /* Colour: paper and ink */
   --paper: #f6f2ea;
   --bg: #f6f2ea;
@@ -6531,3 +6531,73 @@ html.gy-dock-pad body { padding-bottom: 64px; }
   .gy-allin-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
   .gy-allin-row > * { flex: 0 0 88%; scroll-snap-align: start; }
 }
+
+/* 28. Coming back to a trip (js/gy-keep.js, operator 2026-12-24): the calendar offer, where they left off, dates not out yet */
+.gy-keep { position: relative; box-sizing: border-box; padding: 16px 18px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); background: #fff; color: var(--ts-ink); font-family: var(--sans); text-align: left; }
+.gy-keep--return { position: fixed; z-index: 60; right: 16px; bottom: 16px; width: 360px; max-width: calc(100vw - 24px); box-shadow: 0 14px 40px rgba(23,32,51,.24); }
+.gy-keep--dates { margin: 14px 0 4px; }
+.gy-keep p { margin: 0; }
+.gy-keep-h { padding-right: 34px; font: 700 1.1rem/1.3 var(--sans); }
+.gy-keep-p { margin: 4px 0 10px !important; font: 400 .97rem/1.45 var(--sans); color: var(--ts-mute); }
+.gy-keep-d { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 12px; font: 600 .95rem/1.3 var(--sans); }
+.gy-keep-d[hidden] { display: none; }
+.gy-keep-d input { flex: 0 1 180px; min-width: 0; min-height: 44px; padding: 8px 10px; border: 1px solid #8a93a3; border-radius: 8px; background: #fff; color: var(--ts-ink); font: 400 16px/1.2 var(--sans); }
+.gy-keep-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.gy-keep-go { flex: 1 1 100%; min-height: 48px; padding: 10px 20px; border: 0; border-radius: 999px; background: var(--navy); color: #fff; font: 700 1rem/1.2 var(--sans); cursor: pointer; }
+.gy-keep-go:hover { filter: brightness(1.25); }
+.gy-keep-alt, .article a.gy-keep-alt { min-height: 40px; padding: 8px 0; border: 0; background: none; color: var(--ts-ink); font: 600 .95rem/1.4 var(--sans); text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.gy-keep-acts a.gy-keep-alt { display: inline-flex; align-items: center; }
+.gy-keep-x { position: absolute; top: 6px; right: 6px; width: 40px; height: 40px; border: 0; background: none; color: var(--ts-mute); font: 400 1.5rem/1 var(--sans); cursor: pointer; }
+.gy-keep-open .gy-dock { display: none; }
+.gy-again { display: flex; align-items: center; gap: 14px; margin: 14px 0; padding: 10px 14px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); background: #fff; }
+.gy-again img { flex: 0 0 72px; width: 72px; height: 54px; object-fit: cover; border-radius: 8px; }
+.article .gy-again-p { margin: 0; font: 400 1rem/1.45 var(--sans); }
+.gy-datewatch { margin: 18px 0; padding: 14px 18px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); background: var(--ts-soft); }
+.article .gy-datewatch-p { margin: 0 0 6px; font: 600 1rem/1.45 var(--sans); }
+.gy-datewatch .gy-push-box { margin: 0; padding: 4px 0 0; border: 0; background: none; }
+.gy-datewatch .gy-keep-alt { display: block; }
+@media (max-width: 640px) {
+  .gy-keep--return { right: 0; left: 0; bottom: 0; width: auto; max-width: none; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); border-radius: 16px 16px 0 0; border-width: 1px 0 0; }
+}
+
+/* 29. Phone-first pass (operator 2026-12-24). Fallback faces cut to the size of ours, so text does not jump when the web fonts arrive
+   (measured on the same sentence: Libre Franklin 6872, Arial 6543, Roboto 5918; Newsreader 5953, Georgia 6485). */
+@font-face { font-family: "LF Arial"; src: local("Arial"); size-adjust: 105%; ascent-override: 92.4%; descent-override: 23.8%; line-gap-override: 0%; }
+@font-face { font-family: "LF Roboto"; src: local("Roboto"); size-adjust: 116%; ascent-override: 83.6%; descent-override: 21.6%; line-gap-override: 0%; }
+@font-face { font-family: "NR Georgia"; src: local("Georgia"); size-adjust: 91.8%; ascent-override: 80.6%; descent-override: 28.3%; line-gap-override: 0%; }
+/* the bar at the foot: who the button leads to, and a short label that is never cut off */
+.gy-aff-bar a { display: inline-flex; align-items: center; justify-content: center; line-height: 1.2; }
+.gy-aff-bar:not(.gy-aff-bar-pick) .gy-aff-bar-tag { max-width: none; white-space: nowrap; }
+.gy-aff-bar .gy-aff-bar-tag { font: 600 .92rem/1.25 var(--sans); letter-spacing: normal; color: var(--ts-ink); }
+.gy-aff-bar-tag small { display: block; font-size: .78rem; font-weight: 400; color: var(--ts-mute); }
+.gy-aff-bar button { min-width: 40px; height: 44px; }
+/* links to other guides, as one short list */
+.gy-also { margin: 26px 0; padding: 14px 18px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); }
+.article .gy-also-h { margin: 0 0 4px; font: 700 1rem/1.4 var(--sans); }
+.article .gy-also ul { margin: 0; padding: 0; list-style: none; }
+.article .gy-also li { margin: 0; padding: 7px 0; font: 400 1rem/1.45 var(--sans); }
+.article .gy-stay-pointer:not(:has(a[href*="where-to-stay"]))::before { content: "Also useful"; }
+@media (max-width: 600px) {
+  /* the short answer on a phone: what you want, why, and a button to the seller */
+  .article table.gy-short > tbody > tr { display: flex !important; flex-direction: column; padding: 14px 16px 16px; }
+  .article table.gy-short > tbody > tr > :is(td, th) { padding: 0 !important; font: 400 1rem/1.5 var(--sans); }
+  .article table.gy-short > tbody > tr > :is(td, th):first-child { padding: 0 0 6px !important; font: 700 1.1rem/1.35 var(--sans); }
+  .article table.gy-short > tbody > tr > :is(td, th)::before { content: none !important; }
+  .article table.gy-short > tbody > tr > td:has(a[rel~="sponsored"]) { order: 9; display: flex !important; flex-wrap: wrap; gap: 8px; margin-top: 12px; font-size: 0; }
+  .article table.gy-short > tbody > tr > td:has(a[rel~="sponsored"]) strong { display: contents; }
+  .article table.gy-short td a[rel~="sponsored"] { flex: 1 1 100%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 9px 16px; border: 1.5px solid var(--cta) !important;
+    border-radius: 999px; background: #fff; color: var(--cta); font: 700 .98rem/1.25 var(--sans); text-align: center; text-decoration: none !important; box-shadow: none !important; hyphens: none; }
+  .article table.gy-short td a[data-seller]::before { content: "See prices on\00a0"; }
+  .article table.gy-short :is(td, th) { hyphens: none; }
+  .article table.gy-short > tbody > tr:first-child td a[rel~="sponsored"]:first-of-type { background: var(--cta); color: #fff; }
+}
+@media (max-width: 680px) {
+  /* the row of sections slides under the brand row while reading down, and comes back on the way up (gy-reveal.js) */
+  .gy-topnav { margin-bottom: 41px; }
+  .gy-topnav-inner { grid-template-areas: "brand search"; padding: 10px 14px; position: relative; z-index: 2; background: #fff; }
+  .gy-topnav-links { position: absolute; z-index: -1; left: 0; right: 0; top: 100%; height: 41px; align-items: center; padding: 0 28px 0 14px; background: #fff; border-bottom: 1px solid var(--ts-line); transition: transform .18s ease, visibility .18s; }
+  .gy-nav-tight .gy-topnav-links { transform: translateY(-100%); visibility: hidden; }
+}
+@media (max-width: 680px) and (prefers-reduced-motion: reduce) { .gy-topnav-links { transition: none; } }
+/* a seller's name is never broken in the middle of the word (wide screens; phones show buttons) */
+@media (min-width:601px){.gy-short a[data-seller]{white-space:nowrap}}

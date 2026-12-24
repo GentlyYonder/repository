@@ -174370,16 +174370,21 @@
    "id": "jp.otaru.snow-light-path.2027-listing",
    "place": "Japan",
    "topic": "place",
-   "claim": "Hokkaido's official tourism site lists the Otaru Snow Light Path 2027 as 6 to 13 February 2027; the organiser's site had posted no dates for the 29th edition on 12 December 2026.",
+   "claim": "The organiser set the 29th Otaru Snow Light Path for Saturday 6 to Saturday 13 February 2027, lights 17:00 to 21:00 (notice of 15 December 2026); Hokkaido's official tourism site lists the same dates.",
    "value": null,
    "sources": [
+    {
+     "url": "https://yukiakarinomichi.org/?p=3337",
+     "title": "Otaru Snow Light Path (organiser): the 29th edition",
+     "kind": "official"
+    },
     {
      "url": "https://www.visit-hokkaido.jp/event/detail_11004.html",
      "title": "HOKKAIDO LOVE!: Otaru Snow Light Path",
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-24",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -863172,7 +863177,7 @@
    "id": "us.miami-open.dates-2027",
    "place": "United States",
    "topic": "place",
-   "claim": "The Miami Open site's banner says '2027 Tournament Date: March 14 – 28 (subject to change)'; the tournament 'will return to Hard Rock Stadium in 2027'; address 347 Don Shula Drive, Miami Gardens, FL 33056.",
+   "claim": "The Miami Open site's banner says '2027 Tournament Date: March 14 – 28'; the tournament 'will return to Hard Rock Stadium in 2027'; address 347 Don Shula Drive, Miami Gardens, FL 33056.",
    "value": null,
    "sources": [
     {
@@ -863181,7 +863186,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-24",
    "recheck_days": null,
    "note": "",
    "pages": [
