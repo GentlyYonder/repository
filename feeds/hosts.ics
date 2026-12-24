@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:646c8834b5ce4478@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20230701
 DTEND;VALUE=DATE:20230702
 SUMMARY:New Orleans: Residential STR permits ended\; non-commercial permit 
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d2023c4269176df@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20240923
 DTEND;VALUE=DATE:20240924
 SUMMARY:Byron Bay: 60-day non-hosted short-term rental cap
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f0152a919530c92d@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:Nashville: New online short-term rental permit process
@@ -53,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e803eb38442937e2@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Hokkaido: Restricted-area lists changed for several Hokkaido munici
@@ -67,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:724f0ebf7792c0c2@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Nakafurano: Nakafurano's restricted-area notice for private lodging
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb01e7d08e33dd4@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Osaka City: Osaka City stopped accepting new special-zone minpaku a
@@ -97,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a76e9d9a599fa13@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Shibuya Ward: Shibuya revised its minpaku ordinance and rules\; a s
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fe39db650f99f792@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Chiyoda: Amended minpaku ordinance in force
@@ -125,7 +125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f82cc0989e774d59@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Austin: Platform rules for short-term rental listings in force
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:045a86261b98887d@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Zurich: Short-term let flats no longer count toward housing share
@@ -152,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c7e6a3af7457869@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Taito Ward: Weekday operation restricted for private lodging notifi
@@ -168,7 +168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:519804b1acbe3fcd@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:Setagaya: Draft bars new minpaku in residential zones
@@ -181,22 +181,25 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f6c5d00ea78a6904@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+UID:9da875636f83dcb5@gentlyyonder.com
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:Kita: New ward minpaku ordinance
+SUMMARY:Kita: New ward minpaku ordinance: notice\, equipment and complaint 
+ rules
 DESCRIPTION:Kita ward's own minpaku ordinance (Kita Ward Ordinance No. 39) 
- was promulgated on 7 October 2026 and takes effect on 7 November 2026.\n\n
- Official source: https://www.city.kita.lg.jp/_res/projects/default_project
- /_page_/001/008/990/r8zyuutakushukuhaku.zyourei.pdf\nLast checked: 2026-12
- -11\nConfirm with the source before you travel.
+ was promulgated on 7 October 2026. Its rules on notice\, equipment and com
+ plaints took effect on 7 November 2026\; its limits on where minpaku may o
+ perate start on 7 January 2027.\n\nOfficial source: https://www.city.kita.
+ lg.jp/_res/projects/default_project/_page_/001/008/990/r8zyuutakushukuhaku
+ .zyourei.pdf\nLast checked: 2026-12-24\nConfirm with the source before you
+  travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:279346755c10b4d5@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Kyoto City: Public comment on tightening minpaku rules
@@ -210,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3868ed89c27776@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Dublin: Irish short-term letting register opens\; hosts have two mo
@@ -225,7 +228,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a62b3e57410f74b@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Toshima: Area and period limits on minpaku begin
@@ -238,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6f5c7868f21eb7d7@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Ibaraki: Ibaraki Prefecture's draft minpaku ordinance consultation 
@@ -255,7 +258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e364b6341c3291e@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Taito Ward: New private lodging notifications will be barred year-r
@@ -271,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9b88d94d21be0c@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Vienna: Vienna registration duty for all short-term rental hosts
@@ -285,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:db6090a1bbe68104@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Bunkyo: Restricted zone widened to the whole ward
@@ -297,8 +300,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bd3bf2eb4f969eaf@gentlyyonder.com
+DTSTAMP:20261224T010302Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Kita: Host-absent minpaku barred in residential zones for new homes
+DESCRIPTION:Kita ward's limits on operating minpaku apply from 7 January 20
+ 27: host-absent homes cannot run in residential zones. Homes notified by 6
+  January 2027 are not affected.\n\nOfficial source: https://www.city.kita.
+ lg.jp/socialcare-health/hygiene/1008979/1008980/1008989/1026707.html\nLast
+  checked: 2026-12-24\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:70defb65090b17ed@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Ireland: All listings must show a registration number
@@ -310,8 +327,76 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6fa2e4fe41570ef9@gentlyyonder.com
+DTSTAMP:20261224T010302Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Ota: New minpaku limited to weekends and holidays\, barred in more 
+ areas
+DESCRIPTION:Ota ward promulgated an amended minpaku ordinance on 14 Decembe
+ r 2026. For homes notified from 1 April 2027\, host-present or not\, minpa
+ ku is barred in the listed zones and within 100 metres of elementary and j
+ unior high schools\, and elsewhere may run only from noon Saturday to noon
+  Monday and from noon on a public holiday to noon the next day. Homes noti
+ fied by 31 March 2027 keep the current areas and days\, but must have entr
+ ance cameras by 31 March 2028.\n\nOfficial source: https://www.city.ota.to
+ kyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.html\nLast checked:
+  2026-12-24\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a345cf68fdfdd68@gentlyyonder.com
+DTSTAMP:20261224T010302Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Shinagawa: Weekday limit on new minpaku extends to the whole ward
+DESCRIPTION:Shinagawa ward promulgated an amended minpaku ordinance on 18 D
+ ecember 2026. For homes notified from 1 April 2027 the restricted area bec
+ omes the whole ward\, so minpaku may run only from noon Saturday to noon M
+ onday\; homes whose notification was accepted earlier keep the earlier rul
+ e on days and areas.\n\nOfficial source: https://www.city.shinagawa.tokyo.
+ jp/jigyosha/eiseijigyosha/1009557/1012648.html\nLast checked: 2026-12-24\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d78172e4db5f5e6a@gentlyyonder.com
+DTSTAMP:20261224T010302Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Itabashi: Whole ward becomes a restricted area for minpaku
+DESCRIPTION:Itabashi ward assembly passed Bill No. 89 on 14 December 2026: 
+ from 1 April 2027 the whole ward is a restricted area for minpaku\, with e
+ xemptions for homes managed on or next to the site and for homes already n
+ otified outside today's restricted zones.\n\nOfficial source: https://www.
+ city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/066/964/r8
+ 1126_gian_89.pdf\nLast checked: 2026-12-24\nConfirm with the source before
+  you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d69f9b7ca943297@gentlyyonder.com
+DTSTAMP:20261224T010302Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Nakano: New minpaku barred in residential and quasi-industrial zone
+ s
+DESCRIPTION:Nakano ward's amended minpaku ordinance takes effect on 1 April
+  2027: new minpaku cannot run on any day in the exclusive residential\, re
+ sidential and quasi-industrial zones\, except host-present homes that meet
+  the ward mayor's permission rules. Homes notified by 31 March 2027 are no
+ t affected.\n\nOfficial source: https://www.city.tokyo-nakano.lg.jp/kenko_
+ hukushi/pet-eisei/kankyoueisei/ryokan-syukuhaku/joureikouhur8.html\nLast c
+ hecked: 2026-12-24\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4e518b501b4b45e5@gentlyyonder.com
-DTSTAMP:20261223T150234Z
+DTSTAMP:20261224T010302Z
 DTSTART;VALUE=DATE:20281101
 DTEND;VALUE=DATE:20281102
 SUMMARY:Barcelona: Tourist flat licences expire\; none to be renewed

@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-23",
+ "version": "2026-12-24",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 38331,
+ "count": 38346,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -22954,7 +22954,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Ash Wednesday 10 February is the editors' arithmetic from the Tuesday.",
    "pages": [
@@ -23100,7 +23100,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -23145,7 +23145,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 7,
    "note": "Re-checked 2026-11-03: unchanged; LIESA still says the popular stands (Sectors 12 and 13) sale will be announced.",
    "pages": [
@@ -70411,7 +70411,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Theme not published on the official pages I read (a third-party listing mentions 'Douce France', not used).",
    "pages": [
@@ -100805,7 +100805,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 7,
    "note": "Re-checked 2026-11-03: the 7 Sept 2026 notice stands; programme and start time not yet published.",
    "pages": [
@@ -100900,7 +100900,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Opening hours for 2027 not published; recheck late January.",
    "pages": [
@@ -100920,7 +100920,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -100945,7 +100945,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -100975,7 +100975,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Last year's arrangements; recheck for 2027 notices in early February.",
    "pages": [
@@ -100995,7 +100995,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -118307,7 +118307,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Recheck in January 2027 for the full programme.",
    "pages": [
@@ -118332,7 +118332,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -118352,7 +118352,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -118372,7 +118372,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -118392,7 +118392,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -126629,7 +126629,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -146050,7 +146050,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Recheck late Dec for the 2026/27 gate hours.",
    "pages": [
@@ -146220,7 +146220,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Original Tokyo Metro page now 404s; Toei page blocks scripted access. Read via Wayback copies.",
    "pages": [
@@ -147631,7 +147631,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -156865,7 +156865,7 @@
    "id": "jp.shinagawa.minpaku-ordinance",
    "place": "Japan",
    "topic": "str",
-   "claim": "Shinagawa ward limits minpaku by zoning. In commercial and neighbouring commercial zones (outside educational districts) there is no weekday restriction beyond the 180-day annual cap. In all other zones, for both host-present and host-absent types, minpaku may run only from noon Saturday to noon Monday, and not on weekday public holidays.",
+   "claim": "Shinagawa ward limits minpaku by zoning. In commercial and neighbouring commercial zones (outside educational districts) there is no weekday restriction beyond the 180-day annual cap. In all other zones, for both host-present and host-absent types, minpaku may run only from noon Saturday to noon Monday, and not on weekday public holidays. This applies to homes notified by 31 March 2027.",
    "value": null,
    "sources": [
     {
@@ -156874,7 +156874,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-24",
    "recheck_days": 60,
    "note": "",
    "city": "Shinagawa ward",
@@ -161367,7 +161367,7 @@
    "id": "jp.katsushika.minpaku-ordinance",
    "place": "Japan",
    "topic": "str",
-   "claim": "Katsushika Ward ordinance in force from 1 April 2026 bars minpaku from Monday noon to Saturday noon in the whole ward except commercial districts, excluding holiday periods and 29 December noon to 4 January noon; homes notified before the ordinance took effect are exempt for the time being.",
+   "claim": "Katsushika Ward ordinance in force from 1 April 2026 bars host-absent minpaku without a manager on site from Monday noon to Saturday noon in the whole ward except commercial districts, excluding holiday periods and 29 December noon to 4 January noon; homes notified before the ordinance took effect are exempt for the time being.",
    "value": null,
    "sources": [
     {
@@ -161376,7 +161376,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "recheck_days": 60,
    "note": "",
    "city": "Katsushika ward",
@@ -161386,7 +161386,7 @@
    "id": "jp.edogawa.minpaku-ordinance",
    "place": "Japan",
    "topic": "str",
-   "claim": "Edogawa Ward ordinance in force from 1 July 2026: minpaku managed by a management company cannot newly open in exclusive residential and residential zones (existing facilities exempt for now), and a host-managed minpaku there needs the host to have lived there for 3 months or more.",
+   "claim": "Edogawa Ward ordinance in force from 1 July 2026: minpaku managed by a management company cannot newly open in exclusive residential and residential zones (existing facilities exempt for now). A host-managed minpaku there needs the host to have lived on or next to the site for 3 months or more, to stay present while guests are there and to run no more than five rooms in those zones.",
    "value": null,
    "sources": [
     {
@@ -161395,7 +161395,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "recheck_days": 60,
    "note": "",
    "city": "Edogawa ward",
@@ -167834,16 +167834,21 @@
    "id": "jp.toshima.str-process-limits",
    "place": "Japan",
    "topic": "str",
-   "claim": "Toshima ward's revised ordinance limits operation citywide to 120 days a year in the spring, summer and winter school holidays (15 March to 10 April, 1 July to 31 August, 15 December to 14 January) and bans operation in all periods in residential-exclusive, residential and quasi-industrial zones and educational districts, about 70 percent of the ward.",
+   "claim": "Toshima ward's revised ordinance limits operation citywide to 120 days a year in the spring, summer and winter school holidays (15 March to 10 April, 1 July to 31 August, 15 December to 14 January). In residential-exclusive, residential and quasi-industrial zones and educational districts, about 70 percent of the ward, homes whose notification is accepted from 16 December 2026 may not operate at all; homes accepted earlier keep the 120 days.",
    "value": null,
    "sources": [
     {
      "url": "https://www.city.toshima.lg.jp/documents/54937/jigyougaiyou.pdf",
      "title": "Toshima ward: Mayor press conference summary, 9 December 2025 (minpaku ordinance revision)",
      "kind": "official"
+    },
+    {
+     "url": "https://www.city.toshima.lg.jp/documents/21284/jyourei20251215.pdf",
+     "title": "Toshima ward: minpaku ordinance (PDF)",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "recheck_days": 180,
    "note": "",
    "city": "Toshima",
@@ -168333,7 +168338,7 @@
    "id": "jp.kita.minpaku-ordinance",
    "place": "Japan",
    "topic": "str",
-   "claim": "Kita ward's own minpaku ordinance (Kita Ward Ordinance No. 39) was promulgated on 7 October 2026 and takes effect on 7 November 2026.",
+   "claim": "Kita ward's own minpaku ordinance (Kita Ward Ordinance No. 39) was promulgated on 7 October 2026. Its rules on notice, equipment and complaints took effect on 7 November 2026; its limits on where minpaku may operate start on 7 January 2027.",
    "value": null,
    "sources": [
     {
@@ -168342,7 +168347,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-24",
    "recheck_days": 90,
    "note": "",
    "city": "Kita",
@@ -180426,17 +180431,22 @@
   {
    "id": "jp.ota.str-amendment-2027",
    "place": "Japan",
-   "topic": "history",
-   "claim": "Ota ward has amended its minpaku ordinance: from 1 April 2027 the restricted areas and the restricted days change. The current standards apply to notifications made by 31 March 2027.",
+   "topic": "str",
+   "claim": "Ota ward promulgated an amended minpaku ordinance on 14 December 2026. For homes notified from 1 April 2027, host-present or not, minpaku is barred in the listed zones and within 100 metres of elementary and junior high schools, and elsewhere may run only from noon Saturday to noon Monday and from noon on a public holiday to noon the next day. Homes notified by 31 March 2027 keep the current areas and days, but must have entrance cameras by 31 March 2028.",
    "value": null,
    "sources": [
     {
      "url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.html",
      "title": "Ota ward: private lodging business (minpaku)",
      "kind": "official"
+    },
+    {
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.files/20270401jutakusyukuhakujigyokaiseipoint.pdf",
+     "title": "Ota ward: main points of the ordinance amendment (PDF)",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "recheck_days": 60,
    "note": "Page updated 14 Dec 2026; the ward posts the amendment points and an old/new comparison table (PDF).",
    "city": "Ota",
@@ -187339,6 +187349,87 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-owara-kaze-no-bon.html"
    ]
+  },
+  {
+   "id": "jp.shinagawa.str-amendment-2027",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Shinagawa ward promulgated an amended minpaku ordinance on 18 December 2026. For homes notified from 1 April 2027 the restricted area becomes the whole ward, so minpaku may run only from noon Saturday to noon Monday; homes whose notification was accepted earlier keep the earlier rule on days and areas.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.shinagawa.tokyo.jp/jigyosha/eiseijigyosha/1009557/1012648.html",
+     "title": "Shinagawa ward: amendment of the ryokan and minpaku ordinances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Shinagawa",
+   "pages": []
+  },
+  {
+   "id": "jp.itabashi.str-amendment-2027",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Itabashi ward assembly passed Bill No. 89 on 14 December 2026: from 1 April 2027 the whole ward is a restricted area for minpaku, with exemptions for homes managed on or next to the site and for homes already notified outside today's restricted zones.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/066/964/r81126_gian_89.pdf",
+     "title": "Itabashi ward: Bill No. 89, full revision of the minpaku ordinance (PDF)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/011/530/r81214_giankekka_1.pdf",
+     "title": "Itabashi ward assembly: voting results, 14 December 2026 (PDF)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Itabashi",
+   "pages": []
+  },
+  {
+   "id": "jp.nakano.str-amendment-2027",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Nakano ward's amended minpaku ordinance takes effect on 1 April 2027: new minpaku cannot run on any day in the exclusive residential, residential and quasi-industrial zones, except host-present homes that meet the ward mayor's permission rules. Homes notified by 31 March 2027 are not affected.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/kankyoueisei/ryokan-syukuhaku/joureikouhur8.html",
+     "title": "Nakano ward: promulgation of the amended ordinances",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Nakano",
+   "pages": []
+  },
+  {
+   "id": "jp.kita.str-limit-2027",
+   "place": "Japan",
+   "topic": "str",
+   "claim": "Kita ward's limits on operating minpaku apply from 7 January 2027: host-absent homes cannot run in residential zones. Homes notified by 6 January 2027 are not affected.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kita.lg.jp/socialcare-health/hygiene/1008979/1008980/1008989/1026707.html",
+     "title": "Kita ward: the ward's minpaku ordinance",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": 60,
+   "note": "",
+   "city": "Kita",
+   "pages": []
   },
   {
    "id": "jo.petra.reserve-rule-passport",
@@ -215550,7 +215641,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Archive is the 2024-25 version; GVB's 2025-26 version could not be read.",
    "pages": [
@@ -222104,6 +222195,226 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-doubtful-sound-cruise.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.ferry-time",
+   "place": "New Zealand",
+   "topic": "transport",
+   "claim": "Waiheke Island is 17.7 km from downtown Auckland, around 40 to 45 minutes by ferry from Piers 11 and 12.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fullers.co.nz/destinations-and-experiences/destinations/waiheke-island",
+     "title": "Fullers360: Waiheke Island",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.wineries",
+   "place": "New Zealand",
+   "topic": "stat",
+   "claim": "Waiheke Island has more than 30 wineries.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.fullers.co.nz/destinations-and-experiences/destinations/waiheke-island",
+     "title": "Fullers360: Waiheke Island",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.alcohol.purchase-age",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "In New Zealand people 18 or older can buy and drink alcohol on licensed premises with acceptable proof of age.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.police.govt.nz/advice/drugs-and-alcohol/alcohol-laws-and-penalties",
+     "title": "New Zealand Police: Alcohol laws and penalties",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.gyg-t105056",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "Fullers360 Taste of Waiheke on GetYourGuide, 23 Jan 2027: USD 156.23, ferry and lunch included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/auckland-l822/from-auckland-taste-of-waiheke-island-day-tour-t105056",
+     "title": "GetYourGuide: Taste of Waiheke Island Day Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.gyg-t190895",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "GetYourGuide three-vineyard tour by Waiheke Wine Tours, 23 Jan 2027: USD 102.35, ferry not included.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/auckland-l822/waiheke-island-scenic-island-wine-tour-tasting-local-wines-t190895",
+     "title": "GetYourGuide: Waiheke Island Scenic Wine Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.viator-111321p1",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "Viator three-vineyard tour by Waiheke Wine Tours, 23 Jan 2027: USD 107.20.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Waiheke-Island/Waiheke-Daily-Boutique-Wine-Tour/d32653-111321P1",
+     "title": "Viator: 3 Vineyards, Stunning Views & Wine Tastings",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.gyg-t388036",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "Enjoi NZ winery tour on GetYourGuide, 24 Jan 2027: USD 99.66, up to 10 people.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/auckland-l822/from-auckland-waiheke-island-wineries-tour-t388036",
+     "title": "GetYourGuide: From Auckland: Waiheke Island Winery Tour",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.viator-104126p1",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "Viator small-group tour, max 11, 23 Jan 2027: USD 136.89, ferry excluded.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Waiheke-Island/Waiheke-Island-Wine-Tours/d32653-104126P1",
+     "title": "Viator: Waiheke Island Wine Tours MAX 11",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.gyg-t483931",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "GetYourGuide wine tour with beachfront lunch, 23 Jan 2027: USD 156.23 (10:40) or 175.08 (11:50).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/auckland-l822/waiheke-island-wine-tour-lunch-at-award-winning-venue-t483931",
+     "title": "GetYourGuide: Wine Tour + Tastings + Beachfront Lunch",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.gyg-t105619",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "GetYourGuide ferry and hop-on hop-off bus ticket, 23 Jan 2027: USD 56.03.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/auckland-l822/waiheke-hop-on-hop-off-tour-t105619",
+     "title": "GetYourGuide: Ferry & Hop-On Hop-Off Explorer Bus",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
+   ]
+  },
+  {
+   "id": "nz.waiheke.viator-6194p6",
+   "place": "New Zealand",
+   "topic": "price",
+   "claim": "Viator hop-on hop-off bus, 23 Jan 2027: USD 57.18 adult; ferry not on the included list.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Waiheke-Island/Waiheke-Island-Explorer-Hop-on-Hop-off-tour/d32653-6194P6",
+     "title": "Viator: Waiheke Island Hop-On Hop-Off Explorer Bus",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-24",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html"
    ]
   },
   {
@@ -243719,7 +244030,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -826871,7 +827182,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 7,
    "note": "",
    "pages": [
@@ -826896,7 +827207,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 3,
    "note": "Recheck for the second batch date and any sold-out notice; update the booking wording.",
    "pages": [
@@ -826961,7 +827272,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 7,
    "note": "Replace with TfL's 2026 plan when published.",
    "pages": [
@@ -826986,7 +827297,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "",
    "pages": [
@@ -880435,7 +880746,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "recheck_days": 14,
    "note": "Recheck for a 2027 street plan; update the closures paragraph when it appears.",
    "pages": [

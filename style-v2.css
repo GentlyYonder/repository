@@ -6506,3 +6506,20 @@ html.gy-dock-pad body { padding-bottom: 64px; }
   .article .gy-esim-plans table.gy-esim-4 > tbody > tr > th { grid-column: 1 / -1; }
   .article .gy-esim-plans table.gy-esim-4 > tbody > tr > td::before { content: attr(data-label); display: block; margin-bottom: 3px; font: 600 .8rem/1.3 var(--sans); color: var(--muted); }
 }
+
+/* "All in one" tour banners (ops/add_allinone.py, operator 2026-12-24): the picture is the link; the blue pill and the terms sit under it */
+.gy-allin-box { margin: 34px 0; }
+.gy-allin-a { display: block; text-decoration: none; }
+.article .gy-allin-a, .article .gy-allin-a:hover { background: none; border: 0; }
+.gy-allin-a img { display: block; width: 100%; height: auto; border-radius: var(--ts-r); box-shadow: 0 10px 30px rgba(23,32,51,.14); }
+.gy-allin-b { display: flex; align-items: center; justify-content: center; min-height: 52px; margin: 14px auto 0; padding: 8px 26px; width: fit-content; max-width: 100%;
+  border-radius: 999px; background: var(--cta); color: #fff; font: 700 1.05rem/1.25 var(--sans); text-align: center; }
+.gy-allin-a:hover .gy-allin-b { background: #0952b0; }
+.gy-allin-n { margin: 10px auto 0; max-width: 62ch; text-align: center; font: 400 .95rem/1.5 var(--sans); color: var(--ts-mute); }
+.gy-allin-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 22px; }
+.gy-allin-row > :first-child { grid-column: 1 / -1; }
+.gy-hub > .gy-allin-box { max-width: 1000px; margin: 8px auto 34px; }
+@media (max-width: 640px) {
+  .gy-allin-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
+  .gy-allin-row > * { flex: 0 0 88%; scroll-snap-align: start; }
+}

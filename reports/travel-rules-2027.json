@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-23).",
- "count": 141,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-24).",
+ "count": 146,
  "changes": [
   {
    "date": "2027-01-01",
@@ -734,6 +734,20 @@
    "fact": "jp.bunkyo.str-amend-2027"
   },
   {
+   "date": "2027-01-07",
+   "when": null,
+   "country": "Japan",
+   "place": "Kita",
+   "kind": "Short-term rental rule",
+   "status": "scheduled",
+   "change": "Host-absent minpaku barred in residential zones for new homes",
+   "claim": "Kita ward's limits on operating minpaku apply from 7 January 2027: host-absent homes cannot run in residential zones. Homes notified by 6 January 2027 are not affected.",
+   "source": "https://www.city.kita.lg.jp/socialcare-health/hygiene/1008979/1008980/1008989/1026707.html",
+   "source_kind": "official",
+   "checked": "2026-12-24",
+   "fact": "jp.kita.str-limit-2027"
+  },
+  {
    "date": "2027-01-10",
    "when": null,
    "country": "United States",
@@ -1297,6 +1311,20 @@
    "date": "2027-04-01",
    "when": null,
    "country": "Japan",
+   "place": "Ota",
+   "kind": "Short-term rental rule",
+   "status": "scheduled",
+   "change": "New minpaku limited to weekends and holidays, barred in more areas",
+   "claim": "Ota ward promulgated an amended minpaku ordinance on 14 December 2026. For homes notified from 1 April 2027, host-present or not, minpaku is barred in the listed zones and within 100 metres of elementary and junior high schools, and elsewhere may run only from noon Saturday to noon Monday and from noon on a public holiday to noon the next day. Homes notified by 31 March 2027 keep the current areas and days, but must have entrance cameras by 31 March 2028.",
+   "source": "https://www.city.ota.tokyo.jp/seikatsu/hoken/eisei/riyoubiyou/minpaku_shinpou.html",
+   "source_kind": "official",
+   "checked": "2026-12-24",
+   "fact": "jp.ota.str-amendment-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
    "place": "Fuji Motosuko Resort",
    "kind": "Entry",
    "status": "planned",
@@ -1306,6 +1334,48 @@
    "source_kind": "official",
    "checked": "2026-12-18",
    "fact": "jp.shibazakura.festival-2026"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Shinagawa",
+   "kind": "Short-term rental rule",
+   "status": "scheduled",
+   "change": "Weekday limit on new minpaku extends to the whole ward",
+   "claim": "Shinagawa ward promulgated an amended minpaku ordinance on 18 December 2026. For homes notified from 1 April 2027 the restricted area becomes the whole ward, so minpaku may run only from noon Saturday to noon Monday; homes whose notification was accepted earlier keep the earlier rule on days and areas.",
+   "source": "https://www.city.shinagawa.tokyo.jp/jigyosha/eiseijigyosha/1009557/1012648.html",
+   "source_kind": "official",
+   "checked": "2026-12-24",
+   "fact": "jp.shinagawa.str-amendment-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Itabashi",
+   "kind": "Short-term rental rule",
+   "status": "scheduled",
+   "change": "Whole ward becomes a restricted area for minpaku",
+   "claim": "Itabashi ward assembly passed Bill No. 89 on 14 December 2026: from 1 April 2027 the whole ward is a restricted area for minpaku, with exemptions for homes managed on or next to the site and for homes already notified outside today's restricted zones.",
+   "source": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/066/964/r81126_gian_89.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-24",
+   "fact": "jp.itabashi.str-amendment-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Japan",
+   "place": "Nakano",
+   "kind": "Short-term rental rule",
+   "status": "scheduled",
+   "change": "New minpaku barred in residential and quasi-industrial zones",
+   "claim": "Nakano ward's amended minpaku ordinance takes effect on 1 April 2027: new minpaku cannot run on any day in the exclusive residential, residential and quasi-industrial zones, except host-present homes that meet the ward mayor's permission rules. Homes notified by 31 March 2027 are not affected.",
+   "source": "https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/pet-eisei/kankyoueisei/ryokan-syukuhaku/joureikouhur8.html",
+   "source_kind": "official",
+   "checked": "2026-12-24",
+   "fact": "jp.nakano.str-amendment-2027"
   },
   {
    "date": "2027-04-01",
