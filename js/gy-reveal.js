@@ -199,7 +199,7 @@ gyHotelArm.pick = function () {
     if (!e.target.closest) return;
     if (e.type === 'auxclick' && e.button !== 1) return;   /* middle click opens a tab too */
     /* by rel, or by partner host: a partner link whose rel was forgotten must still be tagged and counted */
-    var a = e.target.closest('a[rel~="sponsored"], a[href*="tpx.lu/"], a[href*="stay22.com/allez/"], a[href*=".sjv.io/"], a[href*="go.ubigi.com/"]');
+    var a = e.target.closest('a[rel~="sponsored"], a[href*="tpx.lu/"], a[href*="stay22.com/allez/"], a[href*=".sjv.io/"], a[href*=".pxf.io/"], a[href*="go.ubigi.com/"]');
     if (a) {
       var partner = a.getAttribute('data-partner') || '';
       if (!partner) try { partner = new URL(a.href).hostname.replace(/^www\./, ''); } catch (err) {}
@@ -558,7 +558,7 @@ gyHotelArm.pick = function () {
    under a time-limited offer's bar, and can be closed for the visit. */
 (function () {
   if (!/esim|pocket-wifi|staying-connected|sim-card|roaming/.test(location.pathname)) return;
-  var BRANDS = { 'airalo.tpx.lu': 'Airalo', 'saily.tpx.lu': 'Saily', 'holafly.sjv.io': 'Holafly', 'simbyellc.sjv.io': 'Simbye', 'go.ubigi.com': 'Ubigi' };
+  var BRANDS = { 'airalo.tpx.lu': 'Airalo', 'saily.tpx.lu': 'Saily', 'holafly.sjv.io': 'Holafly', 'simbyellc.sjv.io': 'Simbye', 'lotusflareinc.pxf.io': 'Nomad eSIM', 'go.ubigi.com': 'Ubigi' };
   try { if (sessionStorage.getItem('gy_aff_bar') === '0') return; } catch (e) {}
   var main = document.getElementById('main');
   if (!main) return;

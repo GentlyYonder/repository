@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2026-12-24",
+ "version": "2026-12-25",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 38346,
+ "count": 38388,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -38793,6 +38793,166 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-quebec-whale-watching.html"
+   ]
+  },
+  {
+   "id": "ca.banff.gyg-icewalk-price",
+   "place": "Canada",
+   "topic": "price",
+   "claim": "The GetYourGuide Johnston Canyon icewalk by Discover Banff Tours read $76.11 for one adult on 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/banff-l284/banff-morning-or-afternoon-johnston-canyon-icewalk-t303253/",
+     "title": "GetYourGuide icewalk listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.viator-icewalk-price",
+   "place": "Canada",
+   "topic": "price",
+   "claim": "The Viator Johnston Canyon icewalk by Discover Banff Tours read $77.77 for one adult on 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Banff/Johnston-Canyon-Icewalk/d611-3827JC",
+     "title": "Viator icewalk listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.gyg-daytour-price",
+   "place": "Canada",
+   "topic": "price",
+   "claim": "The GetYourGuide full-day tour from Calgary, Banff or Canmore read $62.06 for 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/lake-louise-alberta-l190266/emerald-lake-moraine-louise-johnston-canyon-banff-town-t751175/",
+     "title": "GetYourGuide day tour listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.viator-daytour-price",
+   "place": "Canada",
+   "topic": "price",
+   "claim": "The Viator Banff Journey day tour read $49.16 with Banff pickup and $113.28 with Calgary pickup for 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Calgary/Winter-Day-Tour-Banff-Johnston-Canyon-and-Marble-Canyon-Icewalk/d817-467609P20",
+     "title": "Viator day tour listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.gyg-icewalk-terms",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "The GetYourGuide icewalk has a minimum age of 8 and at most 12 guests per guide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/banff-l284/banff-morning-or-afternoon-johnston-canyon-icewalk-t303253/",
+     "title": "GetYourGuide icewalk listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.trail-status",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Parks Canada listed the Johnston Canyon Winter Trail as snow covered with cleats recommended on 24 December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking/etat-sentiers-trail-conditions",
+     "title": "Parks Canada trail conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.park-fee",
+   "place": "Canada",
+   "topic": "fare",
+   "claim": "Banff National Park daily adult admission is CAD 12.25 and youth are free.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+     "title": "Parks Canada Banff fees",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
+   ]
+  },
+  {
+   "id": "ca.banff.avalanche-season",
+   "place": "Canada",
+   "topic": "place",
+   "claim": "Avalanche season in the mountains extends from November to June.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking",
+     "title": "Parks Canada winter walking",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html"
    ]
   },
   {
@@ -114492,6 +114652,186 @@
    ]
   },
   {
+   "id": "in.holi-tour.date",
+   "place": "India",
+   "topic": "history",
+   "claim": "The Government of India 2027 list gives Holika Dahan on 22 March and Holi on 23 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=15435",
+     "title": "DoPT list of holidays 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.fco-assault",
+   "place": "India",
+   "topic": "history",
+   "claim": "The UK government warns of a risk of sexual assault, including against female foreign visitors.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+     "title": "GOV.UK India safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.fco-spiked",
+   "place": "India",
+   "topic": "history",
+   "claim": "The UK government notes reports of spiked drinks and food.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+     "title": "GOV.UK India safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.family-price",
+   "place": "India",
+   "topic": "price",
+   "claim": "The family-home party showed $53.84 for 23 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/jaipur-l1149/jaipur-celebrate-holi-festival-with-in-a-local-family-home-t882073",
+     "title": "GetYourGuide family home",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.delhi-price",
+   "place": "India",
+   "topic": "price",
+   "claim": "The two-day Delhi trip showed $269.20 for a 22 March start.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/amer-india-l178196/2-day-holi-celebrations-in-jaipur-with-jaipur-sightseeing-t862377",
+     "title": "GetYourGuide TE Travel",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.diggi-price",
+   "place": "India",
+   "topic": "price",
+   "claim": "The Diggi Palace party showed $132.45 for 22 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Jaipur/Holi-Festival-Celebration-at-Diggi-Palace-Jaipur/d4627-5556871P2",
+     "title": "Viator Diggi Palace",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.locals-price",
+   "place": "India",
+   "topic": "price",
+   "claim": "The Three Corners locals party showed $97.99 for 22 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/jaipur-l1149/celebrate-holi-in-rajwada-style-with-royal-family-in-jaipur-t531415",
+     "title": "GetYourGuide Three Corners",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.holi-tour.family-incl",
+   "place": "India",
+   "topic": "entry",
+   "claim": "The family-home party includes organic colours and a vegetarian lunch and excludes transport.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/jaipur-l1149/jaipur-celebrate-holi-festival-with-in-a-local-family-home-t882073",
+     "title": "GetYourGuide family home",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
+   "id": "in.jaipur.holi-almanac-2027",
+   "place": "India",
+   "topic": "history",
+   "claim": "The Drik Panchang almanac puts Holi 2027 on Monday 22 March, a day before the Government of India's holiday list.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.drikpanchang.com/festivals/holi/festivals-holi-rangwali.html?year=2027",
+     "title": "Drik Panchang: Holi 2027",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html"
+   ]
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -187437,6 +187777,166 @@
    "pages": []
   },
   {
+   "id": "jp.kamakura.viator-vip-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "VIP Japan Tours bus was $59.45 for one adult on Viator on 30 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Tokyo/Kamakura-and-Enoshima-One-Day-Bus-Tour/d334-85581P18",
+     "title": "Viator: Kamakura and Enoshima 1-Day Bus Tour from Tokyo",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.viator-vip-min",
+   "place": "Japan",
+   "topic": "transport",
+   "claim": "May be cancelled if fewer than 10 people.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Tokyo/Kamakura-and-Enoshima-One-Day-Bus-Tour/d334-85581P18",
+     "title": "Viator: Kamakura and Enoshima 1-Day Bus Tour from Tokyo",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.gyg-t354251-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Same operator was $94.73 on GetYourGuide.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/kamakura-l32206/from-tokyo-kamakura-and-enoshima-1-day-bus-tour-t354251",
+     "title": "GetYourGuide: Kamakura & Enoshima Day Trip including Temple Tickets",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.gyg-t1032323-price",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Tour Easy Enoden tour was $77.77.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/tokyo-l193/tokyo-kamakura-enoshima-trip-with-train-ride-great-buddha-t1032323",
+     "title": "GetYourGuide: Kamakura, Enoshima Trip With Train Ride, Great Buddha",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.kotokuin-fee",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "Great Buddha general admission 300 yen, child 150 yen, interior 50 yen extra.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kotoku-in.jp/en/",
+     "title": "Kotoku-in",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.hasedera-fee",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "Hase-dera adult entry 400 yen, elementary school children 200 yen.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hasedera.jp/guide/",
+     "title": "Hase-dera guide",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.jma-first",
+   "place": "Japan",
+   "topic": "stat",
+   "claim": "Yokohama average first bloom 25 March.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.data.jma.go.jp/sakura/data/sakura003_07.html",
+     "title": "JMA cherry first bloom dates",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
+   "id": "jp.kamakura.jma-full",
+   "place": "Japan",
+   "topic": "stat",
+   "claim": "Yokohama average full bloom 1 April.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.data.jma.go.jp/sakura/data/sakura004_07.html",
+     "title": "JMA cherry full bloom dates",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html"
+   ]
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -212244,6 +212744,186 @@
    ]
   },
   {
+   "id": "ma.balloon.gyg-t601980-price",
+   "place": "Morocco",
+   "topic": "price",
+   "claim": "MarrakeshBallooning standard shared flight was $52.48 for one adult on 13 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-hot-air-balloon-flight-with-berber-breakfast-t601980",
+     "title": "GetYourGuide: MarrakeshBallooning flight listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.gyg-t601980-limits",
+   "place": "Morocco",
+   "topic": "transport",
+   "claim": "Maximum 100 kg per passenger; not suitable for pregnant women.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-hot-air-balloon-flight-with-berber-breakfast-t601980",
+     "title": "GetYourGuide: MarrakeshBallooning flight listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.gyg-t601980-weather",
+   "place": "Morocco",
+   "topic": "transport",
+   "claim": "Full refund if cancelled for weather or force majeure.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-hot-air-balloon-flight-with-berber-breakfast-t601980",
+     "title": "GetYourGuide: MarrakeshBallooning flight listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.gyg-t743273-price",
+   "place": "Morocco",
+   "topic": "price",
+   "claim": "Marrakech By Air shared $62.46, comfort $74.96, private $1,071.02 on 13 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-balloon-flight-berber-breakfast-certificate-t743273",
+     "title": "GetYourGuide: Marrakech By Air flight listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.gyg-t743273-limits",
+   "place": "Morocco",
+   "topic": "transport",
+   "claim": "Minimum age 3, 90 cm, maximum 110 kg standard.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-balloon-flight-berber-breakfast-certificate-t743273",
+     "title": "GetYourGuide: Marrakech By Air flight listing",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.viator-comfort-price",
+   "place": "Morocco",
+   "topic": "price",
+   "claim": "Viator comfort flight $76.21 on 13 March 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Marrakech/Atlas-Mountains-Hot-Air-Balloon-Ride-from-Marrakech-with-Berber-Breakfast-and-Desert-Camel-Experience/d5408-6374BALLOON",
+     "title": "Viator: Marrakech Comfort Hot Air Balloon Flight",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.viator-dream-terms",
+   "place": "Morocco",
+   "topic": "transport",
+   "claim": "Marrakech Dream Ballooning: $141.56; not recommended for pregnant women; good weather required.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Marrakech/Hot-Air-Balloon-Flight-over-Marrakech-with-Traditional-Breakfast/d5408-104348P1",
+     "title": "Viator: Hot Air Balloon Flight over Marrakech",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.licensed",
+   "place": "Morocco",
+   "topic": "stat",
+   "claim": "UK advice: book balloon trips only through licensed operators.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+     "title": "GOV.UK Morocco safety and security",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
+   "id": "ma.balloon.passport",
+   "place": "Morocco",
+   "topic": "entry",
+   "claim": "UK passports need 3 months validity after arrival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
+     "title": "GOV.UK Morocco entry requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html"
+   ]
+  },
+  {
    "id": "na.fcdo.visa-required",
    "place": "Namibia",
    "topic": "entry",
@@ -232284,6 +232964,166 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/travel-insurance-philippines.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-etdf-outside",
+   "place": "Philippines",
+   "topic": "fare",
+   "claim": "The El Nido ETDF bulletin gives PHP 400 for visitors from outside Palawan.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://elnidoetdf.wordpress.com/2025/12/24/new-eco-tourism-development-fee-ordinance-increases-fee-to-php-400/",
+     "title": "El Nido ETDF bulletin",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-etdf-rise",
+   "place": "Philippines",
+   "topic": "history",
+   "claim": "Council approval raised the fee from PHP 200 to PHP 400 on 8 July 2025.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://elnidoetdf.wordpress.com/2025/12/24/new-eco-tourism-development-fee-ordinance-increases-fee-to-php-400/",
+     "title": "El Nido ETDF bulletin",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-gyg-a-price",
+   "place": "Philippines",
+   "topic": "price",
+   "claim": "GetYourGuide shared Tour A showed $24.18 for 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/el-nido-l974/el-nido-island-hopping-tour-a-lagoons-and-beaches-t217227",
+     "title": "GetYourGuide Tour A",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-gyg-a-fees",
+   "place": "Philippines",
+   "topic": "fare",
+   "claim": "The Tour A shared option excludes the eco-tourism and lagoon fees.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/el-nido-l974/el-nido-island-hopping-tour-a-lagoons-and-beaches-t217227",
+     "title": "GetYourGuide Tour A",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-gyg-bc-price",
+   "place": "Philippines",
+   "topic": "price",
+   "claim": "GetYourGuide showed $27.43 for Tour B and $29.05 for Tour C for 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/el-nido-l974/el-nido-island-hopping-tour-c-hidden-beaches-shrine-t219591",
+     "title": "GetYourGuide Tour C",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-viator-price",
+   "place": "Philippines",
+   "topic": "price",
+   "claim": "Viator showed $28.00 for Tour A for 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Palawan/Full-Day-Shared-El-Nido-Island-Hopping-Tours/d25945-27887P9",
+     "title": "Viator Tour A",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-sia-price",
+   "place": "Philippines",
+   "topic": "price",
+   "claim": "The Sia Travels shared Tour A on Viator showed $26.35 for 13 February 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.viator.com/tours/Palawan/El-Nido-Island-Hopping-Tour-A-Big-Lagoon-and-4-islands/d25945-422454P1",
+     "title": "Viator Sia Travels",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
+   ]
+  },
+  {
+   "id": "ph.elnido.hop-shrine-fee",
+   "place": "Philippines",
+   "topic": "fare",
+   "claim": "Matinloc Shrine entry of PHP 300 is not included on Tour C.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.getyourguide.com/el-nido-l974/el-nido-island-hopping-tour-c-hidden-beaches-shrine-t219591",
+     "title": "GetYourGuide Tour C",
+     "kind": "secondary"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html"
    ]
   },
   {

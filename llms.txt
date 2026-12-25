@@ -51,8 +51,6 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Edinburgh's Christmas, Edinburgh, UK](https://gentlyyonder.com/articles/where-to-stay-in-edinburgh-christmas.html): 14 November to 3 January: the market, the Big Wheel and the Starflyer
 - [Paris Christmas markets, Paris, France](https://gentlyyonder.com/articles/where-to-stay-in-paris-christmas.html): Tuileries market 14 November to 3 January
 - [London Christmas, London, UK](https://gentlyyonder.com/articles/where-to-stay-in-london-christmas.html): Winter Wonderland 19 November to 3 January
-- [Nuremberg Christkindlesmarkt, Nuremberg, Germany](https://gentlyyonder.com/articles/where-to-stay-in-nuremberg-christmas-market.html): 27 November to 24 December
-- [Strasbourg Christmas Market, Strasbourg, France](https://gentlyyonder.com/articles/where-to-stay-in-strasbourg-christmas-market.html): 27 November to 24 December
 - [Prague Christmas markets, Prague, Czechia](https://gentlyyonder.com/articles/where-to-stay-in-prague-christmas-market.html): 28 November to 6 January
 - [Harbin Ice and Snow World, Harbin, China](https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html): 2026-27 opening date not announced; last season ran 17 December 2025 to 21 February 2026 (typical window, not a fixed date)
 - [Christmas in Lapland, Rovaniemi, Finland](https://gentlyyonder.com/articles/where-to-stay-in-rovaniemi-christmas.html): Christmas 2026
@@ -636,6 +634,11 @@ Where to book an Amazon jungle lodge tour (2027): GetYourGuide and Viator multi-
 - [Where to Book a Tokyo JDM Car Tour (2027)](https://gentlyyonder.com/articles/where-to-book-tokyo-jdm-car-tour.html): GetYourGuide and Viator prices for Daikoku PA car rides on 10 April 2027, with the official parking area closure policy.
 - [Where to Book an Arenal Volcano Tour (2027)](https://gentlyyonder.com/articles/where-to-book-arenal-volcano-tour.html): GetYourGuide and Viator prices for 20 February 2027 from La Fortuna and San José, with inclusions, age rules and Mistico bridge facts.
 - [Where to Book a Waiheke Island Wine Tour from Auckland (2027): GetYourGuide vs Viator, With and Without the Ferry](https://gentlyyonder.com/articles/where-to-book-waiheke-island-tour.html): Waiheke Island wine tour listings for 23 January 2027 priced on GetYourGuide and Viator, with ferry, lunch, age and cancellation terms.
+- [Where to Book a Johnston Canyon Icewalk or Banff Winter Day Tour (2027): GetYourGuide vs Viator](https://gentlyyonder.com/articles/where-to-book-banff-winter-tour.html): dated GetYourGuide and Viator prices for the Johnston Canyon icewalk and Banff winter day tours.
+- [Where to Book a Marrakech Hot Air Balloon Flight (2027)](https://gentlyyonder.com/articles/where-to-book-marrakech-hot-air-balloon.html): dated shared and private prices on GetYourGuide and Viator with weight, age, pregnancy and weather terms from each listing.
+- [Where to Book a Kamakura and Enoshima Day Tour from Tokyo (2027)](https://gentlyyonder.com/articles/where-to-book-kamakura-day-tour.html): dated prices on GetYourGuide and Viator, temple fees and which tours include them.
+- [Where to Book an El Nido Island Hopping Tour (2027): GetYourGuide vs Viator for Tours A, B and C](https://gentlyyonder.com/articles/where-to-book-el-nido-island-hopping-tour.html): one-date price table for El Nido Tours A, B and C with fees that are not included.
+- [Where to Book a Jaipur Holi Tour (2027): GetYourGuide vs Viator for the 23 March Colour Day](https://gentlyyonder.com/articles/where-to-book-jaipur-holi-tour.html): which Jaipur Holi listings run on 23 March 2027, with dated prices.
 
 ## Car hire (do you need a car, where to book)
 - [Renting a Car in Iceland (2026-27)](https://gentlyyonder.com/articles/car-rental-iceland.html): do you need one, one-date price table (DiscoverCars vs Blue Car Rental), insurance terms and winter road rules.

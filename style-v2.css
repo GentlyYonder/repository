@@ -6601,3 +6601,12 @@ html.gy-dock-pad body { padding-bottom: 64px; }
 @media (max-width: 680px) and (prefers-reduced-motion: reduce) { .gy-topnav-links { transition: none; } }
 /* a seller's name is never broken in the middle of the word (wide screens; phones show buttons) */
 @media (min-width:601px){.gy-short a[data-seller]{white-space:nowrap}}
+
+/* 30. eSIM table with five sellers (2026-12-25): narrower first column so no price breaks inside the number */
+.article .gy-esim-plans .gy-plan-price { white-space: nowrap; }
+@media (min-width: 601px) {
+  .article .gy-esim-plans table.gy-esim-4 thead th:first-child { width: 19%; }
+  .article .gy-esim-plans table.gy-esim-4 :is(th, td) { padding: 6px 4px; }
+  .article .gy-esim-plans table.gy-esim-4 a.gy-plan-link { padding: 7px 6px; }
+  .article .gy-esim-plans table.gy-esim-4 .gy-plan-price { font-size: .92rem; }
+}

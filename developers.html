@@ -7,7 +7,7 @@
 <meta name="description" content="Free, dated data on tourist taxes, fees and entry rules: a one-line embed for your site and static JSON files, each fact with its official source and checked date. CC BY 4.0." />
 <link rel="canonical" href="https://gentlyyonder.com/developers.html" />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style-v2.css?v=a604bef7" />
+<link rel="stylesheet" href="style-v2.css?v=0e02e623" />
 <!-- BEGIN GA4 (managed by add_ga4.py) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -23,17 +23,6 @@
   if (!navigator.webdriver && !gyOwn) gtag('config', 'G-JRGK9CN3B1', gyCfg);
 </script>
 <!-- END GA4 -->
-<!-- BEGIN Travelpayouts Drive (managed by add_tp_drive.py) -->
-<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-  (function () {
-      var script = document.createElement("script");
-      script.async = 1;
-      script.setAttribute("data-cmp-ab","2");
-      script.src = 'https://tpembars.com/NTQ3OTgy.js?t=547982';
-      document.head.appendChild(script);
-  })();
-</script>
-<!-- END Travelpayouts Drive -->
 </head>
 <body>
 <!-- BEGIN global-nav (managed by add_global_nav.py) -->
@@ -43,7 +32,7 @@
 <header class="hero article-hero">
 <p class="label">For developers and site owners</p>
 <h1>Travel tax and entry rule data, free to embed or read as JSON</h1>
-<p class="subtitle">317 dated changes and 38,346 checked facts for 128 places, each with its official source and the day we checked it.</p>
+<p class="subtitle">317 dated changes and 38,388 checked facts for 128 places, each with its official source and the day we checked it.</p>
 </header>
 <main id="main">
 <section class="article">
@@ -128,7 +117,7 @@ Ask your assistant "What travel rule changes are coming in Kyoto?" to check it w
 <li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Credit "Gently Yonder" with a link to <a href="open-data.html">gentlyyonder.com/open-data.html</a> or the tracker.</li>
 <li>Every fact is rechecked against its source on a schedule; the <code>checked</code> date tells you when. Fixes are logged in public on our <a href="corrections.html">corrections page</a>.</li>
 <li>Rules change. Show the source next to anything that decides an entry or a payment. This is preparation guidance, not legal advice.</li>
-<li>Current data version: <code>2026-12-24</code>.</li>
+<li>Current data version: <code>2026-12-25</code>.</li>
 </ul>
 <h2 id="plans">6. Change alerts and the tax calculator: early access</h2>
 <p>Everything above stays free. For teams that need to know the day a tourist tax or an entry rule changes, we are
@@ -160,6 +149,6 @@ function upd(){var v=c.value,k=Math.max(1,Math.min(20,parseInt(n.value||'6',10))
 code.textContent=s;prev.innerHTML='<div data-gy-changes="'+v+'" data-gy-limit="'+k+'"></div>';var e=document.createElement('script');e.src='embed/changes.js?'+Date.now();document.body.appendChild(e);}
 c.onchange=upd;n.onchange=upd;upd();document.getElementById('gy-copy').onclick=function(){try{navigator.clipboard.writeText(code.textContent);document.getElementById('gy-ok').textContent='Copied.';
 if(window.gtag)gtag('event','embed_code_copy',{place:c.value});}catch(e){}};})();</script>
-<script defer src="js/gy-reveal.js?v=ab7ba0ce"></script>
+<script defer src="js/gy-reveal.js?v=ed846db0"></script>
 </body>
 </html>
