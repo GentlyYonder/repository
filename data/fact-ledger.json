@@ -3,7 +3,7 @@
  "version": "2026-12-25",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 38792,
+ "count": 38801,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -31054,11 +31054,7 @@
    "checked": "2026-11-04",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-canadian-national-exhibition.html",
-    "https://gentlyyonder.com/articles/where-to-stay-for-toronto-caribbean-carnival.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-toronto.html"
-   ]
+   "pages": []
   },
   {
    "id": "ca.toronto.up-express.fare",
@@ -39557,7 +39553,10 @@
    "checked": "2026-12-25",
    "recheck_days": 30,
    "note": "The by-law is a PDF: check it with a PDF-to-text tool, not plain grep.",
-   "pages": []
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-toronto-caribbean-carnival.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-toronto.html"
+   ]
   },
   {
    "id": "ca.on.toronto.ttc-fare-cap-2027",
@@ -52294,9 +52293,7 @@
    "checked": "2026-12-12",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-hvar.html"
-   ]
+   "pages": []
   },
   {
    "id": "hr.pula.tourist-tax-2026",
@@ -54389,6 +54386,24 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-hvar-boat-tour.html"
    ]
+  },
+  {
+   "id": "hr.hvar.tax-rates-2027",
+   "place": "Croatia",
+   "topic": "tax",
+   "claim": "Hvar: From 1 January 2027, per person per night at hotels: EUR 2.50 from April to September and EUR 1.80 otherwise (campsites EUR 1.50 and EUR 1.00).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tz-marina.hr/media/document/641/odluka-o-visini-turisticke-pristojbe-za-2027-godinu-za-opcine-i-gradove-na-podrucju-splitsko-dalmatinske-zupanije.pdf",
+     "title": "Split-Dalmatia County decision for 2027 (copy on a tourist board site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "cu.entry.insurance-proof",
@@ -84244,6 +84259,42 @@
    ]
   },
   {
+   "id": "fr.annecy.tax-rates-2027",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Annecy: Per person per night: EUR 4.90 palace, 3.60 five-star (was 3.50), 2.60 four-star, 1.70 three-star, 1.00 two-star, 0.80 one-star; unclassified 5% capped at 4.90; minors are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://grandannecy.taxesejour.fr/portail/document/55571731/download",
+     "title": "Grand Annecy DEL-2026-124, tarifs 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "fr.toulouse.tax-rates-2027",
+   "place": "France",
+   "topic": "tax",
+   "claim": "Toulouse: Per person per night, all shares included: EUR 7.06 palace, 5.18 five-star, 3.74 four-star, 2.45 three-star, 1.44 two-star, 1.15 one-star; minors are exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://taxedesejour.toulouse-metropole.fr/includes/download/Xne2hf-20260623-TM-DELIBERATION-DEL-26-0345.pdf",
+     "title": "Toulouse Metropole DEL-26-0345",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "pf.vat.lodging",
    "place": "French Polynesia",
    "topic": "tax",
@@ -88207,9 +88258,7 @@
    "checked": "2026-12-02",
    "recheck_days": 180,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-hamburg.html"
-   ]
+   "pages": []
   },
   {
    "id": "de.dresden.accommodation-tax",
@@ -95781,6 +95830,44 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-ligna-hannover.html"
    ]
+  },
+  {
+   "id": "de.hamburg.tax-rates-2027",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "Hamburg: Per guest per night by net price per guest: EUR 0 up to 15, 0.80 up to 35, 1.50 up to 50, 3.00 up to 100, 4.50 up to 150, 6.00 up to 200, then EUR 1.50 per further started EUR 50. Applies to stays agreed from 1 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.luewu.de/wp-content/uploads/2026/03/GVBL_HH_2026-9.pdf",
+     "title": "HmbGVBl. No. 9, law of 4 March 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-hamburg.html"
+   ]
+  },
+  {
+   "id": "de.leipzig.tax-rates-2027",
+   "place": "Germany",
+   "topic": "tax",
+   "claim": "Leipzig: 6% of the price paid for the night including VAT, rounded down to the cent (5% until 28 February 2027). (Voted by the council in December 2026 according to the Leipziger Zeitung; the amended by-law was not yet published.)",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.l-iz.de/politik/leipzig/2026/12/der-stadtrat-tagte-beherbergungssteuer-steigt-1-marz-6-prozent-video-681966",
+     "title": "Leipziger Zeitung, council meeting of 16 December 2026",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "gr.climate-fee-rates",
@@ -125749,7 +125836,6 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-venice-redentore.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-venice.html"
    ]
   },
@@ -136729,9 +136815,7 @@
    "checked": "2026-12-12",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-venice-film-festival.html"
-   ]
+   "pages": []
   },
   {
    "id": "it.venice-film.access-fee-2027",
@@ -145054,6 +145138,28 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-milan-fashion-week.html"
+   ]
+  },
+  {
+   "id": "it.venice.tax-rates-2027",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Venice: From 1 April 2027, per person per night: hotels in the historic centre and Giudecca EUR 4 (1-star) to 9.50 (5-star), with 3-star EUR 7; Mestre-Marghera EUR 2.50 to 7, with 3-star 4.50 all year; lagoon islands match the centre April-September and are much lower October-March (3-star EUR 7 then 3). The 2-star and 4-star figures are not published in any source reached. (As reported by VeneziaToday after the city executive's decision of 20 November 2026; the city's own table was not open to us.)",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.veneziatoday.it/economia/venezia-rivoluziona-tassa-soggiorno-9-euro.html",
+     "title": "Venezia rivoluziona la tassa di soggiorno: fino a 9,5 euro, Mestre più cara delle isole",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-venice-redentore.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-venice.html"
    ]
   },
   {
@@ -217927,11 +218033,7 @@
    "checked": "2026-10-13",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-keukenhof.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-stockholm.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.amsterdam.day-tourist-tax",
@@ -217970,8 +218072,7 @@
    "recheck_days": null,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-stockholm.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam.html"
    ]
   },
   {
@@ -217995,9 +218096,7 @@
    "checked": "2026-10-13",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.schiphol.train-frequency",
@@ -218708,9 +218807,7 @@
    "checked": "2026-10-30",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-for-keukenhof.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.leiden.tourist-tax",
@@ -219492,7 +219589,8 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam-kings-day.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam-new-years-eve.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam-new-years-eve.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam.html"
    ]
   },
   {
@@ -219947,9 +220045,7 @@
    "checked": "2026-11-30",
    "recheck_days": 180,
    "note": "Recheck after 12 November; if 16% was adopted, update the tax section (nights in 2026 stay at 12.5%).",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-amsterdam-new-years-eve.html"
-   ]
+   "pages": []
   },
   {
    "id": "nl.amsterdam.tax-example-nye",
@@ -221894,6 +221990,42 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-rotterdam-marathon.html"
    ]
+  },
+  {
+   "id": "nl.the-hague.tax-rates-2027",
+   "place": "Netherlands",
+   "topic": "tax",
+   "claim": "The Hague: EUR 8.80 per person per night (EUR 4.05 on campsites and in harbours); under-13s exempt.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR770561/1",
+     "title": "Verordening toeristenbelasting Den Haag 2027",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nl.haarlem.tax-rates-2027",
+   "place": "Netherlands",
+   "topic": "tax",
+   "claim": "Haarlem: EUR 6.40 per person per night; EUR 4.10 in hostels; EUR 2.55 on campsites and pleasure or cruise vessels.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR775117/1",
+     "title": "Verordening toeristenbelasting 2027, Haarlem",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "nz.gst.rate",
@@ -238391,6 +238523,31 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-warsaw.html"
+   ]
+  },
+  {
+   "id": "pl.krakow.tax-rates-2027",
+   "place": "Poland",
+   "topic": "tax",
+   "claim": "Kraków: From 1 January 2027 a local fee (opłata miejscowa) of PLN 5 per person per night, across the city except the Swoszowice spa area. (Voted by the council on 2 December 2026 according to news reports; we have not read the adopted text.)",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.national-geographic.pl/traveler/kierunki/krakow-wprowadza-nowa-oplate-dla-turystow-od-stycznia-wiecej-za-wypoczynek-zaplaca-tez-odwiedzajacy-podhale/",
+     "title": "National Geographic Polska",
+     "kind": "news"
+    },
+    {
+     "url": "https://bip.krakow.pl/?news_id=265963",
+     "title": "Kraków BIP: consultation on the draft resolution",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-in-krakow.html"
    ]
   },
   {

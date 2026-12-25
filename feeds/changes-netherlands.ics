@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:52b27f5b9323dcdf@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Netherlands: VAT on hotel stays rises from 9% to 21%
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0acea16a605365a8@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Netherlands: Netherlands bans consumer fireworks nationwide\, first
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3270732cdcc2884@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Amsterdam: Tourist tax rises from 12.5% to 16% of the overnight pri
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c6c7d58759f9b1@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Netherlands: Dutch air tax becomes three distance bands from 2027\,
@@ -73,8 +73,49 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3a6106d2776985f8@gentlyyonder.com
+DTSTAMP:20261225T095407Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Rotterdam: Tourist tax rises from 6.5% to 8% of the room price
+DESCRIPTION:Rotterdam's logiesbelasting rises to 8% of the fee from 1 Janua
+ ry 2027\, adopted by the council on 10 and 12 November 2026.\n\nOfficial s
+ ource: https://lokaleregelgeving.overheid.nl/CVDR770296/1\nLast checked: 2
+ 026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ffcc980f590c5e9@gentlyyonder.com
+DTSTAMP:20261225T095407Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Utrecht: Tourist tax rises from 10% to 12.5% of the room price
+DESCRIPTION:Utrecht's toeristenbelasting is 12.5% of the fee charged for th
+ e overnight stay from 1 January 2027\, decided by the council on 12 Novemb
+ er 2026.\n\nOfficial source: https://lokaleregelgeving.overheid.nl/CVDR769
+ 627/1\nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed8aff4e348c461@gentlyyonder.com
+DTSTAMP:20261225T095407Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Maastricht: Tourist tax at four-star hotels rises from EUR 6.75 to 
+ EUR 6.96 per person per night
+DESCRIPTION:From 1 January 2027 Maastricht's toeristenbelasting for a 4-sta
+ r hotel is EUR 6.96 per person per night (5 stars EUR 7.97)\, decided by t
+ he council on 10 November 2026.\n\nOfficial source: https://lokaleregelgev
+ ing.overheid.nl/CVDR770411/1\nLast checked: 2026-12-12\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e149edfa3162177e@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Amsterdam: Rijksmuseum adult ticket rises from EUR 25 to EUR 26.50 
@@ -88,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:22b5b7dffa1d5597@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Amsterdam: Van Gogh Museum adult ticket rises from EUR 25 to EUR 26
@@ -102,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0e667cf2c254357e@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Netherlands: Dutch traffic fines rise 2.7% on 1 January 2027
@@ -115,8 +156,36 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:d7f94aa5fcb124ed@gentlyyonder.com
+DTSTAMP:20261225T095407Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:The Hague: Tourist tax rises from EUR 6.20 to EUR 8.80 per person p
+ er night
+DESCRIPTION:The Hague: EUR 8.80 per person per night (EUR 4.05 on campsites
+  and in harbours)\; under-13s exempt.\n\nOfficial source: https://lokalere
+ gelgeving.overheid.nl/CVDR770561/1\nLast checked: 2026-12-25\nConfirm with
+  the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dfdfc3e67610f7c@gentlyyonder.com
+DTSTAMP:20261225T095407Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Haarlem: Tourist tax rises from EUR 6.20 to EUR 6.40 per person per
+  night
+DESCRIPTION:Haarlem: EUR 6.40 per person per night\; EUR 4.10 in hostels\; 
+ EUR 2.55 on campsites and pleasure or cruise vessels.\n\nOfficial source: 
+ https://lokaleregelgeving.overheid.nl/CVDR775117/1\nLast checked: 2026-12-
+ 25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e91c380e5477261a@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Netherlands: Dutch rail (NS) fare rise of 4.7% postponed to 1 June 
@@ -130,7 +199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcb99b528c11b73@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Netherlands: Netherlands plans compulsory helmets for under-18s on 
@@ -146,7 +215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -161,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -175,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -191,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -206,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T084115Z
+DTSTAMP:20261225T095407Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

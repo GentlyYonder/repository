@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-25).",
- "count": 199,
+ "count": 211,
  "changes": [
   {
    "date": "2027-01-01",
@@ -359,6 +359,48 @@
    "date": "2027-01-01",
    "when": null,
    "country": "Netherlands",
+   "place": "Rotterdam",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax rises from 6.5% to 8% of the room price",
+   "claim": "Rotterdam's logiesbelasting rises to 8% of the fee from 1 January 2027, adopted by the council on 10 and 12 November 2026.",
+   "source": "https://lokaleregelgeving.overheid.nl/CVDR770296/1",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "nl.rotterdam.logiesbelasting-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Netherlands",
+   "place": "Utrecht",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax rises from 10% to 12.5% of the room price",
+   "claim": "Utrecht's toeristenbelasting is 12.5% of the fee charged for the overnight stay from 1 January 2027, decided by the council on 12 November 2026.",
+   "source": "https://lokaleregelgeving.overheid.nl/CVDR769627/1",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "nl.utrecht.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Netherlands",
+   "place": "Maastricht",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax at four-star hotels rises from EUR 6.75 to EUR 6.96 per person per night",
+   "claim": "From 1 January 2027 Maastricht's toeristenbelasting for a 4-star hotel is EUR 6.96 per person per night (5 stars EUR 7.97), decided by the council on 10 November 2026.",
+   "source": "https://lokaleregelgeving.overheid.nl/CVDR770411/1",
+   "source_kind": "official",
+   "checked": "2026-12-12",
+   "fact": "nl.maastricht.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Netherlands",
    "place": "Amsterdam",
    "kind": "Ticket price",
    "status": "scheduled",
@@ -396,6 +438,34 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "nl.rule.traffic-fines-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Netherlands",
+   "place": "The Hague",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax rises from EUR 6.20 to EUR 8.80 per person per night",
+   "claim": "The Hague: EUR 8.80 per person per night (EUR 4.05 on campsites and in harbours); under-13s exempt.",
+   "source": "https://lokaleregelgeving.overheid.nl/CVDR770561/1",
+   "source_kind": "official",
+   "checked": "2026-12-25",
+   "fact": "nl.the-hague.tax-rates-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Netherlands",
+   "place": "Haarlem",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax rises from EUR 6.20 to EUR 6.40 per person per night",
+   "claim": "Haarlem: EUR 6.40 per person per night; EUR 4.10 in hostels; EUR 2.55 on campsites and pleasure or cruise vessels.",
+   "source": "https://lokaleregelgeving.overheid.nl/CVDR775117/1",
+   "source_kind": "official",
+   "checked": "2026-12-25",
+   "fact": "nl.haarlem.tax-rates-2027"
   },
   {
    "date": "2027-01-01",
@@ -508,6 +578,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "pl.gdansk.local-fee.2026-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Poland",
+   "place": "Kraków",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "New local fee of PLN 5 per person per night, as reported after the council vote",
+   "claim": "Kraków: From 1 January 2027 a local fee (opłata miejscowa) of PLN 5 per person per night, across the city except the Swoszowice spa area. (Voted by the council on 2 December 2026 according to news reports; we have not read the adopted text.)",
+   "source": "https://www.national-geographic.pl/traveler/kierunki/krakow-wprowadza-nowa-oplate-dla-turystow-od-stycznia-wiecej-za-wypoczynek-zaplaca-tez-odwiedzajacy-podhale/",
+   "source_kind": "news",
+   "checked": "2026-12-25",
+   "fact": "pl.krakow.tax-rates-2027"
   },
   {
    "date": "2027-01-01",
@@ -634,6 +718,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "hr.dubrovnik.tourist-tax-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Croatia",
+   "place": "Hvar",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax rises from EUR 2.00 to EUR 2.50 a night in season, EUR 1.80 otherwise",
+   "claim": "Hvar: From 1 January 2027, per person per night at hotels: EUR 2.50 from April to September and EUR 1.80 otherwise (campsites EUR 1.50 and EUR 1.00).",
+   "source": "https://tz-marina.hr/media/document/641/odluka-o-visini-turisticke-pristojbe-za-2027-godinu-za-opcine-i-gradove-na-podrucju-splitsko-dalmatinske-zupanije.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-25",
+   "fact": "hr.hvar.tax-rates-2027"
   },
   {
    "date": "2027-01-01",
@@ -932,6 +1030,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Germany",
+   "place": "Hamburg",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax bands rise about 25%: EUR 3 a guest a night on rooms up to EUR 100 per guest (from EUR 2.40)",
+   "claim": "Hamburg: Per guest per night by net price per guest: EUR 0 up to 15, 0.80 up to 35, 1.50 up to 50, 3.00 up to 100, 4.50 up to 150, 6.00 up to 200, then EUR 1.50 per further started EUR 50. Applies to stays agreed from 1 January 2027.",
+   "source": "https://www.luewu.de/wp-content/uploads/2026/03/GVBL_HH_2026-9.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-25",
+   "fact": "de.hamburg.tax-rates-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Peru",
    "place": "Machu Picchu",
    "kind": "Entry fee",
@@ -1082,6 +1194,34 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "fr.aix-en-provence.taxe-de-sejour-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Annecy",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax at five-star hotels EUR 3.60 (from 3.50); other hotel rates unchanged",
+   "claim": "Annecy: Per person per night: EUR 4.90 palace, 3.60 five-star (was 3.50), 2.60 four-star, 1.70 three-star, 1.00 two-star, 0.80 one-star; unclassified 5% capped at 4.90; minors are exempt.",
+   "source": "https://grandannecy.taxesejour.fr/portail/document/55571731/download",
+   "source_kind": "official",
+   "checked": "2026-12-25",
+   "fact": "fr.annecy.tax-rates-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "France",
+   "place": "Toulouse",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "Tourist tax at four-star hotels EUR 3.74 (from 3.60) per person per night",
+   "claim": "Toulouse: Per person per night, all shares included: EUR 7.06 palace, 5.18 five-star, 3.74 four-star, 2.45 three-star, 1.44 two-star, 1.15 one-star; minors are exempt.",
+   "source": "https://taxedesejour.toulouse-metropole.fr/includes/download/Xne2hf-20260623-TM-DELIBERATION-DEL-26-0345.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-25",
+   "fact": "fr.toulouse.tax-rates-2027"
   },
   {
    "date": "2027-01-04",
@@ -1446,6 +1586,20 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "de.transport.e-scooter-rules-2027"
+  },
+  {
+   "date": "2027-03-01",
+   "when": null,
+   "country": "Germany",
+   "place": "Leipzig",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Overnight tax rises from 5% to 6%, as reported after the council vote",
+   "claim": "Leipzig: 6% of the price paid for the night including VAT, rounded down to the cent (5% until 28 February 2027). (Voted by the council in December 2026 according to the Leipziger Zeitung; the amended by-law was not yet published.)",
+   "source": "https://www.l-iz.de/politik/leipzig/2026/12/der-stadtrat-tagte-beherbergungssteuer-steigt-1-marz-6-prozent-video-681966",
+   "source_kind": "news",
+   "checked": "2026-12-25",
+   "fact": "de.leipzig.tax-rates-2027"
   },
   {
    "date": "2027-03-08",
@@ -1922,6 +2076,20 @@
    "source_kind": "official",
    "checked": "2026-12-08",
    "fact": "it.venice-biennale.tickets-2027"
+  },
+  {
+   "date": "2027-04-01",
+   "when": null,
+   "country": "Italy",
+   "place": "Venice",
+   "kind": "Tourist or accommodation tax",
+   "status": "planned",
+   "change": "Hotel tax rises: a reported €9.50 a night at five stars (from €5) and €7 at three stars (from €3.50)",
+   "claim": "Venice: From 1 April 2027, per person per night: hotels in the historic centre and Giudecca EUR 4 (1-star) to 9.50 (5-star), with 3-star EUR 7; Mestre-Marghera EUR 2.50 to 7, with 3-star 4.50 all year; lagoon islands match the centre April-September and are much lower October-March (3-star EUR 7 then 3). The 2-star and 4-star figures are not published in any source reached. (As reported by VeneziaToday after the city executive's decision of 20 November 2026; the city's own table was not open to us.)",
+   "source": "https://www.veneziatoday.it/economia/venezia-rivoluziona-tassa-soggiorno-9-euro.html",
+   "source_kind": "news",
+   "checked": "2026-12-25",
+   "fact": "it.venice.tax-rates-2027"
   },
   {
    "date": "2027-04-01",
