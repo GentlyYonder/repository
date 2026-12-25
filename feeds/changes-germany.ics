@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:dd604f155612e59b@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20240701
 DTEND;VALUE=DATE:20240702
 SUMMARY:Cologne: Business stays taxed by the Kulturförderabgabe since 1 Ju
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b38e2539a8222f4d@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Hannover: Beherbergungsteuer rates raised to a 3 euro tier from 25 
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:983d9ce5d6f2786f@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Stuttgart: Stuttgart charges an overnight tax of €3 per person pe
@@ -55,8 +55,37 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f27b533bc846096d@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Germany: Air passenger tax cut: now EUR 13.03 to 59.43 per passenge
+ r
+DESCRIPTION:Germany cut its air passenger tax on 1 July 2026: short haul 15
+ .53 to 13.03 euros\, medium 39.34 to 33.01\, long haul 70.83 to 59.43 per 
+ passenger.\n\nOfficial source: https://www.bundesregierung.de/breg-de/bund
+ esregierung/bundesministerien/senkung-luftverkehrsteuer-2418542\nLast chec
+ ked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:90d31b209abd078d@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Cologne: Cologne Cathedral now charges tourists EUR 12
+DESCRIPTION:Since 1 July 2026 tourists pay to visit Cologne Cathedral\; the
+  regular fee is 12 euros\, with worshippers not charged.\n\nOfficial sourc
+ e: https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-
+ juli-2026\nLast checked: 2026-12-25\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12a672f6a68a69e7@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Kiel: Kiel charges 5 per cent of the net room price on overnight st
@@ -71,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3bb86826ab9f11f@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Kiel: Kiel exempts bookings made before 1 October 2026 for travel u
@@ -88,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d8db5495c5fc5532@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Heidelberg: The Heidelberg Castle palace ticket rises from EUR 11 t
@@ -102,8 +131,64 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:de7401fdfc5bc068@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Germany: Deutschlandticket rises from EUR 63 to EUR 66.80 a month
+DESCRIPTION:The Deutschlandticket rises from 63 to 66.80 euros a month on 1
+  January 2027.\n\nOfficial source: https://www.bundesregierung.de/breg-de/
+ aktuelles/deutschlandticket-2134074\nLast checked: 2026-12-25\nConfirm wit
+ h the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3745806151618a9@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Berlin: Berlin ABC single EUR 5.20\, short trip EUR 2.90\; AB uncha
+ nged
+DESCRIPTION:From 1 January 2027 Berlin's short-trip ticket rises to 2.90 eu
+ ros and the ABC single to 5.20 euros\; the AB single is unchanged.\n\nOffi
+ cial source: https://www.vbb.de/news/neue-fahrpreise-im-vbb-zum-1-januar-2
+ 027/\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37115d004107202a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Munich: Munich fares up 4.9% on average\; zone M single unchanged
+DESCRIPTION:Munich-area fares rise 4.9% on average from 1 January 2027\; th
+ e short-trip and zone M singles are unchanged and monthly cards rise about
+  4.8%.\n\nOfficial source: https://www.mvv-muenchen.de/en/mvv-im-ueberblic
+ k/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-0101202
+ 7/\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:893343a3a30c3a09@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Germany: Stricter e-scooter rules\; pavement riding fine rises to E
+ UR 25
+DESCRIPTION:New German e-scooter rules take effect in early 2027\; the usua
+ l warning fine for riding on the pavement\, or with more than one person\,
+  becomes 25 euros.\n\nOfficial source: https://www.bundesregierung.de/breg
+ -de/aktuelles/regeln-e-scooter-verschaerft-2388042\nLast checked: 2026-12-
+ 25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:de2f745867bdd7ae@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Kassel: 15% Deutsche Bahn discount on long-distance journeys to Kas
@@ -112,6 +197,81 @@ DESCRIPTION:In cooperation with Deutsche Bahn\, visitors get a 15% discount
   on long-distance train journeys to Kassel (ICE\, IC/EC) from 12 June to 1
  9 September 2027.\n\nOfficial source: https://documentasixteen.com/visit/f
  aq\nLast checked: 2026-12-14\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fad769e67c5b346c@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20241001
 DTEND;VALUE=DATE:20241002
 SUMMARY:New Zealand: International Visitor Conservation and Tourism Levy of
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d3087ab8178bd06@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:Rotorua: Baybus adult fare within Rotorua rose to $2.60 with a Bee 
@@ -38,8 +38,51 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ce03028b1fe9d6a3@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:Auckland: Auckland's City Rail Link open: trains run through the ci
+ ty centre since 13 September 2026
+DESCRIPTION:Auckland's City Rail Link\, with new underground stations in th
+ e central city\, began public services on 13 September 2026.\n\nOfficial s
+ ource: https://www.cityraillink.co.nz/\nLast checked: 2026-12-25\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e05498bed8caf807@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Zealand: Some NZ Visa Application Centres change their service 
+ fee from 1 January 2027
+DESCRIPTION:From 1 January 2027 the service fee that applicants for New Zea
+ land visas pay to some Visa Application Centres\, in listed countries\, go
+ es up.\n\nOfficial source: https://www.immigration.govt.nz/about-us/news-c
+ entre/vac-service-fee-increases-in-january-2027/\nLast checked: 2026-12-25
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c756c67a98c84ea@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Auckland: Auckland public transport fares change on 7 February 2027
+DESCRIPTION:Auckland Transport's new bus\, train and ferry fares apply from
+  7 February 2027\; for example one adult fare step rises from NZ$3.00 to N
+ Z$3.20\, while the NZ$50 seven-day cap stays.\n\nOfficial source: https://
+ at.govt.nz/bus-train-ferry/fares-and-discounts/public-transport-fare-chang
+ es\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8bb5e1e2492a7d98@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Christchurch: Metro says Greater Christchurch bus and ferry fares c
@@ -49,6 +92,56 @@ DESCRIPTION:Metro's standard bus fare is NZ$3.00 in December 2026 (standard
  e changes come on 15 February 2027.\n\nOfficial source: https://www.metroi
  nfo.co.nz/payments-and-fares/fares\nLast checked: 2026-12-15\nConfirm with
   the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0977f3ddf9b4e01a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:New Zealand: NZ's temporary lower visitor visa fee for Pacific nati
+ onals ends after 31 May 2027
+DESCRIPTION:New Zealand's temporary visitor visa fee cut for Pacific nation
+ als (NZ$161 instead of NZ$216) runs for 12 months from 1 June 2026\, so it
+  ends after 31 May 2027.\n\nOfficial source: https://www.immigration.govt.
+ nz/about-us/news-centre/visitor-visa-fees-temporarily-reduced-for-pacific-
+ nationals/\nLast checked: 2026-12-25\nConfirm with the source before you t
+ ravel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c48b476163f17b65@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:New Zealand: NZ plans charges for foreigners at Milford Sound\, Mou
+ nt Cook\, Tongariro\, Cathedral Cove
+DESCRIPTION:New Zealand proposes access charges for international visitors 
+ at Milford Sound\, Aoraki/Mount Cook\, the Tongariro Alpine Crossing and C
+ athedral Cove. The Conservation Amendment Bill must become law first\; DOC
+  has said it expects the regulations in time for summer 2027/28. No amount
+ s are set.\n\nOfficial source: https://www.doc.govt.nz/get-involved/have-y
+ our-say/all-consultations/2026-consultations/international-visitor-access-
+ charges/\nLast checked: 2026-12-25\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9829f42321db258@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Auckland: Auckland Airport departures: security before passport con
+ trol by end-2027
+DESCRIPTION:At Auckland Airport\, by the end of 2027 all departing internat
+ ional travellers will go through security screening first and then passpor
+ t control.\n\nOfficial source: https://www.customs.govt.nz/about-us/news/m
+ edia-releases/changing-places-passport-control-and-security-swap-positions
+ -to-allow-for-future-ready-border-process-in-integrated-terminal\nLast che
+ cked: 2026-12-25\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

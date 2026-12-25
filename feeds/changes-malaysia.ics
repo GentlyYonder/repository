@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:19f871227f3fa461@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Mount Kinabalu: Sabah Parks opened bookings on 15 Dec 2026 for clim
@@ -19,6 +19,51 @@ DESCRIPTION:Sabah Parks: bookings opened 15 Dec 2026 for Kinabalu climbing
  slots 8 Jan-31 Mar 2027\; no slots announced outside that period.\n\nOffic
  ial source: https://www.sabahparks.org.my/services/mount-kinabalu-climbing
  \nLast checked: 2026-12-17\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a1ac78c21e4940a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Malaysia: Indian visitors need a visa again
+DESCRIPTION:From 1 January 2027 Indian passport holders need a visa again t
+ o travel to Malaysia\; the visa waiver ran until 31 December 2026.\n\nOffi
+ cial source: https://www.kln.gov.my/web/ind_new-delhi/requirement_foreigne
+ r\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a811868d845d95ba@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Malaysia: Airport passenger charge under review for change from 202
+ 7
+DESCRIPTION:The Civil Aviation Authority of Malaysia's second consultation 
+ paper says a planned adjustment to the airport passenger service charge wo
+ uld take effect from 2027. No final rate is set.\n\nOfficial source: https
+ ://www.caam.gov.my/wp-content/uploads/2026/09/Second-Consultation-Paper-fo
+ r-the-Regulation-of-Aviation-Services-Charges-in-Malaysia.pdf\nLast checke
+ d: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aee0f38331897b7@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Malaysia: Johor Bahru-Singapore rail link targeted to open in Febru
+ ary 2027
+DESCRIPTION:The rail link between Johor Bahru and Singapore is targeted to 
+ start passenger service in February 2027\, subject to safety certification
+ . Immigration is cleared once\, at the departure station. No exact day or 
+ fare is published.\n\nOfficial source: https://www.lta.gov.sg/content/ltag
+ ov/en/upcoming_projects/rail_expansion/JB-Singapore_RTS_link.html\nLast ch
+ ecked: 2026-12-25\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:88bef6f8a5eabc2f@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20200101
 DTEND;VALUE=DATE:20200102
 SUMMARY:Montreux: Montreux municipal tourist tax of CHF 3 per person per ni
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c07bf25b21380b87@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20250101
 DTEND;VALUE=DATE:20250102
 SUMMARY:Nyon: The Région de Nyon's tourist tax is CHF 4.50 per person per 
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:973a051e33010d8d@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Lucerne: Canton of Lucerne accommodation levy of CHF 1.10 per perso
@@ -56,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb0d02ce945d7ad@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Gstaad: Saanen visitor's tax is CHF 5.80 per person per night for h
@@ -71,8 +71,49 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cce2cbdbfc17422d@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Valais: Court upholds cantonal ban on selling disposable vapes
+DESCRIPTION:A Federal Supreme Court ruling of 1 July 2026 upheld Valais's b
+ an on selling disposable e-cigarettes\, and cantons without such a ban may
+  introduce one.\n\nOfficial source: https://www.bag.admin.ch/de/verkaufsve
+ rbot-fuer-elektronische-einwegzigaretten\nLast checked: 2026-12-25\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e2aa05a7f5e75b44@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Zurich: Zurich passenger charges now CHF 30.40 per local departure
+DESCRIPTION:Zurich Airport's new charge period from 1 October 2026 cuts use
+ r charges by about 10%\; passenger charges are CHF 30.40 per departing loc
+ al passenger.\n\nOfficial source: https://newsroom.flughafen-zuerich.ch/en
+ /zurich-airport-ltd-reaches-agreement-in-airport-charges-negotiations/\nLa
+ st checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ce7ac6eb1c7943f@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Switzerland: 2027 motorway vignette needed\; price stays CHF 40
+DESCRIPTION:The 2027 Swiss motorway vignette costs CHF 40 and is valid from
+  1 December 2026 to 31 January 2028.\n\nOfficial source: https://www.ch.ch
+ /en/vehicles-and-traffic/cars-and-other-vehicles/motorway-vignette/\nLast 
+ checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b64bbda75932abe7@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Interlaken: The Interlaken West to Interlaken Ost line is listed as
@@ -83,6 +124,111 @@ DESCRIPTION:The Interlaken West to Interlaken Ost rail line is listed as cl
  nt buses.\n\nOfficial source: https://www.interlaken.swiss/en/planning/get
  ting-here\nLast checked: 2026-12-09\nConfirm with the source before you tr
  avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1dee4522523d2318@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Switzerland: National rail and bus fares up 3.6% on average
+DESCRIPTION:Swiss national public transport fares rose 3.6% on average on 1
+ 3 December 2026\; SBB must sell at least CHF 90 million of saver-ticket di
+ scounts on long distance in 2027.\n\nOfficial source: https://www.seco.adm
+ in.ch/de/newnsb/AU8_APWrkLN5RPPMOlCGk\nLast checked: 2026-12-25\nConfirm w
+ ith the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9152fa2b8b00bc6f@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Interlaken: Winter guest tax planned to match summer rate from Apri
+ l 2027
+DESCRIPTION:Interlaken Tourism and six municipalities agreed a plan to rais
+ e the winter guest tax to the summer rate for hotels and holiday flats fro
+ m 1 April 2027\, subject to approval.\n\nOfficial source: https://www.inte
+ rlaken.swiss/info-service/ueber-interlaken-tourismus/medien/medienmitteilu
+ ngen/meldung/schulterschluss-fuer-ein-attraktives-ortsbild\nLast checked: 
+ 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

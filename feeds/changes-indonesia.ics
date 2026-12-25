@@ -8,4 +8,35 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Indo
  nesia that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2a7f1cfc5f68864e@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:Indonesia: Visa-free visit list: Turkey\, Brazil\, Peru\, Kazakhsta
+ n\, Macau\, Belarus
+DESCRIPTION:A ministerial regulation signed on 7 July 2026 and promulgated 
+ on 9 July 2026 lists six places with visa-free visits: Turkey\, Brazil\, P
+ eru\, Kazakhstan\, Macau and Belarus.\n\nOfficial source: https://peratura
+ n.bpk.go.id/Download/416328/Permen_Nomor10_Tahun2026.pdf\nLast checked: 20
+ 26-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ce8e75da3decfae@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Jakarta: Transjakarta fares to be adjusted\; new amount not yet pub
+ lished
+DESCRIPTION:Jakarta's governor said some Transjakarta and Transjabodetabek 
+ fares will be adjusted from 1 January 2027. No new amount had been publish
+ ed in the source\; it is announced\, not yet set.\n\nOfficial source: http
+ s://m.beritajakarta.id/read/155771/pemprov-dki-bakal-perluas-layanan-trans
+ portasi-gratis\nLast checked: 2026-12-25\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

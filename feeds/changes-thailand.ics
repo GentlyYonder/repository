@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:8dcfec92ac15040e@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Thailand: Departing passenger charge rises from 730 to 1\,120 baht 
@@ -25,8 +25,86 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0b4a74a8c342ba5c@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Thailand: Visa-free tourist stay cut from 60 to 30 days
+DESCRIPTION:From 15 September 2026 the 60-day visa exemption ended. Passpor
+ t holders of 60 countries and territories now get up to 30 days for touris
+ m\; people admitted before that date keep their stamped stay.\n\nOfficial 
+ source: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and
+ -15-day-visa-exemption-rules-from-15-september/\nLast checked: 2026-12-25\
+ nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:680f6a6c15f8c656@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Thailand: Visa-free land-border entry limited to twice per calendar
+  year
+DESCRIPTION:From 15 September 2026\, visitors using the 30-day visa exempti
+ on at land borders may generally do so no more than twice per calendar yea
+ r\; Malaysians\, Bruneians\, Indonesians and Singaporeans are not limited.
+ \n\nOfficial source: https://www.tatnews.org/2026/09/thailand-introduces-n
+ ew-30-day-and-15-day-visa-exemption-rules-from-15-september/\nLast checked
+ : 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a70755780caa5917@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Thailand: Visa on arrival now only for Azerbaijan\, Belarus and Ser
+ bia
+DESCRIPTION:From 15 September 2026 visa on arrival is available only to pas
+ sport holders of Azerbaijan\, Belarus and Serbia.\n\nOfficial source: http
+ s://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa
+ -exemption-rules-from-15-september/\nLast checked: 2026-12-25\nConfirm wit
+ h the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f671b84fefdf1fb@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Thailand: Screeners may open checked bags without the passenger pre
+ sent
+DESCRIPTION:From 16 October 2026\, airport screeners in Thailand may open a
+  departing passenger's checked bag without the owner present if something 
+ looks suspicious or prohibited. Bags are not opened routinely.\n\nOfficial
+  source: https://www.tatnews.org/2026/08/thailand-introduces-enhanced-bagg
+ age-screening-procedures-information-for-air-travellers/\nLast checked: 20
+ 26-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5e95fee64afc072@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Thailand: Cabinet approves a 450-baht fee for foreign tourists\; st
+ art date not yet set
+DESCRIPTION:On 15 December 2026 the Cabinet approved a draft announcement f
+ or a 450-baht fee per foreign tourist\, covering re-entries within 30 days
+ . It takes effect 180 days after Royal Gazette publication\, air arrivals 
+ first\; it is not yet collected.\n\nOfficial source: https://prd.go.th/mai
+ n/article/b67dcde1-107c-47f3-a6c2-c003eb4120e6\nLast checked: 2026-12-25\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a3003c67ec5c717f@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Bangkok: A single 17-45 baht fare across connected rail lines\, sti
@@ -41,25 +119,8 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dfa613dddf332e57@gentlyyonder.com
-DTSTAMP:20261225T035809Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Thailand: A flat 450 baht entry fee for foreign visitors was propos
- ed on 17 August 2026\; it is not in force and has no Royal Gazette date.
-DESCRIPTION:Thailand's tourism entry fee is a proposal\, not in force: the 
- 17 August 2026 government notice proposed a flat 450 baht a person by air\
- , land or sea\, with air arrivals paying 180 days after Royal Gazette publ
- ication\; no Gazette announcement was found by 9 December 2026.\n\nOfficia
- l source: https://thailand.prd.go.th/en/content/category/detail/id/2078/ii
- d/532128\nLast checked: 2026-12-09\nConfirm with the source before you tra
- vel.
-URL:https://gentlyyonder.com/travel-changes.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:002338a4cceb1aeb@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Thailand: The reduced 7% VAT rate\, extended for a year\, runs unti

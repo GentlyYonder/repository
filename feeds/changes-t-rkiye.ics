@@ -8,4 +8,34 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Tür
  kiye that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:27663b0453982761@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Turkey: Montenegrin ordinary passport holders need a visa for Turke
+ y from 7 December 2026
+DESCRIPTION:Since 7 December 2026 holders of ordinary Montenegrin passports
+  must have a visa to enter Turkey.\n\nOfficial source: https://www.mfa.gov
+ .tr/visa-information-for-foreigners.en.mfa\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e73b7dd580e7330a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Turkey: Turkey keeps its accommodation tax at 1% (not 2%) until 31 
+ December 2027
+DESCRIPTION:Turkey's accommodation tax stays at the reduced 1% rate until 3
+ 1 December 2027 (Presidential Decision 12059\, Official Gazette of 28 Nove
+ mber 2026)\; the statutory rate is 2%.\n\nOfficial source: https://www.ile
+ tisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdogan-kabine-toplantisi
+ nin-ardindan-millete-seslendi-9-11-26\nLast checked: 2026-12-25\nConfirm w
+ ith the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

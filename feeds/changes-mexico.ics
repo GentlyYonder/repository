@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2d8faad5a534aa5e@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Puerto Vallarta: Jalisco's 2026 revenue law sets the state lodging 
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6773e3a5d8e5370e@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Nuevo Vallarta: Nayarit's 2026 revenue law sets the state lodging t
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c17162e615ef782c@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:Chichén Itzá: Foreign-visitor single ticket 697 pesos (105 INAH +
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5dcfb6a8557a1161@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:Tulum: Foreign visitors pay a unified 265 pesos at the archaeologic
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:079ab61d87f4a71b@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Mexico: Last staged deadline (numbers ending in 9) to link mobile l
@@ -85,6 +85,39 @@ DESCRIPTION:The CRT's calendar by last digit of the number ended with 15 De
  mx/crt/prensa/mexico-supera-los-107-8-millones-de-lineas-celulares-vincula
  das-gracias-a-la-participacion-ciudadana\nLast checked: 2026-12-10\nConfir
  m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1d580445bfa4621@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Mexico: Mexico's non-resident visitor fee rises from 983 to 1\,158 
+ pesos in 2027
+DESCRIPTION:Mexico's non-resident fee for visitors without paid work goes f
+ rom 983 pesos in 2026 to 1\,158 pesos in 2027. Congress approved the refor
+ m of the Ley Federal de Derechos and sent it to the Executive.\n\nOfficial
+  source: https://www.gob.mx/sectur/articulos/sectur-destaca-actualizacion-
+ del-dnr-atiende-planteamientos-del-sector-y-mantiene-la-competitividad-de-
+ mexico\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d72a8c1107478aa@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Mexico City: New passenger trains Mexico City to Querétaro and to 
+ Pachuca due in 2027
+DESCRIPTION:Mexico's Presidency says the Mexico City-Querétaro and Mexico 
+ City-Pachuca passenger trains are expected to open in 2027\; they are stil
+ l under construction.\n\nOfficial source: https://www.gob.mx/presidencia/p
+ rensa/vamos-muy-adelantados-el-objetivo-es-inaugurar-cdmx-pachuca-y-cdmx-q
+ ueretaro-en-2027-presidenta-claudia-sheinbaum\nLast checked: 2026-12-25\nC
+ onfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

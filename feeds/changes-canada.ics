@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:711a7f731a1a1c2e@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20180101
 DTEND;VALUE=DATE:20180102
 SUMMARY:Ottawa: Ottawa charges a 6% Municipal Accommodation Tax on the room
@@ -26,8 +26,52 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:5a428bc97440a8f9@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Montreal: Greater Montreal transit fares up 3% on average from 1 Ju
+ ly 2026
+DESCRIPTION:From 1 July 2026 most public transport fares in the Montreal me
+ tropolitan region rose by an average of 3%\, according to the ARTM.\n\nOff
+ icial source: https://www.artm.quebec/indexation-grilles-tarifaires-2026-2
+ 027/\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9165e7adfd77518f@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Vancouver: Vancouver TransLink fares up from July 2026\, about C$0.
+ 14 on an average trip
+DESCRIPTION:TransLink's approved investment plan raises Metro Vancouver tra
+ nsit fares from July 2026\, by C$0.14 on the average trip.\n\nOfficial sou
+ rce: https://www.translink.ca/news/2025/april/large%20transit%20increases%
+ 20approved%20for%20metro%20vancouver\nLast checked: 2026-12-25\nConfirm wi
+ th the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:555dd7635eb49f17@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Toronto: Toronto TTC monthly fare cap drops from 47 to 40 paid trip
+ s in 2027
+DESCRIPTION:Toronto's TTC introduced monthly fare capping in September 2026
+  (free after 47 paid trips in a calendar month)\; in 2027 the cap drops to
+  40 paid trips.\n\nOfficial source: https://www.ttc.ca/news/2026/May/Fare-
+ capping-coming-to-the-TTC-in-September\nLast checked: 2026-12-25\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:26e9ab25eefafc0c@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Quebec City: The Quebec Winter Carnival's Effigy pass rises from $2
@@ -41,8 +85,22 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3f8e57d0ce33410a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Toronto: Toronto hotel tax rises from 6% to 8.5% on 1 March 2027
+DESCRIPTION:Toronto's Municipal Accommodation Tax rises from 6% to 8.5% on 
+ 1 March 2027 (By-law 63-2027\, passed 10 December 2026). The earlier tempo
+ rary 8.5% rate ended on 1 August 2026.\n\nOfficial source: https://www.tor
+ onto.ca/legdocs/bylaws/2027/law0063.pdf\nLast checked: 2026-12-25\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:79dae1830553bb9e@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Niagara Falls\, Ontario: The city's Municipal Accommodation Tax ris
@@ -56,8 +114,24 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:262e0759a52ecdad@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Banff National Park: Lake Louise/Moraine Lake 2027: no Alpine Start
+  shuttles\; Paradise Valley trailhead closed to cars
+DESCRIPTION:Under Parks Canada's Lake Louise management plan\, from 2027 th
+ e Alpine Start shuttles stop running and vehicle arrivals and departures a
+ t the Paradise Valley trailhead on Moraine Lake Road are not permitted.\n\
+ nOfficial source: https://parks.canada.ca/pn-np/ab/banff/info/gestion-mana
+ gement/involved/ll-vum/llvum-final\nLast checked: 2026-12-25\nConfirm with
+  the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:37f3f0a4dbde5205@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Jasper National Park: Free Parks Canada admission for Canadian citi
@@ -68,6 +142,21 @@ DESCRIPTION:From 18 June to 6 September 2027 Canadian citizens and permanen
  ng Pass\; regular fees apply to international visitors.\n\nOfficial source
  : https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees\nLast checked:
   2026-12-20\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:391b4a7739a7016d@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Canada: Parks Canada admission and other fees next adjust on 1 Janu
+ ary 2028
+DESCRIPTION:Parks Canada adjusts its fees every two years with the Consumer
+  Price Index\; the next adjustment is on 1 January 2028. New amounts are n
+ ot yet published.\n\nOfficial source: https://parks.canada.ca/voyage-trave
+ l/voyagistes-traveltrade/activ/experiences\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -9,8 +9,39 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Viet
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:23d2c8bc78a75f0a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Vietnam: New rules for the departure VAT refund for foreigners (Cir
+ cular 84)
+DESCRIPTION:Circular 84/2026/TT-BTC\, in force since 1 July 2026\, sets the
+  current rules for refunding VAT on goods foreigners buy in Vietnam and ta
+ ke out when leaving.\n\nOfficial source: https://vanban.chinhphu.vn/?pagei
+ d=27160&docid=218820&classid=1\nLast checked: 2026-12-25\nConfirm with the
+  source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:278e995eafb750f1@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Khanh Hoa: Chinese tour groups visa-free to Khanh Hoa until end-202
+ 7
+DESCRIPTION:From 12 October 2026 to 31 December 2027\, Chinese group touris
+ ts with ordinary passports can visit Khanh Hoa visa-free for up to 30 days
+ \, flying in and out of Cam Ranh.\n\nOfficial source: https://en.baochinhp
+ hu.vn/viet-nam-offers-visa-free-entry-to-chinese-tourists-to-khanh-hoa-pro
+ vince-111261013092351259.htm\nLast checked: 2026-12-25\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ad88e663e3dc88b9@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Vietnam: The reduced 8% VAT rate on most goods and services runs un
@@ -29,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38b68e3806c0d7ef@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Vietnam: Vietnam's 2% VAT cut (8% instead of 10% on many goods and 
@@ -48,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7627724bf2f392f@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Phu Quoc: Famiana Resort & Spa moves its check-in time from 14:00 t
@@ -58,6 +89,49 @@ DESCRIPTION:Famiana Resort & Spa\, in Cua Lap Duong To Quarter\, announces
   and lists Beachfront Villa and Garden Villa room types.\n\nOfficial sourc
  e: https://www.famianaresort.com\nLast checked: 2026-12-10\nConfirm with t
  he source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87a55aa2d6350740@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Vietnam: Beer and spirits excise rises from 65% to 70%
+DESCRIPTION:Vietnam's special consumption tax on beer and strong alcohol ri
+ ses from 65% to 70% in 2027 and reaches 90% by 2031\, under the law passed
+  in June 2025.\n\nOfficial source: https://en.baochinhphu.vn/viet-nam-comm
+ ends-viet-nam-for-raising-tobacco-and-alcohol-tax-11125061610335707.htm\nL
+ ast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:097e979f09b5f642@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20280314
+DTEND;VALUE=DATE:20280315
+SUMMARY:Vietnam: Current 45-day visa-free period for 12 countries ends
+DESCRIPTION:The 45-day visa exemption for 12 countries\, including the UK\,
+  Germany\, France\, Japan and South Korea\, runs to 14 March 2028\; extens
+ ion will be considered.\n\nOfficial source: https://en.baochinhphu.vn/viet
+ -nam-waives-visas-for-citizens-from-12-countries-until-march-2028-11125030
+ 8085955058.htm\nLast checked: 2026-12-25\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baafca6e4c31ca16@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20280814
+DTEND;VALUE=DATE:20280815
+SUMMARY:Vietnam: 45-day tourist visa waiver for 12 European countries ends
+DESCRIPTION:The tourism-only 45-day visa exemption for 12 European countrie
+ s\, including the Netherlands\, Poland and Switzerland\, runs to 14 August
+  2028.\n\nOfficial source: https://vietnam.travel/things-to-do/new-visa-ex
+ emption-policies-effective-15-august-2025/\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

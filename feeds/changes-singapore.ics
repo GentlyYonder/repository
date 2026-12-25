@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b09a46bccc275d41@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Singapore: Adult card fares for buses and trains rise 12 cents up t
@@ -24,8 +24,72 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3c84b48a5e61a620@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Singapore: New green fuel levy on flights departing Singapore
+DESCRIPTION:Flights departing Singapore from 1 January 2027 carry a Sustain
+ able Aviation Fuel levy on origin-destination passengers\, for tickets sol
+ d from 1 October 2026\, shown as a separate fare line.\n\nOfficial source:
+  https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-
+ start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-fro
+ m-1-october-2026-for-flights-departing-from-1-january-2027/\nLast checked:
+  2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c33d4e4f33fa57@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Singapore: Driving in: daily permit S$50 for cars\, S$7 for motorcy
+ cles
+DESCRIPTION:From 1 January 2027 the daily Vehicle Entry Permit fee for fore
+ ign-registered cars rises from S$35 to S$50 and for motorcycles from S$4 t
+ o S$7\, and the 10 free days a year and free weekday hours end.\n\nOfficia
+ l source: https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-re
+ leases/updates-foreign-registered-vehicles-entering-singapore.html\nLast c
+ hecked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:952ffcb8802a8f92@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Singapore: Foreign vehicles without OBU pay a flat daily road charg
+ e
+DESCRIPTION:From 1 January 2027 foreign-registered vehicles without the new
+  on-board unit pay a flat road-pricing fee on each ERP operating day they 
+ drive: S$3 for motorcycles\, S$10 for other vehicles.\n\nOfficial source: 
+ https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/upd
+ ates-foreign-registered-vehicles-entering-singapore.html\nLast checked: 20
+ 26-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a05e1ea916f541d@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Singapore: Johor Bahru-Singapore rail link targeted to open in Febr
+ uary 2027
+DESCRIPTION:The rail link between Johor Bahru and Singapore is targeted to 
+ start passenger service in February 2027\, subject to safety certification
+ . Immigration is cleared once\, at the departure station. No exact day or 
+ fare is published.\n\nOfficial source: https://www.lta.gov.sg/content/ltag
+ ov/en/upcoming_projects/rail_expansion/JB-Singapore_RTS_link.html\nLast ch
+ ecked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c0131db35a84f253@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Singapore: Changi departure fee starts rising S$3 a year from 1 Apr
@@ -37,6 +101,35 @@ DESCRIPTION:Changi Airport's Passenger Service and Security Fee for departi
  as.gov.sg/resources/media-and-publication/newsroom/changi-airport-to-inves
  t-s3-billion-over-next-six-years-to-strengthen-singapores/\nLast checked: 
  2026-12-23\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:930403fffad56de6@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Singapore: Aviation Levy rises from S$8 to S$10
+DESCRIPTION:The Aviation Levy for passengers starting their journey in Sing
+ apore rises from S$8 to S$10 on 1 April 2027.\n\nOfficial source: https://
+ www.caas.gov.sg/resources/media-and-publication/newsroom/changi-airport-to
+ -invest-s3-billion-over-next-six-years-to-strengthen-singapores/\nLast che
+ cked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a062d06c124957be@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Singapore: Changi transit passenger fee rises another S$3
+DESCRIPTION:The Passenger Service and Security Fee for passengers transferr
+ ing at Changi\, previously S$6\, rises S$3 a year for three years from 1 A
+ pril 2025\; the third rise falls on 1 April 2027.\n\nOfficial source: http
+ s://www.caas.gov.sg/resources/media-and-publication/newsroom/changi-airpor
+ t-to-invest-s3-billion-over-next-six-years-to-strengthen-singapores/\nLast
+  checked: 2026-12-25\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

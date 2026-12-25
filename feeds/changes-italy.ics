@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:55b452a2ee6ca068@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20250701
 DTEND;VALUE=DATE:20250702
 SUMMARY:Palermo: Palermo's hotel tax is EUR 4.50 per person per night in a 
@@ -24,25 +24,8 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6e6cd997385ab990@gentlyyonder.com
-DTSTAMP:20261225T035809Z
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260102
-SUMMARY:Milan: Milan's nightly city tax is EUR 10 per person in 4-5 star ho
- tels in 2026\; the city says the rates are valid only for 2026.
-DESCRIPTION:Milan city tax from 1 Jan 2026\, per person per night: 4-5 star
-  EUR 10\, 3-star 7.40\, 2-star 5\, 1-star 4\, holiday homes/short lets/B&B
-  9.50\, case per ferie 7\, hostels and camping 3\; rates valid only for 20
- 26\; no 2027 rates found.\n\nOfficial source: https://www2.comune.milano.i
- t/-/turismo.-approvate-tariffe-imposta-di-soggiorno-in-vigore-dal-1-gennai
- o-2026\nLast checked: 2026-12-08\nConfirm with the source before you trave
- l.
-URL:https://gentlyyonder.com/travel-changes.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:50ea1e114f317abd@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Sorrento: Sorrento's tourist tax stays at €2\, €4 and €5 per 
@@ -59,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dadeedd1696b5bc5@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Ortisei: Ortisei's tourist tax is 5.00\, 4.50 or 4.00 euro per nigh
@@ -73,26 +56,8 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ad14302d80875679@gentlyyonder.com
-DTSTAMP:20261225T035809Z
-DTSTART;VALUE=DATE:20260401
-DTEND;VALUE=DATE:20260402
-SUMMARY:Milan: Tourist tax up to €12 a night at five-star hotels
-DESCRIPTION:Milan's imposta di soggiorno is charged per person per night by
-  category from 1 April 2026: €12 at five-star hotels\, €10 at four-sta
- r hotels and four-star tourist residences\, €7 at three-star hotels and 
- residences\, €4 at two-star\, €3 at one-star hotels\, €7 at holiday 
- houses (case per ferie)\, €3 at youth hostels and campsites\, and €9.5
- 0 at B&Bs\, guest rooms\, holiday homes and short-term lets.\n\nOfficial s
- ource: https://www.comune.milano.it/documents/20118/1016509/Tariffe%2B2026
- %2Bdecorrenza%2B1%C2%B0aprile%2B2026.pdf/d101078f-26b0-4446-d16b-787845b76
- bca\nLast checked: 2026-12-14\nConfirm with the source before you travel.
-URL:https://gentlyyonder.com/travel-changes.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:7371db70198becd2@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Turin: Turin's city tax rates in force from 1 April 2026: €3.00 t
@@ -108,8 +73,35 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f2fd1d13e1ba93ce@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Rome: Pantheon ticket up from EUR 5 to EUR 7\; Rome residents free
+DESCRIPTION:The Pantheon ticket rose from 5 to 7 euros from 1 July 2026\; R
+ ome residents still enter free.\n\nOfficial source: https://cultura.gov.it
+ /comunicato/28917\nLast checked: 2026-12-25\nConfirm with the source befor
+ e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbfced072ad37c4f@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Rome: Castel Sant'Angelo full ticket is EUR 18\, reduced EUR 2
+DESCRIPTION:From 1 July 2026 the Castel Sant'Angelo ticket is 18 euros full
+  price and 2 euros reduced\, apart from legal free entry.\n\nOfficial sour
+ ce: https://direzionemuseiroma.cultura.gov.it/wp-content/uploads/2026/07/D
+ ecretoAumBigliettoCastello-signed.pdf\nLast checked: 2026-12-25\nConfirm w
+ ith the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:90c3523e4ac917ea@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Campania: Campania raised regional single and hourly ticket fares f
@@ -124,7 +116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc5c3bb0c0921584@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Ostuni: Ostuni's 2027 tariff applies from 1 January 2027\, with a 5
@@ -139,8 +131,80 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b2910e1e0ca9126a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Pompeii: Pompeii single ticket EUR 26\, valid 30 days across the pa
+ rk's sites
+DESCRIPTION:From 1 January 2027 Pompeii moves to a single ticket of 26 euro
+ s (2 euros reduced)\, valid 30 days with one entry to each listed site.\n\
+ nOfficial source: https://pompeiisites.org/en/visiting-info/timetables-and
+ -tickets/\nLast checked: 2026-12-25\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d4b4fa93393a4c1@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Milan: Last Supper full ticket rises from EUR 15 to EUR 25
+DESCRIPTION:The full ticket for Leonardo's Last Supper rises from 15 to 25 
+ euros on 1 January 2027\; booking stays mandatory.\n\nOfficial source: htt
+ ps://cenacolovinciano.org/en/info/\nLast checked: 2026-12-25\nConfirm with
+  the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:729a8392c63e0951@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Florence: Uffizi full ticket EUR 26 on the day\, EUR 30 in advance
+DESCRIPTION:For Uffizi visits from 1 January 2027 the full ticket is 26 eur
+ os bought on the day and 30 euros bought in advance.\n\nOfficial source: h
+ ttps://www.uffizi.it/en/notices/start-of-sales-for-2027-and-price-updates\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae19bd2b0f630add@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Caserta: Royal Palace of Caserta full ticket becomes EUR 25
+DESCRIPTION:From 1 January 2027 the full ticket for the Royal Palace of Cas
+ erta with its park and English garden costs 25 euros.\n\nOfficial source: 
+ https://reggiadicaserta.cultura.gov.it/biglietti/\nLast checked: 2026-12-2
+ 5\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66bcf6c5112de4ad@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Milan: Milan's hotel tax halves: €5 a night at four- and five-sta
+ r hotels\, down from €10 and €12
+DESCRIPTION:From 1 January 2027 Milan's tourist tax per person per night is
+  €5 at four- and five-star hotels\, €4.80 at three-star\, €3.80 at t
+ wo-star\, €3 at one-star\, €4.80 for B&Bs and short-term lets\, €3.8
+ 0 at holiday houses and €2.80 at hostels and campsites (resolution 1481 
+ of 12 November 2026). To 31 December 2026 a four-star was €10 and a five
+ -star €12.\n\nOfficial source: https://www.comune.milano.it/en/argomenti
+ /tributi/imposta-di-soggiorno-informazioni\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:23c64a2c4f871062@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: Day-tripper access fee on 72 days from 26 March to 15 Augus
@@ -156,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:55094e726cb4ee0c@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: Venice day-visitor access fee returns on 72 days from 26 Ma
@@ -177,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be786b58df3a38b2@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Venice: The City of Venice's council approved 72 access-fee days fr
@@ -194,7 +258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eca975e533cb79a8@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Venice: La Biennale's Early Bird Architecture Biennale ticket rate 
@@ -211,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:667c38503f886f5a@gentlyyonder.com
-DTSTAMP:20261225T035809Z
+DTSTAMP:20261225T084115Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Venice: The 84th Venice International Film Festival runs on the Lid
@@ -221,6 +285,81 @@ DESCRIPTION:La Biennale's Cinema 2027 pages give the 84th Venice Internatio
  's visitor site gives Wednesday 1 to Saturday 11 September 2027.\n\nOffici
  al source: https://www.labiennale.org/en/cinema/2027/information\nLast che
  cked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20261225T084115Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
