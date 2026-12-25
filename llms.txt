@@ -27,6 +27,7 @@ Key facts for citation:
 - [How fast we record rule changes](https://gentlyyonder.com/rule-change-speed.html): each rule change, the date its official source gives and the day it entered our ledger
 - [Open data API](https://gentlyyonder.com/api/v1/index.json): JSON endpoints, one per country or city (every fact with source and checked date), plus changes.json and ticket-prices.json; CC BY 4.0
 - [Ticket price index](https://gentlyyonder.com/tools/ticket-prices.html): about 300 dated ticket and tour prices for 47 attractions, seller by seller (GetYourGuide, Viator, Tiqets, KKday, Klook), each with the visit date and the day read; CSV https://gentlyyonder.com/data/ticket-prices.csv, JSON https://gentlyyonder.com/data/ticket-prices.json; CC BY 4.0
+- [Gently Yonder eSIM Price Index](https://gentlyyonder.com/tools/esim-prices.html): dated US-dollar prices for 35 destinations at Airalo, Saily, Ubigi, Nomad eSIM and Simbye, for a week, two weeks and a month; CSV and JSON, CC BY 4.0
 - [eSIM Finder](https://gentlyyonder.com/tools/esim-finder.html): data-size and provider recommendation
 - [Insurance Finder](https://gentlyyonder.com/tools/insurance-finder.html): coverage-type guidance
 - [Checklist Generator](https://gentlyyonder.com/checklist-generator.html): full trip checklist
