@@ -9,8 +9,97 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Czec
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ae5711936b48aace@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Czechia: Over-21s may carry up to 25 g of cannabis\; sale stays ill
+ egal
+DESCRIPTION:Since 1 January 2026 people over 21 in Czechia may hold up to 2
+ 5 g of cannabis outside their home\, 100 g at home\, and grow up to three 
+ plants for their own use. Sale remains illegal.\n\nOfficial source: https:
+ //mzd.gov.cz/wp-content/uploads/2026/12/Zprava-o-nelegalnich-drogach-v-CR-
+ 2026_web261215.pdf\nLast checked: 2026-12-25\nConfirm with the source befo
+ re you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3ae98bf28f6fcc@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Czechia: EU Entry/Exit System: biometrics for non-EU short-stay vis
+ itors at the border
+DESCRIPTION:Since 10 April 2026 the EU Entry/Exit System has been fully ope
+ rational across the Schengen area\, including Czechia: non-EU nationals on
+  short stays provide biometric data at the external border.\n\nOfficial so
+ urce: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96b3fb729bd60f7b@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Prague: Petřín funicular back\, single ride CZK 100\, was CZK 60
+DESCRIPTION:Prague's Petřín funicular reopened on 22 September 2026 with 
+ a single fare of CZK 100 (CZK 90 in the PID Lítačka app)\, up from CZK 6
+ 0 before the rebuild.\n\nOfficial source: https://pid.cz/lanovka-na-petrin
+ -s-novymi-kabinami-obnovuje-provoz-v-utery-22-zari/\nLast checked: 2026-12
+ -25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8afb6ff007fbee3@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: VAT on soft drinks in restaurants cut from 21% to 12%
+DESCRIPTION:From 1 January 2027 VAT on non-alcoholic drinks served in Czech
+  restaurants and cafes falls from 21% to 12%\, the same rate as food.\n\nO
+ fficial source: https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/202
+ 6/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238\nLast checked: 
+ 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:706fee5fad35c928@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: Electronic sales records return for in-person payments
+DESCRIPTION:From 1 January 2027 Czechia starts EET 2.0\, a new electronic r
+ ecord of sales covering payments made in person or at a business premises.
+ \n\nOfficial source: https://mf.gov.cz/cs/ministerstvo/media/tiskove-zprav
+ y/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238\nLast chec
+ ked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6168658154c61ee4@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: One-day motorway vignette now lasts 24 hours\; prices unch
+ anged
+DESCRIPTION:From 1 January 2027 the Czech one-day motorway vignette is repl
+ aced by one valid for 24 hours\, and vignette prices stay at 2026 levels w
+ ith automatic yearly indexation ended.\n\nOfficial source: https://md.gov.
+ cz/Media/Media-a-tiskove-zpravy/Velky-prehled-novinek-v-doprave-v-roce-202
+ 7?lang=cs-CZ\nLast checked: 2026-12-25\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -25,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -39,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -55,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -70,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

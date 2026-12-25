@@ -40,7 +40,7 @@
   }
   // sockets a standard universal adapter's pins go into (its EU pins are Type C size)
   var UNIVERSAL = ['A', 'B', 'C', 'E', 'F', 'G', 'I', 'J', 'K', 'L', 'N'];
-  var AMAZON = 'https://www.amazon.com/s?tag=packlightpick-20&k=';
+  var AMAZON = 'https://www.amazon.com/s?tag=gentlyyonder-20&k=';
 
   function before(b, need) {
     var h = '<div class="gp-before"><p class="gp-before-h">Before you go to ' + esc(the(b.name)) + '</p><ul>';

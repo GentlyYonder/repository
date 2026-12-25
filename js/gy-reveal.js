@@ -1753,3 +1753,24 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     if (!still) setInterval(function () { if (seen && !held && !document.hidden && Date.now() > until) move(1); }, 6000);
   });
 })();
+
+/* TourRadar's price list (ops/add_tourradar_widget.py): its script loads only when the reader comes near the box, and a
+   click inside it (shadow DOM) is counted like any other partner click. */
+(function () {
+  var box = document.querySelector('.gy-trw x-tr-tours');
+  if (!box) return;
+  function load() {
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://assets.api.b2b.tourradar.com/widgets/loader.js';
+    document.head.appendChild(s);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '600px' });
+    io.observe(box);
+  } else load();
+  box.addEventListener('click', function (e) {
+    var a = (e.composedPath ? e.composedPath() : []).filter(function (n) { return n.tagName === 'A' && /tourradar\.com/.test(n.href || ''); })[0];
+    if (a && window.gtag) gtag('event', 'affiliate_click', { partner: 'tourradar.com', page: location.pathname, placement: 'widget' });
+  });
+})();

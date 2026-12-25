@@ -9,8 +9,93 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Denm
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:508a877674a623f4@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Denmark: Flight tax: DKK 30 Europe\, 270 medium-haul\, 340 long-hau
+ l
+DESCRIPTION:For departures from Denmark in 2027 the air passenger tax is DK
+ K 30 within Europe\, DKK 270 medium-haul and DKK 340 long-haul (2026: 30\,
+  260 and 320).\n\nOfficial source: https://info.skat.dk/data.aspx?oid=2397
+ 862\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b44fd216814af658@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Denmark: Great Belt Bridge car toll DKK 209 / 240
+DESCRIPTION:In 2027 a standard passenger car (3-6 m) crossing the Great Bel
+ t Bridge pays DKK 209 with a Bizz or number-plate payment and DKK 240 by c
+ ard or cash (2026: 205 and 235).\n\nOfficial source: https://storebaelt.dk
+ /nyheder-presse/nyheder/prisaendringer-pa-storebaelt-2027/\nLast checked: 
+ 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b154f86f17c12a63@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Copenhagen: Copenhagen fares adjust 17 January\; City Pass unchange
+ d
+DESCRIPTION:East Denmark's public transport fares change on 17 January 2027
+ \, up 0.7 percent on average\; City Pass prices stay at 2026 level.\n\nOff
+ icial source: https://via.ritzau.dk/pressemeddelelse/15287254/enkelte-bill
+ etpriser-justeres-fra-januar?publisherId=13560535\nLast checked: 2026-12-2
+ 5\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fea3b4e815472f13@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Copenhagen: New Natural History Museum opens\; adult ticket DKK 180
+DESCRIPTION:The Natural History Museum of Denmark's new museum in Copenhage
+ n opens on 6 March 2027\, with adult tickets at DKK 180.\n\nOfficial sourc
+ e: https://via.ritzau.dk/pressemeddelelse/15306418/dit-nye-museum-abner-sn
+ art-kob-billet-allerede-nu?publisherId=13560986\nLast checked: 2026-12-25\
+ nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd1132ac31c199f@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Denmark: Border checks on the German frontier run until 11 May 2027
+DESCRIPTION:Denmark has extended its temporary border control at the German
+  border until 11 May 2027.\n\nOfficial source: https://www.justitsminister
+ iet.dk/pressemeddelelse/den-midlertidige-graensekontrol-mod-tyskland-forla
+ enges-i-seks-maaneder/\nLast checked: 2026-12-25\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:896641bc019a6c6a@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Denmark: Flight tax rises to DKK 40 Europe\, 280 medium\, 350 long-
+ haul
+DESCRIPTION:For departures from Denmark in 2028 the air passenger tax is DK
+ K 40 within Europe\, DKK 280 medium-haul and DKK 350 long-haul.\n\nOfficia
+ l source: https://info.skat.dk/data.aspx?oid=2397862\nLast checked: 2026-1
+ 2-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -25,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -39,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -55,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -70,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

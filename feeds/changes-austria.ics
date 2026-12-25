@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7b4f4f141a985f0d@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260202
 SUMMARY:Kitzbühel: Kitzbühel Tourismus Ortstaxe EUR 5.00 per person per n
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829fb6753cacfdb2@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Bregenz: Bregenz's guest tax is €5 per person per night from 1 Ma
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c88b7385a61b2eb5@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Vienna: Ortstaxe rises to 5% of the stay price
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5f6bbb471afe67a2@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:St. Anton am Arlberg: Winter 2026/27 tourist tax of EUR 5.00 listed
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9259680cb07ce06a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Styria: Styria's accommodation tax is €2.80 per person per night 
@@ -85,8 +85,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:50119add0da0c9b2@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Austria: ÖBB Standard tickets and Vorteilscards up 3.5% on average
+DESCRIPTION:ÖBB Standard tickets and Vorteilscard discount cards became an
+  average 3.5% dearer on 13 December 2026\; Sparschiene saver fares are unc
+ hanged.\n\nOfficial source: https://presse-oebb.at/news-oebb-tarifanpassun
+ g-ab-dezember-um-durchschnittlich-35-fuer-standard-tickets-und-oebb-vortei
+ lscards?id=244668&menueid=27022&l=deutsch\nLast checked: 2026-12-25\nConfi
+ rm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:28a16ae869204c3c@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Salzburg: The city's general overnight tax rises from EUR 3.00 to E
@@ -100,8 +115,67 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:123d7762b2316149@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Austria: Annual car motorway vignette rises to EUR 108.90
+DESCRIPTION:The annual car motorway vignette for 2027 costs EUR 108.90 from
+  1 January 2027\; bought before then it costs EUR 106.80.\n\nOfficial sour
+ ce: https://infothek.bmimi.gv.at/preisbremse-klimaticket-vignette-bundesge
+ buehren-2027/\nLast checked: 2026-12-25\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52afbae430748a46@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Austria: Nationwide KlimaTicket (EUR 1\,400 now) rises by 2%
+DESCRIPTION:The nationwide KlimaTicket Ö rises by 2% from 1 January 2027 f
+ or tickets starting on or after that date\; before then the standard price
+  is EUR 1\,400.\n\nOfficial source: https://www.klimaticket.at/en/home/\nL
+ ast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fe3eb90998abdaa@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Austria: Motorway vignette is digital only\; 2026 stickers run out 
+ after 31 January 2027
+DESCRIPTION:From the 2027 vignette year Austria's motorway vignette is sold
+  only as a digital vignette\, not as a windscreen sticker. The 2026 annual
+  vignette stays valid until 31 January 2027.\n\nOfficial source: https://w
+ ww.oesterreich.gv.at/de/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignett
+ e-fuer-Fahrzeuge-bis-3%2C5-t\nLast checked: 2026-12-25\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc3cd31b20da9954@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Salzburg: Salzburg-Rosenheim rail line via Germany closed until 9 J
+ uly 2027
+DESCRIPTION:The Freilassing to Rosenheim railway (the German corner route b
+ etween Salzburg and Tyrol or Munich) is closed from 8 February to 9 July 2
+ 027\; the full closure starts on the evening of 7 February.\n\nOfficial so
+ urce: https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-de
+ utsche-bahn/bauarbeiten-deutsche-bahn-2027\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:db6231cfd72b6004@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Salzburg: The mobility levy on overnight stays rises from EUR 0.50 
@@ -115,7 +189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ac0c86a946a0923@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Salzburg: Salzburg's mobility levy rises from EUR 0.50 to EUR 1.10 
@@ -132,7 +206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d23f4d2aea25be36@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Styria: Styria announced an accommodation tax of €4.90 per person
@@ -148,7 +222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:365977499e9a07e3@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Vienna: Ortstaxe rises from 5% to 8% of the stay price
@@ -161,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -176,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -190,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -206,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -221,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

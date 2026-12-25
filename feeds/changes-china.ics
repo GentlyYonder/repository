@@ -9,8 +9,53 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Chin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:369374a125e2404f@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:China: Faster departure tax refunds: spot checks under 10\,000 yuan
+ \, no paper forms
+DESCRIPTION:From 1 July 2026 departure tax refund claims for goods under 10
+ \,000 yuan get random spot checks\, not inspection of every item\, and no 
+ paper forms or invoices need to be handed in.\n\nOfficial source: https://
+ fgk.chinatax.gov.cn/eng/c101269/c5250095/content.html\nLast checked: 2026-
+ 12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25153304da08c4c4@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:China: Revised aviation law tightens drone certification and bans a
+ irport lasers
+DESCRIPTION:China's revised Civil Aviation Law\, in force from 1 July 2026\
+ , bans laser devices that could affect airport visual aids and requires ai
+ rworthiness certification for civil drones unless exempted.\n\nOfficial so
+ urce: https://english.www.gov.cn/news/202512/27/content_WS694f87e0c6d00ca5
+ f9a084c6.html\nLast checked: 2026-12-25\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed34ebdb220f7be8@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:China: New exit-entry rules: false visa materials can bar entry
+DESCRIPTION:A State Council regulation in force from 15 September 2026 lets
+  China refuse entry to foreigners who submit false materials or have certa
+ in immigration penalties.\n\nOfficial source: https://english.shanghai.gov
+ .cn/en-Policies/20260804/9c78137f79584e058206dc5eb2e09452.html\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d8f354f46d9a8a1f@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:China: Visa-free entry for 49 countries' passport holders extended 
@@ -29,8 +74,51 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8851e01e0e06f8a1@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:China: Reduced visa fees extended to 31 December 2027 (UK nationals
+  £64)
+DESCRIPTION:China's reduced visa fees are extended to 31 December 2027\; th
+ e Chinese Embassy in the UK charges UK nationals £64 for a visa (5 and 10
+  year multiple-entry visas cost more).\n\nOfficial source: https://gb.chin
+ a-embassy.gov.cn/eng/visa/notice/202612/t20261212_12078513.htm\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:778bbaba78c560f6@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:China: No fingerprints for short-stay visa applicants until end-202
+ 7 (UK)
+DESCRIPTION:The Chinese Embassy in the UK waives fingerprints and on-site p
+ hotos for short-term visas (stays up to 180 days) until 31 December 2027\;
+  some residence-permit visa types are excluded.\n\nOfficial source: https:
+ //gb.china-embassy.gov.cn/eng/visa/notice/202612/t20261212_12078511.htm\nL
+ ast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdf8677f5dc95169@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:China: Visa-free entry for Russians extended to 31 December 2027
+DESCRIPTION:China's visa-free entry for Russian citizens is extended to 31 
+ December 2027.\n\nOfficial source: https://english.www.gov.cn/news/202605/
+ 20/content_WS6a0d70aac6d00ca5f9a0b1fe.html\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e182e6e24cf92fec@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
 SUMMARY:China: UK citizens can enter China visa free for up to 30 days unti

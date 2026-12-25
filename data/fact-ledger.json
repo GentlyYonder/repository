@@ -3,7 +3,7 @@
  "version": "2026-12-25",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 38801,
+ "count": 38903,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -16843,6 +16843,106 @@
    ]
   },
   {
+   "id": "at.vignette.digital-only-2027",
+   "place": "Austria",
+   "topic": "transport",
+   "claim": "From the 2027 vignette year Austria's motorway vignette is sold only as a digital vignette, not as a windscreen sticker. The 2026 annual vignette stays valid until 31 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3%2C5-t",
+     "title": "Vignette for vehicles up to 3.5 t (oesterreich.gv.at)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.vignette.price-2027",
+   "place": "Austria",
+   "topic": "price",
+   "claim": "The annual car motorway vignette for 2027 costs EUR 108.90 from 1 January 2027; bought before then it costs EUR 106.80.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://infothek.bmimi.gv.at/preisbremse-klimaticket-vignette-bundesgebuehren-2027/",
+     "title": "Klimaticket and vignette rise only 2% in 2027 (BMIMI)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.klimaticket.price-2027",
+   "place": "Austria",
+   "topic": "fare",
+   "claim": "The nationwide KlimaTicket Ö rises by 2% from 1 January 2027 for tickets starting on or after that date; before then the standard price is EUR 1,400.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.klimaticket.at/en/home/",
+     "title": "KlimaTicket Ö (official site)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1266",
+     "title": "Parliamentary Correspondence 1266 of 17 December 2026 (Austrian Parliament)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.oebb.fare-rise-2026-12",
+   "place": "Austria",
+   "topic": "fare",
+   "claim": "ÖBB Standard tickets and Vorteilscard discount cards became an average 3.5% dearer on 13 December 2026; Sparschiene saver fares are unchanged.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://presse-oebb.at/news-oebb-tarifanpassung-ab-dezember-um-durchschnittlich-35-fuer-standard-tickets-und-oebb-vorteilscards?id=244668&menueid=27022&l=deutsch",
+     "title": "ÖBB fare adjustment from December (ÖBB press)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "at.rail.freilassing-rosenheim-closure-2027",
+   "place": "Austria",
+   "topic": "transport",
+   "claim": "The Freilassing to Rosenheim railway (the German corner route between Salzburg and Tyrol or Munich) is closed from 8 February to 9 July 2027; the full closure starts on the evening of 7 February.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-deutsche-bahn/bauarbeiten-deutsche-bahn-2027",
+     "title": "Deutsche Bahn works 2027 (ÖBB)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-muenchen-de/aktuell/presseinformationen/Korridorsanierung-Rosenheim-Salzburg-Fahrgaeste-bleiben-dank-eines-umfassenden-Verkehrskonzepts-mobil-14067012",
+     "title": "Rosenheim-Salzburg corridor rebuild (Deutsche Bahn)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "az.baku.f1-2027-dates",
    "place": "Azerbaijan",
    "topic": "place",
@@ -21842,6 +21942,114 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-binche-carnival.html"
    ]
+  },
+  {
+   "id": "be.roads.vignette-2027",
+   "place": "Belgium",
+   "topic": "transport",
+   "claim": "A digital road vignette is planned from 1 May 2027 for vehicles up to 3.5 tonnes, foreign ones included; the Flemish draft decree sets a day vignette at 9% of the annual EUR 90-125. Parliamentary adoption is still needed.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://themis.vlaanderen.be/files/98619b00-b274-11f1-b456-4f9ac1419b79/download",
+     "title": "Ontwerp van decreet tot invoering van het wegenvignet (Government of Flanders)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.rail.sncb-fares-2027",
+   "place": "Belgium",
+   "topic": "fare",
+   "claim": "SNCB ticket prices are indexed by 4.06% from 1 February 2027 and season tickets by 4.70%; the Train+ maximum fare for adults in 2nd class goes from EUR 14 to EUR 15.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://press.sncb.be/adaptation-des-tarifs-au-1er-fevrier-2027",
+     "title": "Adaptation des tarifs au 1er février 2027 (SNCB)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.brussels.royal-museums-rates-2027",
+   "place": "Belgium",
+   "topic": "price",
+   "claim": "From 4 January 2027 the Royal Museums of Fine Arts of Belgium apply new rates: adults EUR 13 for the Old Masters or Magritte museum and EUR 20 for both.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://musee-magritte-museum.be/en/your-visit/practical-info-rmfab/admission",
+     "title": "Admission (Royal Museums of Fine Arts of Belgium)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.brussels.atomium-closure-2027",
+   "place": "Belgium",
+   "topic": "place",
+   "claim": "The Atomium is closed for annual maintenance from 18 January to 5 February 2027 inclusive.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://atomium.be/atomium-tour_and_rules",
+     "title": "Tour and rules (Atomium)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.bruges.groeningemuseum-closure-2027",
+   "place": "Belgium",
+   "topic": "place",
+   "claim": "Bruges's Groeningemuseum closes on 11 January 2027 for a renovation of four years, until 2031; the core of its collection moves to BRUSK.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.museabrugge.be/en/visit/locations/groeningemuseum",
+     "title": "Groeningemuseum (Musea Brugge)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "be.bruges.lodging-tax-2028",
+   "place": "Belgium",
+   "topic": "tax",
+   "claim": "Bruges's tax on room-based lodging, hotels included, is EUR 3.75 per person aged 18+ per night in 2026-2027 and EUR 5 for 2028-2031.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.brugge.be/sites/default/files/2025-12/Belastingreglement%20op%20het%20verstrekken%20van%20logies%20GR%2026%20november%202025.pdf",
+     "title": "Belastingreglement op het verstrekken van logies (Stad Brugge)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "bm.hotel-occupancy-tax",
@@ -45860,6 +46068,114 @@
    ]
   },
   {
+   "id": "cn.entry.visa-fee-reduction-2027",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's reduced visa fees are extended to 31 December 2027; the Chinese Embassy in the UK charges UK nationals £64 for a visa (5 and 10 year multiple-entry visas cost more).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://gb.china-embassy.gov.cn/eng/visa/notice/202612/t20261212_12078513.htm",
+     "title": "Notice on the Extension of Visa-Fee Reduction (Chinese Embassy in the UK)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.entry.visa-fingerprint-waiver-2027",
+   "place": "China",
+   "topic": "entry",
+   "claim": "The Chinese Embassy in the UK waives fingerprints and on-site photos for short-term visas (stays up to 180 days) until 31 December 2027; some residence-permit visa types are excluded.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://gb.china-embassy.gov.cn/eng/visa/notice/202612/t20261212_12078511.htm",
+     "title": "Notice on the Extension of the Exemption from Fingerprint Collection (Chinese Embassy in the UK)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.entry.russia-visa-free-2027",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's visa-free entry for Russian citizens is extended to 31 December 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.www.gov.cn/news/202605/20/content_WS6a0d70aac6d00ca5f9a0b1fe.html",
+     "title": "China to extend visa-free policy for Russian citizens (State Council, gov.cn)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.entry.exit-entry-regulation-2026",
+   "place": "China",
+   "topic": "entry",
+   "claim": "A State Council regulation in force from 15 September 2026 lets China refuse entry to foreigners who submit false materials or have certain immigration penalties.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.shanghai.gov.cn/en-Policies/20260804/9c78137f79584e058206dc5eb2e09452.html",
+     "title": "China issues new regulation on exit-entry administration (Shanghai Municipal Government)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.tax.departure-refund-2026",
+   "place": "China",
+   "topic": "tax",
+   "claim": "From 1 July 2026 departure tax refund claims for goods under 10,000 yuan get random spot checks, not inspection of every item, and no paper forms or invoices need to be handed in.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://fgk.chinatax.gov.cn/eng/c101269/c5250095/content.html",
+     "title": "New Departure Tax Refund Policy (State Taxation Administration)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.transport.civil-aviation-law-2026",
+   "place": "China",
+   "topic": "transport",
+   "claim": "China's revised Civil Aviation Law, in force from 1 July 2026, bans laser devices that could affect airport visual aids and requires airworthiness certification for civil drones unless exempted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://english.www.gov.cn/news/202512/27/content_WS694f87e0c6d00ca5f9a084c6.html",
+     "title": "China adopts revised Civil Aviation Law (State Council, gov.cn)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "co.nomad.income",
    "place": "Colombia",
    "topic": "visa-long",
@@ -54406,6 +54722,106 @@
    "pages": []
   },
   {
+   "id": "hr.entry.ees-2026",
+   "place": "Croatia",
+   "topic": "entry",
+   "claim": "Since 10 April 2026 the EU Entry/Exit System has been fully operational across the Schengen area, including Croatia: non-EU nationals on short stays provide biometric data at the external border.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en",
+     "title": "Smart Borders (European Commission)",
+     "kind": "official"
+    },
+    {
+     "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+     "title": "Main differences between the EES and ETIAS (European Commission)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.place.alcohol-energy-drinks-law-2026",
+   "place": "Croatia",
+   "topic": "place",
+   "claim": "Croatia's amended Trade Act (NN 59/2026, in force 17 June 2026) bans shop sales of energy drinks to under-18s and lets towns and municipalities ban shop sales of alcohol between 21:00 and 06:00.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_59_729.html",
+     "title": "Zakon o izmjenama i dopunama Zakona o trgovini, NN 59/2026 (Narodne novine)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.transport.free-flow-tolls-2027",
+   "place": "Croatia",
+   "topic": "transport",
+   "claim": "From 1 March 2027 Croatia is due to replace motorway toll booths with barrier-free electronic tolling on the whole network; light vehicles need an on-board unit or their number plate and a payment method registered in the system. The Toll Collection Act is adopted.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2025/156/2346",
+     "title": "Zakon o naplati cestarine, NN 156/2025 (Narodne novine)",
+     "kind": "official"
+    },
+    {
+     "url": "https://vlada.gov.hr/sjednica-vlade-novi-sustav-naplate-cestarine-od-1-ozujka-2027/45374",
+     "title": "Sjednica Vlade: Novi sustav naplate cestarine od 1. ožujka 2027. (Government of Croatia)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.price.krka-2027",
+   "place": "Croatia",
+   "topic": "price",
+   "claim": "Krka National Park's 2027 price list sets adult entry to all land sites at EUR 40 from June to September (EUR 30 after 15:00), EUR 20 in April, May and October, and EUR 7 from January to March and November to December.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://npkrka.hr/wp-content/uploads/cjenik-2027-eng.pdf",
+     "title": "Price list 2027 (Krka National Park)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "hr.price.mljet-2027",
+   "place": "Croatia",
+   "topic": "price",
+   "claim": "Mljet National Park's 2027 price list sets adult entry at EUR 30 from 1 June to 30 September and EUR 20 in the rest of the year, the same adult rates as its 2026 list.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://np-mljet.hr/wp-content/uploads/2026/11/Cjenik-ulaznica-za-posjetitelje-2027-eng.pdf",
+     "title": "Price list for visitors 2027 (Mljet National Park)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cu.entry.insurance-proof",
    "place": "Cuba",
    "topic": "entry",
@@ -56868,6 +57284,124 @@
    ]
   },
   {
+   "id": "cz.entry.ees-2026",
+   "place": "Czechia",
+   "topic": "entry",
+   "claim": "Since 10 April 2026 the EU Entry/Exit System has been fully operational across the Schengen area, including Czechia: non-EU nationals on short stays provide biometric data at the external border.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en",
+     "title": "Smart Borders (European Commission)",
+     "kind": "official"
+    },
+    {
+     "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+     "title": "Main differences between the EES and ETIAS (European Commission)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.place.cannabis-2026",
+   "place": "Czechia",
+   "topic": "place",
+   "claim": "Since 1 January 2026 people over 21 in Czechia may hold up to 25 g of cannabis outside their home, 100 g at home, and grow up to three plants for their own use. Sale remains illegal.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mzd.gov.cz/wp-content/uploads/2026/12/Zprava-o-nelegalnich-drogach-v-CR-2026_web261215.pdf",
+     "title": "Zpráva o nelegálních drogách v ČR 2026 (Ministry of Health and Government Office)",
+     "kind": "official"
+    },
+    {
+     "url": "https://vlada.gov.cz/assets/ppov/zavislosti/media/Priloha-01-k-TZ-2026-01-23_Souhrn-Zpravy-o-nelegalnich-drogach_fin.pdf",
+     "title": "Zpráva o nelegálních drogách 2025, souhrn (Government of the Czech Republic)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.fare.petrin-funicular-2026",
+   "place": "Czechia",
+   "topic": "fare",
+   "claim": "Prague's Petřín funicular reopened on 22 September 2026 with a single fare of CZK 100 (CZK 90 in the PID Lítačka app), up from CZK 60 before the rebuild.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://pid.cz/lanovka-na-petrin-s-novymi-kabinami-obnovuje-provoz-v-utery-22-zari/",
+     "title": "Lanovka na Petřín s novými kabinami obnovuje provoz (Prague Integrated Transport)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.tax.vat-soft-drinks-2027",
+   "place": "Czechia",
+   "topic": "tax",
+   "claim": "From 1 January 2027 VAT on non-alcoholic drinks served in Czech restaurants and cafes falls from 21% to 12%, the same rate as food.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238",
+     "title": "PŘEHLEDNĚ: Které změny připravilo Ministerstvo financí pro rok 2027 (Ministry of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.tax.eet-receipts-2027",
+   "place": "Czechia",
+   "topic": "tax",
+   "claim": "From 1 January 2027 Czechia starts EET 2.0, a new electronic record of sales covering payments made in person or at a business premises.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238",
+     "title": "PŘEHLEDNĚ: Které změny připravilo Ministerstvo financí pro rok 2027 (Ministry of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cz.transport.vignette-24h-2027",
+   "place": "Czechia",
+   "topic": "transport",
+   "claim": "From 1 January 2027 the Czech one-day motorway vignette is replaced by one valid for 24 hours, and vignette prices stay at 2026 levels with automatic yearly indexation ended.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Velky-prehled-novinek-v-doprave-v-roce-2027?lang=cs-CZ",
+     "title": "Velký přehled novinek v dopravě v roce 2027 (Ministry of Transport)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "dk.copenhagen.tourist-tax.none",
    "place": "Denmark",
    "topic": "tax",
@@ -58929,6 +59463,114 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-legoland-billund.html"
    ]
+  },
+  {
+   "id": "dk.tax.air-passenger-2027",
+   "place": "Denmark",
+   "topic": "tax",
+   "claim": "For departures from Denmark in 2027 the air passenger tax is DKK 30 within Europe, DKK 270 medium-haul and DKK 340 long-haul (2026: 30, 260 and 320).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2397862",
+     "title": "Air passenger tax rates (Danish Tax Agency, legal guide)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.tax.air-passenger-2028",
+   "place": "Denmark",
+   "topic": "tax",
+   "claim": "For departures from Denmark in 2028 the air passenger tax is DKK 40 within Europe, DKK 280 medium-haul and DKK 350 long-haul.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2397862",
+     "title": "Air passenger tax rates (Danish Tax Agency, legal guide)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.copenhagen.fares-2027",
+   "place": "Denmark",
+   "topic": "fare",
+   "claim": "East Denmark's public transport fares change on 17 January 2027, up 0.7 percent on average; City Pass prices stay at 2026 level.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15287254/enkelte-billetpriser-justeres-fra-januar?publisherId=13560535",
+     "title": "Some ticket prices adjusted from January (DOT: DSB, Movia, Metro, light rail)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.road.storebaelt-toll-2027",
+   "place": "Denmark",
+   "topic": "price",
+   "claim": "In 2027 a standard passenger car (3-6 m) crossing the Great Belt Bridge pays DKK 209 with a Bizz or number-plate payment and DKK 240 by card or cash (2026: 205 and 235).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://storebaelt.dk/nyheder-presse/nyheder/prisaendringer-pa-storebaelt-2027/",
+     "title": "Prices on the Great Belt in 2027 (Sund & Bælt, operator)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.entry.german-border-checks-2027",
+   "place": "Denmark",
+   "topic": "stat",
+   "claim": "Denmark has extended its temporary border control at the German border until 11 May 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.justitsministeriet.dk/pressemeddelelse/den-midlertidige-graensekontrol-mod-tyskland-forlaenges-i-seks-maaneder/",
+     "title": "Temporary border control with Germany extended six months (Danish Ministry of Justice)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "dk.copenhagen.natural-history-museum-2027",
+   "place": "Denmark",
+   "topic": "price",
+   "claim": "The Natural History Museum of Denmark's new museum in Copenhagen opens on 6 March 2027, with adult tickets at DKK 180.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15306418/dit-nye-museum-abner-snart-kob-billet-allerede-nu?publisherId=13560986",
+     "title": "Your new museum opens soon (Natural History Museum of Denmark, University of Copenhagen)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "dm.nomad.income",
@@ -101894,6 +102536,29 @@
    "pages": []
   },
   {
+   "id": "gr.entry.ees-2026",
+   "place": "Greece",
+   "topic": "entry",
+   "claim": "Since 10 April 2026 the EU Entry/Exit System has been fully operational across the Schengen area, including Greece: non-EU nationals on short stays provide biometric data at the external border.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en",
+     "title": "Smart Borders (European Commission)",
+     "kind": "official"
+    },
+    {
+     "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en",
+     "title": "Main differences between the EES and ETIAS (European Commission)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "holafly.australia.7day",
    "place": "Holafly eSIM plans",
    "topic": "price",
@@ -113401,6 +114066,124 @@
    ]
   },
   {
+   "id": "is.roads.kilometre-fee-2026",
+   "place": "Iceland",
+   "topic": "transport",
+   "claim": "Since 1 January 2026 every vehicle pays a per-kilometre fee set by weight; rental companies may instead pay ISK 1,390 per started rental day on short rentals.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://island.is/en/kilometer-fee",
+     "title": "Kilometer fee on vehicles (Iceland Revenue and Customs, Ísland.is)",
+     "kind": "official"
+    },
+    {
+     "url": "https://island.is/en/daily-fee-for-rental-cars",
+     "title": "Register rental cars on a daily fee (Ísland.is)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.entry.foreign-vehicle-driving-fee-2026",
+   "place": "Iceland",
+   "topic": "tax",
+   "claim": "Visitors bringing their own vehicle pay a fixed driving fee on arrival: for cars up to 3.5 tonnes ISK 13,900 for 10 days or less and ISK 20,850 for 11-20 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://island.is/en/kilometer-fee-on-vehicles-temporarily-imported-to-iceland",
+     "title": "Kilometer fee on vehicles temporarily imported to Iceland (Ísland.is)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.tax.lagoon-vat-2027",
+   "place": "Iceland",
+   "topic": "tax",
+   "claim": "The 2027 budget bill moves admission to geothermal lagoons and saunas from the reduced 11% VAT rate to the standard 24%. This is the government's proposal; final adoption was not confirmed from an official page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/",
+     "title": "Fjárlög 2027, kafli 4: tekjur (Government of Iceland)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.tax.accommodation-infrastructure-indexation-2027",
+   "place": "Iceland",
+   "topic": "tax",
+   "claim": "The 2027 budget bill raises fixed-amount duties, including the accommodation tax (now ISK 800 per hotel unit a night), the cruise infrastructure fee and alcohol duty, by 5.2%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/",
+     "title": "Fjárlög 2027, kafli 4: tekjur (Government of Iceland)",
+     "kind": "official"
+    },
+    {
+     "url": "https://island.is/en/manuals/guidelines-on-vat-in-tourism/1-sale-of-accomodation-services",
+     "title": "Guidelines on VAT in tourism: sale of accommodation (Ísland.is)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.roads.kilometre-fee-increase-2027",
+   "place": "Iceland",
+   "topic": "transport",
+   "claim": "The 2027 budget bill raises the kilometre fee beyond price indexation, to bring in ISK 4 billion more. This is the government's proposal; final adoption was not confirmed from an official page.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/",
+     "title": "Fjárlög 2027, kafli 4: tekjur (Government of Iceland)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "is.reykjavik.bus-fares-2027",
+   "place": "Iceland",
+   "topic": "fare",
+   "claim": "Strætó capital-area fares change on 4 January 2027: a single adult fare goes from ISK 690 to ISK 700 and the weighted average increase is 2.5%.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.straeto.is/en/news/breytingar-a-gjaldskra-straeto-4-januar-2027",
+     "title": "Changes to Strætó fares on 4 January 2027 (Strætó)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "in.pets.rabies",
    "place": "India",
    "topic": "pets",
@@ -117336,6 +118119,124 @@
    ]
   },
   {
+   "id": "in.entry.e-arrival-card-2026",
+   "place": "India",
+   "topic": "entry",
+   "claim": "From 1 April 2026 paper disembarkation cards are discontinued: foreigners and OCI card holders complete India's e-Arrival card online within 72 hours before arrival.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hyderabad.aero/passenger-advisory",
+     "title": "Passenger Advisory (Hyderabad International Airport)",
+     "kind": "official"
+    },
+    {
+     "url": "https://boi.gov.in/boi/contents/travelling-to-india/general-guidelines",
+     "title": "General Guidelines (Bureau of Immigration)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.tax.baggage-rules-2026",
+   "place": "India",
+   "topic": "tax",
+   "claim": "Under the Baggage Rules 2026 (from February 2026) a tourist of foreign origin arriving by air or sea has a duty-free allowance of Rs 25,000; land arrivals get no general allowance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2222384",
+     "title": "Government notifies Baggage Rules, 2026 (PIB, Ministry of Finance)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.indiabudget.gov.in/doc/cen/cus1426.pdf",
+     "title": "Baggage Rules, 2026 notification (Ministry of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.entry.boarding-pass-stamp-ends-2026",
+   "place": "India",
+   "topic": "entry",
+   "claim": "Since 1 September 2026 Indian immigration counters no longer stamp boarding passes; an e-boarding pass or printed pass can be shown.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.hyderabad.aero/passenger-advisory",
+     "title": "Passenger Advisory (Hyderabad International Airport)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.transport.aircraft-rules-2027",
+   "place": "India",
+   "topic": "transport",
+   "claim": "India's new aviation rules (Bharatiya Vayuyan Niyam, 2026) apply from 1 January 2027; booking websites and tickets must show the total payable and a breakdown of fares, taxes and fees.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151161&NoteId=151161&ModuleId=16&reg=1&lang=1",
+     "title": "Bharatiya Vayuyan Niyam, 2026 (PIB)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.delhi.electric-autos-only-2027",
+   "place": "India",
+   "topic": "transport",
+   "claim": "From 1 January 2027 only electric three-wheelers (auto-rickshaws and goods carriers) can be newly registered in Delhi; the rule concerns new registrations.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2261439&reg=48&lang=2",
+     "title": "CAQM 28th Full Commission Meeting (PIB, Commission for Air Quality Management)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.transport.bullet-train-surat-vapi-2027",
+   "place": "India",
+   "topic": "transport",
+   "claim": "India's first high-speed rail service, on the Mumbai-Ahmedabad line, is expected to start in August 2027, opening with the Surat to Vapi section.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2280745&reg=48&lang=1",
+     "title": "India's High-Speed Rail Future (PIB)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -120628,6 +121529,24 @@
     {
      "url": "https://m.beritajakarta.id/read/155771/pemprov-dki-bakal-perluas-layanan-transportasi-gratis",
      "title": "Pemprov DKI Bakal Perluas Layanan Transportasi Gratis (Beritajakarta, Jakarta provincial government)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.komodo.daily-quota-2026",
+   "place": "Indonesia",
+   "topic": "place",
+   "claim": "From 1 April 2026 Komodo National Park limits visitors to 1,000 a day (about 365,000 a year).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.kehutanan.go.id/pers/jaga-keberlanjutan-ekologi-ekonomi-kemenhut-batasi-kuota-wisatawan-di-tn-komodo",
+     "title": "Kemenhut batasi kuota wisatawan di TN Komodo (Ministry of Forestry)",
      "kind": "official"
     }
    ],
@@ -124794,6 +125713,155 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-dublin-st-patricks-day-tour.html"
    ]
+  },
+  {
+   "id": "ie.roads.tolls-2027",
+   "place": "Ireland",
+   "topic": "fare",
+   "claim": "Tolls on many of Ireland's ten national toll roads rise from 1 January 2027: M50 car drivers pay 10 cent more with a tag or video account and 20 cent more without.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/",
+     "title": "Toll Rates from 1st January 2027 (Transport Infrastructure Ireland)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.vaping.single-use-ban-2027",
+   "place": "Ireland",
+   "topic": "stat",
+   "claim": "Selling single-use vapes is banned in Ireland from 24 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.drugsandalcohol.ie/47148/",
+     "title": "Dáil answer on vaping (HRB National Drugs Library, Health Research Board)",
+     "kind": "official"
+    },
+    {
+     "url": "https://data.oireachtas.ie/ie/oireachtas/act/2026/20/eng/enacted/a2026.pdf",
+     "title": "Public Health (Single-Use Vapes) Act 2026 (Oireachtas)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.vaping.e-liquid-tax-2027",
+   "place": "Ireland",
+   "topic": "tax",
+   "claim": "Excise on e-liquid rises by 20 cent per millilitre to 70 cent, before VAT, from 1 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://assets.gov.ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pdf",
+     "title": "Budget 2027 Tax Policy Changes (Department of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.fuel.excise-restoration-2027",
+   "place": "Ireland",
+   "topic": "tax",
+   "claim": "Temporary cuts to petrol and diesel excise are reversed in steps from 28 February 2027, with full restoration on 30 June 2027; drivers renting cars pay the pump price.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://assets.gov.ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pdf",
+     "title": "Budget 2027 Tax Policy Changes (Department of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.dublin.castle-reopening-2027",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "Dublin Castle reopens to visitors on 4 January 2027; adult tickets are EUR 8 self-guided and EUR 12 for a guided tour.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://heritageireland.ie/places-to-visit/dublin-castle/",
+     "title": "Dublin Castle (Heritage Ireland, Office of Public Works)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.dublin.old-library-closure-2027",
+   "place": "Ireland",
+   "topic": "place",
+   "claim": "Trinity College Dublin's Old Library and Long Room stay open until the end of 2027, when restoration works start; the Book of Kells will then be shown in the Printing House.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tcd.ie/old-library-campaign/faq/",
+     "title": "FAQs, Old Library Redevelopment Project (Trinity College Dublin)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.dublin.airport-charge-cap-2027",
+   "place": "Ireland",
+   "topic": "price",
+   "claim": "The regulator's cap on airport charges at Dublin Airport is EUR 8.89 per passenger for 2027, down from EUR 10.39 in 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iaa.ie/media/2026/12/17/final-determination-on-dublin-airport-price-caps-for-2027-2031",
+     "title": "Final Determination on Dublin Airport Price Caps for 2027-2031 (Irish Aviation Authority)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ie.alcohol.health-labels-2028",
+   "place": "Ireland",
+   "topic": "stat",
+   "claim": "Mandatory health warnings on alcohol labels, delayed from 2026, take effect on 3 September 2028.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.drugsandalcohol.ie/44851/",
+     "title": "Dáil answer on alcohol labelling (HRB National Drugs Library, Health Research Board)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "il.entry.eta-il-required",
@@ -145161,6 +146229,29 @@
     "https://gentlyyonder.com/articles/where-to-stay-in-venice-redentore.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-venice.html"
    ]
+  },
+  {
+   "id": "it.tourist-tax.extra-2-euro-2027",
+   "place": "Italy",
+   "topic": "tax",
+   "claim": "Italy's 2027 budget bill would let councils again add up to EUR 2 a night to their tourist tax in 2027. Provincial capitals with tourist stays 20 times their population may already charge up to EUR 10. The bill still needs final approval.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/html/2026/12/18/05/allegato.htm",
+     "title": "Budget Committee amendments, 18 December 2026 (Chamber of Deputies)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/TARI-Imposta-di-soggiorno-e-altri-tributi-comunali/imposta-di-soggiorno/Disciplina-del-tributo/",
+     "title": "Tourist tax rules (Department of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "jm.gct.tourism",
@@ -191388,6 +192479,42 @@
    ]
   },
   {
+   "id": "jp.kyoto.nijo-castle-fee-2027",
+   "place": "Japan",
+   "topic": "price",
+   "claim": "Kyoto City changes Nijo Castle's admission fees from 1 June 2027 and introduces a cheaper price for Kyoto residents.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://nijo-jocastle.city.kyoto.lg.jp/news/ryokin-kaitei/",
+     "title": "Admission fee revision from 1 June 2027 (Nijo Castle, Kyoto City)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.kyoto.bus-resident-fare-2027",
+   "place": "Japan",
+   "topic": "fare",
+   "claim": "Kyoto City plans, during fiscal 2027 (April 2027 to March 2028), a flat-zone city bus fare of 360 yen for non-residents and 200 yen for residents, against 230 yen now. The council passed it on 8 December 2026; national approval is being sought and no start date is set.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/kotsu/page/0000351261.html",
+     "title": "City bus resident fare (Kyoto City Transportation Bureau)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -203899,6 +205026,42 @@
     {
      "url": "https://www.caam.gov.my/wp-content/uploads/2026/09/Second-Consultation-Paper-for-the-Regulation-of-Aviation-Services-Charges-in-Malaysia.pdf",
      "title": "Second Consultation Paper for the Regulation of Aviation Services Charges (CAAM)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.transport.ecrl-phase1-2026",
+   "place": "Malaysia",
+   "topic": "transport",
+   "claim": "Malaysia's East Coast Rail Link from Kota Bharu to the Gombak terminal near Kuala Lumpur was expected to start operating in December 2026, per the Budget 2027 speech of 9 October 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mof.gov.my/portal/images/2026/10/09/Budget-2027-Speech.pdf",
+     "title": "Budget 2027 Speech (Ministry of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.transport.ecrl-port-klang-2028",
+   "place": "Malaysia",
+   "topic": "transport",
+   "claim": "The East Coast Rail Link's second section, Gombak to Port Klang, is expected to be ready by December 2027 for full operation in January 2028 (Transport Minister, August 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mot.gov.my/en/YBM%20Speeches/Year%202026/TEKS%20UCAPAN%20YB%20MENTERI%20PENGANGKUTAN%20(14%20OGOS%202026).pdf",
+     "title": "Teks ucapan Menteri Pengangkutan, 14 August 2026 (Ministry of Transport)",
      "kind": "official"
     }
    ],
@@ -220630,23 +221793,18 @@
    "id": "nl.aviation-tax.2027",
    "place": "Netherlands",
    "topic": "tax",
-   "claim": "From 1 January 2027 the Dutch air passenger tax (vliegbelasting) is planned to change from one flat rate (EUR 30.25 in 2026) to three distance bands: EUR 31.04 under 2,000 km, EUR 49.87 for 2,000-5,500 km and EUR 59.43 over 5,500 km, per passenger per flight. The Tweede Kamer approved the Tax Plan 2027 on 13 November; the Eerste Kamer still has to approve it.",
+   "claim": "From 1 January 2027 the Dutch air passenger tax (vliegbelasting) changes from one flat rate (EUR 30.25 in 2026) to three distance bands: EUR 31.04 under 2,000 km, EUR 49.87 up to 5,500 km and EUR 59.43 beyond, per passenger per flight. The Senate passed the Tax Plan 2027 on 15 December 2026.",
    "value": null,
    "sources": [
     {
-     "url": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/belastingplan/plannen-kabinet-voor-belasting-op-brandstof-vliegbelasting-en-reiskostenvergoeding",
-     "title": "Plannen kabinet voor belasting op brandstof, vliegbelasting en reiskostenvergoeding (Rijksoverheid)",
-     "kind": "official"
-    },
-    {
-     "url": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/luchtvaart/belasting-op-luchtvaart",
-     "title": "Belasting op luchtvaart (Rijksoverheid)",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/belangrijkste-belastingwijzigingen-2027",
+     "title": "Belangrijkste belastingwijzigingen 2027 (Rijksoverheid)",
      "kind": "official"
     }
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-25",
    "recheck_days": 30,
-   "note": "Another Rijksoverheid page still lists the earlier proposal of EUR 74.81 for long flights; the EUR 59.43 amendment is the figure on the plans page. Confirm after the Eerste Kamer vote.",
+   "note": "",
    "pages": []
   },
   {
@@ -227197,32 +228355,22 @@
    "id": "no.tromso.visitor-fee-status",
    "place": "Norway",
    "topic": "tax",
-   "claim": "Tromsø's council (kommunestyret) decided on 24 June 2026 to introduce the overnight fee, planned from 1 January 2027; the plan must be approved by the ministry before the fee can take effect (no approval found as of 28 Oct 2026); the draft local regulation is on public consultation with responses due 30 October 2026; the consultation does not cover the rate, which the city says is set in the law at 3%.",
+   "claim": "Tromsø charges a 3% overnight fee (besøksbidrag) from 1 January 2027, all year and in the whole municipality, on the price of the stay excluding VAT. The council adopted the regulation on 16 December 2026 and the ministry approved the plan on 28 October 2026.",
    "value": null,
    "sources": [
     {
-     "url": "https://www.tromso.kommune.no/hoeringer",
-     "title": "City of Tromsø: hearings (draft regulation on overnight fee)",
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-12-16-3134",
+     "title": "Lovdata: Forskrift om overnattingsavgift, Tromsø kommune",
      "kind": "official"
     },
     {
-     "url": "https://www.tromso.kommune.no/nyheter/2026/06/tromso-har-vedtatt-besoksbidrag-skal-sikre-baerekraftig-vekst-i-reiselivet",
-     "title": "City of Tromsø: Tromsø har vedtatt besøksbidrag",
-     "kind": "official"
-    },
-    {
-     "url": "https://www.tromso.kommune.no/tema/naering/reiseliv",
-     "title": "City of Tromsø: Reiseliv",
-     "kind": "official"
-    },
-    {
-     "url": "https://www.tromso.kommune.no/document/6111",
-     "title": "City of Tromsø: Plan for innføring av besøksbidrag",
+     "url": "https://kommunikasjon.ntb.no/pressemelding/19121605/tromso-kommune-far-innfore-besoksbidrag?publisherId=14943704&lang=no",
+     "title": "Ministry of Trade, Industry and Fisheries: Tromsø kommune får innføre besøksbidrag",
      "kind": "official"
     }
    ],
-   "checked": "2026-10-28",
-   "recheck_days": null,
+   "checked": "2026-12-25",
+   "recheck_days": 60,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-tromso-northern-lights.html"
@@ -229878,7 +231026,7 @@
    "id": "no.tromso.overnight-fee-plan",
    "place": "Norway",
    "topic": "tax",
-   "claim": "Tromsø's council adopted on 24 June 2026 a plan for an overnight fee from 1 January 2027; the plan must be approved by the ministry before the fee can take effect and a local regulation is still to be drafted.",
+   "claim": "Tromsø's council adopted on 24 June 2026 a plan for an overnight fee from 1 January 2027; the ministry approved it on 28 October 2026 and the local regulation followed on 16 December 2026.",
    "value": null,
    "sources": [
     {
@@ -229887,7 +231035,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-25",
    "recheck_days": null,
    "note": "",
    "pages": []
@@ -229979,22 +231127,27 @@
    "id": "no.lofoten.visitor-fee-start",
    "place": "Norway",
    "topic": "tax",
-   "claim": "Vågan municipality says its besøksbidrag takes effect, as planned, on 1 January 2027; Vestvågøy municipality says that once the ministry has approved the Lofoten plan and the municipal councils have adopted the regulations in December, collection can start from 1 January 2027 at the earliest. We found no list of the months in which each municipality will charge.",
+   "claim": "The 3% overnight levy starts on 1 January 2027, all year, in Vågan (Svolvær, Henningsvær), Flakstad and Værøy, whose regulations are published on Lovdata. We found no published regulation for Moskenes (Reine, Å); Vestvågøy and Røst also announce a 1 January start.",
    "value": null,
    "sources": [
     {
-     "url": "https://vagan.kommune.no/aktuelt/besokesbidrag-hva-betyr-det-for-deg.46678.aspx",
-     "title": "Vågan municipality: Besøkesbidrag - hva betyr det for deg?",
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-11-26-2570",
+     "title": "Lovdata: Forskrift om besøksbidrag, Vågan kommune",
      "kind": "official"
     },
     {
-     "url": "https://www.vestvagoy.kommune.no/aktuelt/besoksbidrag-lofoten-gi-ditt-innspill-til-tiltak.20784.aspx",
-     "title": "Vestvågøy municipality: Besøksbidrag Lofoten",
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-12-15-2904",
+     "title": "Lovdata: Forskrift om besøksbidrag, Flakstad kommune",
+     "kind": "official"
+    },
+    {
+     "url": "https://lovdata.no/dokument/LF/forskrift/2026-12-08-3125",
+     "title": "Lovdata: Forskrift om besøksbidrag, Værøy kommune",
      "kind": "official"
     }
    ],
-   "checked": "2026-12-13",
-   "recheck_days": null,
+   "checked": "2026-12-25",
+   "recheck_days": 30,
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-lofoten.html"
@@ -230016,9 +231169,7 @@
    "checked": "2026-12-13",
    "recheck_days": null,
    "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-lofoten.html"
-   ]
+   "pages": []
   },
   {
    "id": "no.lofoten.ferry-bodo-moskenes",
@@ -231654,6 +232805,114 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-geiranger-fjord-tour.html"
    ]
+  },
+  {
+   "id": "no.tax.air-passenger-2027",
+   "place": "Norway",
+   "topic": "tax",
+   "claim": "From 1 January 2027 Norway's air passenger tax is NOK 63 per passenger to destinations in Europe and NOK 359 elsewhere.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2939",
+     "title": "Storting resolution on air passenger tax for 2027 (Lovdata)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.tax.cruise-levy-regulation-2027",
+   "place": "Norway",
+   "topic": "tax",
+   "claim": "From 1 January 2027 Norwegian municipalities may charge a cruise levy of NOK 50 per passenger per started 24 hours in port, once each municipality adopts it and has its spending plan approved.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lovdata.no/dokument/LTI/forskrift/2026-12-04-2642",
+     "title": "Regulation on the municipal cruise levy (Lovdata)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.svalbard.cruise-contribution-2027",
+   "place": "Norway",
+   "topic": "tax",
+   "claim": "From 1 April 2027 passengers going ashore from or boarding conventional or expedition cruise ships in Longyearbyen pay a one-time visitor contribution of NOK 180.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-18-2982",
+     "title": "Regulation on the visitor contribution for Longyearbyen (Lovdata)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.svalbard.overnight-contribution-2027",
+   "place": "Norway",
+   "topic": "tax",
+   "claim": "From 1 April 2027 paid overnight stays of under 30 days in Longyearbyen carry a visitor contribution of 3 percent of the accommodation price.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-18-2982",
+     "title": "Regulation on the visitor contribution for Longyearbyen (Lovdata)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.svalbard.approved-guides-2028",
+   "place": "Norway",
+   "topic": "place",
+   "claim": "The requirement for tourist businesses in Svalbard to use approved Svalbard guides outside settlements has been postponed from 1 July 2027 to 1 July 2028.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://kommunikasjon.ntb.no/pressemelding/19182320/nye-guidekrav-pa-svalbard-gjelder-fra-juli-2028?publisherId=14943704",
+     "title": "New guide requirements in Svalbard apply from July 2028 (Ministry of Trade, Industry and Fisheries press release)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "no.tax.visitor-contribution-law-2026",
+   "place": "Norway",
+   "topic": "tax",
+   "claim": "Norway's Visitor Contribution Act has applied since 1 July 2026; it lets approved municipalities add 3 percent to the price of paid overnight stays, excluding VAT.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://lovdata.no/dokument/NL/lov/2025-06-20-104",
+     "title": "Visitor Contribution Act (Lovdata)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "om.customs.tobacco",
@@ -238549,6 +239808,132 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-krakow.html"
    ]
+  },
+  {
+   "id": "pl.krakow.short-tickets-2027",
+   "place": "Poland",
+   "topic": "fare",
+   "claim": "From 4 January 2027 Kraków's 15-minute ticket becomes a 20-minute ticket and the 30-minute single-journey ticket becomes a 40-minute one, at unchanged prices of 4 and 6 zloty.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ztp.krakow.pl/wszystkie-aktualnosci/kmk/dluzszy-czas-na-podroz-taryfa-odleglosciowa-i-tansze-bilety-dla-mieszkancow-co-zmieni-sie-w-kmk-w-2027-roku.html",
+     "title": "Public transport changes in Kraków in 2027 (ZTP Kraków)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.krakow.distance-fare-2027",
+   "place": "Poland",
+   "topic": "fare",
+   "claim": "From 1 April 2027 Kraków plans to offer a distance-based fare on buses and trams as an extra option alongside time and period tickets.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ztp.krakow.pl/wszystkie-aktualnosci/kmk/dluzszy-czas-na-podroz-taryfa-odleglosciowa-i-tansze-bilety-dla-mieszkancow-co-zmieni-sie-w-kmk-w-2027-roku.html",
+     "title": "Public transport changes in Kraków in 2027 (ZTP Kraków)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.krakow.clean-zone-fee-2027",
+   "place": "Poland",
+   "topic": "price",
+   "claim": "Cars that do not meet Kraków's Clean Transport Zone standards can pay to enter until the end of 2028; in 2027 the daily fee rises from 5 to 15 zloty and the 30-day pass to 250 zloty.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://krakow.pl/aktualnosci/301002,30,komunikat,strefa_czystego_transportu_w_krakowie___co_musisz_wiedziec_przed_startem_.html",
+     "title": "Clean Transport Zone in Kraków: what to know (City of Kraków)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.krakow.clean-zone-fee-2028",
+   "place": "Poland",
+   "topic": "price",
+   "claim": "In 2028, the last year in which older cars can pay to enter Kraków's Clean Transport Zone, the 30-day pass will cost 500 zloty.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://krakow.pl/aktualnosci/301002,30,komunikat,strefa_czystego_transportu_w_krakowie___co_musisz_wiedziec_przed_startem_.html",
+     "title": "Clean Transport Zone in Kraków: what to know (City of Kraków)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.road.helmets-under-16",
+   "place": "Poland",
+   "topic": "transport",
+   "claim": "Since 3 June 2026 cyclists and riders of e-scooters or other personal transport devices up to the age of 16 must wear a helmet in Poland.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://policja.pl/pol/aktualnosci/277625,Zmiana-w-przepisach-obowiazkowa-jazda-w-kasku.html",
+     "title": "Change in the rules: compulsory helmets (Polish Police)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.road.a4-concession-end-2027",
+   "place": "Poland",
+   "topic": "transport",
+   "claim": "The private toll concession on the A4 motorway between Katowice and Kraków ends on 15 March 2027, after which the public side takes over the road.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.stalexport-autostrady.pl/pl/biuro-prasowe/informacje-prasowe/Miliard-zlotych-z-A4-dla-budzetu-panstwa.-Rekordowe-natezenie-ruchu/idn:1281",
+     "title": "A4 concession results release (Stalexport Autostrady, operator)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "pl.rule.night-alcohol-sales-2027",
+   "place": "Poland",
+   "topic": "place",
+   "claim": "From 1 June 2027 Polish shops may not sell alcohol to take away between 22:00 and 6:00, nationwide; bars and restaurants serving it on the spot are not covered, and councils may extend the hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://eli.gov.pl/api/acts/DU/2026/1703/text.pdf",
+     "title": "Dziennik Ustaw 2026 poz. 1703 (ISAP/ELI)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 90,
+   "note": "",
+   "pages": []
   },
   {
    "id": "pt.porto.tourist-tax",
@@ -806253,6 +807638,101 @@
    ]
   },
   {
+   "id": "se.rule.cash-acceptance-2026",
+   "place": "Sweden",
+   "topic": "stat",
+   "claim": "Since 1 July 2026 Swedish grocery stores and pharmacies must, as a main rule, accept cash.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_hd01fiu39/",
+     "title": "Measures to strengthen how cash works, report FiU39 (Swedish Riksdag)",
+     "kind": "official"
+    },
+    {
+     "url": "https://regeringen.se/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-for-att-starka-kontanternas-stallning/",
+     "title": "Government proposal on the position of cash (Government of Sweden)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.vat.food-6pct-2026",
+   "place": "Sweden",
+   "topic": "tax",
+   "claim": "Sweden cut VAT on food from 12 to 6 percent from 1 April 2026 until 31 December 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/en/news/articles/2026/feb/25/temporarily-reduced-vat-on-food_cmsd274f5ec-c794-4c1f-8eaf-7811a27dfcb5en/",
+     "title": "Temporarily reduced VAT on food (Swedish Riksdag)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.vat.food-reduction-ends-2028",
+   "place": "Sweden",
+   "topic": "tax",
+   "claim": "Sweden's temporary 6 percent VAT on food is set to end after 31 December 2027, when the reduction from 12 percent expires.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/en/news/articles/2026/feb/25/temporarily-reduced-vat-on-food_cmsd274f5ec-c794-4c1f-8eaf-7811a27dfcb5en/",
+     "title": "Temporarily reduced VAT on food (Swedish Riksdag)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.stockholm.nationalmuseum-fee-2027",
+   "place": "Sweden",
+   "topic": "price",
+   "claim": "From 1 January 2027 Nationalmuseum in Stockholm charges adults SEK 170, and its adult annual card goes from SEK 400 to SEK 440.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.nationalmuseum.se/en/visit/admission-fees-and-tickets",
+     "title": "Admission fees and tickets (Nationalmuseum)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "se.entry.internal-border-checks-2027",
+   "place": "Sweden",
+   "topic": "stat",
+   "claim": "Sweden has reintroduced internal border checks from 12 November 2026 to 11 May 2027, so carry your passport or ID when arriving from another Schengen country.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/aterinford-granskontroll-vid-inre-grans/",
+     "title": "Internal border control reintroduced (Government of Sweden)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "ch.zurich.city-tax",
    "place": "Switzerland",
    "topic": "tax",
@@ -813179,6 +814659,114 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-crans-montana-ski-world-championships.html"
    ]
+  },
+  {
+   "id": "ch.zurich.national-museum-admission-2027",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "From 5 January 2027 the National Museum Zurich charges CHF 18 (CHF 15 concessions), and free entry is extended to children up to 18.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.landesmuseum.ch/en/your-visit/tickets",
+     "title": "Tickets (National Museum Zurich)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.montreux.chillon-admission-2027",
+   "place": "Switzerland",
+   "topic": "price",
+   "claim": "Chillon Castle's adult ticket rises from CHF 15 in 2026 to CHF 18 in 2027; children aged 6-15 stay at CHF 7.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.chillon.ch/en/",
+     "title": "Château de Chillon home page FAQ (Chillon Castle Foundation)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.transport.visitor-passes-unchanged-2027",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "Prices of the Swiss Travel Pass, Swiss Travel Pass Flex and Swiss Half Fare Card stay unchanged in 2027, although national public transport fares rose in December 2026.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.travelswitzerland.com/2027-fares-stable-incoming-prices-and-key-updates/",
+     "title": "2027 fares: stable Incoming prices and key updates (Travel Switzerland)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.transport.glacier-excellence-reservation-2027",
+   "place": "Switzerland",
+   "topic": "fare",
+   "claim": "From December 2026 the compulsory Excellence Class seat reservation on the Glacier Express rises from CHF 540 to CHF 590 per person; 1st and 2nd class reservations stay at CHF 54.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.travelswitzerland.com/2027-fares-stable-incoming-prices-and-key-updates/",
+     "title": "2027 fares: stable Incoming prices and key updates (Travel Switzerland)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.flights.emissions-disclosure-2027",
+   "place": "Switzerland",
+   "topic": "stat",
+   "claim": "From 2027, airlines, travel agencies and online tour operators offering flights must state the expected emissions of each flight, under the Swiss CO2 Act.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.bafu.admin.ch/en/information-on-flight-emissions",
+     "title": "Information on flight emissions (Federal Office for the Environment)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ch.tujetsch.guest-tax-2027",
+   "place": "Switzerland",
+   "topic": "tax",
+   "claim": "In Tujetsch (Sedrun area, Graubünden) guest taxes rise by 30% plus 6.1% inflation from 1 January 2027, and the age below which guests are exempt drops from 12 to 6.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.tujetsch.ch/de/erhoehung-gaeste-und-tourismustaxen/",
+     "title": "Erhöhung Gäste- und Tourismustaxen (Gemeinde Tujetsch)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "syd.nye.programme-2026",
@@ -825970,6 +827558,114 @@
    "pages": []
   },
   {
+   "id": "tr.entry.china-visa-free-2026",
+   "place": "Türkiye",
+   "topic": "entry",
+   "claim": "Since 2 January 2026 holders of ordinary passports of the People's Republic of China need no visa for Turkey for stays of up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "title": "Visa Information For Foreigners (Ministry of Foreign Affairs of Türkiye)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.entry.australia-visa-free-2026",
+   "place": "Türkiye",
+   "topic": "entry",
+   "claim": "Since 17 April 2026 Australians with ordinary passports need no visa to visit Turkey as tourists or to transit, for up to 90 days in any 180-day period.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mfa.gov.tr/relations-between-turkiye-and-australia.en.mfa",
+     "title": "Relations between Türkiye and Australia (Ministry of Foreign Affairs of Türkiye)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.place.deposit-return-2026",
+   "place": "Türkiye",
+   "topic": "place",
+   "claim": "Turkey's deposit return system for drink packaging was extended nationwide from 1 July 2026; returns at its machines earn 1 lira per package.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.iletisim.gov.tr/images/uploads/dosyalar/Dezenformasyon_Bulteni_Sayi_211.pdf",
+     "title": "Dezenformasyon Bülteni Sayı 211 (Presidency Directorate of Communications)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.transport.traffic-law-scooters-2027",
+   "place": "Türkiye",
+   "topic": "transport",
+   "claim": "Turkey's amended Highway Traffic Law, which raises traffic penalties, has applied since 27 February 2026; its provision putting the civil liability of e-scooter and non-motor-vehicle riders under general law applies from 1 January 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.trafik.gov.tr/trafik-guvenliginin-artirilmasina-yonelik-kanuni-duzenleme-tbmm-genel-kurulunda-kabul-edilerek-resmi-gazetede-yayimlandi",
+     "title": "Trafik Kanunu Düzenlemesi Resmî Gazetede Yayımlanarak Yürürlüğe Girdi (Traffic Department, General Directorate of Security)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.tax.istanbul-airport-passenger-charge-2027",
+   "place": "Türkiye",
+   "topic": "tax",
+   "claim": "Turkey's 2027 tariff for airports run under public-private partnership sets Istanbul Airport's international departing passenger charge at EUR 20 plus EUR 3.15 security from 1 January 2027; airlines pay it to the operator.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dhmi.gov.tr/Lists/UcretTarifeleri/Attachments/137/2027-PPP-Charges-Tariffs.pdf",
+     "title": "2027 PPP Projects Fee Tariffs (General Directorate of State Airports Authority)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tr.tax.dhmi-airport-charge-2027",
+   "place": "Türkiye",
+   "topic": "tax",
+   "claim": "From 1 January 2027, at most airports run by Turkey's state airports authority, the charge per departing international passenger is EUR 8.72 plus EUR 2.07 security (EUR 10.91 plus 3.12 at a named group including Trabzon, Kayseri and Gaziantep).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://dhmi.gov.tr/Lists/UcretTarifeleri/Attachments/133/2027%20DHMI%20Airport%20Charges.pdf",
+     "title": "2027 DHMI Airport Charges (General Directorate of State Airports Authority)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "tc.accommodation-tax",
    "place": "Turks and Caicos Islands",
    "topic": "tax",
@@ -831910,6 +833606,96 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-arabian-travel-market.html"
    ]
+  },
+  {
+   "id": "ae.tax.tourist-refund-platform-2026",
+   "place": "United Arab Emirates",
+   "topic": "tax",
+   "claim": "Since October 2026 the UAE's tourist VAT refund runs on a new AI-powered platform, and the Federal Tax Authority says refunds now take one business day instead of about nine.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.launches.worlds.firstofitskind.aipowered.digital.platform.for.tourist.tax.refunds.aspx",
+     "title": "AI platform for tourist tax refunds launched (Federal Tax Authority)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.rule.visa-on-arrival-six-2026",
+   "place": "United Arab Emirates",
+   "topic": "stat",
+   "claim": "Since June 2026 nationals of Indonesia, Vietnam, Thailand, the Philippines, Kenya and South Africa with ordinary passports can get a UAE visa on arrival, subject to the conditions of the scheme.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/6/25/UAE-Grants-Visa-on-Arrival",
+     "title": "UAE grants visa on arrival to nationals of six countries (Ministry of Foreign Affairs)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.tax.sweetened-drinks-tiered-2026",
+   "place": "United Arab Emirates",
+   "topic": "tax",
+   "claim": "Since 1 January 2026 the UAE's excise tax on sweetened drinks is charged by volume in tiers according to sugar content.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-new-amendments-to-the-excise-tax-for-the-tiered-volumetric-model-on-sweetened-beverages/",
+     "title": "Excise tax on sweetened beverages: tiered volumetric model (Ministry of Finance)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.dubai.single-use-plastics-2026",
+   "place": "United Arab Emirates",
+   "topic": "stat",
+   "claim": "Since 1 January 2026 Dubai's ban on single-use plastics also covers plates, cutlery, chopsticks, beverage cups and lids.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.dm.gov.ae/dubai-to-enforce-final-phase-of-single-use-plastic-ban-from-2026/",
+     "title": "Dubai to enforce final phase of single-use plastic ban (Dubai Municipality)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ae.abudhabi.hotel-hospitality-standards-2027",
+   "place": "United Arab Emirates",
+   "topic": "place",
+   "claim": "Abu Dhabi plans to have its Emirati hospitality standards, covering the guest's stay from pre-arrival to departure, fully in place in hotels across the emirate in the first quarter of 2027.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-launches-emirati-dhiyafa-standards-framework-for-hotels-and-hotel-apartments-across-emirate/",
+     "title": "Emirati Dhiyafa Standards for hotels launched (Abu Dhabi Media Office)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "ug.gorilla.permit-price",
@@ -839751,16 +841537,21 @@
    "id": "gb.glasgow.visitor-levy-2027",
    "place": "United Kingdom",
    "topic": "tax",
-   "claim": "Glasgow's visitor levy is 5% of accommodation cost on any stay, from January 2027, per VisitScotland, which lists it as one of five council areas with a levy.",
+   "claim": "Glasgow's visitor levy starts on 25 January 2027: 5% of the accommodation cost for every night of the stay, as VisitScotland lists it and STV News reported when councillors approved it.",
    "value": null,
    "sources": [
     {
      "url": "https://www.visitscotland.com/planning/travel-information/visitor-levy",
      "title": "VisitScotland: Visitor levy",
      "kind": "official"
+    },
+    {
+     "url": "https://news.stv.tv/west-central/councillors-give-go-ahead-for-tourist-tax-to-be-introduced-in-glasgow-in-2027",
+     "title": "STV News: Glasgow tourist tax given go-ahead by councillors",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-25",
    "recheck_days": 90,
    "note": "",
    "pages": []
@@ -948197,6 +949988,119 @@
     {
      "url": "https://vietnam.travel/things-to-do/new-visa-exemption-policies-effective-15-august-2025/",
      "title": "New Visa Exemption Policies Effective From 15 August 2025 (Viet Nam National Authority of Tourism)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.entry.visa-fees-circular-28",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "From 1 April 2026 (Circular 28/2026), Vietnam charges US$25 for a single-entry visa and US$50 for a multiple-entry visa valid under 90 days.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/renewed-fees-on-entry-exit-transit-residence-in-viet-nam-111260401112530125.htm",
+     "title": "Renewed fees on entry, exit, transit, residence in Viet Nam (Viet Nam Government News)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.entry.health-declaration-not-routine",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Since 1 July 2026 travellers entering, leaving or transiting Vietnam do not routinely have to file a health declaration; the health ministry can require one during an outbreak.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/health-declaration-not-mandatory-for-all-intl-travelers-from-july-1-111260701111332151.htm",
+     "title": "Health declaration not mandatory for all int'l travelers from July 1 (Viet Nam Government News)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.hanoi.low-emission-zone-2026",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "From 1 July 2026 Hanoi pilots a low-emission zone around Hoan Kiem Lake and the Old Quarter, with time-based limits on petrol motorbikes.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/ha-noi-to-expand-low-emission-zone-from-january-1-2027-111261223095306982.htm",
+     "title": "Ha Noi to expand low-emission zone from January 1, 2027 (Viet Nam Government News)",
+     "kind": "official"
+    },
+    {
+     "url": "https://en.baochinhphu.vn/ha-noi-to-pilot-low-emission-zone-from-july-next-year-111251201150533525.htm",
+     "title": "Ha Noi to pilot low-emission zone from July next year (Viet Nam Government News)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.hanoi.low-emission-zone-phase2-2027",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "From 1 January 2027 Hanoi's low-emission zone covers three areas in Hoan Kiem and Cua Nam wards; app-based petrol motorbikes are banned from it and restricted petrol or diesel cars need emission Level 4 or higher.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/ha-noi-to-expand-low-emission-zone-from-january-1-2027-111261223095306982.htm",
+     "title": "Ha Noi to expand low-emission zone from January 1, 2027 (Viet Nam Government News)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.hanoi.low-emission-zone-ring1-2028",
+   "place": "Vietnam",
+   "topic": "transport",
+   "claim": "Hanoi's low-emission zone is scheduled to cover all of Ring Road 1 in 2028 and 2029.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/ha-noi-to-expand-low-emission-zone-from-january-1-2027-111261223095306982.htm",
+     "title": "Ha Noi to expand low-emission zone from January 1, 2027 (Viet Nam Government News)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-25",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.holiday.two-new-public-holidays-2027",
+   "place": "Vietnam",
+   "topic": "stat",
+   "claim": "A law in force from 1 March 2027 gives Vietnam 13 paid public holidays a year, adding 27 July and 24 November (the latter already applied in 2026).",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://en.baochinhphu.vn/viet-nam-to-have-13-annual-public-holidays-with-full-pay-from-2027-111261121140402201.htm",
+     "title": "Viet Nam to have 13 annual public holidays with full pay from 2027 (Viet Nam Government News)",
      "kind": "official"
     }
    ],

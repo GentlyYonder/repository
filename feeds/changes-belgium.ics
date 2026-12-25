@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:a0fa317215d8f9ad@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20251227
 DTEND;VALUE=DATE:20251228
 SUMMARY:Stavelot: Stavelot's stay tax for 2026 to 2031 is €120 to €175 
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6f11b44db66dfc15@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Brussels: The regional tax on tourist accommodation rose to EUR 5 p
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7189f994d1c7c735@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Brussels: Brussels hotel tax rose to €5 per room per night (€4 
@@ -57,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:95c831c64a9634a7@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Spa: Spa's stay tax for 2026 to 2031 is €190 per bed per year\, p
@@ -71,12 +71,84 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:58936d4e15d434d3@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+UID:b173f06f62459fcc@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Brussels: Magritte and Old Masters museums: new rates\, adult EUR 1
+ 3\, combined EUR 20
+DESCRIPTION:From 4 January 2027 the Royal Museums of Fine Arts of Belgium a
+ pply new rates: adults EUR 13 for the Old Masters or Magritte museum and E
+ UR 20 for both.\n\nOfficial source: https://musee-magritte-museum.be/en/yo
+ ur-visit/practical-info-rmfab/admission\nLast checked: 2026-12-25\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d508d0bcf8750a22@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Bruges: Groeningemuseum closes from 11 January 2027 until 2031
+DESCRIPTION:Bruges's Groeningemuseum closes on 11 January 2027 for a renova
+ tion of four years\, until 2031\; the core of its collection moves to BRUS
+ K.\n\nOfficial source: https://www.museabrugge.be/en/visit/locations/groen
+ ingemuseum\nLast checked: 2026-12-25\nConfirm with the source before you t
+ ravel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a163add99df9d23d@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Brussels: Atomium closed 18 January to 5 February 2027
+DESCRIPTION:The Atomium is closed for annual maintenance from 18 January to
+  5 February 2027 inclusive.\n\nOfficial source: https://atomium.be/atomium
+ -tour_and_rules\nLast checked: 2026-12-25\nConfirm with the source before 
+ you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9331825432bbd1d6@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Belgium: Belgian rail tickets up 4.06% from 1 February 2027
+DESCRIPTION:SNCB ticket prices are indexed by 4.06% from 1 February 2027 an
+ d season tickets by 4.70%\; the Train+ maximum fare for adults in 2nd clas
+ s goes from EUR 14 to EUR 15.\n\nOfficial source: https://press.sncb.be/ad
+ aptation-des-tarifs-au-1er-fevrier-2027\nLast checked: 2026-12-25\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ef59172e8675050@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Belgium: Road vignette planned for all cars\, foreign ones too\, fr
+ om 1 May 2027
+DESCRIPTION:A digital road vignette is planned from 1 May 2027 for vehicles
+  up to 3.5 tonnes\, foreign ones included\; the Flemish draft decree sets 
+ a day vignette at 9% of the annual EUR 90-125. Parliamentary adoption is s
+ till needed.\n\nOfficial source: https://themis.vlaanderen.be/files/98619b
+ 00-b274-11f1-b456-4f9ac1419b79/download\nLast checked: 2026-12-25\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6981d6e4ec3f930b@gentlyyonder.com
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Bruges: Bruges's holiday-rental tax rises from €3.75 to €5 per 
- person per night for 2028 to 2031 (not hotels).
+ person per night for 2028 to 2031
 DESCRIPTION:For holiday rentals\, a council regulation of 26 November 2025 
  sets €3.75 per person per night for 2026 and 2027 and €5 for 2028 to 2
  031.\n\nOfficial source: https://www.brugge.be/stad-bestuur/belastingen/aa
@@ -87,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff1afa040d66879c@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Leuven: Leuven's overnight tax rises from EUR 4.50 to EUR 5.50 per 
@@ -100,12 +172,28 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5b7cf454371a8585@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+UID:d02e267622eb0786@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Bruges: Bruges hotel-room tax up from EUR 3.75 to EUR 5 per adult p
+ er night
+DESCRIPTION:Bruges's tax on room-based lodging\, hotels included\, is EUR 3
+ .75 per person aged 18+ per night in 2026-2027 and EUR 5 for 2028-2031.\n\
+ nOfficial source: https://www.brugge.be/sites/default/files/2025-12/Belast
+ ingreglement%20op%20het%20verstrekken%20van%20logies%20GR%2026%20november%
+ 202025.pdf\nLast checked: 2026-12-25\nConfirm with the source before you t
+ ravel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e7a4cc500bad414@gentlyyonder.com
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
-SUMMARY:Bruges: VRT reported on 24 November 2026 that Bruges's per-night ta
- x rises from €3.75 to €6.72 by 2029\; no council text found.
+SUMMARY:Bruges: Bruges plans to go further\, to €6.72 a night by 2029\, b
+ roadcaster VRT reported\; we have not read a council text
 DESCRIPTION:VRT reported on 24 November 2026 that the tax per tourist per n
  ight\, now €3.75\, rises to €6.72 by 2029\; not confirmed in a council
   text we could read.\n\nOfficial source: https://www.vrt.be/vrtnws/nl/2026
@@ -116,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -131,7 +219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -145,7 +233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -161,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -176,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

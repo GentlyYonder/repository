@@ -9,8 +9,22 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Pola
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:5de3f0a68d892610@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:Poland: Helmets compulsory for under-16s on bikes and e-scooters
+DESCRIPTION:Since 3 June 2026 cyclists and riders of e-scooters or other pe
+ rsonal transport devices up to the age of 16 must wear a helmet in Poland.
+ \n\nOfficial source: https://policja.pl/pol/aktualnosci/277625\,Zmiana-w-p
+ rzepisach-obowiazkowa-jazda-w-kasku.html\nLast checked: 2026-12-25\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9eb3e23efce141d3@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Poland: Councils may charge a new local fee of up to 5 zloty a pers
@@ -29,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1511f193e2ffae80@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Gdańsk: From 1 January 2027 Gdańsk's local fee is charged per nig
@@ -46,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:21fb17263af5f1a3@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Kraków: New local fee of PLN 5 per person per night\, as reported 
@@ -62,8 +76,102 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:42d231e7c787370a@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kraków: Kraków clean-zone day fee for older cars rises from 5 to 
+ 15 zł
+DESCRIPTION:Cars that do not meet Kraków's Clean Transport Zone standards 
+ can pay to enter until the end of 2028\; in 2027 the daily fee rises from 
+ 5 to 15 zloty and the 30-day pass to 250 zloty.\n\nOfficial source: https:
+ //krakow.pl/aktualnosci/301002\,30\,komunikat\,strefa_czystego_transportu_
+ w_krakowie___co_musisz_wiedziec_przed_startem_.html\nLast checked: 2026-12
+ -25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:695d2031e5221d49@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kraków: Kraków short tickets last longer at the same price: 20 mi
+ nutes for 4 zł\, 40 minutes for 6 zł
+DESCRIPTION:From 4 January 2027 Kraków's 15-minute ticket becomes a 20-min
+ ute ticket and the 30-minute single-journey ticket becomes a 40-minute one
+ \, at unchanged prices of 4 and 6 zloty.\n\nOfficial source: https://ztp.k
+ rakow.pl/wszystkie-aktualnosci/kmk/dluzszy-czas-na-podroz-taryfa-odleglosc
+ iowa-i-tansze-bilety-dla-mieszkancow-co-zmieni-sie-w-kmk-w-2027-roku.html\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afe680fb55d29b89@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Poland: Private toll concession on the Kraków–Katowice A4 ends\;
+  the state takes over
+DESCRIPTION:The private toll concession on the A4 motorway between Katowice
+  and Kraków ends on 15 March 2027\, after which the public side takes ove
+ r the road.\n\nOfficial source: https://www.stalexport-autostrady.pl/pl/bi
+ uro-prasowe/informacje-prasowe/Miliard-zlotych-z-A4-dla-budzetu-panstwa.-R
+ ekordowe-natezenie-ruchu/idn:1281\nLast checked: 2026-12-25\nConfirm with 
+ the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee9976e5eb99f4c6@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kraków: Kraków adds an optional pay-by-distance fare on buses and
+  trams
+DESCRIPTION:From 1 April 2027 Kraków plans to offer a distance-based fare 
+ on buses and trams as an extra option alongside time and period tickets.\n
+ \nOfficial source: https://ztp.krakow.pl/wszystkie-aktualnosci/kmk/dluzszy
+ -czas-na-podroz-taryfa-odleglosciowa-i-tansze-bilety-dla-mieszkancow-co-zm
+ ieni-sie-w-kmk-w-2027-roku.html\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:304c9f2e99dfef0b@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Poland: Shops may not sell alcohol between 22:00 and 6:00\, nationw
+ ide
+DESCRIPTION:From 1 June 2027 Polish shops may not sell alcohol to take away
+  between 22:00 and 6:00\, nationwide\; bars and restaurants serving it on 
+ the spot are not covered\, and councils may extend the hours.\n\nOfficial 
+ source: https://eli.gov.pl/api/acts/DU/2026/1703/text.pdf\nLast checked: 2
+ 026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70bcea02b952ecd5@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Kraków: Last paid year of Kraków's clean zone: 30-day pass for ol
+ der cars reaches 500 zł
+DESCRIPTION:In 2028\, the last year in which older cars can pay to enter Kr
+ aków's Clean Transport Zone\, the 30-day pass will cost 500 zloty.\n\nOff
+ icial source: https://krakow.pl/aktualnosci/301002\,30\,komunikat\,strefa_
+ czystego_transportu_w_krakowie___co_musisz_wiedziec_przed_startem_.html\nL
+ ast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -78,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -92,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -108,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -123,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

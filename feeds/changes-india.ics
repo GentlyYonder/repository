@@ -9,8 +9,80 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Indi
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:b4b9d6a557165d64@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:India: Duty-free allowance for foreign tourists is Rs 25\,000
+DESCRIPTION:Under the Baggage Rules 2026 (from February 2026) a tourist of 
+ foreign origin arriving by air or sea has a duty-free allowance of Rs 25\,
+ 000\; land arrivals get no general allowance.\n\nOfficial source: https://
+ pib.gov.in/PressReleasePage.aspx?PRID=2222384\nLast checked: 2026-12-25\nC
+ onfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b037d0b0f3a32763@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:India: e-Arrival card replaces paper card\; file within 72 hours be
+ fore arrival
+DESCRIPTION:From 1 April 2026 paper disembarkation cards are discontinued: 
+ foreigners and OCI card holders complete India's e-Arrival card online wit
+ hin 72 hours before arrival.\n\nOfficial source: https://www.hyderabad.aer
+ o/passenger-advisory\nLast checked: 2026-12-25\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fdbe32190b3f393@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:India: Immigration no longer stamps boarding passes
+DESCRIPTION:Since 1 September 2026 Indian immigration counters no longer st
+ amp boarding passes\; an e-boarding pass or printed pass can be shown.\n\n
+ Official source: https://www.hyderabad.aero/passenger-advisory\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a45d239900a940f@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:India: Air tickets and booking sites must show total price with bre
+ akdown
+DESCRIPTION:India's new aviation rules (Bharatiya Vayuyan Niyam\, 2026) app
+ ly from 1 January 2027\; booking websites and tickets must show the total 
+ payable and a breakdown of fares\, taxes and fees.\n\nOfficial source: htt
+ ps://www.pib.gov.in/FactsheetDetails.aspx?id=151161&NoteId=151161&ModuleId
+ =16&reg=1&lang=1\nLast checked: 2026-12-25\nConfirm with the source before
+  you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d250efc302d75c1@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Delhi: Delhi registers only electric new auto-rickshaws
+DESCRIPTION:From 1 January 2027 only electric three-wheelers (auto-rickshaw
+ s and goods carriers) can be newly registered in Delhi\; the rule concerns
+  new registrations.\n\nOfficial source: https://www.pib.gov.in/PressReleas
+ ePage.aspx?PRID=2261439&reg=48&lang=2\nLast checked: 2026-12-25\nConfirm w
+ ith the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3bbe093f4e2969ca@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Braj (Mathura and Vrindavan): Rangotsav Uttar Pradesh 2027 is liste
@@ -20,6 +92,21 @@ DESCRIPTION:The Ministry of Tourism's Incredible India page lists Rangotsav
  , source Uttar Pradesh Tourism.\n\nOfficial source: https://www.incredible
  india.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027\nLast ch
  ecked: 2026-12-13\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3d8e5074974697a@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:India: First bullet train section\, Surat to Vapi\, expected August
+  2027
+DESCRIPTION:India's first high-speed rail service\, on the Mumbai-Ahmedabad
+  line\, is expected to start in August 2027\, opening with the Surat to Va
+ pi section.\n\nOfficial source: https://www.pib.gov.in/PressReleasePage.as
+ px?PRID=2280745&reg=48&lang=1\nLast checked: 2026-12-25\nConfirm with the 
+ source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Indo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e719081923af6e04@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Komodo National Park: Komodo National Park capped at 1\,000 visitor
+ s a day
+DESCRIPTION:From 1 April 2026 Komodo National Park limits visitors to 1\,00
+ 0 a day (about 365\,000 a year).\n\nOfficial source: https://www.kehutanan
+ .go.id/pers/jaga-keberlanjutan-ekologi-ekonomi-kemenhut-batasi-kuota-wisat
+ awan-di-tn-komodo\nLast checked: 2026-12-25\nConfirm with the source befor
+ e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2a7f1cfc5f68864e@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:Indonesia: Visa-free visit list: Turkey\, Brazil\, Peru\, Kazakhsta
@@ -25,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ce8e75da3decfae@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Jakarta: Transjakarta fares to be adjusted\; new amount not yet pub

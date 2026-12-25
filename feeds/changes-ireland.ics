@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1d19ebf3098f5d79@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Ireland: Restaurant and hotel meals move to the 9% VAT rate
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4aeef6f000d29ecb@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Ireland: The 9% second reduced VAT rate applies to restaurant and c
@@ -44,8 +44,119 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:451415954a39f1ac@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Ireland: Road tolls rise\; M50 without a tag costs 20 cent more
+DESCRIPTION:Tolls on many of Ireland's ten national toll roads rise from 1 
+ January 2027: M50 car drivers pay 10 cent more with a tag or video account
+  and 20 cent more without.\n\nOfficial source: https://www.tii.ie/en/news/
+ tii-news/toll-rates-from-1st-january-2027/\nLast checked: 2026-12-25\nConf
+ irm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aac68aa3be69973@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Ireland: Vape liquid tax up from 50 to 70 cent per ml
+DESCRIPTION:Excise on e-liquid rises by 20 cent per millilitre to 70 cent\,
+  before VAT\, from 1 January 2027.\n\nOfficial source: https://assets.gov.
+ ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.
+ pdf\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e27f60d84593ee@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Dublin: Dublin Airport charge cap falls to EUR 8.89 per passenger
+DESCRIPTION:The regulator's cap on airport charges at Dublin Airport is EUR
+  8.89 per passenger for 2027\, down from EUR 10.39 in 2026.\n\nOfficial so
+ urce: https://www.iaa.ie/media/2026/12/17/final-determination-on-dublin-ai
+ rport-price-caps-for-2027-2031\nLast checked: 2026-12-25\nConfirm with the
+  source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:466b353ec1268bdc@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Dublin: Dublin Castle reopens 4 January 2027: EUR 8 self-guided\, E
+ UR 12 guided
+DESCRIPTION:Dublin Castle reopens to visitors on 4 January 2027\; adult tic
+ kets are EUR 8 self-guided and EUR 12 for a guided tour.\n\nOfficial sourc
+ e: https://heritageireland.ie/places-to-visit/dublin-castle/\nLast checked
+ : 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f309986123924c7c@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Ireland: Sale of disposable vapes banned from 24 January 2027
+DESCRIPTION:Selling single-use vapes is banned in Ireland from 24 January 2
+ 027.\n\nOfficial source: https://www.drugsandalcohol.ie/47148/\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9472bae7e5f4b0db@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ireland: Petrol and diesel tax goes back up in steps from 28 Februa
+ ry to 30 June 2027
+DESCRIPTION:Temporary cuts to petrol and diesel excise are reversed in step
+ s from 28 February 2027\, with full restoration on 30 June 2027\; drivers 
+ renting cars pay the pump price.\n\nOfficial source: https://assets.gov.ie
+ /static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pd
+ f\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94ea507b4ba6e2f5@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Dublin: Trinity's Long Room closes at the end of 2027\; Book of Kel
+ ls moves next door
+DESCRIPTION:Trinity College Dublin's Old Library and Long Room stay open un
+ til the end of 2027\, when restoration works start\; the Book of Kells wil
+ l then be shown in the Printing House.\n\nOfficial source: https://www.tcd
+ .ie/old-library-campaign/faq/\nLast checked: 2026-12-25\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67e77f0c1907fec7@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:Ireland: Alcohol health warning labels required from 3 September 20
+ 28
+DESCRIPTION:Mandatory health warnings on alcohol labels\, delayed from 2026
+ \, take effect on 3 September 2028.\n\nOfficial source: https://www.drugsa
+ ndalcohol.ie/44851/\nLast checked: 2026-12-25\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -60,7 +171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -74,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -90,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -105,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

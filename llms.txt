@@ -34,6 +34,19 @@ Key facts for citation:
 - [What Changes for Travellers in South Korea in 2027](https://gentlyyonder.com/articles/south-korea-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
 - [What Changes for Travellers in Singapore in 2027](https://gentlyyonder.com/articles/singapore-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
 - [What Changes for Travellers in Portugal in 2027](https://gentlyyonder.com/articles/portugal-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Switzerland in 2027](https://gentlyyonder.com/articles/switzerland-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Belgium in 2027](https://gentlyyonder.com/articles/belgium-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Ireland in 2027](https://gentlyyonder.com/articles/ireland-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Iceland in 2027](https://gentlyyonder.com/articles/iceland-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Greece in 2027](https://gentlyyonder.com/articles/greece-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Croatia in 2027](https://gentlyyonder.com/articles/croatia-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Turkey in 2027](https://gentlyyonder.com/articles/turkey-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Vietnam in 2027](https://gentlyyonder.com/articles/vietnam-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Malaysia in 2027](https://gentlyyonder.com/articles/malaysia-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in China in 2027](https://gentlyyonder.com/articles/china-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Poland in 2027](https://gentlyyonder.com/articles/poland-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Norway in 2027](https://gentlyyonder.com/articles/norway-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
+- [What Changes for Travellers in Denmark in 2027](https://gentlyyonder.com/articles/denmark-travel-rule-changes-2027.html): every dated tax, fee, fare and entry change we track, each with its source and the day we checked it.
 - [Tokyo minpaku tracker](https://gentlyyonder.com/tools/tokyo-minpaku-tracker.html): all 23 Tokyo wards, the minpaku (short-term rental) rule in force and where the next change stands (draft, public comment, bill, in force), each line from the ward's own page
 - [Gently Yonder Japan Minpaku Index](https://gentlyyonder.com/tools/japan-minpaku-market.html): active minpaku homes by city and ward, nights booked and guests from abroad, from every Japan Tourism Agency release
 - [How fast we record rule changes](https://gentlyyonder.com/rule-change-speed.html): each rule change, the date its official source gives and the day it entered our ledger
@@ -284,6 +297,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Santo António, Festas de Lisboa, Lisbon, Portugal](https://gentlyyonder.com/articles/where-to-stay-for-santo-antonio-lisbon.html): 12 and 13 June 2027
 - [documenta 16, Kassel, Germany](https://gentlyyonder.com/articles/where-to-stay-for-documenta-16.html): 12 June to 19 September 2027
 - [Snowy Mountains ski season, Thredbo and Perisher, Australia](https://gentlyyonder.com/articles/where-to-stay-for-snowy-mountains-ski-season.html): planned season 12 June to 4 October 2027
+- [Paris Air Show, Le Bourget, France](https://gentlyyonder.com/articles/where-to-stay-for-paris-air-show.html): 14 to 20 June 2027
 <!-- events:end -->
 
 ## Ticket comparisons (where to buy)

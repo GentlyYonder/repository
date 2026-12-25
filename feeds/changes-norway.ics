@@ -9,25 +9,38 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Norw
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:896c5e22d5b1b74d@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+UID:472efd01520b0508@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Norway: Law allowing a 3% municipal overnight levy is in force
+DESCRIPTION:Norway's Visitor Contribution Act has applied since 1 July 2026
+ \; it lets approved municipalities add 3 percent to the price of paid over
+ night stays\, excluding VAT.\n\nOfficial source: https://lovdata.no/dokume
+ nt/NL/lov/2025-06-20-104\nLast checked: 2026-12-25\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddfc5cdedfa831b@gentlyyonder.com
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Tromsø: A 3% overnight visitor fee\, once the ministry approves it
-DESCRIPTION:Tromsø's council (kommunestyret) decided on 24 June 2026 to in
- troduce the overnight fee\, planned from 1 January 2027\; the plan must be
-  approved by the ministry before the fee can take effect (no approval foun
- d as of 28 Oct 2026)\; the draft local regulation is on public consultatio
- n with responses due 30 October 2026\; the consultation does not cover the
-  rate\, which the city says is set in the law at 3%.\n\nOfficial source: h
- ttps://www.tromso.kommune.no/hoeringer\nLast checked: 2026-10-28\nConfirm 
- with the source before you travel.
+SUMMARY:Tromsø: New 3% fee on overnight stays\, on the price before VAT\, 
+ all year
+DESCRIPTION:Tromsø charges a 3% overnight fee (besøksbidrag) from 1 Janua
+ ry 2027\, all year and in the whole municipality\, on the price of the sta
+ y excluding VAT. The council adopted the regulation on 16 December 2026 an
+ d the ministry approved the plan on 28 October 2026.\n\nOfficial source: h
+ ttps://lovdata.no/dokument/LF/forskrift/2026-12-16-3134\nLast checked: 202
+ 6-12-25\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a17c874622a18ab9@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Oslo: Oslo's city government wants a cruise-visit levy from January
@@ -42,28 +55,96 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dbc9dc1fb6bbd202@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+UID:66b752267f331b22@gentlyyonder.com
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Lofoten (Vågan\, Vestvågøy\, Flakstad\, Moskenes\, Værøy\, Rø
- st): Lofoten's six municipalities have approved plans for a 3% overnight l
- evy\; Vågan says it starts as planned on 1 January 2027 and the others 1 
- January 2027 at the earliest.
-DESCRIPTION:Vågan municipality says its besøksbidrag takes effect\, as pl
- anned\, on 1 January 2027\; Vestvågøy municipality says that once the mi
- nistry has approved the Lofoten plan and the municipal councils have adopt
- ed the regulations in December\, collection can start from 1 January 2027 
- at the earliest. We found no list of the months in which each municipality
-  will charge.\n\nOfficial source: https://vagan.kommune.no/aktuelt/besokes
- bidrag-hva-betyr-det-for-deg.46678.aspx\nLast checked: 2026-12-13\nConfirm
-  with the source before you travel.
+SUMMARY:Lofoten: New 3% levy on overnight stays in Vågan (Svolvær)\, Flak
+ stad and Værøy\; Vestvågøy and Røst announce the same start
+DESCRIPTION:The 3% overnight levy starts on 1 January 2027\, all year\, in 
+ Vågan (Svolvær\, Henningsvær)\, Flakstad and Værøy\, whose regulation
+ s are published on Lovdata. We found no published regulation for Moskenes 
+ (Reine\, Å)\; Vestvågøy and Røst also announce a 1 January start.\n\nO
+ fficial source: https://lovdata.no/dokument/LF/forskrift/2026-11-26-2570\n
+ Last checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1ad3fbe84244ab@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Norway: Air passenger tax NOK 63 within Europe\, NOK 359 elsewhere
+DESCRIPTION:From 1 January 2027 Norway's air passenger tax is NOK 63 per pa
+ ssenger to destinations in Europe and NOK 359 elsewhere.\n\nOfficial sourc
+ e: https://lovdata.no/dokument/STV/forskrift/2026-12-14-2939\nLast checked
+ : 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:491460025a0e85d7@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Norway: Towns may levy NOK 50 per cruise passenger per day in port
+DESCRIPTION:From 1 January 2027 Norwegian municipalities may charge a cruis
+ e levy of NOK 50 per passenger per started 24 hours in port\, once each mu
+ nicipality adopts it and has its spending plan approved.\n\nOfficial sourc
+ e: https://lovdata.no/dokument/LTI/forskrift/2026-12-04-2642\nLast checked
+ : 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25a48d866e99b278@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Longyearbyen: Cruise passengers landing in Longyearbyen pay NOK 180
+DESCRIPTION:From 1 April 2027 passengers going ashore from or boarding conv
+ entional or expedition cruise ships in Longyearbyen pay a one-time visitor
+  contribution of NOK 180.\n\nOfficial source: https://lovdata.no/dokument/
+ SF/forskrift/2026-12-18-2982\nLast checked: 2026-12-25\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7ecaa1c21d006a@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Longyearbyen: 3% visitor contribution on overnight stays in Longyea
+ rbyen
+DESCRIPTION:From 1 April 2027 paid overnight stays of under 30 days in Long
+ yearbyen carry a visitor contribution of 3 percent of the accommodation pr
+ ice.\n\nOfficial source: https://lovdata.no/dokument/SF/forskrift/2026-12-
+ 18-2982\nLast checked: 2026-12-25\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:900ecbdc11aee3bd@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Svalbard: Approved Svalbard guides required from July 2028\, a year
+  later than planned
+DESCRIPTION:The requirement for tourist businesses in Svalbard to use appro
+ ved Svalbard guides outside settlements has been postponed from 1 July 202
+ 7 to 1 July 2028.\n\nOfficial source: https://kommunikasjon.ntb.no/pressem
+ elding/19182320/nye-guidekrav-pa-svalbard-gjelder-fra-juli-2028?publisherI
+ d=14943704\nLast checked: 2026-12-25\nConfirm with the source before you t
+ ravel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -78,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -92,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -108,7 +189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -123,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

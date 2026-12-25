@@ -9,8 +9,52 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Tür
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:6cef1fc3605d1827@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Turkey: Chinese ordinary passport holders visa-free for up to 90 da
+ ys in 180
+DESCRIPTION:Since 2 January 2026 holders of ordinary passports of the Peopl
+ e's Republic of China need no visa for Turkey for stays of up to 90 days i
+ n any 180-day period.\n\nOfficial source: https://www.mfa.gov.tr/visa-info
+ rmation-for-foreigners.en.mfa\nLast checked: 2026-12-25\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:957770c0c7c3ddb6@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Turkey: Australians visa-free for up to 90 days in 180
+DESCRIPTION:Since 17 April 2026 Australians with ordinary passports need no
+  visa to visit Turkey as tourists or to transit\, for up to 90 days in any
+  180-day period.\n\nOfficial source: https://www.mfa.gov.tr/relations-betw
+ een-turkiye-and-australia.en.mfa\nLast checked: 2026-12-25\nConfirm with t
+ he source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b94d5210a6a1e10@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Turkey: Nationwide deposit return on drink packaging\, 1 lira back 
+ per item
+DESCRIPTION:Turkey's deposit return system for drink packaging was extended
+  nationwide from 1 July 2026\; returns at its machines earn 1 lira per pac
+ kage.\n\nOfficial source: https://www.iletisim.gov.tr/images/uploads/dosya
+ lar/Dezenformasyon_Bulteni_Sayi_211.pdf\nLast checked: 2026-12-25\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:27663b0453982761@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Turkey: Montenegrin ordinary passport holders need a visa for Turke
@@ -24,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e73b7dd580e7330a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Turkey: Turkey keeps its accommodation tax at 1% (not 2%) until 31 
@@ -35,6 +79,55 @@ DESCRIPTION:Turkey's accommodation tax stays at the reduced 1% rate until 3
  tisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdogan-kabine-toplantisi
  nin-ardindan-millete-seslendi-9-11-26\nLast checked: 2026-12-25\nConfirm w
  ith the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f3d26929c7fd816@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Turkey: E-scooter riders' liability rule starts\; higher traffic fi
+ nes since February 2026
+DESCRIPTION:Turkey's amended Highway Traffic Law\, which raises traffic pen
+ alties\, has applied since 27 February 2026\; its provision putting the ci
+ vil liability of e-scooter and non-motor-vehicle riders under general law 
+ applies from 1 January 2027.\n\nOfficial source: https://www.trafik.gov.tr
+ /trafik-guvenliginin-artirilmasina-yonelik-kanuni-duzenleme-tbmm-genel-kur
+ ulunda-kabul-edilerek-resmi-gazetede-yayimlandi\nLast checked: 2026-12-25\
+ nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:93839bae322e8811@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Istanbul: Istanbul Airport 2027 international passenger charge: EUR
+  20 plus security
+DESCRIPTION:Turkey's 2027 tariff for airports run under public-private part
+ nership sets Istanbul Airport's international departing passenger charge a
+ t EUR 20 plus EUR 3.15 security from 1 January 2027\; airlines pay it to t
+ he operator.\n\nOfficial source: https://dhmi.gov.tr/Lists/UcretTarifeleri
+ /Attachments/137/2027-PPP-Charges-Tariffs.pdf\nLast checked: 2026-12-25\nC
+ onfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd7ee07ddc2216c3@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Turkey: State-run airports 2027: international departure charge EUR
+  8.72 plus security
+DESCRIPTION:From 1 January 2027\, at most airports run by Turkey's state ai
+ rports authority\, the charge per departing international passenger is EUR
+  8.72 plus EUR 2.07 security (EUR 10.91 plus 3.12 at a named group includi
+ ng Trabzon\, Kayseri and Gaziantep).\n\nOfficial source: https://dhmi.gov.
+ tr/Lists/UcretTarifeleri/Attachments/133/2027%20DHMI%20Airport%20Charges.p
+ df\nLast checked: 2026-12-25\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:88bef6f8a5eabc2f@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20200101
 DTEND;VALUE=DATE:20200102
 SUMMARY:Montreux: Montreux municipal tourist tax of CHF 3 per person per ni
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c07bf25b21380b87@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20250101
 DTEND;VALUE=DATE:20250102
 SUMMARY:Nyon: The Région de Nyon's tourist tax is CHF 4.50 per person per 
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:973a051e33010d8d@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Lucerne: Canton of Lucerne accommodation levy of CHF 1.10 per perso
@@ -56,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb0d02ce945d7ad@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Gstaad: Saanen visitor's tax is CHF 5.80 per person per night for h
@@ -72,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cce2cbdbfc17422d@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Valais: Court upholds cantonal ban on selling disposable vapes
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e2aa05a7f5e75b44@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Zurich: Zurich passenger charges now CHF 30.40 per local departure
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9ce7ac6eb1c7943f@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Switzerland: 2027 motorway vignette needed\; price stays CHF 40
@@ -112,8 +112,23 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fbdf321b0bab0854@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Switzerland: Glacier Express Excellence Class reservation up from C
+ HF 540 to CHF 590
+DESCRIPTION:From December 2026 the compulsory Excellence Class seat reserva
+ tion on the Glacier Express rises from CHF 540 to CHF 590 per person\; 1st
+  and 2nd class reservations stay at CHF 54.\n\nOfficial source: https://ww
+ w.travelswitzerland.com/2027-fares-stable-incoming-prices-and-key-updates/
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b64bbda75932abe7@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Interlaken: The Interlaken West to Interlaken Ost line is listed as
@@ -129,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1dee4522523d2318@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Switzerland: National rail and bus fares up 3.6% on average
@@ -142,8 +157,80 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:df5643e45faa7689@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Montreux: Chillon Castle adult ticket up from CHF 15 to CHF 18
+DESCRIPTION:Chillon Castle's adult ticket rises from CHF 15 in 2026 to CHF 
+ 18 in 2027\; children aged 6-15 stay at CHF 7.\n\nOfficial source: https:/
+ /www.chillon.ch/en/\nLast checked: 2026-12-25\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd416acb445ed0ff@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Switzerland: Swiss Travel Pass and visitor Half Fare Card prices un
+ changed for 2027
+DESCRIPTION:Prices of the Swiss Travel Pass\, Swiss Travel Pass Flex and Sw
+ iss Half Fare Card stay unchanged in 2027\, although national public trans
+ port fares rose in December 2026.\n\nOfficial source: https://www.travelsw
+ itzerland.com/2027-fares-stable-incoming-prices-and-key-updates/\nLast che
+ cked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbcbe12d837f702@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Switzerland: Flight offers in Switzerland must show each flight's e
+ xpected emissions
+DESCRIPTION:From 2027\, airlines\, travel agencies and online tour operator
+ s offering flights must state the expected emissions of each flight\, unde
+ r the Swiss CO2 Act.\n\nOfficial source: https://www.bafu.admin.ch/en/info
+ rmation-on-flight-emissions\nLast checked: 2026-12-25\nConfirm with the so
+ urce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:288c9916bc1e7373@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tujetsch: Sedrun area guest tax up 30% plus inflation\; exemption o
+ nly under 6
+DESCRIPTION:In Tujetsch (Sedrun area\, Graubünden) guest taxes rise by 30%
+  plus 6.1% inflation from 1 January 2027\, and the age below which guests 
+ are exempt drops from 12 to 6.\n\nOfficial source: https://www.tujetsch.ch
+ /de/erhoehung-gaeste-und-tourismustaxen/\nLast checked: 2026-12-25\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04f6139089a804a0@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Zurich: National Museum Zurich: new price of CHF 18\; free entry no
+ w up to age 18
+DESCRIPTION:From 5 January 2027 the National Museum Zurich charges CHF 18 (
+ CHF 15 concessions)\, and free entry is extended to children up to 18.\n\n
+ Official source: https://www.landesmuseum.ch/en/your-visit/tickets\nLast c
+ hecked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9152fa2b8b00bc6f@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Interlaken: Winter guest tax planned to match summer rate from Apri
@@ -159,7 +246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -174,7 +261,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -188,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -204,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -219,7 +306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

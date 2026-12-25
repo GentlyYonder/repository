@@ -9,8 +9,23 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Viet
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:1eaa11abc9fff35e@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Vietnam: Visa fees: US$25 single entry\, US$50 multiple entry under
+  90 days
+DESCRIPTION:From 1 April 2026 (Circular 28/2026)\, Vietnam charges US$25 fo
+ r a single-entry visa and US$50 for a multiple-entry visa valid under 90 d
+ ays.\n\nOfficial source: https://en.baochinhphu.vn/renewed-fees-on-entry-e
+ xit-transit-residence-in-viet-nam-111260401112530125.htm\nLast checked: 20
+ 26-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:23d2c8bc78a75f0a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Vietnam: New rules for the departure VAT refund for foreigners (Cir
@@ -24,8 +39,38 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cfdfb96044b2d401@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Vietnam: No routine health declaration for international travellers
+DESCRIPTION:Since 1 July 2026 travellers entering\, leaving or transiting V
+ ietnam do not routinely have to file a health declaration\; the health min
+ istry can require one during an outbreak.\n\nOfficial source: https://en.b
+ aochinhphu.vn/health-declaration-not-mandatory-for-all-intl-travelers-from
+ -july-1-111260701111332151.htm\nLast checked: 2026-12-25\nConfirm with the
+  source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1264069b415a99f@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Hanoi: Low-emission zone pilot limits petrol motorbikes around the 
+ Old Quarter
+DESCRIPTION:From 1 July 2026 Hanoi pilots a low-emission zone around Hoan K
+ iem Lake and the Old Quarter\, with time-based limits on petrol motorbikes
+ .\n\nOfficial source: https://en.baochinhphu.vn/ha-noi-to-expand-low-emiss
+ ion-zone-from-january-1-2027-111261223095306982.htm\nLast checked: 2026-12
+ -25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:278e995eafb750f1@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Khanh Hoa: Chinese tour groups visa-free to Khanh Hoa until end-202
@@ -41,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad88e663e3dc88b9@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Vietnam: The reduced 8% VAT rate on most goods and services runs un
@@ -60,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38b68e3806c0d7ef@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Vietnam: Vietnam's 2% VAT cut (8% instead of 10% on many goods and 
@@ -79,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7627724bf2f392f@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Phu Quoc: Famiana Resort & Spa moves its check-in time from 14:00 t
@@ -94,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87a55aa2d6350740@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Vietnam: Beer and spirits excise rises from 65% to 70%
@@ -107,8 +152,52 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:c95b5f863543ad12@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hanoi: Old-centre zone widens\; petrol app motorbike taxis banned i
+ nside
+DESCRIPTION:From 1 January 2027 Hanoi's low-emission zone covers three area
+ s in Hoan Kiem and Cua Nam wards\; app-based petrol motorbikes are banned 
+ from it and restricted petrol or diesel cars need emission Level 4 or high
+ er.\n\nOfficial source: https://en.baochinhphu.vn/ha-noi-to-expand-low-emi
+ ssion-zone-from-january-1-2027-111261223095306982.htm\nLast checked: 2026-
+ 12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c8742605b8d27c31@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Vietnam: Two new public holidays: 27 July and 24 November (13 a yea
+ r)
+DESCRIPTION:A law in force from 1 March 2027 gives Vietnam 13 paid public h
+ olidays a year\, adding 27 July and 24 November (the latter already applie
+ d in 2026).\n\nOfficial source: https://en.baochinhphu.vn/viet-nam-to-have
+ -13-annual-public-holidays-with-full-pay-from-2027-111261121140402201.htm\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3309f48ec746c02a@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Hanoi: Low-emission zone to cover all of Ring Road 1 from 2028
+DESCRIPTION:Hanoi's low-emission zone is scheduled to cover all of Ring Roa
+ d 1 in 2028 and 2029.\n\nOfficial source: https://en.baochinhphu.vn/ha-noi
+ -to-expand-low-emission-zone-from-january-1-2027-111261223095306982.htm\nL
+ ast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:097e979f09b5f642@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280315
 SUMMARY:Vietnam: Current 45-day visa-free period for 12 countries ends
@@ -123,7 +212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baafca6e4c31ca16@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20280814
 DTEND;VALUE=DATE:20280815
 SUMMARY:Vietnam: 45-day tourist visa waiver for 12 European countries ends

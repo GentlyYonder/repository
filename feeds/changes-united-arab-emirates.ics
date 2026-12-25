@@ -8,4 +8,81 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Unit
  ed Arab Emirates that change\, each from an official page.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:92e34261d3713086@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:United Arab Emirates: Sweet drink tax now tiered by sugar content
+DESCRIPTION:Since 1 January 2026 the UAE's excise tax on sweetened drinks i
+ s charged by volume in tiers according to sugar content.\n\nOfficial sourc
+ e: https://mof.gov.ae/en/news/ministry-of-finance-announces-new-amendments
+ -to-the-excise-tax-for-the-tiered-volumetric-model-on-sweetened-beverages/
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb7548c77b0e0cc6@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Dubai: Single-use plastic cups\, plates and cutlery banned
+DESCRIPTION:Since 1 January 2026 Dubai's ban on single-use plastics also co
+ vers plates\, cutlery\, chopsticks\, beverage cups and lids.\n\nOfficial s
+ ource: https://www.dm.gov.ae/dubai-to-enforce-final-phase-of-single-use-pl
+ astic-ban-from-2026/\nLast checked: 2026-12-25\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9931392533d7e1da@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:United Arab Emirates: Visa on arrival opened to six more nationalit
+ ies
+DESCRIPTION:Since June 2026 nationals of Indonesia\, Vietnam\, Thailand\, t
+ he Philippines\, Kenya and South Africa with ordinary passports can get a 
+ UAE visa on arrival\, subject to the conditions of the scheme.\n\nOfficial
+  source: https://www.mofa.gov.ae/en/MediaHub/News/2026/6/25/UAE-Grants-Vis
+ a-on-Arrival\nLast checked: 2026-12-25\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58774b0fb8723086@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:United Arab Emirates: Tourist VAT refunds now take one business day
+  on a new platform
+DESCRIPTION:Since October 2026 the UAE's tourist VAT refund runs on a new A
+ I-powered platform\, and the Federal Tax Authority says refunds now take o
+ ne business day instead of about nine.\n\nOfficial source: https://tax.gov
+ .ae/en/media.centre/news/federal.tax.authority.launches.worlds.firstofitsk
+ ind.aipowered.digital.platform.for.tourist.tax.refunds.aspx\nLast checked:
+  2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3101ead55732d8ad@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Abu Dhabi: Abu Dhabi hotels to adopt Emirati hospitality standards 
+ in Q1 2027
+DESCRIPTION:Abu Dhabi plans to have its Emirati hospitality standards\, cov
+ ering the guest's stay from pre-arrival to departure\, fully in place in h
+ otels across the emirate in the first quarter of 2027.\n\nOfficial source:
+  https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-an
+ d-tourism-abu-dhabi-launches-emirati-dhiyafa-standards-framework-for-hotel
+ s-and-hotel-apartments-across-emirate/\nLast checked: 2026-12-25\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

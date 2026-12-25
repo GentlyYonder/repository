@@ -9,8 +9,77 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Swed
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:f76be496c3d054ba@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Sweden: Food VAT temporarily 6% instead of 12%
+DESCRIPTION:Sweden cut VAT on food from 12 to 6 percent from 1 April 2026 u
+ ntil 31 December 2027.\n\nOfficial source: https://www.riksdagen.se/en/new
+ s/articles/2026/feb/25/temporarily-reduced-vat-on-food_cmsd274f5ec-c794-4c
+ 1f-8eaf-7811a27dfcb5en/\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04b312fba77a7e29@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Sweden: Grocery stores and pharmacies must accept cash as a main ru
+ le
+DESCRIPTION:Since 1 July 2026 Swedish grocery stores and pharmacies must\, 
+ as a main rule\, accept cash.\n\nOfficial source: https://www.riksdagen.se
+ /sv/dokument-och-lagar/dokument/_hd01fiu39/\nLast checked: 2026-12-25\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a8cccadadc15a52@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Stockholm: Nationalmuseum adult ticket becomes SEK 170
+DESCRIPTION:From 1 January 2027 Nationalmuseum in Stockholm charges adults 
+ SEK 170\, and its adult annual card goes from SEK 400 to SEK 440.\n\nOffic
+ ial source: https://www.nationalmuseum.se/en/visit/admission-fees-and-tick
+ ets\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9173bbbe1b0a8c6@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Sweden: Temporary internal border checks run until 11 May 2027
+DESCRIPTION:Sweden has reintroduced internal border checks from 12 November
+  2026 to 11 May 2027\, so carry your passport or ID when arriving from ano
+ ther Schengen country.\n\nOfficial source: https://arkiv.regeringen.se/pre
+ ssmeddelanden/2026/11/aterinford-granskontroll-vid-inre-grans/\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21cd5c4ca47a1a34@gentlyyonder.com
+DTSTAMP:20261225T145629Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Sweden: Temporary 6% food VAT ends after 2027
+DESCRIPTION:Sweden's temporary 6 percent VAT on food is set to end after 31
+  December 2027\, when the reduction from 12 percent expires.\n\nOfficial s
+ ource: https://www.riksdagen.se/en/news/articles/2026/feb/25/temporarily-r
+ educed-vat-on-food_cmsd274f5ec-c794-4c1f-8eaf-7811a27dfcb5en/\nLast checke
+ d: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -25,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -39,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -55,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -70,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20261225T095407Z
+DTSTAMP:20261225T145629Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet
