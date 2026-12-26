@@ -2,8 +2,8 @@
  "name": "Travel rules 2027",
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-25).",
- "count": 273,
+ "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-26).",
+ "count": 288,
  "changes": [
   {
    "date": "2027-01-01",
@@ -228,6 +228,48 @@
    "source_kind": "news",
    "checked": "2026-12-10",
    "fact": "fi.helsinki.hsl-ab-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Finland",
+   "place": "Finland",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Alcohol tax up about 4.5%, mainly on drinks over 5.5%; beer not affected",
+   "claim": "From 1 January 2027 Finland's alcohol tax rises by about 4.5% on average, mainly on drinks over 5.5% alcohol; beer and long-drink type drinks of up to 10% are not affected.",
+   "source": "https://www.vero.fi/sv/skatteforvaltningen/nyhetsrummet/andringar_i_beskattningen/valmisteverotuksen-muutoksia-1.1.2027---sv",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "fi.tax.alcohol-excise-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Finland",
+   "place": "Finland",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Tobacco tax rises on 1 January and again on 1 July 2027",
+   "claim": "Finland raises tobacco tax on 1 January and 1 July 2027, by five percent on average on top of the increases already decided, on cigarettes, rolling and pipe tobacco and cigars.",
+   "source": "https://www.vero.fi/sv/skatteforvaltningen/nyhetsrummet/andringar_i_beskattningen/valmisteverotuksen-muutoksia-1.1.2027---sv",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "fi.tax.tobacco-excise-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Finland",
+   "place": "Vantaa",
+   "kind": "Ticket price",
+   "status": "scheduled",
+   "change": "Heureka planetarium costs Museum Card holders EUR 7 extra",
+   "claim": "From 1 January 2027 Museum Card holders at the Heureka science centre pay a separate EUR 7 for the planetarium.",
+   "source": "https://www.heureka.fi/en/pages/prices",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "fi.price.heureka-planetarium-2027"
   },
   {
    "date": "2027-01-01",
@@ -698,11 +740,11 @@
    "place": "Milan",
    "kind": "Tourist or accommodation tax",
    "status": "scheduled",
-   "change": "Milan's hotel tax halves: €5 a night at four- and five-star hotels, down from €10 and €12",
-   "claim": "From 1 January 2027 Milan's tourist tax per person per night is €5 at four- and five-star hotels, €4.80 at three-star, €3.80 at two-star, €3 at one-star, €4.80 for B&Bs and short-term lets, €3.80 at holiday houses and €2.80 at hostels and campsites (resolution 1481 of 12 November 2026). To 31 December 2026 a four-star was €10 and a five-star €12.",
+   "change": "Milan's adopted 2027 hotel tax is €5 a night at four and five stars, from €10 and €12; a law before the Senate may keep it higher",
+   "claim": "From 1 January 2027 Milan's tourist tax per person per night is €5 at four- and five-star hotels, €4.80 at three-star, €3.80 at two-star, €3 at one-star, €4.80 for B&Bs and short-term lets, €3.80 at holiday houses and €2.80 at hostels and campsites (resolution 1481 of 12 November 2026). To 31 December 2026 a four-star was €10 and a five-star €12. Italy's 2027 budget law, passed by the Chamber in December 2026 and waiting for the Senate, would let the city keep higher rates in 2027.",
    "source": "https://www.comune.milano.it/en/argomenti/tributi/imposta-di-soggiorno-informazioni",
    "source_kind": "official",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "fact": "it.milan.tourist-tax-2027"
   },
   {
@@ -928,6 +970,20 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "kr.entry.cruise-landing-permit-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "South Korea",
+   "place": "Seoul",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "N Seoul Tower observatory closed for remodelling from January to March 2027",
+   "claim": "The N Seoul Tower observatory is temporarily closed for remodelling from January to March 2027; the restaurants and cafes in Seoul Tower Plaza stay open.",
+   "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88026",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "kr.seoul.n-seoul-tower-closed-2027"
   },
   {
    "date": "2027-01-01",
@@ -1226,6 +1282,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "Czechia",
+   "place": "Czechia",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Tobacco tax up: cigarettes 5%, heated tobacco 15%, vape refills and pouches about 30%",
+   "claim": "From 1 January 2027 Czech excise rises by 5% on cigarettes and smoking tobacco, by 15% on heated tobacco and by about 30% on e-cigarette refills and nicotine pouches compared with 2026.",
+   "source": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "cz.tax.tobacco-excise-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Ireland",
    "place": "Ireland",
    "kind": "Transport fare",
@@ -1292,6 +1362,20 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "gr.roads.nea-odos-tolls-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Egypt",
+   "place": "Cairo",
+   "kind": "Airport charge",
+   "status": "scheduled",
+   "change": "Cairo airport departure fee rises from US$25 to US$30, included in the ticket",
+   "claim": "From 1 January 2027 the departing passenger service fee at Cairo International Airport rises from 25 to 30 US dollars, rising to 35 from 1 January 2030. The ministry says it is included in the ticket price.",
+   "source": "https://www.civilaviation.gov.eg/Media/NewsDetails?NewsID=2814",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "eg.airport.cairo-departure-fee-2027"
   },
   {
    "date": "2027-01-01",
@@ -1376,6 +1460,48 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "dk.road.storebaelt-toll-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Hungary",
+   "place": "Hungary",
+   "kind": "Transport fare",
+   "status": "scheduled",
+   "change": "Car e-vignette: 1 day HUF 5,630, 10 days HUF 6,990",
+   "claim": "From 1 January 2027 Hungary's car (D1) e-vignette costs HUF 5,630 for one day, HUF 6,990 for 10 days, HUF 11,320 for a month and HUF 62,560 for the year.",
+   "source": "https://nemzetimobilfizetes.gov.hu/en/e-vignette-fees/",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "hu.transport.vignette-prices-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Hungary",
+   "place": "Hungary",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Cars and campers up to 3.5 t use the cheaper D1 vignette, whatever the seats",
+   "claim": "From 1 January 2027 every M1 or M1G vehicle up to 3.5 tonnes falls in Hungary's cheaper D1 e-vignette class whatever its number of seats, which helps some minibuses and motorhomes.",
+   "source": "https://nemzetimobilfizetes.gov.hu/en/pre-sales-of-2027-annual-e-vignettes-begin/",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "hu.driving.vignette-d1-class-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Hungary",
+   "place": "Hungary",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Excise on spirits rises about 12%",
+   "claim": "Hungary's indexed excise rate on alcohol products for 2027 is HUF 688,090 per hectolitre of pure alcohol, up from HUF 614,370 in 2026.",
+   "source": "https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/jovedeki-ado/adomertek",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "hu.tax.spirits-excise-2027"
   },
   {
    "date": "2027-01-01",
@@ -1488,6 +1614,20 @@
    "source_kind": "official",
    "checked": "2026-12-16",
    "fact": "pe.incatrail.sales-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Peru",
+   "kind": "VAT",
+   "status": "scheduled",
+   "change": "Tax at small hotels and restaurants rises from 10.5% to 15%",
+   "claim": "From 1 January 2027 the reduced sales tax charged by qualifying micro and small hotels, lodgings and restaurants rises from 10.5% to 15% (12% IGV plus 3% municipal tax), until 31 December 2027. Larger businesses are not covered.",
+   "source": "https://orientacion.sunat.gob.pe/node/1981",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "pe.tax.mype-hotel-restaurant-igv-2027"
   },
   {
    "date": "2027-01-01",
@@ -1644,6 +1784,20 @@
    "fact": "se.stockholm.nationalmuseum-fee-2027"
   },
   {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Sweden",
+   "place": "Stockholm",
+   "kind": "Ticket price",
+   "status": "scheduled",
+   "change": "Nobel Prize Museum adult ticket SEK 180 in 2027, was SEK 160",
+   "claim": "The Nobel Prize Museum in Stockholm lists regular adult admission (19 and over) at SEK 180 in its 2027 price list, against SEK 160 in 2026; children up to 18 with an adult are free.",
+   "source": "https://www.nobelprize.org/uploads/sites/2/2026/11/2027NPM_ADMISSION-_OPENING-HOURS-_AGENTS-_GUIDES.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.price.nobel-museum-2027"
+  },
+  {
    "date": "2027-01-04",
    "when": null,
    "country": "Iceland",
@@ -1782,6 +1936,34 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "be.bruges.groeningemuseum-closure-2027"
+  },
+  {
+   "date": "2027-01-11",
+   "when": null,
+   "country": "Sweden",
+   "place": "Stockholm",
+   "kind": "Ticket price",
+   "status": "scheduled",
+   "change": "Swedish Holocaust Museum adult ticket SEK 100, was SEK 90",
+   "claim": "From 11 January 2027 the standard admission fee at the Swedish Holocaust Museum in Stockholm is SEK 100, up from SEK 90; under-19s are free.",
+   "source": "https://museumforintelsen.se/en/visit-us/prices-and-tickets/",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.price.holocaust-museum-2027"
+  },
+  {
+   "date": "2027-01-16",
+   "when": null,
+   "country": "Philippines",
+   "place": "Philippines",
+   "kind": "Entry",
+   "status": "scheduled",
+   "change": "14-day visa-free entry for Chinese nationals extended to 15 January 2028",
+   "claim": "Chinese nationals keep 14-day visa-free entry for arrivals at Manila (NAIA) and Mactan-Cebu airports from 16 January 2027 until 15 January 2028.",
+   "source": "https://www.pna.gov.ph/article/visa-free-entry-for-chinese-seen-to-expand-chartered-flights-into-ph",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "ph.entry.china-visa-free-2027"
   },
   {
    "date": "2027-01-17",
@@ -2356,6 +2538,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "it.venice-film.access-fee-2027"
+  },
+  {
+   "date": "2027-03-30",
+   "when": null,
+   "country": "United Arab Emirates",
+   "place": "Sharjah",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Passenger trains reach Sharjah from 30 March 2027",
+   "claim": "Etihad Rail lists Sharjah Station as joining the passenger network from 30 March 2027.",
+   "source": "https://visitabudhabi.ae/en/plan-your-trip/etihad-rail",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "ae.transport.etihad-rail-sharjah-2027"
   },
   {
    "date": "2027-03-31",
@@ -3070,6 +3266,20 @@
    "source_kind": "official",
    "checked": "2026-12-15",
    "fact": "us.ga.savannah.music-festival.2027"
+  },
+  {
+   "date": "2027-04-03",
+   "when": null,
+   "country": "Finland",
+   "place": "Helsinki",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "National Museum of Finland reopens on 3 April 2027",
+   "claim": "The National Museum of Finland in Helsinki reopens on 3 April 2027.",
+   "source": "https://kansallismuseo.fi/en",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "fi.place.national-museum-reopens-2027"
   },
   {
    "date": "2027-04-14",
