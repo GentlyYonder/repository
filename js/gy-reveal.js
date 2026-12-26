@@ -195,6 +195,25 @@ gyHotelArm.pick = function () {
 };
 /* Revenue-funnel instrumentation: affiliate + newsletter clicks (aggregate only) */
 (function () {
+  function placementOf(a) {
+    return a.getAttribute('data-pl') ? a.getAttribute('data-pl')
+      : a.closest('.gy-verdict') ? 'verdict'
+      : a.classList.contains('gy-hotel-name') ? 'hotelname'
+      : a.closest('.gy-sbtn') ? 'photobtn'
+      : a.closest('.gy-esim-plans') ? 'plans'
+      : a.closest('table') ? 'table'
+      : a.closest('.gy-section-link') ? 'section'
+      : a.closest('.gy-pick') ? 'pick'
+      : a.closest('.gy-rates') ? 'hotel'
+      : a.closest('.gy-city-rates') ? 'city'
+      : a.closest('.gy-quick-picks') ? 'quickpick'
+      : a.closest('.gy-globe') ? 'globe'
+      : a.closest('.gy-promo') ? 'promo'
+      : a.closest('.gy-aff-bar') ? 'stickybar'
+      : a.closest('.gy-finder') ? 'finder'
+      : a.closest('.gy-widget, .gy-cta') ? 'widget'
+      : 'prose';
+  }
   function onClick(e) {
     if (!e.target.closest) return;
     if (e.type === 'auxclick' && e.button !== 1) return;   /* middle click opens a tab too */
@@ -207,23 +226,7 @@ gyHotelArm.pick = function () {
        * under a partner heading, a widget, or ordinary prose. Tells us whether
        * the answer-first layout (add_aeo.py) converts better than the old
        * end-of-article links. */
-      var placement = a.getAttribute('data-pl') ? a.getAttribute('data-pl')
-        : a.closest('.gy-verdict') ? 'verdict'
-        : a.classList.contains('gy-hotel-name') ? 'hotelname'
-        : a.closest('.gy-sbtn') ? 'photobtn'
-        : a.closest('.gy-esim-plans') ? 'plans'
-        : a.closest('table') ? 'table'
-        : a.closest('.gy-section-link') ? 'section'
-        : a.closest('.gy-pick') ? 'pick'
-        : a.closest('.gy-rates') ? 'hotel'
-        : a.closest('.gy-city-rates') ? 'city'
-        : a.closest('.gy-quick-picks') ? 'quickpick'
-        : a.closest('.gy-globe') ? 'globe'
-        : a.closest('.gy-promo') ? 'promo'
-        : a.closest('.gy-aff-bar') ? 'stickybar'
-        : a.closest('.gy-finder') ? 'finder'
-        : a.closest('.gy-widget, .gy-cta') ? 'widget'
-        : 'prose';
+      var placement = placementOf(a);
       /* Travelpayouts short links take ?sub_id= (letters, digits, _), and its
        * dashboard then splits clicks and bookings by it: which page and which
        * placement. It is added only on a real click, so a link a crawler
@@ -312,7 +315,8 @@ gyHotelArm.pick = function () {
           if (gyHotelArm.s22) partner = 'stay22-ab' + (u.pathname === '/allez/roam' ? '-area' : '');
         }
       } catch (err) {}
-      if (window.gtag) gtag('event', 'affiliate_click', { partner: partner, page: location.pathname, placement: placement });
+      if (window.gtag && counted !== a) gtag('event', 'affiliate_click', { partner: partner, page: location.pathname, placement: placement });
+      counted = null;
     }
     var b = e.target.closest('.newsletter-btn, [data-tally-open]');
     if (b && window.gtag) gtag('event', 'newsletter_click', { page: location.pathname });
@@ -334,6 +338,22 @@ gyHotelArm.pick = function () {
     if (hn && window.gtag) gtag('event', 'hotel_site_click', { page: location.pathname,
       placement: hn.closest('.gy-quick-picks') ? 'quickpick' : hn.closest('table') ? 'table' : 'prose' });
   }
+  /* Stay22's LetMeAllez script swallows the click on a link it stamped when the page loaded (sid22 or lmaID in the address), so
+     the handler above never ran and tours sold through GetYourGuide counted no clicks (found 2026-12-26: four bookings, no
+     click). Those links are counted by a press and release on the same link without a drag, which that script leaves alone. */
+  var counted = null, press = null;
+  function stamped(e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href*="stay22.com/allez/"]');
+    return a && /[?&](sid22|lmaID)=/.test(a.href) && a.getAttribute('data-pl') !== 'hold_card' ? a : null;
+  }
+  addEventListener('pointerdown', function (e) { var a = stamped(e); counted = null; press = a && e.button < 2 ? { a: a, x: e.clientX, y: e.clientY } : null; }, true);
+  addEventListener('pointerup', function (e) {
+    var a = stamped(e), p = press;
+    press = null;
+    if (!a || !p || p.a !== a || Math.abs(e.clientX - p.x) > 10 || Math.abs(e.clientY - p.y) > 10) return;
+    counted = a;
+    if (window.gtag) gtag('event', 'affiliate_click', { partner: 's22-' + (a.href.split('/allez/')[1] || '').split(/[?\/]/)[0], page: location.pathname, placement: placementOf(a) });
+  }, true);
   document.addEventListener('click', onClick, true);
   document.addEventListener('auxclick', onClick, true);
 })();
@@ -347,7 +367,7 @@ gyHotelArm.pick = function () {
    one signal the page gets. Once per page view. Nothing about the reader is sent. */
 (function () {
   var BLOCKS = [['.gy-verdict', 'verdict'], ['.gy-quick-picks', 'quickpick'], ['.gy-stay-map', 'map'],
-                ['.gy-city-rates', 'city'], ['.gy-esim-plans', 'plans'], ['.gy-flightmap', 'flightmap'], ['.gy-trip', 'trip'], ['.gy-rates', 'hotel'], ['.gy-cta', 'widget']];
+                ['.gy-city-rates', 'city'], ['.gy-esim-plans', 'plans'], ['.gy-flightmap', 'flightmap'], ['.gy-trip', 'trip'], ['.gy-rates', 'hotel'], ['.gy-cta', 'widget'], ['.gy-days', 'days'], ['.gy-allin-box', 'allinone']];
   var seen = {};
   function send(name, p) { if (window.gtag) gtag('event', name, p); }
   if ('IntersectionObserver' in window) {
