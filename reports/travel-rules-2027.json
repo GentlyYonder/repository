@@ -3,7 +3,7 @@
  "url": "https://gentlyyonder.com/reports/travel-rules-2027.html",
  "license": "CC BY 4.0",
  "cite": "Gently Yonder (2026). Travel rules 2027: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2027.html (data checked to 2026-12-26).",
- "count": 288,
+ "count": 309,
  "changes": [
   {
    "date": "2027-01-01",
@@ -326,6 +326,48 @@
    "source_kind": "news",
    "checked": "2026-12-09",
    "fact": "mt.stay.eco-2027-shortlet"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Brazil",
+   "place": "Brazil",
+   "kind": "Entry",
+   "status": "scheduled",
+   "change": "Chinese visitors keep visa-free entry for up to 30 days, now until 31 December 2028",
+   "claim": "Brazil and China announced on 1 December 2026 that their mutual visa exemption for visits of up to 30 days, due to end after 2026, now runs until 31 December 2028.",
+   "source": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/extensao-da-isencao-reciproca-de-vistos-entre-brasil-e-china",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "br.entry.china-visa-waiver-2028"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Brazil",
+   "place": "Brazil",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Drone pilots covered by rule RBAC 100 must pass a theory exam",
+   "claim": "From 1 January 2027 every remote pilot of a drone covered by ANAC's RBAC 100 rule must pass ANAC's theory exam.",
+   "source": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/licenca-habilitacao-e-certificado-medico-aeronautico",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "br.transport.drone-theory-exam-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Brazil",
+   "place": "Brazil",
+   "kind": "VAT",
+   "status": "scheduled",
+   "change": "A new federal sales tax, the CBS at 10.4%, replaces PIS and Cofins",
+   "claim": "From 1 January 2027 Brazil charges the new federal CBS tax on goods and services in place of PIS and Cofins; the standard CBS rate for 2027 is 10.4%.",
+   "source": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "br.tax.cbs-replaces-pis-cofins-2027"
   },
   {
    "date": "2027-01-01",
@@ -1580,7 +1622,7 @@
    "place": "Machu Picchu",
    "kind": "Entry fee",
    "status": "scheduled",
-   "change": "Foreign adult regular-route ticket rises from S/152 to S/163.",
+   "change": "Regular routes cost foreign adults S/163, was S/152: the S/11 rise is the protected-area fee",
    "claim": "From 1 January 2027 a foreign adult's regular-route Machu Picchu ticket rises from S/152 to S/163, per state radio.",
    "source": "https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-tarifas-aumentaran-desde-el-1-de-enero-del-2027",
    "source_kind": "news",
@@ -1594,7 +1636,7 @@
    "place": "Machu Picchu",
    "kind": "Entry fee",
    "status": "scheduled",
-   "change": "Foreign adult mountain-circuit ticket rises from S/200 to S/221.",
+   "change": "Circuits with a mountain climb go up to S/221 from S/200, foreign adult price",
    "claim": "From 1 January 2027 a foreign adult's ticket for circuits including a mountain rises from S/200 to S/221, per state radio.",
    "source": "https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-tarifas-aumentaran-desde-el-1-de-enero-del-2027",
    "source_kind": "news",
@@ -1619,6 +1661,20 @@
    "date": "2027-01-01",
    "when": null,
    "country": "Peru",
+   "place": "Machu Picchu",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Daily cap set at 4,500 visitors, and 5,600 on 147 named days",
+   "claim": "For 2027 the citadel's cap is 5,600 visitors a day on 147 named days and 4,500 a day on all other dates (RM 408-2026-MC).",
+   "source": "https://www.gob.pe/institucion/cultura/normas-legales/8777990-408-2026-mc",
+   "source_kind": "official",
+   "checked": "2026-12-16",
+   "fact": "pe.machupicchu.capacity-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
    "place": "Peru",
    "kind": "VAT",
    "status": "scheduled",
@@ -1628,6 +1684,48 @@
    "source_kind": "official",
    "checked": "2026-12-26",
    "fact": "pe.tax.mype-hotel-restaurant-igv-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Lima",
+   "kind": "Airport charge",
+   "status": "scheduled",
+   "change": "Fee for international connections at Lima airport US$12.30, was US$11.86",
+   "claim": "Lima Airport lists its international connection fee, which includes VAT, at US$11.86 for 2026 and US$12.30 from 1 January 2027. It applies to passengers connecting through Jorge Chavez International Airport.",
+   "source": "https://www.lima-airport.com/en/cms/pasajeros/tarifa-aeroportuaria",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "pe.airport.lima-connection-fee-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Machu Picchu",
+   "kind": "Ticket price",
+   "status": "scheduled",
+   "change": "The Machu Picchu ticket now includes the S/11 protected-area fee, paid in one purchase",
+   "claim": "From 1 January 2027 the protected-area fee (S/11 for adult foreign visitors) is added to the Machu Picchu archaeological ticket and both are paid in one purchase on the TuBoleto platform.",
+   "source": "https://www.gob.pe/institucion/cultura/noticias/1484150-ministerio-de-cultura-y-sernanp-unifican-el-pago-por-ingreso-a-machupicchu-para-mejorar-la-experiencia-y-los-servicios-al-visitante",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "pe.machu-picchu.single-ticket-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Peru",
+   "place": "Machu Picchu",
+   "kind": "Ticket price",
+   "status": "scheduled",
+   "change": "Lower Machu Picchu fares for citizens of Bolivia, Colombia and Ecuador, and residents",
+   "claim": "The Ministry of Culture has approved promotional Machu Picchu fares for 2027 for Peruvians, foreign residents of Peru and citizens of the Andean Community (Bolivia, Colombia, Ecuador).",
+   "source": "https://www.gob.pe/institucion/cultura/normas-legales/8926125-434-2026-mc",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "pe.machu-picchu.can-promo-2027"
   },
   {
    "date": "2027-01-01",
@@ -1772,6 +1870,20 @@
   {
    "date": "2027-01-01",
    "when": null,
+   "country": "United Arab Emirates",
+   "place": "United Arab Emirates",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "New detailed traffic rules cover licences, child seats and e-scooters",
+   "claim": "Cabinet Resolution No. 174 of 2026, the executive regulations of the federal traffic law, takes effect on 1 January 2027; it covers driving licences, child safety seats and personal mobility devices such as e-scooters.",
+   "source": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/road-safety",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "ae.uae.traffic-executive-regulations-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
    "country": "Sweden",
    "place": "Stockholm",
    "kind": "Ticket price",
@@ -1796,6 +1908,62 @@
    "source_kind": "official",
    "checked": "2026-12-26",
    "fact": "se.price.nobel-museum-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Sweden",
+   "place": "Sweden",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Tobacco tax set at SEK 2.09 a cigarette and SEK 438 per kg of snus",
+   "claim": "Sweden's 2027 tobacco tax amounts take effect on 1 January 2027: 2.09 SEK per cigarette and 438 SEK per kilo of snus.",
+   "source": "https://svenskforfattningssamling.se/sites/default/files/sfs/2026-11/SFS2026-1863.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.tax.tobacco-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Sweden",
+   "place": "Sweden",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "E-liquid tax set at SEK 2,101 per litre",
+   "claim": "From 1 January 2027 Sweden taxes e-liquid at 2,101 SEK per litre, and highly concentrated e-liquid at 4,202 SEK per litre.",
+   "source": "https://svenskforfattningssamling.se/sites/default/files/sfs/2026-11/SFS2026-1862.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.tax.e-liquid-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "when": null,
+   "country": "Sweden",
+   "place": "Stockholm",
+   "kind": "Ticket price",
+   "status": "scheduled",
+   "change": "Waldemarsudde adult ticket SEK 180, was SEK 170",
+   "claim": "Prins Eugens Waldemarsudde in Stockholm charges adults SEK 180 in 2027 (SEK 170 before); visitors up to 20 are free.",
+   "source": "https://waldemarsudde.se/en/?p=364",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.stockholm.waldemarsudde-fee-2027"
+  },
+  {
+   "date": "2027-01-03",
+   "when": null,
+   "country": "Hong Kong",
+   "place": "Hong Kong",
+   "kind": "Transport fare",
+   "status": "scheduled",
+   "change": "Franchised bus fares rise: KMB 7.3%, Citybus 9%, New Lantao Bus 8.5% on average",
+   "claim": "From 3 January 2027 Hong Kong's KMB, Citybus (urban and New Territories franchise) and New Lantao Bus fares rise by weighted averages of 7.3%, 9% and 8.5%. Long Win Bus's application was rejected.",
+   "source": "https://www.info.gov.hk/gia/general/202612/08/P2026120800385.htm",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "hk.fare.bus-2027"
   },
   {
    "date": "2027-01-04",
@@ -1908,6 +2076,20 @@
    "source_kind": "official",
    "checked": "2026-12-24",
    "fact": "jp.kita.str-limit-2027"
+  },
+  {
+   "date": "2027-01-07",
+   "when": null,
+   "country": "Sweden",
+   "place": "Stockholm",
+   "kind": "Airport charge",
+   "status": "scheduled",
+   "change": "Arlanda station fee on SL trains SEK 162; adult single with the fee SEK 205",
+   "claim": "From 7 January 2027 the Arlanda passage fee on SL commuter trains is 162 SEK for travellers aged 18 or over, and an Arlanda + SL single ticket is 205 SEK (188 SEK discounted); ordinary SL fares stay unchanged for 2027.",
+   "source": "https://sl.se/aktuellt/nyheter/nyapriser-vissabiljetter-fran7januari2027",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.stockholm.arlanda-passage-fee-2027"
   },
   {
    "date": "2027-01-10",
@@ -2064,6 +2246,20 @@
    "fact": "gb.glasgow.visitor-levy-2027"
   },
   {
+   "date": "2027-01-25",
+   "when": null,
+   "country": "Hong Kong",
+   "place": "Hong Kong",
+   "kind": "Transport fare",
+   "status": "scheduled",
+   "change": "Star Ferry fares rise: adults up to HK$6 on weekdays, HK$8.3 at weekends",
+   "claim": "From 25 January 2027 Star Ferry's Central and Wan Chai to Tsim Sha Tsui fares rise, with adult fares capped at HK$6.0 on weekdays and HK$8.3 at weekends.",
+   "source": "https://www.info.gov.hk/gia/general/202610/21/P2026102100477.htm",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "hk.fare.star-ferry-2027"
+  },
+  {
    "date": "2027-02-01",
    "when": null,
    "country": "Japan",
@@ -2174,6 +2370,20 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "be.rail.sncb-fares-2027"
+  },
+  {
+   "date": "2027-02-01",
+   "when": null,
+   "country": "Sweden",
+   "place": "Östergötland",
+   "kind": "Transport fare",
+   "status": "scheduled",
+   "change": "Bus and train fares around Linköping and Norrköping rise 2% on average",
+   "claim": "From 1 February 2027 Östgötatrafiken (Linköping, Norrköping region) raises ticket prices by 2% on average.",
+   "source": "https://via.tt.se/pressmeddelande/4668851/nya-biljettpriser-2027-billigare-att-pendla-in-till-staderna?lang=sv",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "se.ostergotland.fares-2027"
   },
   {
    "date": "2027-02-02",
@@ -2498,6 +2708,20 @@
    "fact": "us.ga.savannah.parade.date"
   },
   {
+   "date": "2027-03-23",
+   "when": null,
+   "country": "Brazil",
+   "place": "Rio de Janeiro",
+   "kind": "Tourist or accommodation tax",
+   "status": "scheduled",
+   "change": "New tourist tax: R$20 per person per night for visitors from abroad, up to 7 nights (earliest start day)",
+   "claim": "Rio de Janeiro's tourist tax (TPFT) was signed by the mayor and published on 23 December 2026. Visitors who live abroad pay R$20 per person per night and visitors from other Brazilian states half, for at most seven nights; children under 12 are exempt. The law gives at least 90 days before the first charge, so from about 23 March 2027.",
+   "source": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "source_kind": "news",
+   "checked": "2026-12-26",
+   "fact": "br.rio.tourist-tax-tpft-2027"
+  },
+  {
    "date": "2027-03-26",
    "when": null,
    "country": "Italy",
@@ -2566,6 +2790,20 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "pt.lisbon.metro-circular-line-2027"
+  },
+  {
+   "date": "2027-03-31",
+   "when": null,
+   "country": "South Africa",
+   "place": "South Africa",
+   "kind": "Entry",
+   "status": "planned",
+   "change": "Online travel authorisation (ETA) planned for all countries",
+   "claim": "The Presidency's reform programme sets March 2027 as the milestone to expand South Africa's Electronic Travel Authorisation to all countries and other visa categories; it was live for tourist applications from 53 countries. This is a planned target.",
+   "source": "https://www.thepresidency.gov.za/sites/default/files/2026-10/Operation%20Vulindlela%20Progress%20Report%20Q2%20-%202026-27.pdf",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "za.entry.eta-all-countries-2027"
   },
   {
    "date": "2027-03-31",
@@ -3576,6 +3814,20 @@
    "fact": "es.mallorca.vehicle-law"
   },
   {
+   "date": "2027-06-01",
+   "when": null,
+   "country": "United Arab Emirates",
+   "place": "Abu Dhabi",
+   "kind": "Rule",
+   "status": "scheduled",
+   "change": "Restaurants must show calories on their menus",
+   "claim": "From 1 June 2027 Abu Dhabi restaurants, cafes, food trucks and entertainment venues must show calories for each item on printed and digital menus, after a six-month grace period.",
+   "source": "https://www.mediaoffice.abudhabi/en/health/healthy-living-and-abu-dhabi-registration-authority-introduce-menu-labelling-policy-to-support-informed-consumer-choices/",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "ae.abudhabi.menu-calorie-labels-2027"
+  },
+  {
    "date": "2027-06-05",
    "when": null,
    "country": "Spain",
@@ -3756,6 +4008,20 @@
    "source_kind": "official",
    "checked": "2026-12-12",
    "fact": "mn.naadam.public-holiday-days"
+  },
+  {
+   "date": "2027-07-31",
+   "when": null,
+   "country": "Taiwan",
+   "place": "Taiwan",
+   "kind": "Entry",
+   "status": "scheduled",
+   "change": "Last day of the visa-free trial for Thai, Bruneian and Filipino visitors",
+   "claim": "Taiwan's trial visa-free entry for nationals of Thailand, Brunei and the Philippines runs from 1 August 2026 to 31 July 2027.",
+   "source": "https://www.boca.gov.tw/cp-220-8253-ff790-2.html",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "tw.entry.trial-visa-free-2027"
   },
   {
    "date": "2027-08-01",
@@ -3940,6 +4206,20 @@
    "fact": "nz.entry.doc-access-charge-proposed"
   },
   {
+   "date": "2027-12-01",
+   "when": null,
+   "country": "Hong Kong",
+   "place": "Hong Kong",
+   "kind": "Rule",
+   "status": "planned",
+   "change": "Duty stamps and plain packs planned for cigarettes; a flavour ban is to follow",
+   "claim": "Hong Kong targets December 2027 for full use of cigarette duty stamps, with plain packaging planned at the same time. A ban on flavoured conventional smoking products is to follow, with no date yet.",
+   "source": "https://www.taco.gov.hk/t/english/legislation/legislation_tcl.html",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "hk.rule.plain-packaging-2027"
+  },
+  {
    "date": "2027-12-31",
    "when": null,
    "country": "New Zealand",
@@ -3952,6 +4232,20 @@
    "source_kind": "official",
    "checked": "2026-12-25",
    "fact": "nz.transport.auckland-airport-process-2027"
+  },
+  {
+   "date": "2027-12-31",
+   "when": null,
+   "country": "Taiwan",
+   "place": "Taiwan",
+   "kind": "Entry",
+   "status": "scheduled",
+   "change": "Simpler group visas end; online travel authorisation stays for India and four other nationalities",
+   "claim": "Taiwan's Travel Authorization Certificate scheme stays for eligible nationals of India, Indonesia, Vietnam, Myanmar and Laos, and high-end group visa simplification runs to 31 December 2027. Cambodians lost eligibility on 1 August 2026.",
+   "source": "https://www.boca.gov.tw/cp-220-8253-ff790-2.html",
+   "source_kind": "official",
+   "checked": "2026-12-26",
+   "fact": "tw.entry.tac-groups-2027"
   },
   {
    "date": "2027-12-31",

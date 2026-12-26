@@ -37,6 +37,61 @@ window.gyCur = window.gyCur || function () {
   })();
   return window.gyCur.v;
 };
+/* Prices in the lines under the title (.gy-px, ops/add_gist.py) and on ticket and tour guides, shown in the reader's currency (operator 2026-12-26:
+   dollars and euros stood side by side). European Central Bank rates from /data/fx.json (ops/fx_rates.py); older than 45 days, nothing changes. */
+document.addEventListener('DOMContentLoaded', function () {
+  var px = document.querySelectorAll('.gy-gist .gy-px'), cur = window.gyCur(), sell = /\/where-to-b(uy|ook)-/.test(location.pathname);
+  var other = [].some.call(px, function (e) { return e.getAttribute('data-c') !== cur; });
+  if (!window.fetch || (!other && !sell)) return;
+  fetch('/data/fx.json').then(function (r) { return r.json(); }).then(function (fx) {
+    var R = fx.rates || {}, SIGN = { JPY: '¥', GBP: '£', EUR: '€', AUD: 'A$', CAD: 'C$', USD: 'US$' };
+    if (!R[cur] || Date.now() - Date.parse(fx.date) > 45 * 864e5) return;
+    function show(v, c) {
+      if (!R[c] || c === cur || !(v > 0)) return '';
+      var x = v / R[c] * R[cur];
+      x = cur === 'JPY' ? Math.round(x / (x < 1000 ? 1 : 10)) * (x < 1000 ? 1 : 10) : x < 20 ? Math.round(x * 10) / 10 : Math.round(x);
+      return SIGN[cur] + x.toLocaleString('en-US');
+    }
+    [].forEach.call(px, function (e) {
+      var t = show(parseFloat(e.getAttribute('data-v')), e.getAttribute('data-c'));
+      if (t) { e.title = e.textContent.trim(); e.textContent = gyT('about ', '約') + t; }
+    });
+    if (!sell) return;
+    /* the short answer and the price table keep the seller's own price, with ours beside it in small type */
+    var CODE = { '$': 'USD', 'US$': 'USD', 'CA$': 'CAD', 'C$': 'CAD', 'A$': 'AUD', 'AU$': 'AUD', 'NZ$': 'NZD', 'HK$': 'HKD', 'S$': 'SGD', '€': 'EUR', '£': 'GBP', '฿': 'THB', '₩': 'KRW', '₹': 'INR' };
+    var tabs = [].slice.call(document.querySelectorAll('.article table')).filter(function (t) { return !t.closest('.gy-verdict') && /[$€£฿₩₹]\s?\d/.test(t.textContent); }).slice(0, 3), n = 0;
+    tabs.forEach(function (t) {
+      [].forEach.call(t.querySelectorAll('td'), function (td) {
+        var w = document.createTreeWalker(td, NodeFilter.SHOW_TEXT), k, m;
+        while ((k = w.nextNode())) {
+          m = /(?:^|[^A-Za-z$€£฿₩₹])((?:US|CA|C|AU|A|NZ|HK|S)?\$|[€£฿₩₹]) ?(\d[\d,]*(?:\.\d\d)?)/.exec(k.data);
+          if (!m) continue;
+          var a = show(parseFloat(m[2].replace(/,/g, '')), CODE[m[1]]);
+          if (!a) return;
+          var i = m.index + m[0].length, e = document.createElement('span');
+          e.className = 'gy-fx'; e.textContent = ' ≈ ' + a;
+          k.parentNode.insertBefore(e, k.splitText(i)); n++;
+          return;   /* the first price of a cell is the one the row is about */
+        }
+      });
+    });
+    /* the verdict's own price */
+    var vt = document.querySelector('.gy-verdict-text'), vw = vt && document.createTreeWalker(vt, NodeFilter.SHOW_TEXT), vk, vm;
+    while (vw && (vk = vw.nextNode())) {
+      vm = /(?:^|[^A-Za-z$€£฿₩₹])((?:US|CA|C|AU|A|NZ|HK|S)?\$|[€£฿₩₹]) ?(\d[\d,]*(?:\.\d\d)?)/.exec(vk.data);
+      var va = vm && show(parseFloat(vm[2].replace(/,/g, '')), CODE[vm[1]]);
+      if (!va) continue;
+      var ve = document.createElement('span'); ve.className = 'gy-fx'; ve.textContent = ' ≈ ' + va;
+      vk.parentNode.insertBefore(ve, vk.splitText(vm.index + vm[0].length)); break;
+    }
+    if (n && tabs[0]) {
+      var p = document.createElement('p'), d = new Date(fx.date + 'T12:00:00');
+      p.className = 'gy-fx-note';
+      p.textContent = gyT('≈ is our conversion at the European Central Bank rate of ' + d.getDate() + ' ' + d.toLocaleString('en-GB', { month: 'long' }) + '. You pay the price the seller shows.', '≈は欧州中央銀行のレートで換算した目安です。支払額は販売元の表示どおりです。');
+      (tabs[0].closest('.table-scroll') || tabs[0]).insertAdjacentElement('afterend', p);
+    }
+  }).catch(function () {});
+});
 /* widgets that take the reader's currency: their query keeps its own case (Viator wants lower case) */
 window.gyCurQuery = function (w, q) {
   if (!/^(vio|viator|klook|discovercars)$/.test(w || '')) return q;
