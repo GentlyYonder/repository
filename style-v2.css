@@ -6663,3 +6663,19 @@ body:has(:is(.article-hero, .gy-arch-head)) .article .gy-verdict .gy-hold .gy-ho
   body:has(:is(.article-hero, .gy-arch-head)) .article .gy-verdict .gy-verdict-head + .gy-hold > .gy-hold-row > .gy-verdict-cta { display: flex !important; margin: 0 !important; }
 }
 .article mark { background: #FFF1A8; color: inherit; padding: 0 2px; }
+
+/* 33. The point at a glance (operator, 2026-12-26): "what you want -> what to do" under the title, in bold; replaces the visible subtitle.
+   Lines come from the page itself (ops/add_gist.py) or, on hubs, from build_library.HUBS. */
+.gy-gist{list-style:none;margin:.7rem 0 .9rem;padding:0;font-family:var(--sans);font-size:1rem;line-height:1.4;color:var(--ink)}
+.gy-gist li{margin:0 0 .35rem;padding:0}
+.gy-gist li::before,.gy-gist li::marker{content:none}
+.gy-gist strong{font-weight:700}
+.gy-gist span[aria-hidden]{color:var(--cta);font-weight:700;padding:0 .15rem}
+.gy-gist ~ .subtitle{display:none}
+p.gy-hub-gist{font-family:var(--sans)!important;font-weight:700!important;font-size:1.5rem!important;line-height:1.25!important;letter-spacing:-.02em;color:var(--ink)!important;margin:.5rem 0 .45rem!important}
+.gy-hub-gist span{color:var(--cta);padding:0 .15rem}
+.gy-hub-find + .gy-hub-tool{margin-top:1rem}
+@media (max-width:600px){
+  .gy-gist{font-size:.94rem;margin:.5rem 0 .7rem}
+  .article-hero h1{font-size:1.6rem!important;line-height:1.16!important}
+}
