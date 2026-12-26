@@ -193,6 +193,20 @@ gyHotelArm.pick = function () {
   }
   return st.h1;
 };
+/* Event organisers (event-organisers.html, 2026-12-26): a visitor who follows an organiser's link (?ref=code) carries that code for this visit
+   only (sessionStorage), and it stands in front of the sub-id of every partner link, so the organiser's share can be read in the
+   partners' own reports. Nothing about the reader is kept or sent. */
+(function () {
+  var m = location.search.match(/[?&]ref=([a-z0-9-]{2,20})(?:&|$)/);
+  if (!m) return;
+  try { sessionStorage.setItem('gy_ref', m[1]); } catch (e) {}
+  if (window.gtag) gtag('event', 'ref_visit', { page: location.pathname, target: m[1] });
+})();
+window.gyRefPre = function () {
+  var r = '';
+  try { r = sessionStorage.getItem('gy_ref') || ''; } catch (e) {}
+  return /^[a-z0-9-]{2,20}$/.test(r) ? 'r_' + r + '__' : '';
+};
 /* Revenue-funnel instrumentation: affiliate + newsletter clicks (aggregate only) */
 (function () {
   function placementOf(a) {
@@ -234,7 +248,7 @@ gyHotelArm.pick = function () {
       gyHotelArm.s22 = false;
       try {
         var u = new URL(a.href);
-        var page = location.pathname.replace(/^\/(articles\/)?/, '').replace(/(\/index)?\.html$|\/$/, '') || 'home';
+        var page = gyRefPre() + (location.pathname.replace(/^\/(articles\/)?/, '').replace(/(\/index)?\.html$|\/$/, '') || 'home');
         if (/(^|\.)(tpx\.lu|tp\.st|tp\.media)$/.test(u.hostname) && !u.searchParams.has('sub_id')) {
           u.searchParams.set('sub_id', (page + '__' + placement).replace(/[^A-Za-z0-9]+/g, '_'));
           a.href = u.toString();
@@ -367,7 +381,7 @@ gyHotelArm.pick = function () {
    one signal the page gets. Once per page view. Nothing about the reader is sent. */
 (function () {
   var BLOCKS = [['.gy-verdict', 'verdict'], ['.gy-quick-picks', 'quickpick'], ['.gy-stay-map', 'map'],
-                ['.gy-city-rates', 'city'], ['.gy-esim-plans', 'plans'], ['.gy-flightmap', 'flightmap'], ['.gy-trip', 'trip'], ['.gy-rates', 'hotel'], ['.gy-cta', 'widget'], ['.gy-days', 'days'], ['.gy-allin-box', 'allinone']];
+                ['.gy-city-rates', 'city'], ['.gy-esim-plans', 'plans'], ['.gy-flightmap', 'flightmap'], ['.gy-trip', 'trip'], ['.gy-rates', 'hotel'], ['.gy-cta', 'widget'], ['.gy-days', 'days'], ['.gy-allin-box', 'allinone'], ['.gy-findrooms', 'findrooms']];
   var seen = {};
   function send(name, p) { if (window.gtag) gtag('event', name, p); }
   if ('IntersectionObserver' in window) {
@@ -1309,7 +1323,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     if (f) { try { var v = new URL(f.src); if (v.searchParams.get('address')) return { address: v.searchParams.get('address') }; if (v.searchParams.get('lat')) return { lat: v.searchParams.get('lat'), lng: v.searchParams.get('lng') }; } catch (e) {} }
     return null;
   }
-  var page = location.pathname.replace(/^\/(articles\/)?/, '').replace(/(\/index)?\.html$|\/$/, '') || 'home';
+  var page = gyRefPre() + (location.pathname.replace(/^\/(articles\/)?/, '').replace(/(\/index)?\.html$|\/$/, '') || 'home');
   var box = null, list = null, cards = null, head = null;
   function build() {
     box = document.createElement('div');
@@ -1398,7 +1412,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       });
       show(st);
     } else {
-      when.textContent = gyT('Hotel links open on ' + nice(st.in) + ' to ' + nice(st.out) + guests(st) + '. Choose your own dates above to see what is free.', 'ホテルのリンクは' + nice(st.in) + '〜' + nice(st.out) + guests(st) + 'の日程で開きます。上で日程を選ぶと、空室のある宿を表示します。');
+      return;   /* the event's nights already stand in the fields and in the green line (2026-12-26) */
     }
     when.hidden = false;
   }
@@ -1424,9 +1438,18 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       if (window.gtag) gtag('event', 'hold_dates', { page: location.pathname });
     }, 0);
   });
-  /* the reader confirms with one clear button (operator 2026-12-14: change only after the button is pressed) */
-  var btn = form.querySelector('button');
-  if (btn) { btn.textContent = gyT('Show hotels for these dates', 'この日程でホテルを表示'); btn.className = 'gy-hold-go'; }
+  /* one button for the box (operator, 2026-12-26): the dates row has none of its own. What the reader changes is kept at once, so
+     the button opens the pick on those dates; the line and the cards for the stay appear only after the button is pressed. */
+  var main1 = hold.querySelector('a.gy-hold-btn'), touched = false;
+  function keep() {
+    var t = { in: form.elements['in'].value, n: form.elements['n'].value, a: form.elements['a'].value };
+    if (!t.in || t.in < form.elements['in'].min) return;
+    touched = true;
+    try { sessionStorage.setItem('gy_trip', JSON.stringify(t)); } catch (e) {}
+  }
+  form.addEventListener('change', keep);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  if (main1) main1.addEventListener('click', function () { if (touched && form.requestSubmit) { touched = false; form.requestSubmit(); } });
   say(false);
 })();
 
@@ -1663,22 +1686,28 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
    button has been on screen (half of it, once per page) and ab_<test>_<arm>_click when a partner link in the
    verdict is clicked. Event names, not parameters, carry the arm, so ops/ab_report.py can read them without a
    custom dimension. Arm a is always the page as published. Both arms say only true things.
-   Test v1 (from 2026-12-21): the main button's words.
-     stay guides  a "Check rates at Park Hyatt Tokyo"        b "See prices and photos: Park Hyatt Tokyo"
-     tickets/tours a "Book ... on GetYourGuide"               b "See dates and prices on GetYourGuide"
-   (Booking.com's hotel page shows the hotel's photos and prices; a ticket listing shows its dates and prices.)
+   Test v1 (21 to 26 Dec 2026, the main button's words) ended without a winner: 14 of 493 against 19 of 567; the published words stay.
+   Test v2 (from 2026-12-26): which pick a stay guide names first.
+     a  "Our #1 pick" as published: the most luxurious of the three quick picks
+     b  the guide's own good-value quick pick (else its comfortable one), named as that, with its own checked link
+   Both are the guide's picks and each is called what it is. Guides whose first pick is not the luxurious one take no part.
    --------------------------------------------------------------------------------------------------------------- */
 (function () {
-  var TEST = 'v1';
+  var TEST = 'v2';
   var v = document.querySelector('.article .gy-verdict');
-  if (!v) return;
-  var btn = v.querySelector('a.gy-hold-btn[rel~="sponsored"]') || v.querySelector('a.gy-verdict-btn[rel~="sponsored"]');
-  if (!btn) return;
-  var label = (btn.textContent || '').trim(), b = null;
-  var m = label.match(/^Check rates at (.+)$/);
-  if (m) b = 'See prices and photos: ' + m[1];
-  else if ((m = label.match(/ on (GetYourGuide|Viator|Klook|KKday|Tiqets|Trip\.com|Headout|Musement|Civitatis|Undercover Tourist)$/))) b = 'See dates and prices on ' + m[1];
-  if (!b) return;                                   /* a button this test does not cover: no arm, no events */
+  if (!v || window.gyJa) return;
+  var btn = v.querySelector('a.gy-hold-btn[rel~="sponsored"]'), nameEl = v.querySelector('.gy-hold-pick strong'), meta = v.querySelector('.gy-hold-meta');
+  if (!btn || !nameEl || !meta || !meta.querySelector('[data-tier="splurge"]')) return;
+  var alt = null;
+  ['value', 'comfortable'].some(function (tier) {
+    return Array.prototype.some.call(document.querySelectorAll('.gy-quick-picks li'), function (li) {
+      var pill = li.querySelector('[data-tier="' + tier + '"]'), a = li.querySelector('a.gy-qp-rates, a.gy-hotel-name[rel~="sponsored"]'), n = li.querySelector('strong');
+      if (!pill || !a || !n) return false;
+      alt = { a: a, name: n.textContent.trim(), meta: (li.querySelector('.gy-qp-meta') || pill).innerHTML, word: tier === 'value' ? 'Our good-value pick: ' : 'Our comfortable pick: ' };
+      return true;
+    });
+  });
+  if (!alt) return;
   var st = {};
   try { st = JSON.parse(localStorage.getItem('gy_ab') || '{}') || {}; } catch (e) {}
   if (st[TEST] !== 'a' && st[TEST] !== 'b') {
@@ -1687,13 +1716,16 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   }
   var arm = st[TEST];
   if (arm === 'b') {
-    btn.textContent = b;
-    /* the sticky bar copies the verdict button's words when it is built; keep them the same */
-    Array.prototype.forEach.call(document.querySelectorAll('.gy-aff-bar a[rel~="sponsored"]'), function (a) {
-      if ((a.textContent || '').trim() === label) a.textContent = b;
-    });
+    nameEl.previousSibling.nodeValue = alt.word;
+    nameEl.textContent = alt.name;
+    meta.innerHTML = alt.meta;
+    btn.href = alt.a.href;
+    if (alt.a.getAttribute('data-agoda')) btn.setAttribute('data-agoda', alt.a.getAttribute('data-agoda')); else btn.removeAttribute('data-agoda');
+    btn.textContent = 'Check rates at ' + alt.name;
+    var tag = document.querySelector('.gy-aff-bar-pick .gy-aff-bar-tag');   /* the sticky bar names the same pick; its link follows the button */
+    if (tag) tag.textContent = alt.word + alt.name;
   }
-  var kind = /gy-hold-btn/.test(btn.className) ? 'stay' : 'ticket';
+  var kind = 'stay';
   function send(what) {
     if (window.gtag) gtag('event', 'ab_' + TEST + '_' + arm + '_' + what, { ab_test: TEST, ab_arm: arm, ab_kind: kind, page: location.pathname });
   }
@@ -1727,6 +1759,41 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
         }).catch(function () {});
       };
       f.addEventListener('focusin', fill);
+    }
+    /* Room search (operator, 2026-12-26): the form opens the partner's rooms for the place and the reader's dates. The dates are
+       kept for the visit, like those given on a hotel map. Without this script the form still opens the trip planner. The link is
+       built as a real link and clicked, so the click handler at the top tags and counts it like every other partner link. */
+    if (f.classList.contains('gy-findrooms') && GY_CJ_BOOKING) {
+      var kept = null;
+      try { kept = JSON.parse(sessionStorage.getItem('gy_trip') || 'null'); } catch (e) {}
+      if (kept && kept.in >= td) {
+        f.elements['in'].value = kept.in;
+        if (f.elements.n.querySelector('option[value="' + kept.n + '"]')) f.elements.n.value = kept.n;
+        if (f.elements.a) f.elements.a.value = kept.a || '2';
+      }
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var p = f.elements.p, q = f.elements.q, land = f.getAttribute('data-land') || '';
+        var name = q ? q.value.trim() : p.options ? p.options[p.selectedIndex].textContent.trim() : p.getAttribute('data-name');
+        var day = f.elements['in'].value, n = f.elements.n.value, a = (f.elements.a && f.elements.a.value) || '2';
+        if (!name || !day) return;
+        try { sessionStorage.setItem('gy_trip', JSON.stringify({ in: day, n: n, a: a })); } catch (err) {}
+        var d = day.split('-'), o = new Date(+d[0], +d[1] - 1, +d[2] + (+n));
+        var bu = new URL('https://www.booking.com/searchresults.html');
+        bu.searchParams.set('ss', name + (land && name !== land ? ', ' + land : ''));
+        bu.searchParams.set('checkin', day);
+        bu.searchParams.set('checkout', o.getFullYear() + '-' + ('0' + (o.getMonth() + 1)).slice(-2) + '-' + ('0' + o.getDate()).slice(-2));
+        bu.searchParams.set('group_adults', a); bu.searchParams.set('no_rooms', 1);
+        var uk = GY_CJ_BOOKING_UK && window.gyUK && gyUK(), ap = !uk && GY_CJ_BOOKING_APAC && window.gyAPAC && gyAPAC();
+        var cj = new URL(uk ? GY_CJ_BOOKING_UK : ap ? GY_CJ_BOOKING_APAC : GY_CJ_BOOKING);
+        cj.searchParams.set('url', bu.toString());
+        var l = document.createElement('a');
+        l.href = cj.toString(); l.target = '_blank'; l.rel = 'nofollow sponsored noopener'; l.hidden = true;
+        l.setAttribute('data-pl', f.getAttribute('data-pl') || 'findrooms');
+        l.setAttribute('data-partner', 'booking-cj-search' + (uk ? '-uk' : ap ? '-apac' : ''));
+        f.appendChild(l); l.click(); f.removeChild(l);
+      });
+      return;
     }
     f.addEventListener('submit', function () {
       if (window.gtag) gtag('event', 'planbox', { page: location.pathname, place: (f.elements.p && f.elements.p.value) || 'typed' });
