@@ -113,14 +113,14 @@
     inp.type = 'date'; inp.min = iso(add(today, 2)); inp.value = start; lab.appendChild(inp);
     var acts = el('p', 'gy-keep-acts'), go = el('button', 'gy-keep-go', 'Add to my calendar'); go.type = 'button';
     var alt = el('button', 'gy-keep-alt', WAY === 'google' ? 'Download the file' : 'Use Google Calendar'); alt.type = 'button';
-    var app = el('a', 'gy-keep-alt', 'Save in My trips'); app.target = '_blank'; app.rel = 'noopener';
+    var app = el('a', 'gy-keep-alt', 'Email me before I go'); app.target = '_blank'; app.rel = 'noopener';
     acts.appendChild(go); acts.appendChild(alt); if (key) acts.appendChild(app);
     [x, h, p, lab, acts].forEach(function (n) { card.appendChild(n); });
     function list() {
       var it = inp.value ? jobs(day(inp.value)) : [];
       if (!it.length) p.textContent = inp.value ? 'That is very soon: the jobs left are all for today.' : 'Give the first day, and the jobs that are left go into your calendar, each with a link back to its guide.';
       else p.textContent = it.length + ' reminders, each with a link back to its guide. First, ' + show(it[0].d) + ': ' + it[0].s + '.';
-      app.href = 'https://app.gentlyyonder.com/#/new?place=' + encodeURIComponent(key) + (inp.value ? '&in=' + inp.value : '');
+      app.href = 'https://app.gentlyyonder.com/#/new?place=' + encodeURIComponent(key) + (inp.value ? '&in=' + inp.value : '') + '&mail=1';   /* the sign-up box for trip mails comes ticked: they asked for it here */
       return it;
     }
     inp.addEventListener('change', list); list();
