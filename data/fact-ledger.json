@@ -970558,16 +970558,26 @@
    "id": "us.tx.fortworth.hotel-occupancy-tax-9",
    "place": "United States",
    "topic": "tax",
-   "claim": "The City of Fort Worth's hotel occupancy tax rate is 9% of the consideration paid by the occupant for a room or space costing $2 or more per day.",
+   "claim": "Fort Worth, Texas charges hotel guests 11% of the room: the 9% hotel occupancy tax on the city's page and a 2% venue tax that voters approved on 4 May 2024 for the convention centre. The city's 2025 report gives 11.00%. With the state's 6% the total is 17%.",
    "value": null,
    "sources": [
+    {
+     "url": "https://www.fortworthtexas.gov/files/assets/public/v/1/finance/documents/2025-cfw-municipal-hotel-occupancy-report.pdf",
+     "title": "City of Fort Worth: 2025 municipal hotel occupancy tax report",
+     "kind": "official"
+    },
     {
      "url": "https://www.fortworthtexas.gov/government/top-govt-topics/hot",
      "title": "City of Fort Worth: Hotel Occupancy Tax",
      "kind": "official"
+    },
+    {
+     "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/fort-worth-proceeds-with-phase-2-of-convention-center-expansion/",
+     "title": "Community Impact: Fort Worth proceeds with Phase 2 of convention center expansion",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2027-01-01",
    "recheck_days": null,
    "note": "",
    "pages": [
