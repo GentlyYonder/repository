@@ -1,9 +1,9 @@
 {
  "name": "Gently Yonder Travel Rules Ledger",
- "version": "2027-01-01",
+ "version": "2027-01-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 43639,
+ "count": 43647,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -897356,7 +897356,7 @@
    "id": "uk.ld.man.cheapest",
    "place": "United Kingdom",
    "topic": "price",
-   "claim": "DiscoverCars: Manchester Airport cheapest month February at $22.40 per day; July average $50.97.",
+   "claim": "DiscoverCars: Manchester Airport cheapest month February at $22.19 per day; July average $50.63.",
    "value": null,
    "sources": [
     {
@@ -897365,7 +897365,7 @@
      "kind": "operator"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -910397,6 +910397,126 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-near-gatwick-airport.html"
+   ]
+  },
+  {
+   "id": "uk.ld.pickup.kendal",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "DiscoverCars lists Kendal: one firm (Enterprise, Mintsfeet Road), from $46.69 a day for 3 to 11 January 2027, July average $67.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.discovercars.com/united-kingdom/kendal?currency=USD",
+     "title": "DiscoverCars Kendal",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/car-rental-lake-district.html"
+   ]
+  },
+  {
+   "id": "uk.ld.pickup.penrith",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "DiscoverCars lists Penrith: one firm (Enterprise, Haweswater Road), from $53.49 a day for 3 to 11 January 2027, July average $55.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.discovercars.com/united-kingdom/penrith?currency=USD",
+     "title": "DiscoverCars Penrith",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/car-rental-lake-district.html"
+   ]
+  },
+  {
+   "id": "uk.ld.pickup.carlisle",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "DiscoverCars lists Carlisle: two firms, from $26.51 a day for 3 to 11 January 2027, July average $51.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.discovercars.com/united-kingdom/carlisle?currency=USD",
+     "title": "DiscoverCars Carlisle",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/car-rental-lake-district.html"
+   ]
+  },
+  {
+   "id": "uk.ld.pickup.lancaster",
+   "place": "United Kingdom",
+   "topic": "price",
+   "claim": "DiscoverCars lists Lancaster: one firm (Drivalia), from $22.14 a day for 3 to 11 January 2027, July average $72.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.discovercars.com/united-kingdom/lancaster?currency=USD",
+     "title": "DiscoverCars Lancaster",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/car-rental-lake-district.html"
+   ]
+  },
+  {
+   "id": "uk.ld.pickup.kendal-desk",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "Enterprise says Kendal sits just outside the boundary of the Lake District National Park; for the week of 27 December 2026 its Kendal desk printed Saturday 9:00 AM to 3:00 PM and no Sunday hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.enterprise.co.uk/en/car-hire-locations/uk/kendal-u3a8.html",
+     "title": "Enterprise: Kendal",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/car-rental-lake-district.html"
+   ]
+  },
+  {
+   "id": "uk.ld.pickup.penrith-desk",
+   "place": "United Kingdom",
+   "topic": "place",
+   "claim": "For the week of 27 December 2026 the Enterprise desk in Penrith printed Saturday 9:00 AM to 2:00 PM and no Sunday hours.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.enterprise.co.uk/en/car-hire-locations/uk/penrith-u3a4.html",
+     "title": "Enterprise: Penrith",
+     "kind": "operator"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 14,
+   "note": "Evidence read in a browser; the source blocks scripted checks, so the daily verifier rechecks it by hand.",
+   "pages": [
+    "https://gentlyyonder.com/articles/car-rental-lake-district.html"
    ]
   },
   {
@@ -1039536,6 +1039656,46 @@
    "note": "",
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-miami-beach-memorial-day-weekend.html"
+   ]
+  },
+  {
+   "id": "us.lv.shot.housing",
+   "place": "United States",
+   "topic": "hotel",
+   "claim": "SHOT Show says onPeak is the only official hotel provider for the 2027 show, warns of other companies claiming the role and lists more than a dozen it is not affiliated with.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shotshow.org/official-hotels/",
+     "title": "SHOT Show: official hotels",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-shot-show.html"
+   ]
+  },
+  {
+   "id": "us.lv.shot.walk-and-stops",
+   "place": "United States",
+   "topic": "transport",
+   "claim": "SHOT Show lists Caesars Palace, Harrah's, LINQ, Treasure Island and Venetian/Palazzo as walking distance; Flamingo and Paris guests board the shuttle at Horseshoe, Flamingo Road entrance.",
+   "value": null,
+   "sources": [
+    {
+     "url": "https://shotshow.org/transport-and-shuttle-service/",
+     "title": "SHOT Show: Transport and Shuttle Service",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": null,
+   "note": "",
+   "pages": [
+    "https://gentlyyonder.com/articles/where-to-stay-for-shot-show.html"
    ]
   },
   {
