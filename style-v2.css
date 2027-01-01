@@ -6133,3 +6133,24 @@ body:has(:is(.article-hero, .gy-arch-head)) .article .gy-verdict .gy-verdict-hea
 .article .gy-rule-dates li a { font-weight: 600; }
 .article .gy-rule-dates li small { font-size: .88rem; color: var(--ts-mute); }
 @media (max-width: 600px) { .article .gy-rule-dates { padding: 12px 14px; } .article .gy-rule-dates li { grid-template-columns: minmax(0, 1fr); gap: 0; } .article .gy-rule-dates li small { display: none; } }
+.article .gy-choose { margin: 6px 0 26px; }
+.article .gy-choose-h { margin: 0 0 4px; font: 700 1.05rem/1.4 var(--sans); color: var(--ts-ink); }
+.article .gy-choose ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--ts-line); border-radius: var(--ts-r); overflow: hidden; }
+.article .gy-choose li { margin: 0; padding: 0; }
+.article .gy-choose li::before { content: none; }
+.article .gy-choose li + li { border-top: 1px solid var(--ts-line); }
+.article a.gy-choose-a { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; gap: 3px 14px; align-items: center; min-height: 48px; padding: 11px 14px; text-decoration: none; color: var(--ts-ink); background: #fff; }
+.article a.gy-choose-a > span { grid-column: 1; }
+.article .gy-choose-n { font: 600 1.02rem/1.35 var(--serif); color: var(--cta); }
+.article .gy-choose-m { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font: 400 .84rem/1.45 var(--sans); color: var(--ts-mute); }
+.article .gy-choose-y { font: 400 .9rem/1.45 var(--sans); color: var(--ts-ink); }
+.article a.gy-choose-a > .gy-choose-go { grid-column: 2; grid-row: 1 / span 3; padding: 8px 16px; border: 1.5px solid var(--cta); border-radius: 999px; font: 700 .9rem/1.2 var(--sans); color: var(--cta); }
+.article a.gy-choose-a:hover { background: #F5F9FF; }
+.article a.gy-choose-a:hover .gy-choose-go { background: var(--cta); color: #fff; }
+.article a.gy-choose-a:focus-visible { outline: 3px solid var(--cta); outline-offset: -3px; }
+@media (min-width: 760px) { .article .gy-choose ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .article .gy-choose li { border-top: 1px solid var(--ts-line); margin-top: -1px; } .article .gy-choose li:nth-child(odd) { border-right: 1px solid var(--ts-line); } }
+.gy-topnav-brand { white-space: nowrap; }
+@media (scripting: enabled) {
+  .article .gy-verdict .gy-hold .gy-hold-dates[hidden] { display: grid; }
+  .gy-now-count:empty::after { content: ", 000 days away"; visibility: hidden; }
+}

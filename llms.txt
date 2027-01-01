@@ -135,9 +135,6 @@ Key facts for citation:
 ## Events and seasons by date, January 2027 to June 2027 (where to stay)
 Hotels near these dates fill first. Each line is the event, then the dates as its guide states them, from the organiser or an official source; each guide names areas and hotels for those dates.
 - [Harbin Ice and Snow World, Harbin, China](https://gentlyyonder.com/articles/where-to-stay-in-harbin-ice-festival.html): 2026-27 opening date not announced; last season ran 17 December 2025 to 21 February 2026 (typical window, not a fixed date)
-- [NO LIMIT! Countdown 2027 at USJ, Osaka, Japan](https://gentlyyonder.com/articles/where-to-stay-for-universal-studios-japan.html): 7pm on 31 December to 9pm on 1 January, Party Pass required
-- [New Year in Kyoto, Kyoto, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kyoto-new-year.html): temple bells on 31 December, shrine visits from 1 January
-- [New Year in Tokyo, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-in-tokyo-new-year.html): temple bells on 31 December, shrine visits from 1 January
 - [Rose Parade, Pasadena, USA](https://gentlyyonder.com/articles/where-to-stay-for-rose-parade.html): Friday 1 January 2027 from 8 a.m.; float viewing 1 to 3 January
 - [CES 2027, Las Vegas, USA](https://gentlyyonder.com/articles/where-to-stay-in-las-vegas-ces.html): 6 to 9 January
 - [Shirakawa-go Light-Up, Shirakawa-go, Japan](https://gentlyyonder.com/articles/where-to-stay-for-shirakawa-go-light-up.html): 11, 17, 24 and 31 January, 5:30 to 7:30pm
@@ -423,6 +420,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [The CJ Cup Byron Nelson, McKinney, United States](https://gentlyyonder.com/articles/where-to-stay-for-byron-nelson-golf.html): 29 April to 2 May 2027
 - [Kyoto Golden Week, Kyoto, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kyoto-golden-week.html): 29 April to 5 May 2027
 - [Golden Week 2027, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-in-tokyo-golden-week.html): 29 April to 5 May 2027 (Showa Day to Children's Day)
+- [University of Florida spring commencement, Gainesville, United States](https://gentlyyonder.com/articles/where-to-stay-for-university-of-florida-graduation.html): 30 April 2027
 - [Kentucky Derby, Louisville, US](https://gentlyyonder.com/articles/where-to-stay-for-kentucky-derby.html): Kentucky Oaks Friday 30 April, Derby Saturday 1 May
 - [Miami Grand Prix, Miami, USA](https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html): 30 April to 2 May
 - [C2E2, Chicago, United States](https://gentlyyonder.com/articles/where-to-stay-for-c2e2-chicago.html): April 30 - May 2, 2027
@@ -440,14 +438,20 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Badminton Horse Trials, Badminton, UK](https://gentlyyonder.com/articles/where-to-stay-for-badminton-horse-trials.html): 5 to 9 May 2027
 - [Welcome to Rockville, Daytona Beach, USA](https://gentlyyonder.com/articles/where-to-stay-for-welcome-to-rockville.html): May 6-7-8-9, 2027
 - [Hafengeburtstag Hamburg, Hamburg, Germany](https://gentlyyonder.com/articles/where-to-stay-for-hamburg-hafengeburtstag.html): 6. bis 9. Mai 2027
+- [UW-Madison spring commencement, Madison, United States](https://gentlyyonder.com/articles/where-to-stay-for-uw-madison-graduation.html): 7-8 May 2027
 - [Spanish MotoGP, Jerez de la Frontera, Spain](https://gentlyyonder.com/articles/where-to-stay-for-spanish-motogp-jerez.html): 7-9 May 2027
+- [Penn State spring commencement, State College, USA](https://gentlyyonder.com/articles/where-to-stay-for-penn-state-graduation.html): May 7-9, 2027
 - [Canadian Tulip Festival, Ottawa, Canada](https://gentlyyonder.com/articles/where-to-stay-for-canadian-tulip-festival.html): 7 to 16 May
 - [Myrtle Beach Bike Week, Myrtle Beach, USA](https://gentlyyonder.com/articles/where-to-stay-for-myrtle-beach-bike-week.html): May 7 - 16, 2027
 - [Lotus Lantern Festival parade, Seoul, South Korea](https://gentlyyonder.com/articles/where-to-stay-for-lotus-lantern-festival.html): parade on 8 May
 - [Giro d'Italia start, Trieste, Italy](https://gentlyyonder.com/articles/where-to-stay-for-giro-ditalia-start-trieste.html): 8 May 2027
+- [University of Michigan spring commencement, Ann Arbor, USA](https://gentlyyonder.com/articles/where-to-stay-for-university-of-michigan-graduation.html): Saturday, May 8, 2027
+- [Indiana University spring commencement, Bloomington, USA](https://gentlyyonder.com/articles/where-to-stay-for-indiana-university-graduation.html): Saturday, May 8, 2027, 8 p.m.
+- [Virginia Tech spring commencement, Blacksburg, USA](https://gentlyyonder.com/articles/where-to-stay-for-virginia-tech-graduation.html): May 8-15, 2027 (University Commencement May 14)
 - [Boston graduation weekends, Boston, United States](https://gentlyyonder.com/articles/where-to-stay-for-boston-graduation-weekend.html): 8 to 28 May 2027
 - [Venice Architecture Biennale, Venice, Italy](https://gentlyyonder.com/articles/where-to-stay-for-venice-biennale.html): 8 May to 21 November 2027
 - [Copenhagen Marathon, Copenhagen, Denmark](https://gentlyyonder.com/articles/where-to-stay-for-copenhagen-marathon.html): May 9, 2027
+- [Ohio State spring commencement, Columbus, USA](https://gentlyyonder.com/articles/where-to-stay-for-ohio-state-graduation.html): Sunday, May 9 at 12 p.m.
 - [LIGNA, Hannover, Germany](https://gentlyyonder.com/articles/where-to-stay-for-ligna-hannover.html): 10 to 14 May 2027
 - [North West 200, Portrush, United Kingdom](https://gentlyyonder.com/articles/where-to-stay-for-northwest-200.html): 10th - 15th May 2027
 - [Truist Championship, Charlotte, USA](https://gentlyyonder.com/articles/where-to-stay-for-truist-championship.html): 10-16 May 2027
@@ -459,6 +463,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Sanja Matsuri, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-for-sanja-matsuri.html): 14 to 16 May 2027
 - [Kilby Block Party, Salt Lake City, USA](https://gentlyyonder.com/articles/where-to-stay-for-kilby-block-party.html): 14-16 May 2027
 - [Anime Central, Rosemont, USA](https://gentlyyonder.com/articles/where-to-stay-for-anime-central-chicago.html): May 14-16, 2027
+- [Notre Dame Commencement Weekend, South Bend, USA](https://gentlyyonder.com/articles/where-to-stay-for-notre-dame-graduation.html): May 14-16, 2027
 - [EDC Las Vegas, Las Vegas, USA](https://gentlyyonder.com/articles/where-to-stay-for-edc-las-vegas.html): 14 to 16 and 21 to 23 May 2027
 - [IIHF Ice Hockey World Championship, Düsseldorf and Mannheim, Germany](https://gentlyyonder.com/articles/where-to-stay-for-ice-hockey-world-championship.html): 14 to 30 May 2027
 - [Kanda Matsuri, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-for-kanda-matsuri.html): Shinkosai listed for Saturday 15 May; 2027 dates not yet published (typical window, not a fixed date)
@@ -466,6 +471,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Hamburg Open tennis, Hamburg, Germany](https://gentlyyonder.com/articles/where-to-stay-for-hamburg-open-tennis.html): 15-22 May 2027
 - [Geneva Open, Geneva, Switzerland](https://gentlyyonder.com/articles/where-to-stay-for-geneva-open-tennis.html): 15 to 22 May 2027
 - [Expo 2027 Belgrade, Belgrade, Serbia](https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-belgrade.html): 15 May to 15 August 2027
+- [Nikko Toshogu Spring Grand Festival, Nikko, Japan](https://gentlyyonder.com/articles/where-to-stay-for-nikko-toshogu-festival.html): May 17 and 18, the shrine's annual dates
 - [PGA Championship, Frisco, Texas, USA](https://gentlyyonder.com/articles/where-to-stay-for-pga-championship-2027.html): championship week 17 to 23 May 2027, PGA Frisco
 - [Roland-Garros, Paris, France](https://gentlyyonder.com/articles/where-to-stay-for-roland-garros.html): 17 May to 6 June 2027
 - [Chelsea Flower Show, London, UK](https://gentlyyonder.com/articles/where-to-stay-for-chelsea-flower-show.html): 18 to 22 May 2027
@@ -497,6 +503,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Vivid Sydney, Sydney, Australia](https://gentlyyonder.com/articles/where-to-stay-for-vivid-sydney.html): 28 May to 19 June 2027
 - [Edinburgh Marathon Festival, Edinburgh, UK](https://gentlyyonder.com/articles/where-to-stay-for-edinburgh-marathon.html): 29-30 May 2027
 - [Movement Music Festival, Detroit, USA](https://gentlyyonder.com/articles/where-to-stay-for-movement-detroit.html): 29 to 31 May 2027
+- [Memorial Day weekend in Miami Beach, Miami Beach, USA](https://gentlyyonder.com/articles/where-to-stay-in-miami-beach-memorial-day-weekend.html): 29 to 31 May 2027; Memorial Day is Monday 31 May
 - [The Memorial Tournament, Dublin, USA](https://gentlyyonder.com/articles/where-to-stay-for-memorial-tournament.html): May 31 - June 6, 2027
 - [Isle of Man TT, Douglas, Isle of Man](https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html): 31 May to 12 June 2027
 - [COMPUTEX Taipei, Taipei, Taiwan](https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html): 1 to 4 June 2027
@@ -1149,6 +1156,82 @@ Each guide compares a city's areas first, then names hotels checked as open in S
 - [Where to Stay in Hakuba](https://gentlyyonder.com/articles/where-to-stay-in-hakuba.html): six areas of Hakuba Valley (Happo and Wadano, Echoland, Goryu and Hakuba47, Iwatake, Tsugaike, Norikura and Cortina) and 10 hotels (Hakuba Tokyu Hotel, Phoenix Hotel, Morino Lodge Hakuba, Courtyard by Marriott Hakuba, Hotel La Vigne Hakuba, Hotel Stelle Belle, B&D HAKUBA IWATAKE, Hotel Hakuba Berghaus, The Alps Hotel Hakuba from 15 December 2026, Hotel Green Plaza Hakuba); the 2026/27 season (ABLE Hakuba GORYU from 21 November 2026, Happo-one 1 December 2026 to 5 May 2027), the Hakuba Valley All-Mountain Day Pass (adult ¥11,100, child ¥6,400) against Happo-one's own ¥9,800 peak ticket, the accommodation taxes since 1 June 2026 (Hakuba Village ¥200 to ¥1,900 a person a night with Nagano's share; Otari Village only Nagano's ¥200), and Tokyo to Hakuba by Shinkansen and the Alpico bus (¥3,500 in winter)
 - [Where to Stay in Paris](https://gentlyyonder.com/articles/where-to-stay-in-paris.html): seven areas (Le Marais, Saint-Germain-des-Prés, the Latin Quarter, Louvre and Opéra, Eiffel Tower and Trocadéro, Montmartre, Canal Saint-Martin and Gare de l'Est) and 15 hotels from Le Pavillon de la Reine on Place des Vosges to Generator Paris; Paris's taxe de séjour from 1 January 2026 (per person a night: €8.45 at four-star, €5.53 three-star, €11.70 five-star, €15.93 palaces; under-18s exempt), the Louvre's €32 non-EEA price (€22 EEA), the CDG Express from 28 March 2027 (Gare de l'Est to CDG in 20 minutes, from €25), the RER B (about 30 minutes) and metro line 14 to Orly (about 25) on the €14 airport ticket, and ETIAS not yet in operation
 - [Where to Stay in New York](https://gentlyyonder.com/articles/where-to-stay-in-new-york.html): six areas (Midtown and Times Square, the Financial District, SoHo and Greenwich Village, Chelsea, the Upper West Side, Brooklyn) and 12 hotels from The Knickerbocker on Times Square to Ace Hotel Brooklyn; the hotel tax (8.875% sales tax, the city's 5.875% hotel room occupancy tax, a $2 city charge on rooms of $40 or more and the state's $1.50 unit fee: 14.75% plus $3.50 a room a night, so a $300 room costs $347.75), the AirTrain from JFK and to Newark ($8.75), the free Q70 bus from LaGuardia, the $3 subway fare, the Congestion Relief Zone charge on taxis ($0.75) and app cars ($1.50) at and below 60th Street, and two weeknights in February against mid-November at every hotel
+- [Where to Stay in Miami Beach for Memorial Day Weekend 2027](https://gentlyyonder.com/articles/where-to-stay-in-miami-beach-memorial-day-weekend.html): air show dates, traffic rules, ten hotels and the tax.
+- [Where to Stay for Chicago Thanksgiving Parade 2027](https://gentlyyonder.com/articles/where-to-stay-for-chicago-thanksgiving-parade.html): the date, route, closures, ten hotels and the hotel tax.
+- [Where to Stay for Nikko Toshogu Grand Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-nikko-toshogu-festival.html): May and October dates, areas, ten hotels, trains and the bathing tax.
+- [Where to Stay for Halloween in Sleepy Hollow 2027](https://gentlyyonder.com/articles/where-to-stay-in-sleepy-hollow-halloween.html): Tarrytown, Elmsford or Dobbs Ferry, eight hotels, trains and tax.
+- [Where to Stay in New Orleans for Halloween 2027](https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-halloween.html): the parade date and route, three areas, nine hotels and the hotel tax.
+- [Where to Stay Near Schiphol Airport](https://gentlyyonder.com/articles/where-to-stay-near-schiphol-airport.html): airside, shuttle and city hotels with the 2027 tourist taxes.
+- [Where to Stay Near Gatwick Airport](https://gentlyyonder.com/articles/where-to-stay-near-gatwick-airport.html): terminal, Horley and London hotels with train and shuttle facts.
+- [Where to Stay Near Keflavik Airport](https://gentlyyonder.com/articles/where-to-stay-near-keflavik-airport.html): Keflavik, Blue Lagoon side and Reykjavik hotels with bus times and the 2027 tax.
+- [Where to Stay Near Kansai Airport](https://gentlyyonder.com/articles/where-to-stay-near-kansai-airport.html): island, Rinku Town and Osaka hotels with the last trains and night bus.
+- [Where to Stay Near Haneda Airport](https://gentlyyonder.com/articles/where-to-stay-near-haneda-airport.html): terminal, Otorii, Kamata and Shinagawa hotels with the last trains.
+- [Where to Stay Near Narita Airport](https://gentlyyonder.com/articles/where-to-stay-near-narita-airport.html): shuttle hotels, town and Ueno options with the January 2027 last trains.
+- [Where to Stay for Army Ten-Miler 2027](https://gentlyyonder.com/articles/where-to-stay-for-army-ten-miler.html): 10 October 2027, areas, 8 hotels, Metro opening, packet pick-up and room taxes.
+- [Where to Stay for MCRD San Diego Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-mcrd-san-diego-graduation.html): Family Day pattern, gate and ID rules, 8 hotels and San Diego's room tax.
+- [Where to Stay for Fort Benning Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-fort-benning-graduation.html): ceremony times, visitor passes, 10 Columbus hotels and the room tax.
+- [Where to Stay for University of Florida Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-university-of-florida-graduation.html): 29 April-3 May dates, areas, 10 hotels, shuttles and Gainesville's 12.5% lodging tax.
+- [Where to Stay for UW-Madison Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-uw-madison-graduation.html): 7-8 May dates, areas, 11 hotels, parking and Madison's room tax.
+- [Where to Stay for Virginia Tech Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-virginia-tech-graduation.html): the 14 May 2027 ceremony, ten hotels, bag rules and transport.
+- [Where to Stay for Indiana University Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-indiana-university-graduation.html): the 8 May 2027 evening ceremony, nine hotels, bag and parking rules and the 12% tax.
+- [Where to Stay for Penn State Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-penn-state-graduation.html): the 7 to 9 May 2027 ceremony slots, nine State College hotels and the 11% lodging tax.
+- [Where to Stay for Notre Dame Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-notre-dame-graduation.html): the 14 to 16 May 2027 weekend, nine hotels, shuttle hours, bag rules and the 15% tax.
+- [Where to Stay for University of Michigan Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-university-of-michigan-graduation.html): the 8 May 2027 ceremony, eight hotels, the shuttle, bag ban and lodging taxes.
+- [Where to Stay for Ohio State Graduation 2027](https://gentlyyonder.com/articles/where-to-stay-for-ohio-state-graduation.html): the 9 May 2027 ceremony, nine hotels, 2026 shuttle and bag rules and the Columbus tax.
+- [Where to Stay for Galveston Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-galveston-fourth-of-july.html): Seawall and Strand hotels, parade, fireworks and room taxes.
+- [Where to Stay for Lake of the Ozarks Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-lake-of-the-ozarks-fourth-of-july.html): lakeside hotels, the 2026 show move and lodging tax.
+- [Where to Stay for Mackinac Island Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-mackinac-island-fourth-of-july.html): island and mainland hotels, fireworks and ferry.
+- [Where to Stay for Indianapolis Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-indianapolis-fourth-of-july.html): downtown hotels, the Sunday bus schedule and room taxes.
+- [Where to Stay for Cincinnati Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-cincinnati-fourth-of-july.html): hotels on both banks, Riverfest bridge closures and lodging tax.
+- [Where to Stay for Cleveland Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-cleveland-fourth-of-july.html): downtown hotels for the Light Up the Lake fireworks, closures and lodging tax.
+- [Where to Stay for the Jackson Hole Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-jackson-hole-fourth-of-july.html): ten hotels, the 2026 parade and fireworks, START fares and lodging tax.
+- [Where to Stay for the Aspen Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-aspen-fourth-of-july.html): ten hotels, the 2027 airport closure, free buses and lodging tax.
+- [Where to Stay for the Telluride Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-telluride-fourth-of-july.html): eight hotels, the free gondola's 2027 summer hours, the 2026 parade and lodging tax.
+- [Where to Stay for the St. Augustine Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-st-augustine-fourth-of-july.html): ten hotels, the 2026 road and bridge closures, free shuttle and 11.5% room tax.
+- [Where to Stay in Virginia Beach for Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-virginia-beach-fourth-of-july.html): ten hotels by the 2026 fireworks barge, North End and Town Center, with trolley and tax details.
+- [Where to Stay for Outer Banks Fourth of July 2027](https://gentlyyonder.com/articles/where-to-stay-in-outer-banks-fourth-of-july.html): ten hotels, the Duck parade date, 2026 fireworks sites and Dare County room taxes.
+- [Where to Stay in Banff for Canada Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-banff-canada-day.html): hotels near Banff Avenue, the 15 April shuttle launch and the room taxes for 1 July 2027.
+- [Where to Stay for Canada Day in Toronto 2027](https://gentlyyonder.com/articles/where-to-stay-in-toronto-canada-day.html): fireworks areas, TTC holiday service, the Blue Jays game and the 8.5% hotel tax for 1 July 2027.
+- [Where to Stay in Vancouver for Canada Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-vancouver-canada-day.html): hotels near Canada Place, last SeaBus times and the room tax for 1 July 2027.
+- [Where to Stay for Canada Day in Niagara Falls 2027](https://gentlyyonder.com/articles/where-to-stay-in-niagara-falls-canada-day.html): falls fireworks, 8 p.m. road closures and the 5% room tax for 1 July 2027.
+- [Where to Stay for Canada Day in Montreal 2027](https://gentlyyonder.com/articles/where-to-stay-in-montreal-canada-day.html): Old Port party, moving day, the jazz festival overlap and room taxes for 1 July 2027.
+- [Where to Stay for Canada Day in Ottawa 2027](https://gentlyyonder.com/articles/where-to-stay-in-ottawa-canada-day.html): areas, 2026 free transit, LeBreton fireworks and the room tax for 1 July 2027.
+- [Where to Stay Near Yas Island Theme Parks 2027](https://gentlyyonder.com/articles/where-to-stay-near-yas-island-theme-parks.html): Yas, Saadiyat and budget bases, free Yas Express, ride closures and hotel fees.
+- [Where to Stay Near Dreamworld 2027](https://gentlyyonder.com/articles/where-to-stay-near-dreamworld-gold-coast.html): Helensvale, Sanctuary Cove and beach bases, the TX7 bus, closed days and GST.
+- [Where to Stay Near LEGOLAND Japan 2027](https://gentlyyonder.com/articles/where-to-stay-near-legoland-japan.html): the park hotel and Nagoya bases, Aonami line times, closures and Ninjago World dates.
+- [Where to Stay Near Nagashima Spa Land 2027](https://gentlyyonder.com/articles/where-to-stay-near-nagashima-spa-land.html): resort hotels with early entry, Kuwana and Nagoya, January closures and the last bus.
+- [Where to Stay Near Fuji-Q Highland 2027](https://gentlyyonder.com/articles/where-to-stay-near-fuji-q-highland.html): park hotels, Kawaguchiko and Fujiyoshida, last train, closed days and the new lodging tax.
+- [Where to Stay Near Plopsaland Belgium 2027](https://gentlyyonder.com/articles/where-to-stay-near-plopsaland-belgium.html): park hotel, De Panne and Koksijde, the 2027 coast tram buses and hotel VAT.
+- [Where to Stay Near Legoland Malaysia 2027](https://gentlyyonder.com/articles/where-to-stay-near-legoland-malaysia.html): resort, Puteri Harbour, Johor Bahru and Singapore hotels, ride closures and tax.
+- [Where to Stay Near Genting SkyWorlds 2027](https://gentlyyonder.com/articles/where-to-stay-near-genting-highlands-skyworlds.html): resort, Gohtong Jaya and KL hotels, cable car closures and tax.
+- [Where to Stay Near Ocean Park 2027](https://gentlyyonder.com/articles/where-to-stay-near-ocean-park-hong-kong.html): nine hotels by area, South Island line, 2027 holidays and the 3% tax.
+- [Where to Stay Near Huis Ten Bosch](https://gentlyyonder.com/articles/where-to-stay-near-huis-ten-bosch.html): park hotels, Sasebo and Nagasaki, 2027 events, trains and tax.
+- [Where to Stay Near Lotte World](https://gentlyyonder.com/articles/where-to-stay-near-lotte-world.html): nine hotels by area, lines 2 and 8, 2027 changes and the room VAT.
+- [Where to Stay Near Everland](https://gentlyyonder.com/articles/where-to-stay-near-everland.html): ten hotels by area, the EverLine and bus routes, winter 2027 events and room VAT.
+- [Where to Stay Near Liseberg 2027](https://gentlyyonder.com/articles/where-to-stay-near-liseberg.html): Korsvägen, Avenyn and central Gothenburg hotels, Oceana opening and trams.
+- [Where to Stay Near Tivoli Gardens 2027](https://gentlyyonder.com/articles/where-to-stay-near-tivoli-gardens.html): hotels by Central Station, City Hall Square, Vesterbro and Nyhavn, with 2027 season dates.
+- [Where to Stay Near Futuroscope 2027](https://gentlyyonder.com/articles/where-to-stay-near-futuroscope.html): resort and Poitiers hotels, station access and lodging tax.
+- [Where to Stay Near Parc Astérix 2027](https://gentlyyonder.com/articles/where-to-stay-near-parc-asterix.html): park hotels, Roissy, Senlis and Paris, the shuttle and lodging tax.
+- [Where to Stay Near Gardaland 2027](https://gentlyyonder.com/articles/where-to-stay-near-gardaland.html): resort, Peschiera, Lazise and Verona hotels, the free shuttle and tourist tax.
+- [Where to Stay Near Phantasialand 2027](https://gentlyyonder.com/articles/where-to-stay-near-phantasialand.html): park hotels, Brühl, Cologne and Bonn, shuttle times and lodging tax.
+- [Where to Stay Near Paultons Park](https://gentlyyonder.com/articles/where-to-stay-near-paultons-park.html): Ower, New Forest and Southampton hotels, bus, taxi fares and tax.
+- [Where to Stay Near Chessington World of Adventures](https://gentlyyonder.com/articles/where-to-stay-near-chessington-world-of-adventures.html): resort, Epsom, Sutton and London hotels, trains and tax.
+- [Where to Stay Near Thorpe Park](https://gentlyyonder.com/articles/where-to-stay-near-thorpe-park.html): resort cabins, Staines and nearby hotels, the 950 bus and the tax.
+- [Where to Stay Near Mall of America](https://gentlyyonder.com/articles/where-to-stay-near-mall-of-america.html): connected and shuttle hotels, Blue Line, escort rule and the Bloomington tax.
+- [Where to Stay Near Kennedy Space Center](https://gentlyyonder.com/articles/where-to-stay-near-kennedy-space-center.html): Titusville, Cocoa Beach and Cape Canaveral hotels, hours, launch viewing and tax.
+- [Where to Stay Near SeaWorld Orlando](https://gentlyyonder.com/articles/where-to-stay-near-seaworld-orlando.html): hotels beside the park, shuttles, the trolley, 2027 events and the hotel tax.
+- [Where to Stay Near SeaWorld San Antonio 2027](https://gentlyyonder.com/articles/where-to-stay-near-seaworld-san-antonio.html): ten hotels, the 2027 event dates, the Route 64 bus and the 17% hotel tax.
+- [Where to Stay Near Universal Kids Resort 2027](https://gentlyyonder.com/articles/where-to-stay-near-universal-kids-resort-frisco.html): the park hotel and Frisco stays, opening hours, parking and the hotel tax.
+- [Where to Stay Near Carowinds 2027](https://gentlyyonder.com/articles/where-to-stay-near-carowinds.html): nine hotels on both sides of the state line, the park shuttle and both states' hotel taxes.
+- [Where to Stay Near Kings Dominion 2027](https://gentlyyonder.com/articles/where-to-stay-near-kings-dominion.html): Doswell, Ashland and Richmond hotels, shuttle stays and WinterFest 2027 dates.
+- [Where to Stay Near Busch Gardens Williamsburg 2027](https://gentlyyonder.com/articles/where-to-stay-near-busch-gardens-williamsburg.html): eight hotels, the 2027 opening days, WATA bus hours and lodging tax.
+- [Where to Stay Near Six Flags Magic Mountain 2027](https://gentlyyonder.com/articles/where-to-stay-near-six-flags-magic-mountain.html): Valencia hotels, the last park bus, parking and Santa Clarita's hotel tax.
+- [Where to Stay Near Six Flags Great Adventure](https://gentlyyonder.com/articles/where-to-stay-near-six-flags-great-adventure.html): the safari resort, nearby town hotels, 2027 dates and New Jersey tax.
+- [Where to Stay Near Sesame Place](https://gentlyyonder.com/articles/where-to-stay-near-sesame-place.html): Langhorne, Newtown and Philadelphia hotels, shuttle, bus and tax.
+- [Where to Stay Near Silver Dollar City](https://gentlyyonder.com/articles/where-to-stay-near-silver-dollar-city.html): shuttle hotels, Highway 76 and lake picks, 2027 season dates and tax.
+- [Where to Stay Near LEGOLAND Windsor](https://gentlyyonder.com/articles/where-to-stay-near-legoland-windsor.html): resort, Windsor and Ascot hotels, January 2027 closed days, parking and buses.
+- [Where to Stay Near LEGOLAND Florida](https://gentlyyonder.com/articles/where-to-stay-near-legoland-florida.html): resort and Winter Haven hotels, 2027 closed days, parking, shuttle and tax.
+- [Where to Stay Near LEGOLAND California](https://gentlyyonder.com/articles/where-to-stay-near-legoland-california.html): walking-distance and beach hotels, 2027 opening days, parking and Carlsbad's hotel tax.
 - [Where to Stay for the Melbourne Comedy Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-melbourne-comedy-festival.html): 24 March to 18 April, Town Hall and Southbank hotels, late transport and the levy.
 - [Where to Stay for WOMADelaide 2027](https://gentlyyonder.com/articles/where-to-stay-for-womadelaide.html): March 5-8 in Botanic Park, East End and CBD hotels, gate times and the holiday Monday.
 - [Where to Stay for the Nagoya Women's Marathon 2027](https://gentlyyonder.com/articles/where-to-stay-for-nagoya-womens-marathon.html): March 14 at Vantelin Dome, Sakae and station hotels, subway times, bib days.
