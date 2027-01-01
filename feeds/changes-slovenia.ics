@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slovenia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Slov
+ enia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2c68f6b545b8b697@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Slovenia: Non-EU visitors are registered by the Entry/Exit System i
+ nstead of stamps
+DESCRIPTION:The EU Entry/Exit System became fully operational on 10 April 2
+ 026. For non-EU short-stay visitors it replaces passport stamping.\n\nOffi
+ cial source: https://home-affairs.ec.europa.eu/policies/schengen/smart-bor
+ ders/entry-exit-system_en\nLast checked: 2026-12-31\nConfirm with the sour
+ ce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd046fbb786627f8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Bohinj: Savica waterfall entry is EUR 4\; under-15s free
+DESCRIPTION:Under a ministry decision of 2026\, visiting the Savica waterfa
+ ll in Bohinj costs EUR 4 per visitor\, with children up to 15 exempt\; the
+  new visitor system started on 1 August 2026.\n\nOfficial source: https://
+ www.gov.si/assets/ministrstva/MOP/MNVP/Dokumenti/Narava/Naravne-vrednote/S
+ klep_vstopnina_Savica.pdf\nLast checked: 2026-12-31\nConfirm with the sour
+ ce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:216e30c2ae13b536@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tolmin: Tolmin tourist tax totals EUR 3 a night
+DESCRIPTION:From 1 January 2027\, the tourist and promotion tax in the muni
+ cipality of Tolmin totals EUR 3.00 per person per night.\n\nOfficial sourc
+ e: https://pisrs.si/api/uradni-list/objava/u20261431.pdf\nLast checked: 20
+ 26-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:713fae378d5e436b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Vršič Pass: Free parking on the Vršič Pass ends with 2026\; no 
+ 2027 price published
+DESCRIPTION:Parking at the top of the Vršič Pass is free only until the e
+ nd of 2026. The government notice gives no price for 2027.\n\nOfficial sou
+ rce: https://www.gov.si/en/news/2026-08-10-new-parking-spaces-at-the-top-o
+ f-the-vrsic-pass-to-be-available-from-1-september-2026-novica/\nLast check
+ ed: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e221ddcc1732f7b1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Koper: Koper caps short-term letting of a home at 270 days a year
+DESCRIPTION:From 1 January 2027\, a home in the Koper municipality may be l
+ et short-term for no more than 270 days a calendar year.\n\nOfficial sourc
+ e: https://pisrs.si/api/uradni-list/objava/u20261682.pdf\nLast checked: 20
+ 26-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

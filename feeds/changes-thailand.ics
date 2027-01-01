@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Thailand: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Thai
+ land that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8dcfec92ac15040e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Thailand: Departing passenger charge rises from 730 to 1\,120 baht 
+ at six airports
+DESCRIPTION:Airports of Thailand's international passenger service charge f
+ or departing passengers rose from 730 to 1\,120 baht on 20 June 2026 and i
+ s included in the airfare\; it applies at Phuket among six airports.\n\nOf
+ ficial source: https://www.tatnews.org/2026/05/airports-of-thailand-to-rai
+ se-international-passenger-service-charge-from-20-june-2026/\nLast checked
+ : 2026-10-19\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4a74a8c342ba5c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Thailand: Visa-free tourist stay cut from 60 to 30 days
+DESCRIPTION:From 15 September 2026 the 60-day visa exemption ended. Passpor
+ t holders of 60 countries and territories now get up to 30 days for touris
+ m\; people admitted before that date keep their stamped stay.\n\nOfficial 
+ source: https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and
+ -15-day-visa-exemption-rules-from-15-september/\nLast checked: 2026-12-25\
+ nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:680f6a6c15f8c656@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Thailand: Visa-free land-border entry limited to twice per calendar
+  year
+DESCRIPTION:From 15 September 2026\, visitors using the 30-day visa exempti
+ on at land borders may generally do so no more than twice per calendar yea
+ r\; Malaysians\, Bruneians\, Indonesians and Singaporeans are not limited.
+ \n\nOfficial source: https://www.tatnews.org/2026/09/thailand-introduces-n
+ ew-30-day-and-15-day-visa-exemption-rules-from-15-september/\nLast checked
+ : 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a70755780caa5917@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Thailand: Visa on arrival now only for Azerbaijan\, Belarus and Ser
+ bia
+DESCRIPTION:From 15 September 2026 visa on arrival is available only to pas
+ sport holders of Azerbaijan\, Belarus and Serbia.\n\nOfficial source: http
+ s://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa
+ -exemption-rules-from-15-september/\nLast checked: 2026-12-25\nConfirm wit
+ h the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f671b84fefdf1fb@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Thailand: Screeners may open checked bags without the passenger pre
+ sent
+DESCRIPTION:From 16 October 2026\, airport screeners in Thailand may open a
+  departing passenger's checked bag without the owner present if something 
+ looks suspicious or prohibited. Bags are not opened routinely.\n\nOfficial
+  source: https://www.tatnews.org/2026/08/thailand-introduces-enhanced-bagg
+ age-screening-procedures-information-for-air-travellers/\nLast checked: 20
+ 26-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5e95fee64afc072@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Thailand: Cabinet approves a 450-baht fee for foreign tourists\; st
+ art date not yet set
+DESCRIPTION:On 15 December 2026 the Cabinet approved a draft announcement f
+ or a 450-baht fee per foreign tourist\, covering re-entries within 30 days
+ . It takes effect 180 days after Royal Gazette publication\, air arrivals 
+ first\; it is not yet collected.\n\nOfficial source: https://prd.go.th/mai
+ n/article/b67dcde1-107c-47f3-a6c2-c003eb4120e6\nLast checked: 2026-12-25\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3003c67ec5c717f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bangkok: A single 17-45 baht fare across connected rail lines\, sti
+ ll awaiting Cabinet approval
+DESCRIPTION:The Thai government plans a single fare of 17-45 baht across co
+ nnected Bangkok rail lines from 1 January 2027 (Thairath\, 23 June 2026)\;
+  Khaosod reported on 21 October 2026 that the scheme was heading to Cabine
+ t and remained subject to approval.\n\nOfficial source: https://en.thairat
+ h.co.th/news/politic/2941345\nLast checked: 2026-12-02\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:002338a4cceb1aeb@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Thailand: The reduced 7% VAT rate\, extended for a year\, runs unti
+ l 30 September 2027
+DESCRIPTION:Thailand's cabinet approved on 27 July 2026 extending the reduc
+ ed 7% VAT rate (local tax included) for a year\, from 1 October 2026 to 30
+  September 2027\; the Revenue Department's VAT guide gives the general rat
+ e as 7%.\n\nOfficial source: https://www.rd.go.th/fileadmin/user_upload/ne
+ ws/2569thai/news18_2569.pdf\nLast checked: 2026-10-19\nConfirm with the so
+ urce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

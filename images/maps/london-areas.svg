@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Illustrated map of the five London areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M129.7,246.7 C154.8,234.4 246.3,228.8 280.4,233.3 C314.5,237.8 329.8,262.3 334.3,273.5 C338.7,284.6 341.4,294.7 307.3,300.2 C273.2,305.8 159.3,315.8 129.7,306.9 C100.1,298.0 104.6,259.0 129.7,246.7Z" fill="#E3EFD9"/>
+<path d="M65.1,521.1 L172.8,454.2 L253.5,427.4 C289.4,424.0 352.2,437.4 388.1,434.1 C424.0,430.7 452.7,420.7 468.8,407.3 C485.0,393.9 481.4,370.5 485.0,353.8 C488.6,337.0 486.8,320.3 490.4,306.9 C494.0,293.5 496.7,281.3 506.5,273.5 C516.4,265.7 529.0,262.3 549.6,260.1 C570.2,257.8 603.4,257.8 630.3,260.1 C657.3,262.3 690.5,269.0 711.1,273.5 C731.7,277.9 736.2,279.0 754.2,286.8 C772.1,294.7 790.1,320.3 818.8,320.3 C847.5,320.3 908.5,292.4 926.4,286.8" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="474" cy="240" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="587" cy="280" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="205" cy="360" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="716" cy="150" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="474" cy="113" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="471" cy="316" r="5" fill="#111827"/><text x="481" y="321" font-size="13" fill="#111827">Big Ben</text>
+<circle cx="736" cy="283" r="5" fill="#111827"/><text x="746" y="288" font-size="13" fill="#111827">Tower Bridge</text>
+<text x="334" y="384" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">Thames</text>
+<text x="216" y="270" font-size="16" fill="#6B7280" font-weight="500" text-anchor="middle">Hyde Park</text>
+<rect x="343" y="176" width="262" height="30" rx="8" fill="#DB2777"/><text x="474" y="197" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① Covent Garden &amp; West End</text>
+<rect x="565" y="216" width="235" height="30" rx="8" fill="#16A34A"/><text x="683" y="237" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② South Bank &amp; Bankside</text>
+<rect x="110" y="296" width="190" height="30" rx="8" fill="#B45309"/><text x="205" y="317" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ South Kensington</text>
+<rect x="648" y="86" width="137" height="30" rx="8" fill="#0284C7"/><text x="716" y="106" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ Shoreditch</text>
+<rect x="339" y="49" width="271" height="30" rx="8" fill="#9333EA"/><text x="474" y="70" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ King&#x27;s Cross &amp; St Pancras</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

@@ -1,0 +1,259 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sweden: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Swed
+ en that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f76be496c3d054ba@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Sweden: Food VAT temporarily 6% instead of 12%
+DESCRIPTION:Sweden cut VAT on food from 12 to 6 percent from 1 April 2026 u
+ ntil 31 December 2027.\n\nOfficial source: https://www.riksdagen.se/en/new
+ s/articles/2026/feb/25/temporarily-reduced-vat-on-food_cmsd274f5ec-c794-4c
+ 1f-8eaf-7811a27dfcb5en/\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04b312fba77a7e29@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Sweden: Grocery stores and pharmacies must accept cash as a main ru
+ le
+DESCRIPTION:Since 1 July 2026 Swedish grocery stores and pharmacies must\, 
+ as a main rule\, accept cash.\n\nOfficial source: https://www.riksdagen.se
+ /sv/dokument-och-lagar/dokument/_hd01fiu39/\nLast checked: 2026-12-25\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a8cccadadc15a52@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Stockholm: Nationalmuseum adult ticket becomes SEK 170
+DESCRIPTION:From 1 January 2027 Nationalmuseum in Stockholm charges adults 
+ SEK 170\, and its adult annual card goes from SEK 400 to SEK 440.\n\nOffic
+ ial source: https://www.nationalmuseum.se/en/visit/admission-fees-and-tick
+ ets\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6038c23de7c7fcd3@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Stockholm: Nobel Prize Museum adult ticket SEK 180 in 2027\, was SE
+ K 160
+DESCRIPTION:The Nobel Prize Museum in Stockholm lists regular adult admissi
+ on (19 and over) at SEK 180 in its 2027 price list\, against SEK 160 in 20
+ 26\; children up to 18 with an adult are free.\n\nOfficial source: https:/
+ /www.nobelprize.org/uploads/sites/2/2026/11/2027NPM_ADMISSION-_OPENING-HOU
+ RS-_AGENTS-_GUIDES.pdf\nLast checked: 2026-12-26\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dedf3c3b112bc7b4@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sweden: Tobacco tax set at SEK 2.09 a cigarette and SEK 438 per kg 
+ of snus
+DESCRIPTION:Sweden's 2027 tobacco tax amounts take effect on 1 January 2027
+ : 2.09 SEK per cigarette and 438 SEK per kilo of snus.\n\nOfficial source:
+  https://svenskforfattningssamling.se/sites/default/files/sfs/2026-11/SFS2
+ 026-1863.pdf\nLast checked: 2026-12-26\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b36527aa22dbbf76@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sweden: E-liquid tax set at SEK 2\,101 per litre
+DESCRIPTION:From 1 January 2027 Sweden taxes e-liquid at 2\,101 SEK per lit
+ re\, and highly concentrated e-liquid at 4\,202 SEK per litre.\n\nOfficial
+  source: https://svenskforfattningssamling.se/sites/default/files/sfs/2026
+ -11/SFS2026-1862.pdf\nLast checked: 2026-12-26\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c60daa3d8471c90@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Stockholm: Waldemarsudde adult ticket SEK 180\, was SEK 170
+DESCRIPTION:Prins Eugens Waldemarsudde in Stockholm charges adults SEK 180 
+ in 2027 (SEK 170 before)\; visitors up to 20 are free.\n\nOfficial source:
+  https://waldemarsudde.se/en/?p=364\nLast checked: 2026-12-26\nConfirm wit
+ h the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:339744a99d30d87f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Stockholm: Arlanda station fee on SL trains SEK 162\; adult single 
+ with the fee SEK 205
+DESCRIPTION:From 7 January 2027 the Arlanda passage fee on SL commuter trai
+ ns is 162 SEK for travellers aged 18 or over\, and an Arlanda + SL single 
+ ticket is 205 SEK (188 SEK discounted)\; ordinary SL fares stay unchanged 
+ for 2027.\n\nOfficial source: https://sl.se/aktuellt/nyheter/nyapriser-vis
+ sabiljetter-fran7januari2027\nLast checked: 2026-12-26\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:525d02cfcc00cd10@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Stockholm: Swedish Holocaust Museum adult ticket SEK 100\, was SEK 
+ 90
+DESCRIPTION:From 11 January 2027 the standard admission fee at the Swedish 
+ Holocaust Museum in Stockholm is SEK 100\, up from SEK 90\; under-19s are 
+ free.\n\nOfficial source: https://museumforintelsen.se/en/visit-us/prices-
+ and-tickets/\nLast checked: 2026-12-26\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5e16f2487d121b0@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Östergötland: Bus and train fares around Linköping and Norrköpi
+ ng rise 2% on average
+DESCRIPTION:From 1 February 2027 Östgötatrafiken (Linköping\, Norrköpin
+ g region) raises ticket prices by 2% on average.\n\nOfficial source: https
+ ://via.tt.se/pressmeddelande/4668851/nya-biljettpriser-2027-billigare-att-
+ pendla-in-till-staderna?lang=sv\nLast checked: 2026-12-26\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9173bbbe1b0a8c6@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Sweden: Temporary internal border checks run until 11 May 2027
+DESCRIPTION:Sweden has reintroduced internal border checks from 12 November
+  2026 to 11 May 2027\, so carry your passport or ID when arriving from ano
+ ther Schengen country.\n\nOfficial source: https://arkiv.regeringen.se/pre
+ ssmeddelanden/2026/11/aterinford-granskontroll-vid-inre-grans/\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21cd5c4ca47a1a34@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Sweden: Temporary 6% food VAT ends after 2027
+DESCRIPTION:Sweden's temporary 6 percent VAT on food is set to end after 31
+  December 2027\, when the reduction from 12 percent expires.\n\nOfficial s
+ ource: https://www.riksdagen.se/en/news/articles/2026/feb/25/temporarily-r
+ educed-vat-on-food_cmsd274f5ec-c794-4c1f-8eaf-7811a27dfcb5en/\nLast checke
+ d: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

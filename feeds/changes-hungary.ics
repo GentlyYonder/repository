@@ -1,0 +1,293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hungary: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Hung
+ ary that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1a421836fb2a360c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Budapest District X (Kőbánya): Kőbánya's tourist tax rose to 80
+ 0 HUF per person per guest night from 1 January 2026 (600 HUF in 2025).
+DESCRIPTION:District X (Kőbánya) charges a tourist tax of 800 HUF per per
+ son per guest night from 1 January 2026 (600 HUF in 2025)\, on the number 
+ of started guest nights.\n\nOfficial source: https://www.kobanya.hu/?modul
+ e=news&action=show&nid=202197\nLast checked: 2026-12-12\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c858b7c675f8a56a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Gödöllő: Gödöllő's tourist tax changed to 650 HUF per person 
+ per guest night from 1 January 2026.
+DESCRIPTION:Gödöllő's tourist tax is 650 HUF per person per guest night 
+ from 1 January 2026\, based on the number of guest nights.\n\nOfficial sou
+ rce: https://www.godollo.hu/irodadoingatlangaz/2026-evi-idegenforgalmi-ado
+ -mertekvaltozas/\nLast checked: 2026-12-12\nConfirm with the source before
+  you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:531baecac3367663@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Hungary: EES fully running: non-EU short-stay visitors are register
+ ed at the border
+DESCRIPTION:Since 10 April 2026 the EU Entry/Exit System (EES) has been ful
+ ly operating in Hungary: non-EU nationals on short stays are registered el
+ ectronically at the external border.\n\nOfficial source: https://www.polic
+ e.hu/hu/hirek-es-informaciok/hatarinfo/europai-hatarregisztracios-rendszer
+ -ees\nLast checked: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06a29046ac03c49d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Hungary: 24 December is now a public holiday\; most shops closed
+DESCRIPTION:From 2026\, 24 December is a public holiday in Hungary every ye
+ ar\, and shops are closed that day apart from the exceptions set in law.\n
+ \nOfficial source: https://njt.jog.gov.hu/jogszabaly/2026-72-00-00\nLast c
+ hecked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f3dd6a9be3400df@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hungary: Car e-vignette: 1 day HUF 5\,630\, 10 days HUF 6\,990
+DESCRIPTION:From 1 January 2027 Hungary's car (D1) e-vignette costs HUF 5\,
+ 630 for one day\, HUF 6\,990 for 10 days\, HUF 11\,320 for a month and HUF
+  62\,560 for the year.\n\nOfficial source: https://nemzetimobilfizetes.gov
+ .hu/en/e-vignette-fees/\nLast checked: 2026-12-26\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e20e1bcbeb7bf2f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hungary: Cars and campers up to 3.5 t use the cheaper D1 vignette\,
+  whatever the seats
+DESCRIPTION:From 1 January 2027 every M1 or M1G vehicle up to 3.5 tonnes fa
+ lls in Hungary's cheaper D1 e-vignette class whatever its number of seats\
+ , which helps some minibuses and motorhomes.\n\nOfficial source: https://n
+ emzetimobilfizetes.gov.hu/en/pre-sales-of-2027-annual-e-vignettes-begin/\n
+ Last checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9f5d66a8eff2d6c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hungary: Excise on spirits rises about 12%
+DESCRIPTION:Hungary's indexed excise rate on alcohol products for 2027 is H
+ UF 688\,090 per hectolitre of pure alcohol\, up from HUF 614\,370 in 2026.
+ \n\nOfficial source: https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekme
+ rtekek/valorizalt-adomertekek/jovedeki-ado/adomertek\nLast checked: 2026-1
+ 2-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b126eff233af658e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hungary: Some long-distance coaches need a seat reservation: HUF 65
+ 0\, or 990 on the day
+DESCRIPTION:From 1 January 2027 a seat reservation is compulsory on further
+  long-distance MÁV-group (Volán) coach routes\, on top of the ticket: HU
+ F 650 if bought by midnight the day before\, HUF 990 on the day of travel.
+ \n\nOfficial source: https://www.mavcsoport.hu/node/211736\nLast checked: 
+ 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8e8b31a9f98906@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hungary: E-scooters: minimum age 14\, no alcohol\, no passengers\, 
+ rentals capped at 20 km/h
+DESCRIPTION:From 1 January 2027 Hungary has national e-scooter rules (Gover
+ nment Decree 682/2026): riders of scooters up to 25 km/h must be at least 
+ 14\, have no alcohol in their system and wear a fastened helmet if under 1
+ 8\; rented app scooters are limited to 20 km/h\; carrying a passenger is b
+ anned. Faster scooters require age 16 and a motorcycle helmet.\n\nOfficial
+  source: https://njt.jog.gov.hu/jogszabaly/2026-682-20-22\nLast checked: 2
+ 026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2c155efd6f8acf4@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Budapest District I (Castle): New holiday flats barred in most case
+ s\; those registered by the end of 2026 may let all year through 2027
+DESCRIPTION:From 1 January 2027 Budapest's District I\, which includes the 
+ Castle\, sets the days a private or other short-stay unit may be let at ze
+ ro (decree 37/2026)\, with exceptions: units registered by 31 December 202
+ 6 may still be let all year until 31 December 2027\, and outside the castl
+ e walls so may units in buildings that are not apartment blocks.\n\nOffici
+ al source: https://njt.jog.gov.hu/jogszabaly/2026-37-SP-5Y250\nLast checke
+ d: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9abe99e8a2686298@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Budapest District VIII (Józsefváros): A new holiday flat in an ap
+ artment building needs the consent of the owners' meeting
+DESCRIPTION:Budapest's District VIII (Józsefváros) council adopted a fram
+ ework on 25 June 2026 that caps short-term rentals at 3.5% of homes\; from
+  1 January 2027 a new unit in an apartment building may be registered only
+  with the consent of the building's general assembly.\n\nOfficial source: 
+ https://jozsefvaros.hu/?p=207197\nLast checked: 2026-12-31\nConfirm with t
+ he source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2817b7ae2dae1efe@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Pécs: Pécs tourist tax is HUF 870 per person per night
+DESCRIPTION:From 1 January 2027 Pécs charges a tourist tax of HUF 870 per 
+ person per guest night (decree 23/2026).\n\nOfficial source: https://njt.j
+ og.gov.hu/jogszabaly/2026-23-SP-5Y2329.1\nLast checked: 2026-12-31\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a93f0942c94e1abe@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Sopron: Sopron bus: single HUF 500 on board\, 400 in advance
+DESCRIPTION:From 1 February 2027 local buses in Sopron cost HUF 500 for a s
+ ingle ticket bought on board\, HUF 400 bought in advance and HUF 780 for a
+  24-hour ticket.\n\nOfficial source: https://www.mavcsoport.hu/mavinform/s
+ opron-dijszabasi-valtozas-februar-1-tol\nLast checked: 2026-12-31\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb264c3abba6d99c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Budapest: Sziget Festival 2027 runs 10 to 14 August on Óbuda Islan
+ d.
+DESCRIPTION:Sziget Festival 2027 runs 10-14 August 2027 on Óbuda Island\, 
+ Budapest\, Tuesday to Saturday\, with the party ending on Sunday morning.\
+ n\nOfficial source: https://szigetfestival.com/en/ultimate-festival-guide\
+ nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

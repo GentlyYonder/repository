@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介する香港の4つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M-25.5,213.2 C32.2,207.1 241.9,229.4 321.2,236.7 C400.5,243.9 412.0,255.1 450.0,256.7 C488.0,258.4 512.7,253.9 549.1,246.7 C585.4,239.4 606.9,222.2 668.0,213.2 C729.1,204.3 874.4,178.7 915.6,193.2 C956.9,207.7 956.9,278.5 915.6,300.2 C874.4,322.0 734.0,319.2 668.0,323.7 C601.9,328.1 568.9,328.7 519.4,327.0 C469.8,325.3 420.3,319.7 370.7,313.6 C321.2,307.5 288.2,296.9 222.1,290.2 C156.1,283.5 15.7,286.3 -25.5,273.5 C-66.8,260.6 -83.3,219.4 -25.5,213.2Z" fill="#DCEBFB"/>
+<ellipse cx="490" cy="230" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="569" cy="354" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="272" cy="307" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="470" cy="133" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="351" cy="334" r="5" fill="#111827"/><text x="361" y="339" font-size="13" fill="#111827">中環</text>
+<text x="648" y="277" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">ヴィクトリア・ハーバー</text>
+<text x="648" y="173" font-size="16" fill="#6B7280" font-weight="500" text-anchor="middle">九龍</text>
+<text x="351" y="394" font-size="16" fill="#6B7280" font-weight="500" text-anchor="middle">香港島</text>
+<rect x="442" y="166" width="95" height="30" rx="8" fill="#DB2777"/><text x="490" y="187" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① 尖沙咀</text>
+<rect x="497" y="290" width="143" height="30" rx="8" fill="#16A34A"/><text x="569" y="311" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② 湾仔・銅鑼湾</text>
+<rect x="232" y="243" width="79" height="30" rx="8" fill="#B45309"/><text x="272" y="264" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ 上環</text>
+<rect x="406" y="69" width="127" height="30" rx="8" fill="#0284C7"/><text x="470" y="90" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ 佐敦・旺角</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

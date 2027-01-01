@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Czechia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Czec
+ hia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ae5711936b48aace@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Czechia: Over-21s may carry up to 25 g of cannabis\; sale stays ill
+ egal
+DESCRIPTION:Since 1 January 2026 people over 21 in Czechia may hold up to 2
+ 5 g of cannabis outside their home\, 100 g at home\, and grow up to three 
+ plants for their own use. Sale remains illegal.\n\nOfficial source: https:
+ //mzd.gov.cz/wp-content/uploads/2026/12/Zprava-o-nelegalnich-drogach-v-CR-
+ 2026_web261215.pdf\nLast checked: 2026-12-25\nConfirm with the source befo
+ re you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3ae98bf28f6fcc@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Czechia: EU Entry/Exit System: biometrics for non-EU short-stay vis
+ itors at the border
+DESCRIPTION:Since 10 April 2026 the EU Entry/Exit System has been fully ope
+ rational across the Schengen area\, including Czechia: non-EU nationals on
+  short stays provide biometric data at the external border.\n\nOfficial so
+ urce: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96b3fb729bd60f7b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Prague: Petřín funicular back\, single ride CZK 100\, was CZK 60
+DESCRIPTION:Prague's Petřín funicular reopened on 22 September 2026 with 
+ a single fare of CZK 100 (CZK 90 in the PID Lítačka app)\, up from CZK 6
+ 0 before the rebuild.\n\nOfficial source: https://pid.cz/lanovka-na-petrin
+ -s-novymi-kabinami-obnovuje-provoz-v-utery-22-zari/\nLast checked: 2026-12
+ -25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8afb6ff007fbee3@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: VAT on soft drinks in restaurants cut from 21% to 12%
+DESCRIPTION:From 1 January 2027 VAT on non-alcoholic drinks served in Czech
+  restaurants and cafes falls from 21% to 12%\, the same rate as food.\n\nO
+ fficial source: https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/202
+ 6/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238\nLast checked: 
+ 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:706fee5fad35c928@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: Electronic sales records return for in-person payments
+DESCRIPTION:From 1 January 2027 Czechia starts EET 2.0\, a new electronic r
+ ecord of sales covering payments made in person or at a business premises.
+ \n\nOfficial source: https://mf.gov.cz/cs/ministerstvo/media/tiskove-zprav
+ y/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-66238\nLast chec
+ ked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6168658154c61ee4@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: One-day motorway vignette now lasts 24 hours\; prices unch
+ anged
+DESCRIPTION:From 1 January 2027 the Czech one-day motorway vignette is repl
+ aced by one valid for 24 hours\, and vignette prices stay at 2026 levels w
+ ith automatic yearly indexation ended.\n\nOfficial source: https://md.gov.
+ cz/Media/Media-a-tiskove-zpravy/Velky-prehled-novinek-v-doprave-v-roce-202
+ 7?lang=cs-CZ\nLast checked: 2026-12-25\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6791104af1dd2c36@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Czechia: Tobacco tax up: cigarettes 5%\, heated tobacco 15%\, vape 
+ refills and pouches about 30%
+DESCRIPTION:From 1 January 2027 Czech excise rises by 5% on cigarettes and 
+ smoking tobacco\, by 15% on heated tobacco and by about 30% on e-cigarette
+  refills and nicotine pouches compared with 2026.\n\nOfficial source: http
+ s://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/prehledne-ktere-zm
+ eny-pripravilo-ministerstvo-fina-66238\nLast checked: 2026-12-26\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

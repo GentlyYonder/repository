@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Netherlands: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Neth
+ erlands that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:52b27f5b9323dcdf@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Netherlands: VAT on hotel stays rises from 9% to 21%
+DESCRIPTION:From 1 January 2026 the Dutch VAT rate on short-stay accommodat
+ ion in hotels\, guesthouses and holiday businesses is 21% (previously 9%).
+ \n\nOfficial source: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw
+ /content/btw-logies\nLast checked: 2026-10-13\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0acea16a605365a8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Netherlands: Netherlands bans consumer fireworks nationwide\, first
+  applying New Year's Eve 2026
+DESCRIPTION:A nationwide ban on consumer fireworks took effect in the Nethe
+ rlands on 1 August 2026\, so it applies from New Year's Eve 2026.\n\nOffic
+ ial source: https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-v
+ uurwerkverbod-voor-consumenten-dit-jaar-van-kracht\nLast checked: 2026-12-
+ 25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3270732cdcc2884@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Amsterdam: Tourist tax rises from 12.5% to 16% of the overnight pri
+ ce in 2027
+DESCRIPTION:Amsterdam's city council passed the 2027 budget on 12 November 
+ 2026\, raising the tourist tax from 12.5% to a uniform 16% of the overnigh
+ t price in 2027 (the executive agreed the ordinance amendment on 23 Septem
+ ber 2026).\n\nOfficial source: https://www.amsterdam.nl/bestuur-organisati
+ e/college/besluiten-college-burgemeester/nieuws-23-september-2026/\nLast c
+ hecked: 2026-11-30\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6c6c7d58759f9b1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Netherlands: Dutch air tax becomes three distance bands from 2027\,
+  EUR 31.04 to EUR 59.43
+DESCRIPTION:From 1 January 2027 the Dutch air passenger tax (vliegbelasting
+ ) changes from one flat rate (EUR 30.25 in 2026) to three distance bands: 
+ EUR 31.04 under 2\,000 km\, EUR 49.87 up to 5\,500 km and EUR 59.43 beyond
+ \, per passenger per flight. The Senate passed the Tax Plan 2027 on 15 Dec
+ ember 2026.\n\nOfficial source: https://www.rijksoverheid.nl/actueel/nieuw
+ s/2026/12/16/belangrijkste-belastingwijzigingen-2027\nLast checked: 2026-1
+ 2-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a6106d2776985f8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Rotterdam: Tourist tax rises from 6.5% to 8% of the room price
+DESCRIPTION:Rotterdam's logiesbelasting rises to 8% of the fee from 1 Janua
+ ry 2027\, adopted by the council on 10 and 12 November 2026.\n\nOfficial s
+ ource: https://lokaleregelgeving.overheid.nl/CVDR770296/1\nLast checked: 2
+ 026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ffcc980f590c5e9@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Utrecht: Tourist tax rises from 10% to 12.5% of the room price
+DESCRIPTION:Utrecht's toeristenbelasting is 12.5% of the fee charged for th
+ e overnight stay from 1 January 2027\, decided by the council on 12 Novemb
+ er 2026.\n\nOfficial source: https://lokaleregelgeving.overheid.nl/CVDR769
+ 627/1\nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed8aff4e348c461@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Maastricht: Tourist tax at four-star hotels rises from EUR 6.75 to 
+ EUR 6.96 per person per night
+DESCRIPTION:From 1 January 2027 Maastricht's toeristenbelasting for a 4-sta
+ r hotel is EUR 6.96 per person per night (5 stars EUR 7.97)\, decided by t
+ he council on 10 November 2026.\n\nOfficial source: https://lokaleregelgev
+ ing.overheid.nl/CVDR770411/1\nLast checked: 2026-12-12\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e149edfa3162177e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Amsterdam: Rijksmuseum adult ticket rises from EUR 25 to EUR 26.50 
+ on 1 January 2027
+DESCRIPTION:The Rijksmuseum's adult ticket goes from EUR 25 to EUR 26.50 fo
+ r visits from 1 January 2027.\n\nOfficial source: https://www.rijksmuseum.
+ nl/en/visit/faq\nLast checked: 2026-12-25\nConfirm with the source before 
+ you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22b5b7dffa1d5597@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Amsterdam: Van Gogh Museum adult ticket rises from EUR 25 to EUR 26
+  on 1 January 2027
+DESCRIPTION:The Van Gogh Museum's adult ticket goes from EUR 25 to EUR 26 f
+ rom 1 January 2027\; visitors under 18 are listed as free.\n\nOfficial sou
+ rce: https://www.vangoghmuseum.nl/en/visit/tickets-and-ticket-prices\nLast
+  checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e667cf2c254357e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Netherlands: Dutch traffic fines rise 2.7% on 1 January 2027
+DESCRIPTION:Dutch administrative traffic fines rise by 2.7% from 1 January 
+ 2027 with inflation indexing.\n\nOfficial source: https://www.rijksoverhei
+ d.nl/actueel/nieuws/2026/12/17/nieuwe-wetten-justitie-en-veiligheid-per-1-
+ januari-2027\nLast checked: 2026-12-25\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d7f94aa5fcb124ed@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:The Hague: Tourist tax rises from EUR 6.20 to EUR 8.80 per person p
+ er night
+DESCRIPTION:The Hague: EUR 8.80 per person per night (EUR 4.05 on campsites
+  and in harbours)\; under-13s exempt.\n\nOfficial source: https://lokalere
+ gelgeving.overheid.nl/CVDR770561/1\nLast checked: 2026-12-25\nConfirm with
+  the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dfdfc3e67610f7c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Haarlem: Tourist tax rises from EUR 6.20 to EUR 6.40 per person per
+  night
+DESCRIPTION:Haarlem: EUR 6.40 per person per night\; EUR 4.10 in hostels\; 
+ EUR 2.55 on campsites and pleasure or cruise vessels.\n\nOfficial source: 
+ https://lokaleregelgeving.overheid.nl/CVDR775117/1\nLast checked: 2026-12-
+ 25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a0f255b37f33714@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Leiden: Leiden tourist tax rises from EUR 4.70 to EUR 4.85 per pers
+ on per night.
+DESCRIPTION:Leiden's toeristenbelasting from 1 January 2027 is EUR 4.85 per
+  person per night\, and EUR 0.80 on campsites in mobile camping units and 
+ in trekkers' huts.\n\nOfficial source: https://zoek.officielebekendmakinge
+ n.nl/gmb-2026-592043.pdf\nLast checked: 2026-12-27\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e91c380e5477261a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Netherlands: Dutch rail (NS) fare rise of 4.7% postponed to 1 June 
+ 2027
+DESCRIPTION:NS postponed its announced average 4.7% fare increase to 1 June
+  2027\, so 2026 fares apply for the first five months of 2027.\n\nOfficial
+  source: https://nieuws.ns.nl/prijs-treinkaartje-blijft-tot-1-juni-gelijk/
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fcb99b528c11b73@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Netherlands: Netherlands plans compulsory helmets for under-18s on 
+ e-bikes from 1 September 2027
+DESCRIPTION:The Dutch cabinet has sent parliament a plan requiring helmets 
+ for under-18 riders and passengers on e-bikes\, fatbikes and e-scooters\, 
+ aimed to start on 1 September 2027. The fine is not yet set.\n\nOfficial s
+ ource: https://www.rijksoverheid.nl/actueel/nieuws/2026/11/13/helmplicht-v
+ oor-jongeren-op-fatbikes-en-andere-e-bikes-gaat-naar-tweede-kamer\nLast ch
+ ecked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

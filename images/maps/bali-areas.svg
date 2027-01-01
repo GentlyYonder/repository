@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Illustrated map of the six Bali areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#DCEBFB"/>
+<path d="M-323.3,-306.9 L1118.4,-306.9 L934.9,66.0 L751.4,148.9 C699.0,172.3 654.2,188.9 620.4,206.9 C586.5,224.8 561.8,242.8 548.3,256.6 C534.8,270.4 547.9,278.7 539.1,289.7 C530.4,300.8 500.9,313.2 495.9,322.9 C490.8,332.5 507.9,340.8 509.0,347.7 C510.1,354.6 512.3,357.4 502.4,364.3 C492.6,371.2 474.0,383.6 450.0,389.1 C426.0,394.7 380.1,398.8 358.3,397.4 C336.4,396.0 325.5,387.8 318.9,380.9 C312.4,374.0 305.8,364.3 318.9,356.0 C332.0,347.7 381.2,338.7 397.6,331.1 C414.0,323.5 414.0,317.3 417.2,310.4 C420.5,303.5 419.4,297.3 417.2,289.7 C415.1,282.1 412.9,273.1 404.1,264.9 C395.4,256.6 380.1,249.7 364.8,240.0 C349.5,230.3 339.7,222.0 312.4,206.9 C285.1,191.7 245.8,168.2 201.0,148.9 L43.7,90.9 L-323.3,-16.9 L-323.3,-306.9Z" fill="#FBFAF7"/>
+<ellipse cx="430" cy="274" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="362" cy="223" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="546" cy="113" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="384" cy="348" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="544" cy="265" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="500" cy="356" rx="44" ry="30" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="420" cy="313" r="5" fill="#111827"/><text x="430" y="318" font-size="13" fill="#111827">Airport</text>
+<rect x="264" y="259" width="119" height="30" rx="8" fill="#DB2777"/><text x="323" y="280" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① Seminyak</text>
+<rect x="312" y="159" width="101" height="30" rx="8" fill="#16A34A"/><text x="362" y="180" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② Canggu</text>
+<rect x="504" y="49" width="83" height="30" rx="8" fill="#B45309"/><text x="546" y="70" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ Ubud</text>
+<rect x="128" y="333" width="208" height="30" rx="8" fill="#0284C7"/><text x="232" y="353" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ Uluwatu &amp; Jimbaran</text>
+<rect x="498" y="201" width="92" height="30" rx="8" fill="#9333EA"/><text x="544" y="222" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ Sanur</text>
+<rect x="440" y="390" width="119" height="30" rx="8" fill="#E11D48"/><text x="500" y="411" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑥ Nusa Dua</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Australia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Aust
+ ralia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:49f15f9f3ed65fd2@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Australia: Australian adult passport A$611 overseas\, incl. A$189 s
+ urcharge
+DESCRIPTION:Since 1 January 2026 an Australian 10-year adult passport appli
+ ed for overseas costs A$611\, including a A$189 overseas surcharge.\n\nOff
+ icial source: https://netherlands.embassy.gov.au/thag/ppt_fees.html\nLast 
+ checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61e636d28844780b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Rottnest Island: Single-day admission is A$21.50 per adult\, A$11 p
+ er child aged 4 to 16 and A$57 for a family group\, valid 1 July 2026 to 3
+ 0 June 2027.
+DESCRIPTION:Rottnest Island single-day admission 1 July 2026 to 30 June 202
+ 7: adult A$21.50\, child (4-16) A$11\, family group A$57\; under-4s free.\
+ n\nOfficial source: https://www.ria.wa.gov.au/permits-and-fees/fees-and-ch
+ arges\nLast checked: 2026-12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3593f96827bc10ad@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Australia: Australia visitor visa (600) fee up from 1 July 2026: A$
+ 250 from abroad
+DESCRIPTION:From 1 July 2026 Australia raised most visa application charges
+  by 25%. A Visitor visa (subclass 600) outside the Frequent Traveller stre
+ am now costs A$250 when applied for from outside Australia by someone with
+ out a Pacific-regional passport.\n\nOfficial source: https://www.legislati
+ on.gov.au/F2026L00874/asmade/2026-06-30/es/original/epub/OEBPS/document_1/
+ document_1.html\nLast checked: 2026-12-25\nConfirm with the source before 
+ you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee71e2d41d5f590@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Australia: Australia first Working Holiday visa now A$840\, repeat 
+ visa A$1\,000
+DESCRIPTION:From 1 July 2026 the base application charge for a first Austra
+ lian Working Holiday (subclass 417) or Work and Holiday (subclass 462) vis
+ a is A$840 for most applicants\; a repeat subclass 417 application costs A
+ $1\,000.\n\nOfficial source: https://www.legislation.gov.au/F1996B03551/20
+ 26-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html\nL
+ ast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56733c96443f3d1b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Sydney: Sydney/NSW Opal fares frozen at 2025 prices for 12 months f
+ rom July 2026
+DESCRIPTION:The NSW Government froze Opal public transport fares at 2025 pr
+ ices for 12 months from July 2026\; the A$50 weekly Opal cap stays.\n\nOff
+ icial source: https://www.nsw.gov.au/ministerial-releases/minns-labor-gove
+ rnment-helping-to-ease-cost-of-living-for-families\nLast checked: 2026-12-
+ 25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:173bda95ead31a76@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Gold Coast: G:link trams run between Helensvale and Burleigh Heads 
+ from 9 August 2026.
+DESCRIPTION:G:link trams have run between Helensvale and Burleigh Heads sin
+ ce Sunday 9 August 2026 (Stage 3\, Broadbeach South to Burleigh Heads).\n\
+ nOfficial source: https://ridetheg.com.au/?p=33033\nLast checked: 2026-12-
+ 10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e941b722a846c46d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Australia: Australia: shops can no longer add card surcharges (Visa
+ \, Mastercard\, Amex\, eftpos)
+DESCRIPTION:Since 1 October 2026 Australian businesses can no longer add su
+ rcharges to Visa\, Mastercard\, eftpos or American Express card payments. 
+ Weekend and public holiday surcharges are still allowed.\n\nOfficial sourc
+ e: https://business.gov.au/news/card-payment-surcharge-changes\nLast check
+ ed: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4e1c928e6394c10@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Melbourne: Linkt Visitor's Pass covers CityLink and EastLink for up
+  to 30 days.
+DESCRIPTION:Linkt: a Visitor's Pass covers up to 30 days on all Melbourne t
+ oll roads\, needs a card and licence plate number\, covers CityLink trips 
+ up to 5 days ago and EastLink trips up to 3 days ago\, online opening fee 
+ $3.50\; a video matching fee applies.\n\nOfficial source: https://www.link
+ t.com.au/accounts-and-passes/passes/visitors-pass\nLast checked: 2026-12-1
+ 4\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:994c92b49081125e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Melbourne: EastLink rental cars: buy a trip pass before travelling 
+ unless the rental firm covers tolls.
+DESCRIPTION:EastLink: for a rental vehicle check the rental company's toll 
+ program\; a trip pass must be bought before travelling on EastLink\, else 
+ the toll is charged to the rental company and on-charged with additional f
+ ees\; do not buy a pass if the car has a tag\; one pass is one trip in one
+  direction.\n\nOfficial source: https://www.eastlink.com.au/tolling-how-to
+ -pay/help-me-choose\nLast checked: 2026-12-14\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e80c9d177a38939@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Victoria\, Australia: Half-price public transport across Victoria e
+ nds on 1 January 2027
+DESCRIPTION:Public transport across Victoria is half price for everyone fro
+ m 1 June 2026 until 1 January 2027: the full-fare daily cap falls from $11
+ .40 to $5.70. The discount covers trains\, trams and buses but excludes Sk
+ yBus.\n\nOfficial source: https://www.vic.gov.au/half-price-travel\nLast c
+ hecked: 2026-12-23\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec21c84588a037c4@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Australia: Passenger Movement Charge to rise from $70 to $80 (the b
+ ill is not yet law)
+DESCRIPTION:The Australian Government's 2026-27 Budget measure raises the P
+ assenger Movement Charge from 1 January 2027 by $10\, from $70 to $80 per 
+ departing passenger\; the Passenger Movement Charge Amendment Bill 2026 to
+  make the change was before Parliament (introduced 12 August 2026\, not ye
+ t law as of 4 December 2026)\, and the Australian Border Force page still 
+ lists the charge as AUD70.\n\nOfficial source: https://budget.gov.au/conte
+ nt/bp2/download/bp2_2026-27.pdf\nLast checked: 2026-12-04\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb5cb4c0e78ca3a7@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Queensland: Queensland: e-scooters must not exceed 25 km/h from 1 M
+ arch 2027 or risk seizure
+DESCRIPTION:In Queensland\, from 1 March 2027 e-scooters\, e-skateboards an
+ d e-unicycles must not exceed 25 km/h or risk being seized by police\, and
+  fines apply.\n\nOfficial source: https://streetsmarts.initiatives.qld.gov
+ .au/e-bikes-e-scooters/\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:499bed1fd21d0c93@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Great Barrier Reef: Full-day Environmental Management Charge rises 
+ from A$8.50 to A$9.00 per person per day.
+DESCRIPTION:From 1 April 2027 the Environmental Management Charge for full-
+ day passengers rises by A$0.50 to A$9.00.\n\nOfficial source: https://www.
+ gbrmpa.gov.au/access/environmental-management-charge/what-are-charges\nLas
+ t checked: 2026-12-17\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eeba5a926145012f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Great Barrier Reef: Part-day Environmental Management Charge rises 
+ from A$4.25 to A$4.50 per person.
+DESCRIPTION:From 1 April 2027 the part-day Environmental Management Charge 
+ rises by A$0.25 to A$4.50.\n\nOfficial source: https://www.gbrmpa.gov.au/a
+ ccess/environmental-management-charge/what-are-charges\nLast checked: 2026
+ -12-17\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:209823a67b92f385@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Thredbo: Thredbo's planned 2027 winter lift access runs 12 June to 
+ 4 October 2027.
+DESCRIPTION:Thredbo's 2027 Winter Season Pass page gives winter lift access
+  as 12 June to 4 October 2027.\n\nOfficial source: https://www.thredbo.com
+ .au/passes-rentals/winter-passes/season-pass-2027/\nLast checked: 2026-12-
+ 12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef45e2ba7e85bf9e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Perisher: Perisher's 2027 season is scheduled to run 12 June to 4 O
+ ctober 2027.
+DESCRIPTION:Perisher states the 2027 season is scheduled to start on 12 Jun
+ e and conclude on 4 October\, with some role start dates depending on snow
+  and conditions.\n\nOfficial source: https://www.perisher.com.au/perisher-
+ jobs\nLast checked: 2026-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:826de6e4e8383707@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Hobart: Mona says Metro bus routes 510\, 520\, 522 and X20 to the m
+ useum are free until 30 June 2027.
+DESCRIPTION:Mona says Metro bus routes 510\, 520\, 522 and X20 pass the mus
+ eum and are free until 30 June 2027.\n\nOfficial source: https://www.mona.
+ net.au/visit/getting-here\nLast checked: 2026-12-15\nConfirm with the sour
+ ce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb64c4de73b488d7@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Australia: Digital Australia Travel Declaration to replace the pape
+ r arrival card before end-2027
+DESCRIPTION:The Australian Border Force says the digital Australia Travel D
+ eclaration will be at all international airports and seaports before the e
+ nd of 2027\, phasing out the paper incoming passenger card.\n\nOfficial so
+ urce: https://www.abf.gov.au/newsroom-subsite/Pages/Australia-Travel-Decla
+ ration-to-be-rolled-out-nationwide.aspx\nLast checked: 2026-12-25\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

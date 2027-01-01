@@ -1,0 +1,267 @@
+rank,city,country,usd_2027,local_2027,currency,local_2026,usd_2026,formula,taxes_counted,left_out,source,checked
+1,Birmingham (Alabama),United States,114.0,114.0,USD,114.0,114.0,(4+7+6.5)/100*600*1+3*3,"state lodgings tax 4%, Jefferson County 7%, city 6.5% and US$3 a room-night",,https://www.revenue.alabama.gov/wp-content/uploads/2022/07/LLreport.pdf,2027-01-01
+2,El Paso,United States,105.0,105.0,USD,105.0,105.0,17.5/100*600*1,"city 9%, county 2.5% and Texas 6% hotel occupancy tax",,https://epcountytx.gov/1078/Hotel-Motel-Tax,2027-01-01
+3,Chicago,United States,104.4,104.4,USD,104.4,104.4,17.4/100*600*1,"state, ISFA, MPEA, city and county hotel taxes (advised combined 17.4%)",1.5% tourism improvement district charge at hotels of 100 rooms or more downtown,https://tax.illinois.gov/content/dam/soi/en/web/taxarchive/research/legal/letter-rulings/sales-tax/2023/st23-0028-gil.pdf,2026-10-21
+4,Austin,United States,102.0,102.0,USD,102.0,102.0,17/100*600*1,city 11% + Texas 6% hotel occupancy tax,sales tax,https://www.austintexas.gov/page/hotel-occupancy-taxes,2026-12-12
+4,Houston,United States,102.0,102.0,USD,102.0,102.0,17/100*600*1,"hotel occupancy taxes (state, city, county, sports authority)",,https://www.houstonfirst.com/hot/faqs/,2026-12-12
+4,Huntsville (Alabama),United States,102.0,102.0,USD,,,(5+1+10)/100*600*1+2*3,"state lodgings tax 5%, Madison County 1%, city 10% and US$2 a room-night",,https://www.revenue.alabama.gov/wp-content/uploads/2022/07/LLreport.pdf,2027-01-01
+4,San Antonio,United States,102.0,102.0,USD,100.5,100.5,17/100*600*1,"city 9%, Bexar County 2% and Texas 6% hotel occupancy tax",1.25% tourism improvement district charge,https://www.sa.gov/Directory/Departments/Finance/Taxes-Fees/HOT,2027-01-01
+8,Montgomery (Alabama),United States,96.75,96.75,USD,96.75,96.75,(4+11)/100*600*1+2.25*3,"state lodgings tax 4%, city 11% and county US$2.25 a room-night",,https://www.revenue.alabama.gov/wp-content/uploads/2022/07/LLreport.pdf,2027-01-01
+9,Amsterdam,Netherlands,96.0,90.69,EUR,67.01,70.93,16/100*200*0.94473*3,tourist tax,VAT,https://lokaleregelgeving.overheid.nl/CVDR703815/2,2026-12-25
+9,Mobile (Alabama),United States,96.0,96.0,USD,96.0,96.0,(4+2+10)/100*600*1,"state lodgings tax 4%, Mobile County 2%, city 10%",,https://www.revenue.alabama.gov/wp-content/uploads/2022/07/LLreport.pdf,2027-01-01
+11,Philadelphia,United States,93.0,93.0,USD,93.0,93.0,15.5/100*600*1,Hotel Room Rental Tax 8.5% + Hotel Occupancy Tax 7%,,https://www.phila.gov/services/payments-assistance-taxes/business-taxes/hotel-tax/,2026-12-12
+12,Anaheim,United States,90.0,90.0,USD,90.0,90.0,15/100*600*1,transient occupancy tax,2% tourism improvement district charge,https://www.anaheim.net/575/Transient-Occupancy-Tax,2026-12-18
+12,Dallas,United States,90.0,90.0,USD,90.0,90.0,15/100*600*1,city 9% + Texas 6% hotel occupancy tax,tourism district assessment (100+ rooms),https://dallascityhall.com/departments/controllersoffice/Pages/hotel-taxes.aspx,2026-12-12
+12,Fort Worth,United States,90.0,90.0,USD,90.0,90.0,15/100*600*1,city 9% + Texas 6% hotel occupancy tax,tourism improvement district charge,https://www.fortworthtexas.gov/government/top-govt-topics/hot,2026-12-15
+12,Santa Monica,United States,90.0,90.0,USD,90.0,90.0,15/100*600*1,hotel room tax,tourism marketing district assessment,https://www.santamonica.gov/transient-occupancy-tax,2026-10-19
+16,Boston,United States,89.7,89.7,USD,89.7,89.7,14.95/100*600*1,state 5.7% + local 6.5% room excise + 2.75% convention centre fee,,https://www.mass.gov/info-details/room-occupancy-excise-tax,2026-10-21
+17,"Cambridge, MA",United States,86.7,86.7,USD,86.7,86.7,14.45/100*600*1,state 5.7% + local 6% room excise + 2.75% convention centre fee,,https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=LocalOptions.Room_Tax_Impact_Fee,2026-10-21
+18,Portland (Oregon),United States,85.5,85.5,USD,78.0,78.0,14.25/100*600*1,city 6% + county 5.5% + state lodging tax 2.75%,3% tourism improvement district fee,https://www.portland.gov/revenue/transient-lodgings-tax,2026-12-27
+19,Big Island of Hawaiʻi,United States,84.0,84.0,USD,84.0,84.0,14/100*600*1,state TAT 11% + county TAT 3%,general excise tax,https://files.hawaii.gov/tax/forms/current/ta2ins.pdf,2026-12-12
+19,Honolulu,United States,84.0,84.0,USD,84.0,84.0,14/100*600*1,state TAT 11% + Oahu TAT 3%,general excise tax,https://files.hawaii.gov/tax/news/announce/ann26-01.pdf,2026-10-19
+19,Los Angeles,United States,84.0,84.0,USD,84.0,84.0,14/100*600*1,transient occupancy tax,tourism marketing district assessment 2%,https://finance.lacity.gov/transient-occupancy-tax-requirements,2026-10-19
+19,San Francisco,United States,84.0,84.0,USD,84.0,84.0,14/100*600*1,transient occupancy tax,tourism and Moscone district assessments,https://sftreasurer.org/tot,2026-10-19
+23,San Diego,United States,82.5,82.5,USD,82.5,82.5,13.75/100*600*1,"transient occupancy tax, Tax Zone 3 (downtown)",tourism marketing district assessment 2%,https://www.sandiego.gov/treasurer/taxesfees/tot,2026-10-21
+24,Las Vegas,United States,80.28,80.28,USD,80.28,80.28,13.38/100*600*1,combined room tax (Primary Gaming Corridor),resort fees,https://files.lasvegasnevada.gov/business-licensing/RoomTaxPacket.pdf,2026-10-19
+25,West Hollywood,United States,75.0,75.0,USD,75.0,75.0,12.5/100*600*1,transient occupancy tax,3% tourism district assessment,https://www.weho.org/city-government/city-departments/finance-and-technology-services/revenue-management/transient-occupancy-tax,2026-10-19
+26,Utrecht,Netherlands,74.99,70.85,EUR,53.61,56.75,12.5/100*200*0.94473*3,tourist tax,VAT,https://lokaleregelgeving.overheid.nl/CVDR747214/1,2026-12-25
+27,El Segundo,United States,72.0,72.0,USD,72.0,72.0,12/100*600*1,transient occupancy tax,,https://www.elsegundo.gov/government/departments/finance/business-services/transient-occupancy-tax-tot,2026-10-19
+27,Maldives (resorts),Maldives,72.0,72,USD,72,72.0,12*2*3,green tax US$12 a person a night,GST,https://mira.gov.mv/Pages/View/FAQ_GreenTax,2026-11-28
+27,Providenciales (Turks and Caicos),Turks and Caicos Islands,72.0,72.0,USD,72.0,72.0,12/100*600*1,"Hotel, Restaurant & Tourism Tax",,https://gov.tc/revenue/htt,2026-12-12
+27,Santa Barbara,United States,72.0,72.0,USD,72.0,72.0,12/100*600*1,transient occupancy tax,2% tourism business district assessment,https://santabarbaraca.gov/business/business-licensing/transient-occupancy-tax,2026-12-12
+31,Bermuda,Bermuda,70.5,70.5,USD,,,(7.25+4.5)/100*600,Hotel Occupancy Tax 7.25% + Tourism Authority fee 4.5%,service charges and resort fees,https://www.bermudalaws.bm/Laws/Consolidated%20Law/2013/Bermuda%20Tourism%20Authority%20Act%202013,2026-12-29
+32,Denver,United States,64.5,64.5,USD,64.5,64.5,10.75/100*600*1,Lodger's Tax,state taxes; tourism improvement district charge,https://www.denvergov.org/files/assets/public/v/1/finance/documents/treasury/shorttermrentaltaxationinformation26.pdf,2026-12-12
+33,Savannah,United States,63.0,63.0,USD,63.0,63.0,8/100*600*1+5*3,city hotel/motel tax 8% + Georgia state hotel-motel fee US$5 a room-night,sales taxes,https://agenda.savannahga.gov/content/files/article-e-hotel-motel-tax_1.pdf,2026-12-12
+34,Bali (Badung regency),Indonesia,60.0,1111320.0,IDR,1111320.0,60.0,10/100*600*18522,PBJT hotel tax (Badung),"service charge; one-off Bali foreign tourist levy IDR 150,000 (charged per visit, not on stays)",https://bapenda.badungkab.go.id/pengumuman/54593-SE-Pelaksanaan-Tarif-Pajak-Daerah-PerdaNo-7-2023,2026-10-13
+34,Port of Spain (Trinidad),Trinidad and Tobago,60.0,60.0,USD,,,10/100*600,Hotel Accommodation Tax 10%,VAT 12.5%,https://www.ird.gov.tt/small-business-person,2026-12-29
+36,Barcelona,Spain,59.7,56.4,EUR,50.4,53.35,9.40*2*3,Catalan tourist tax + Barcelona surcharge (4-star),VAT 10%,https://ajuntament.barcelona.cat/transparencia/sites/default/files/2025-11/7.2%20OF%202.2%20Rec%C3%A0rrec%20IEET%20V2.pdf,2026-10-14
+36,"Washington, DC",United States,59.7,59.7,USD,59.7,59.7,(15.95-6)/100*600*1,hotel tax in excess of the 6% general sales rate,6% general sales tax portion,https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes,2026-12-27
+38,The Hague,Netherlands,55.89,52.8,EUR,37.2,39.38,8.80*2*3,tourist tax,VAT,https://lokaleregelgeving.overheid.nl/CVDR381749/8,2026-12-25
+39,Disneyland Paris (Val d'Europe),France,53.67,50.7,EUR,50.7,53.67,8.45*2*3,taxe de sejour incl. all additions (4-star),VAT 10%,https://valdeurope.taxesejour.fr/portail/document/27794331/download,2026-12-12
+39,Paris,France,53.67,50.7,EUR,50.7,53.67,8.45*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.paris.fr/includes/download/HCnDUN-Tarifs-2027-Paris.pdf,2026-10-08
+41,Toronto,Canada,51.0,73.61,CAD,73.61,51.0,8.5/100*600*1.4434,Municipal Accommodation Tax,HST,https://www.toronto.ca/legdocs/bylaws/2027/law0063.pdf,2026-12-12
+42,Venice,Italy,50.81,48,EUR,27.0,28.58,8*2*3,"imposta di soggiorno, four stars, historic centre",VAT 10%; day-visitor fee,https://www.comune.venezia.it/sites/comune.venezia.it/files/documenti/Tributi/ids/TARIFFE%20IDS%20in%20vigore%20dal%2001.04.2027.pdf,2026-12-31
+43,Nashville,United States,49.5,49.5,USD,49.5,49.5,7/100*600*1+2.50*3,hotel occupancy tax 7% + US$2.50 a room-night,state and local sales tax,https://www.nashville.gov/departments/finance/news/increase-hotel-occupancy-tax-metropolitan-nashville-davidson-county,2026-12-12
+44,Montreux,Switzerland,48.28,42,CHF,42,48.28,(4+3)*2*3,communal tax + Riviera intercommunal tax (4-star),VAT 3.8%,https://www.montreux.ch/fileadmin/documents/commune-de-montreux.ch/pdf/Reglements/Reglement_Taxe_communale_sejour.pdf,2026-12-27
+45,New Orleans,United States,48.0,48.0,USD,48.0,48.0,(4+3)/100*600*1+(1+1)*3,"Stadium & Exposition hotel tax 4%, Convention Center tax 3%, occupancy privilege tax and Exhibition Hall per-night tax (US$1 each)",state 3% and parish 5% sales tax; 1.75% marketing add-on,https://nola.gov/sales-tax-rate/,2026-12-12
+45,Rotterdam,Netherlands,48.0,45.35,EUR,34.84,36.88,8/100*200*0.94473*3,tourist tax,VAT,https://lokaleregelgeving.overheid.nl/CVDR747307/1,2026-12-25
+47,Rome,Italy,47.63,45.0,EUR,45.0,47.63,7.50*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.roma.it/web-resources/cms/documents/Nuove_tariffe_contributo_di_soggiorno_dal_01.10.2023_logo.pdf,2026-10-13
+48,New York,United States,45.75,45.75,USD,45.75,45.75,5.875/100*600*1+(2+1.50)*3,"city hotel occupancy tax, US$2 room charge, state US$1.50 unit fee",8.875% sales tax,https://www.nyc.gov/site/finance/business/business-hotel-room-occupancy-tax.page,2026-10-12
+49,Berlin,Germany,45.0,42.51,EUR,42.51,45.0,7.5/100*600*0.94473,Uebernachtungsteuer,VAT 7%,https://service.berlin.de/dienstleistung/326105/,2026-10-14
+49,Potsdam,Germany,45.0,42.51,EUR,42.51,45.0,7.5/100*600*0.94473,Uebernachtungsteuer,VAT 7%,https://potsdam.de/system/files/document/Lesefassung%20%C3%9Cbernachtungssteuersatzung%20vom%2029_07_2014%20in%20der%20Fassung%20vom%2012_03_2025_0.pdf,2026-12-12
+51,Florence,Italy,44.46,42,EUR,42,44.46,7*2*3,imposta di soggiorno (4-star),VAT 10%,https://servizi.comune.fi.it/sites/www.comune.fi.it/files/regolamento_su_imposta_di_soggiorno_in_vigore_dal_1_novembre_2026_1.pdf,2026-10-13
+52,Maastricht,Netherlands,44.2,41.76,EUR,40.5,42.87,6.96*2*3,tourist tax,VAT,https://lokaleregelgeving.overheid.nl/CVDR770411/1,2026-12-25
+53,Cancun,Mexico,42.3,847.25,MXN,,,5/100*600*20.03+0.70*117.31*3,state lodging tax 5%; municipal environmental sanitation fee 70% of UMA per room-night,"IVA 16%; Visitax (entry fee on foreigners, not a stay charge)",https://transparencia.cancun.gob.mx/uploads/24/28/Ley%20De%20Hacienda%20Del%20Municipio%20De%20Benito%20Juarez%20Del%20Estado%20De%20Quintana%20Roo.pdf,2026-12-29
+54,Aberdeen,United Kingdom,42.0,33.05,GBP,0.0,0.0,7/100*600*0.78696,"visitor levy 7% of the accommodation cost, from 1 April 2027",VAT 20%,https://www.visitscotland.com/planning/travel-information/visitor-levy,2026-12-04
+54,Miami Beach,United States,42.0,42.0,USD,42.0,42.0,7/100*600*1,convention development 3% + resort tax 4%,state sales tax + surtax,https://www.miamibeachfl.gov/city-hall/finance/filepay-resort-tax/,2026-10-21
+54,Seattle,United States,42.0,42.0,USD,42.0,42.0,7/100*600*1,convention center tax 7%,8.7% state/local sales tax; 2.3% tourism area assessment,https://dor.wa.gov/sites/default/files/2026-11/Q127_Lodging-flyer.xlsx,2026-12-12
+57,Playa del Carmen,Mexico,41.42,829.65,MXN,,,5/100*600*20.03+65/100*117.31*3,state lodging tax 5% and municipal environmental fee (65% UMA per room-night),"IVA 16%, Visitax",https://documentos.congresoqroo.gob.mx/leyes/L187-XVII-20221223-L1720221223030.pdf,2026-12-27
+58,Lausanne,Switzerland,41.38,36.0,CHF,36.0,41.38,6.00*2*3,taxe de sejour (4-star),VAT 3.8%,https://www.lausanne.ch/vie-pratique/economie-et-commerces/taxes-de-sejour/tarif.html,2026-12-12
+59,Bologna,Italy,41.28,39.0,EUR,39.0,41.28,6.50*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.bolognawelcome.com/it/informazioni/tassa-di-soggiorno,2026-12-12
+60,Haarlem,Netherlands,40.65,38.4,EUR,37.2,39.38,6.40*2*3,tourist tax,VAT,https://lokaleregelgeving.overheid.nl/CVDR775117/1,2026-12-25
+61,Tulum,Mexico,38.79,776.87,MXN,,,5/100*600*20.03+0.50*117.31*3,"state lodging tax 5%; municipal sanitation fee, 30% UMA first guest + 20% second, per night",IVA 16%; Visitax,https://documentos.congresoqroo.gob.mx/leyes/L276-XVIII-20251210-L1820251210161-Ley-de-Hacienda-del-Mpio-de-Tulum.pdf,2026-12-29
+62,Dresden,Germany,38.52,36.39,EUR,36.39,38.52,6/100*(200*(1+7/100))*3*0.94473,Beherbergungssteuer,VAT 7%,https://www.dresden.de/de/rathaus/dienstleistungen/beherbergungssteuer_d115.php,2026-12-12
+62,Kleve,Germany,38.52,36.39,EUR,30.33,32.1,6/100*(200*(1+7/100))*3*0.94473,Beherbergungssteuer 6% of the price including VAT,VAT 7%,https://www.kleve.de/beherbergungssteuer,2027-01-01
+62,Leipzig,Germany,38.52,36.39,EUR,30.33,32.1,200*0.94473*1.07*0.06*3,"Beherbergungssteuer 6% of the price including VAT, rounded down per night",VAT 7% (but it is in the tax base),https://www.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/01.1_Geschaeftsbereich_OBM/12_Ref_Kommunikation/E-Amtsblatt/2026/23.A_2026_E-Amtsblatt.pdf,2026-12-31
+65,Naples,Italy,38.11,36.0,EUR,36.0,38.11,6.00*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.napoli.it/articolo_tematico/tributi-locali/imposta-di-soggiorno/,2026-12-12
+66,Banff,Canada,36.0,51.96,CAD,51.96,36.0,6/100*600*1.4434,Alberta tourism levy 6%,"Tourism Improvement Fee 2% (not counted), GST 5%",https://www.alberta.ca/tourism-levy.aspx,2026-12-12
+66,Calgary,Canada,36.0,51.96,CAD,51.96,36.0,6/100*600*1.4434,Alberta tourism levy,GST 5%,https://www.alberta.ca/tourism-levy.aspx,2026-12-12
+66,Charleston,United States,36.0,36.0,USD,36.0,36.0,6/100*600*1,"state, county and city accommodations taxes, 2% each","state sales 5%, local option 1%, transportation 1%, school 1%",https://www.charleston-sc.gov/2339,2026-12-12
+66,Miami (mainland),United States,36.0,36.0,USD,36.0,36.0,6/100*600*1,"convention development 3%, tourist development 2%, sports franchise 1%",state sales tax 6% + surtax 1%,https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868,2026-10-21
+66,Orlando,United States,36.0,36.0,USD,36.0,36.0,6/100*600*1,Tourist Development Tax,state sales tax and surtax,https://www.ocfl.net/EconomicDevelopment/TDTCitizenAdvisoryTaskForce.aspx,2026-10-21
+66,Ottawa,Canada,36.0,51.96,CAD,51.96,36.0,6/100*600*1.4434,Municipal Accommodation Tax,HST,https://ottawa.ca/en/living-ottawa/taxes/hotel-and-short-term-accommodation-tax/visitors-frequently-asked-questions,2026-12-12
+66,Saint Lucia,Saint Lucia,36.0,36,USD,36,36.0,6*2*3,tourism levy,VAT,https://saintluciatourismlevy.org/,2026-12-12
+73,Bremen,Germany,33.0,31.18,EUR,31.18,33.0,5.5/100*600*0.94473,Citytax,VAT 7%,https://www.service.bremen.de/dienstleistungen/abgabe-von-steueranmeldungen-zur-tourismusabgabe-citytax-10925,2026-12-12
+73,Vancouver,Canada,33.0,47.63,CAD,47.63,33.0,5.5/100*600*1.4434,MRDT 3% + Major Events MRDT 2.5%,"PST 8%, GST 5%",https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/accommodation,2026-10-15
+75,Cologne,Germany,32.1,30.33,EUR,30.33,32.1,5/100*(200*(1+7/100))*3*0.94473,Kulturfoerderabgabe,VAT 7%,https://www.stadt-koeln.de/service/produkte/01051/index.html,2026-12-12
+76,Athens,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-10-19
+76,Bergamo,Italy,31.76,30,EUR,30,31.76,"min(7/100*200*0.94473/2, 5)*2*3","imposta di soggiorno (7%, cap EUR 5 pppn)",VAT 10%,https://www.comune.bergamo.it/action:c_a794:imposta.soggiorno,2026-12-12
+76,Chania,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Como,Italy,31.76,30,EUR,30,31.76,5*2*3,"imposta di soggiorno, 4-star",VAT 10%,https://www.comune.como.it/export/sites/comune-di-como/.galleries/Settore-14/TARIFFE-IMPOSTA-DI-SOGGIORNO.pdf,2026-11-04
+76,Corfu,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Crete (Heraklion),Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Kitzbühel,Austria,31.76,30,EUR,30,31.76,5*2*3,Aufenthaltsabgabe,VAT,https://www.tirol.gv.at/fileadmin/themen/tourismus/tourismusabteilung/Aufenthaltsabgaben/Abgabenhoehe_aller_Verbaende_-_Stand_29.10.2026.pdf,2026-12-09
+76,Milan,Italy,31.76,30,EUR,60,63.51,5*2*3,"imposta di soggiorno, 4-star",VAT 10%,https://www.assolombarda.it/governance/gruppi/turistico/informazioni/milano-pubblicate-le-tariffe-dellimposta-di-soggiorno-valide-per-il-2027,2026-12-31
+76,Mykonos,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Naxos,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Paros,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Rhodes,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Santorini,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT; separate cruise-passenger fee,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,St. Anton am Arlberg,Austria,31.76,30,EUR,,,5*2*3,Aufenthaltsabgabe EUR 5.00 per person per night,VAT,https://www.stantonamarlberg.com/en/imprint,2026-12-29
+76,Thessaloniki,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+76,Zakynthos,Greece,31.76,30,EUR,30,31.76,10*3,"climate crisis resilience fee (4-star, April-October)",VAT,https://www.nomotelia.gr/photos/File/21a-25.pdf,2026-12-12
+92,Leiden,Netherlands,30.8,29.1,EUR,28.2,29.85,4.85*2*3,tourist tax,VAT,https://zoek.officielebekendmakingen.nl/gmb-2026-592043.pdf,2026-12-27
+93,Edinburgh,United Kingdom,30.0,23.61,GBP,0.0,0.0,5/100*600*0.78696,Edinburgh Visitor Levy,VAT 20%,https://www.edinburgh.gov.uk/business/visitor-levy-edinburgh,2026-10-14
+93,Fiji,Fiji,30.0,30.0,USD,,,5/100*600,"Tourism Services Tax 5% (hotels with turnover over FJD 2m), 1 Sep 2026 to 31 Aug 2027",VAT 12.5%,https://www.finance.gov.fj/wp-content/uploads/2026/06/2026-2027-Budget-Supplement.pdf,2026-12-29
+93,Freiburg,Germany,30.0,28.34,EUR,28.34,30.0,5/100*600*0.94473,Uebernachtungsteuer,VAT 7%,https://freiburg.de/servicebw/SATZUNG_Uebernachtungsteuer.pdf,2026-12-12
+93,Glasgow,United Kingdom,30.0,23.61,GBP,0.0,0.0,5/100*600*0.78696,"visitor levy 5% of the accommodation cost, from 25 January 2027",VAT 20%,https://www.visitscotland.com/planning/travel-information/visitor-levy,2026-12-25
+93,Key West (Monroe County),United States,30.0,30.0,USD,30.0,30.0,5/100*600*1,Tourist Development Tax,7.5% state sales tax,https://monroetaxcollector.com/services/tdt/,2026-12-12
+93,Macau,China (Macao SAR),30.0,30.0,USD,,,5/100*600,Tourism Tax 5% (4-star is not exempt; 2-star is),service charge up to 10%,https://www.gov.mo/en/services/ps-1357/ps-1357a/,2026-12-29
+93,Myrtle Beach,United States,30.0,30.0,USD,,,600*(0.02+0.005+0.01+0.015),state accommodations 2% + city accommodations 0.5% + city hospitality 1% + county hospitality 1.5%,state sales 5% and local sales taxes,https://www.masc.sc/sites/default/files/uploads/affiliated-associations/for-web-j-roof-4-pg.pdf,2026-12-31
+93,Puerto Vallarta,Mexico,30.0,600.9,MXN,600.9,30.0,5/100*600*20.03,Jalisco lodging tax,IVA 16%,https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Documentos_PDF-Ingresos/Ley%20de%20Ingresos%20del%20Estado%20de%20Jalisco-240226.pdf,2026-12-12
+93,Scottsdale,United States,30.0,30.0,USD,30.0,30.0,5/100*600*1,city transient lodging tax,"city 1.7% privilege tax, state and county taxes",https://www.scottsdaleaz.gov/taxes,2026-12-12
+93,Vienna,Austria,30.0,28.34,EUR,15.27,16.16,5/100*600*0.94473,Ortstaxe,VAT 10%,https://www.wien.gv.at/amtswege/ortstaxe,2026-10-14
+103,Salzburg,Austria,29.53,27.9,EUR,21.3,22.55,(3.50+1.10+0.05)*2*3,"overnight tax, mobility levy, fund levy",VAT,https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung,2026-12-25
+104,Geneva,Switzerland,29.31,25.5,CHF,25.5,29.31,4.25*2*3,cantonal tourist tax,VAT 3.8%,https://www.ge.ch/taxes-touristiques/taxe-sejour,2026-12-12
+105,Basel,Switzerland,28.97,25.2,CHF,25.2,28.97,4.20*2*3,Gasttaxe,VAT 3.8%,https://www.bs.ch/wsu/awa/standort-und-tourismusfoerderung/tourismusfoerderung-gasttaxe,2026-12-12
+106,Cortina d'Ampezzo,Italy,28.58,27.0,EUR,27.0,28.58,4.50*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.cortinadampezzo.bl.it/content/download/1586/39946/file/Tariffe%20Imposta%20di%20Soggiorno%20dal%201-1-2023.pdf,2026-12-12
+106,Palermo,Italy,28.58,27.0,EUR,27.0,28.58,4.50*2*3,imposta di soggiorno (4-star),VAT 10%,https://idsportale.comune.palermo.it/en/web/ids,2026-12-12
+106,Turin,Italy,28.58,27.0,EUR,27.0,28.58,4.5*2*3,"imposta di soggiorno, 4-star",VAT 10%,https://www.comune.torino.it/servizi/imposta-soggiorno-per-gestori,2026-11-30
+106,Verona,Italy,28.58,27.0,EUR,27.0,28.58,4.50*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.verona.it/Amministrazione/Uffici/Ufficio-Imposta-di-Soggiorno,2026-12-12
+110,Zermatt,Switzerland,27.59,24.0,CHF,24.0,27.59,4.00*2*3,Kurtaxe,VAT 3.8%,https://cms.ewg-zermatt.ch/api/media/file/reglement_kurtaxen_ec82f92ad2.pdf,2026-12-12
+111,Cagliari,Italy,25.4,24,EUR,24,25.4,4*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.cagliari.it/portale/protected/254481/0/def/ref/SRV63684/,2026-12-12
+111,Funchal,Portugal,25.4,24,EUR,12,12.7,4*2*3,municipal tourist tax,VAT,https://turisver.pt/funchal-vai-cobrar-4-euros-de-taxa-turistica-por-pessoa-noite-a-partir-de-janeiro/,2026-12-09
+111,Genoa,Italy,25.4,24,EUR,24,25.4,4*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.genova.it/servizi/tributi-finanze-e-contravvenzioni/imposta-di-soggiorno-ids,2026-12-12
+111,Hannover,Germany,25.4,24,EUR,24,25.4,4*2*3,Beherbergungsteuer,VAT 7%,https://www.hannover.de/content/download/935030/file/Satzung-Beherbergungsteuer-INTRANET-20-11-2025.pdf,2026-12-12
+111,Innsbruck,Austria,25.4,24,EUR,24,25.4,4*2*3,Aufenthaltsabgabe,VAT,https://www.tirol.gv.at/fileadmin/themen/tourismus/tourismusabteilung/Aufenthaltsabgaben/Abgabenhoehe_aller_Verbaende_-_Stand_29.10.2026.pdf,2026-12-25
+111,Lisbon,Portugal,25.4,24,EUR,24,25.4,4*2*3,municipal tourist tax,VAT 6%,https://informacoeseservicos.lisboa.pt/servicos/detalhe/taxa-municipal-turistica,2026-12-16
+111,Parma,Italy,25.4,24.0,EUR,24.0,25.4,4.00*2*3,imposta di soggiorno (4-star),VAT 10%,https://tributientrate.comune.parma.it/Handlers/Document.ashx?id=757d9966-a8ac-432a-8bbd-23cb99fea85f&tipo=ord,2026-12-12
+111,Positano,Italy,25.4,24,EUR,24,25.4,4*2*3,"imposta di soggiorno, 4-star, April to October",VAT 10%,https://comune.positano.sa.it/servizi/imposta-di-soggiorno-ids,2026-11-04
+111,Sorrento,Italy,25.4,24,EUR,,,4*2*3,imposta di soggiorno 4-star (1 April to 31 October),VAT 10%,https://comune.sorrento.na.it/download/34d441a6cb9a4acdadb5d0e5d4488b41/delibera%20imposta%20di%20soggiorno%202024.pdf,2026-12-29
+111,Taormina,Italy,25.4,24,EUR,,,4*2*3,imposta di soggiorno 4-star,VAT 10%,https://www.comune.taormina.me.it/altri-contenuti/immagini/prospetto-tariffe-imposta-d-soggiorno.jpg,2026-12-29
+121,Ghent,Belgium,24.96,23.58,EUR,23.58,24.96,3.93*2*3,lodging tax (excl. VAT figure),VAT on the tax (EUR 4.40 incl.),https://apidg.gent.be/supporting/dss-public/v1/sharedfiles/2aa24a45-0ab3-4ff8-95a3-97a04297f46d,2026-12-12
+122,Budapest,Hungary,24.0,8263.44,HUF,8263.44,24.0,4/100*600*344.31,district tourism tax (inner districts),VAT,https://www.belvaros-lipotvaros.hu/egovernment_affairs/details/182,2026-10-18
+122,Siracusa,Italy,24.0,22.67,EUR,22.67,24.0,"min(4/100*200*0.94473/2, 5)*2*3","imposta di soggiorno (4%, cap EUR 5 pppn)",VAT 10%,https://www.comune.siracusa.it/novita/imposta-di-soggiorno-modifiche-al-regolamento,2026-12-12
+124,Bruges,Belgium,23.82,22.5,EUR,22.5,23.82,3.75*2*3,lodging tax,VAT,https://www.brugge.be/sites/default/files/2025-12/Belastingreglement%20op%20het%20verstrekken%20van%20logies%20GR%2026%20november%202025.pdf,2026-12-12
+125,St. Moritz,Switzerland,23.79,20.7,CHF,20.7,23.79,3.45*2*3,guest tax (4-star),VAT 3.8%,https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/dokumente/pdf/gesetze/10.1_Tourismusgesetz_Teilrevision.pdf,2026-12-12
+126,Aix-en-Provence,France,23.75,22.44,EUR,19.62,20.77,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://www.aixenprovence.fr/IMG/pdf/delib_tarifs_2027.2026-157_original.pdf,2026-12-27
+126,Biarritz,France,23.75,22.44,EUR,22.44,23.75,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxe.3douest.com/includes/download/ScoB6m-TARIFS-2026.pdf,2026-12-12
+126,Bordeaux,France,23.75,22.44,EUR,22.44,23.75,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.bordeaux-metropole.fr/includes/download/IGSUJH-2026-159-deliberation-des-tarifs-2027-taxe-de-sejour.pdf,2026-12-12
+126,Marseille,France,23.75,22.44,EUR,19.44,20.58,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.marseille.fr,2026-11-30
+126,Montpellier,France,23.75,22.44,EUR,22.44,23.75,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.montpellier3m.fr/includes/download/qeh9kk079vtn3AiOnHu-FICHE-TARIFS-2027.pdf,2026-12-12
+126,Saint-Tropez,France,23.75,22.44,EUR,,,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://sainttropez.taxesejour.fr/portail/document/55223751/download,2026-12-12
+126,Toulouse,France,23.75,22.44,EUR,21.6,22.86,3.74*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.toulouse-metropole.fr/includes/download/Xne2hf-20260623-TM-DELIBERATION-DEL-26-0345.pdf,2026-12-25
+133,Heidelberg,Germany,22.23,21.0,EUR,21.0,22.23,3.50*2*3,Uebernachtungsteuer,VAT 7%,https://www.heidelberg.de/uebernachtungsteuer,2026-12-12
+133,San Gimignano,Italy,22.23,21.0,EUR,21.0,22.23,3.50*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.sangimignano.si.it/it/news/imposta-di-soggiorno-novita-introdotte-dal-nuovo-regolamento,2026-12-12
+135,Nice,France,22.1,20.88,EUR,20.88,22.1,3.48*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.ofeaweb.fr/Content/configuration/metropole-nca/ImprimesDeclaratif/2026%20Tourist%20Tax%20Rates%20-%20METROPOLE%20NICE%20COTE%20D'AZUR.pdf,2026-10-20
+136,Bolzano,Italy,21.59,20.4,EUR,20.4,21.59,3.40*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.comune.bolzano.it/servizi_context02.jsp?ID_LINK=5027&area=51,2026-12-12
+136,Merano,Italy,21.59,20.4,EUR,20.4,21.59,3.40*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.gemeinde.meran.bz.it/it/Notizie/Imposta_comunale_di_soggiorno,2026-12-12
+138,Cannes,France,21.28,20.1,EUR,20.1,21.28,3.35*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxedesejour.ofeaweb.fr/ts/cannes,2026-12-10
+139,Mexico City,Mexico,21.0,420.63,MXN,420.63,21.0,3.5/100*600*20.03,lodging tax,IVA 16%,https://transparencia.finanzas.cdmx.gob.mx/repositorio/public/upload/repositorio/Tesoreria/123/b/Criterio_9/123_XV_Impuesto_por_la_prestacion_de_servicios_de_hospedaje_2024.pdf,2026-10-20
+139,Montreal,Canada,21.0,30.31,CAD,30.31,21.0,3.5/100*600*1.4434,Quebec tax on lodging,"GST, QST",https://www.revenuquebec.ca/en/businesses/consumption-taxes/tax-on-lodging/calculating-and-collecting/,2026-10-15
+139,Sedona,United States,21.0,21.0,USD,21.0,21.0,3.5/100*600*1,city bed tax,"city, county and state sales/transaction taxes",https://www.sedonaaz.gov/your-government/departments-and-programs/finance-new-home/city-tax-code,2026-12-12
+142,Rio de Janeiro,Brazil,20.99,120,BRL,0.0,0.0,20*2*3,TPFT tourist tax (visitor living abroad),,,2026-12-26
+143,Carcassonne,France,20.7,19.56,EUR,18.48,19.56,3.26*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://www.carcassonne.fr/sites/default/files/actes-administratifs-2026-06/D%C3%A9lib%2018.pdf,2026-12-27
+144,Antwerp,Belgium,20.32,19.2,EUR,19.2,20.32,3.20*2*3,tourist tax on overnight stays,VAT,https://www.antwerpen.be/product/belasting-op-overnachtingen-in-toeristische-logies,2026-12-12
+145,Bled,Slovenia,19.88,18.78,EUR,18.78,19.88,3.13*2*3,tourist tax plus promotion tax,VAT,https://www.e-bled.si/turisticna-taksa/,2026-12-10
+145,Ljubljana,Slovenia,19.88,18.78,EUR,18.78,19.88,3.13*2*3,tourist tax EUR 2.50 plus 25% promotion tax,VAT,https://www.visitljubljana.com/en/about-ljubljana-tourism/tourist-tax-in-ljubljana,2026-12-12
+147,Reykjavik,Iceland,19.29,2460,ISK,2400,18.82,820*3,"gistinattaskattur, per room-night",VAT 11%,https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-28-skattabreytingar-a-arinu-2027/,2026-12-31
+148,Bielefeld,Germany,19.05,18,EUR,0,0.0,3*2*3,Beherbergungssteuer,VAT 7%,https://www.bielefeld.de/node/37861,2026-12-31
+148,Cinque Terre (Monterosso al Mare),Italy,19.05,18.0,EUR,18.0,19.05,3.00*2*3,imposta di soggiorno,VAT 10%,https://www.speziarisorse.it/comuni/monterosso/imposta-di-soggiorno/documenti/comune-di-monterosso-tariffe-ids-2026.pdf,2026-12-12
+148,Düsseldorf,Germany,19.05,18,EUR,18,19.05,3*2*3,Beherbergungssteuer,VAT 7%,https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/rat-der-landeshauptstadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028,2026-12-12
+148,Hamburg,Germany,19.05,18.0,EUR,14.4,15.24,3.00*2*3,Kultur- und Tourismustaxe (band up to EUR 100 per guest),VAT 7%,https://www.luewu.de/wp-content/uploads/2026/03/GVBL_HH_2026-9.pdf,2026-12-25
+148,Ibiza,Spain,19.05,18,EUR,18,19.05,3*2*3,"Balearic sustainable tourism tax (4-star, high season)",10% VAT on the tax,https://illessostenibles.travel/es/calculadora-its,2026-12-12
+148,Mallorca (Balearic Islands),Spain,19.05,18,EUR,18,19.05,3*2*3,"Balearic sustainable tourism tax (4-star, high season)",10% VAT on the tax,https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175,2026-12-12
+148,Menorca,Spain,19.05,18,EUR,18,19.05,3*2*3,"Balearic sustainable tourism tax (4-star, high season)",10% VAT on the tax,https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175,2026-12-12
+148,Pisa,Italy,19.05,18.0,EUR,18.0,19.05,3.00*2*3,imposta di soggiorno (4-star),VAT 10%,https://www.sepi-pisa.it/en-us/download/delibera-tariffe-aliquota-imposta-di-soggiorno-2026-4748-89-20046-90bfd3976c13c9d7912cbe558c11febf,2026-12-12
+148,Porto,Portugal,19.05,18,EUR,18,19.05,3*2*3,municipal tourist tax,VAT 6%,https://atividadeseconomicas.cm-porto.pt/alojamento-local/taxa-municipal-turistica-do-porto,2026-10-19
+148,Vila Nova de Gaia (Porto area),Portugal,19.05,18,EUR,15.0,15.88,3*2*3,city tax,VAT 6%,https://diariodarepublica.pt/dr/detalhe/regulamento/970-2026-1150611448,2026-10-19
+158,Avignon,France,18.16,17.16,EUR,,,2.86*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://www.avignon.fr/fileadmin/actualites/Documents/2026/12_Decembre/Docs_taxe_sejour/TARIFS_2027_-_Annexe_validee_PREF.pdf,2026-12-12
+158,Lyon,France,18.16,17.16,EUR,17.16,18.16,2.86*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://www.visiterlyon.com/qui-sommes-nous/la-taxe-de-sejour-a-lyon,2026-12-12
+158,Nantes,France,18.16,17.16,EUR,17.16,18.16,2.86*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/delta_deliberation_ts_tarif0/exports/csv?where=libelle_commune%3D%22NANTES%22+and+departement%3D%2244%22+and+year%28date_effet%29%3D2026+and+%28hebergement+like+%22H%C3%B4tels+de+tourisme%22+or+hebergement%3D%22Palaces%22%29&select=libelle_commune%2Cdate_effet%2Chebergement%2Cregime%2Ctarif%2Ctaxe_add_dep%2Ctaxe_add_article_l_4332_4_du_code_general_des_collectivites_territoriales%2Ctaxe_add_article_l_4332_5_du_code_general_des_collectivites_territoriales%2Ctaxe_add_article_l_4332_6_du_code_general_des_collectivites_territoriales%2Ctarif_total&order_by=hebergement&delimiter=%3B&use_labels=false,2026-12-12
+158,Strasbourg,France,18.16,17.16,EUR,17.16,18.16,2.86*2*3,taxe de sejour incl. departmental addition (4-star),VAT 10%,https://taxedesejourems.strasbourg.eu/includes/download/XaOjhv-Grille-tarifaire-2026-FR-taxe-de-sejour-20250523.pdf,2026-10-29
+162,Colmar,France,18.1,17.1,EUR,17.1,18.1,2.85*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxe.3douest.com/includes/download/kWgdcs-Colmar-compressed.pdf,2026-12-12
+163,Hong Kong,Hong Kong,18.0,141.18,HKD,141.18,18.0,3/100*600*7.8432,Hotel Accommodation Tax,service charge 10%,https://www.ird.gov.hk/eng/faq/hatq.htm,2026-10-04
+163,Kutchan,Japan,18.0,2926.8,JPY,2926.8,18.0,3/100*200*162.6*3,Kutchan + Hokkaido accommodation tax 3%,consumption tax 10%,https://www.town.kutchan.hokkaido.jp/town_administration/AccommodationTax/3108/,2026-10-20
+163,Niseko,Japan,18.0,2926.8,JPY,,,3/100*200*162.6*3,Niseko + Hokkaido accommodation tax 3%,consumption tax 10%,https://www.town.niseko.lg.jp/information/11706,2026-10-20
+163,Phoenix,United States,18.0,18.0,USD,18.0,18.0,3.0/100*600*1,city additional transient lodging tax 3%,"city 2.8%, state 5.5%, county 1.77% privilege (sales) taxes",https://www.phoenix.gov/content/dam/phoenix/financesite/documents/privilege-use-tax/Final-Combined-Tax-Rate-Chart-0725.pdf,2026-12-12
+163,"Richmond, BC",Canada,18.0,25.98,CAD,25.98,18.0,3/100*600*1.4434,MRDT,"PST 8%, GST 5%",https://www.richmond.ca/city-hall/news/city2022/taxboosttourism2022Mar16.htm,2026-10-15
+163,Tokyo,Japan,18.0,2926.8,JPY,1200,7.38,3/100*200*162.6*3,accommodation tax,consumption tax 10%,https://www.tax.metro.tokyo.lg.jp/shitsumon/leisure/general_01,2026-10-28
+163,Tromsø,Norway,18.0,180.14,NOK,0.0,0.0,3/100*600*10.0076,overnight fee (besoksbidrag),VAT,https://lovdata.no/dokument/LF/forskrift/2026-12-16-3134,2026-12-25
+163,Whistler,Canada,18.0,25.98,CAD,25.98,18.0,3/100*600*1.4434,MRDT,"PST 8%, GST 5%",https://whistler.ca/municipal-gov/grants-funding/municipal-and-regional-district-tax,2026-10-25
+171,Sirmione (Lake Garda),Italy,17.78,16.8,EUR,16.8,17.78,2.80*2*3,"imposta di soggiorno, 4-star",VAT 10%,https://www.gardanotizie.it/tassa-di-soggiorno-sul-lago-di-garda-le-tariffe-2027-in-24-comuni/,2026-12-31
+172,Mont-Saint-Michel,France,17.47,16.5,EUR,16.5,17.47,2.75*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://taxe.3douest.com/includes/download/87QEdB-TAXE-DE-SEJOUR-2027.pdf,2026-12-12
+173,Dubrovnik,Croatia,16.83,15.9,EUR,15.9,16.83,2.65*2*3,tourist tax,VAT 13%,https://www.dnz.hr/wp-content/uploads/2025/10/Odluka-o-turistickoj-pristojbi-za-2027.pdf,2026-10-20
+173,Split,Croatia,16.83,15.9,EUR,15.9,16.83,2.65*2*3,tourist tax,VAT 13%,https://tz-marina.hr/media/document/641/odluka-o-visini-turisticke-pristojbe-za-2027-godinu-za-opcine-i-gradove-na-podrucju-splitsko-dalmatinske-zupanije.pdf,2026-12-12
+175,Annecy,France,16.51,15.6,EUR,15.6,16.51,2.60*2*3,taxe de sejour incl. departmental/regional additions (4-star),VAT 10%,https://grandannecy.taxesejour.fr/portail/document/55571731/download,2026-12-25
+176,Brussels,Belgium,15.88,15,EUR,15,15.88,5*3,"city tax per accommodation unit, surcharges included",VAT,https://be.brussels/nl/belastingen-financien/belasting-op-de-inrichtingen-van-toeristisch-logies-hogere-tarieven-vanaf-1-januari-2026,2026-12-12
+176,Hvar,Croatia,15.88,15.0,EUR,12.0,12.7,2.50*2*3,tourist tax,VAT 13%,https://tz-marina.hr/media/document/641/odluka-o-visini-turisticke-pristojbe-za-2027-godinu-za-opcine-i-gradove-na-podrucju-splitsko-dalmatinske-zupanije.pdf,2026-12-25
+176,Siena,Italy,15.88,15.0,EUR,15.0,15.88,2.5*2*3,"imposta di soggiorno, up to 4 stars, March to October",VAT 10%,https://sigericospa.it/wp-content/uploads/2022/12/Deliberazione-G_C_-n_-379-del-25_10_2018.pdf,2026-12-12
+179,Girona,Spain,15.24,14.4,EUR,10.8,11.43,2.40*2*3,Catalan tourist tax (4-star),VAT 10%,https://atc.gencat.cat/ca/tributs/ieet/quota-tributaria/,2026-12-12
+179,Sitges,Spain,15.24,14.4,EUR,10.8,11.43,2.40*2*3,Catalan tourist tax (4-star),VAT 10%,https://atc.gencat.cat/ca/tributs/ieet/quota-tributaria/,2026-12-12
+179,Tarragona,Spain,15.24,14.4,EUR,10.8,11.43,2.40*2*3,Catalan tourist tax (4-star),VAT 10%,https://atc.gencat.cat/ca/tributs/ieet/quota-tributaria/,2026-12-12
+182,Kyoto,Japan,14.76,2400,JPY,2400,14.76,400*2*3,accommodation tax,consumption tax 10%,https://www.city.kyoto.lg.jp/gyozai/page/0000236942.html,2026-10-28
+182,Noboribetsu,Japan,14.76,2400,JPY,2400,14.76,(100+300)*2*3,Hokkaido accommodation tax and Noboribetsu bathing tax JPY 300,consumption tax 10%,https://www.pref.hokkaido.lg.jp/sm/zim/tax/218623.html,2026-12-12
+182,Osaka,Japan,14.76,2400,JPY,2400,14.76,400*2*3,accommodation tax,consumption tax 10%,https://www.pref.osaka.lg.jp/o050040/zei/alacarte/shukuhakuzei-kaisei.html,2026-10-28
+185,Weimar,Germany,14.29,13.5,EUR,13.5,14.29,2.25*2*3,Kulturfoerderabgabe,VAT 7%,https://stadt.weimar.de/de/leistung/leistung/1119/zustaendigestelle/305/kulturfoerderabgabe_fuer_uebernachtungen.html,2026-12-12
+186,Prague,Czechia,12.96,300,CZK,300,12.96,50*2*3,local fee for a stay,VAT,https://www.praha1.cz/potrebuji-si-vyridit/odbory/poplatek-z-pobytu/,2026-10-13
+186,Český Krumlov,Czechia,12.96,300,CZK,300,12.96,50*2*3,local fee for a stay,VAT,https://www.ckrumlov.cz/cz/poplatek-z-pobytu/,2026-12-12
+188,Atami,Japan,12.92,2100,JPY,,,(200+150)*2*3,city accommodation tax JPY 200 + bathing tax JPY 150 per person-night,consumption tax 10%,https://www.city.atami.lg.jp/kurashi/zeikin/1000785/1000786.html,2026-12-29
+188,Gero Onsen,Japan,12.92,2100,JPY,2100,12.92,(200+150)*2*3,accommodation tax JPY 200 and bathing tax JPY 150,consumption tax 10%,https://www.city.gero.lg.jp/soshiki/5/31593.html,2026-12-12
+190,Algarve (Portimão),Portugal,12.7,12.0,EUR,12.0,12.7,2.00*2*3,municipal tourist tax (April-October),VAT,https://cm-portimao.pt/files/292/Regulamentos/5086/Regulamento---Taxa-Turistica-de-Portimao.pdf,2026-12-12
+190,Pula,Croatia,12.7,12.0,EUR,9.6,10.16,2.00*2*3,tourist tax,VAT 13%,https://istra.hr/downloadf/tp_2026_odluka-o-turistickoj-pristojbi.pdf,2026-12-27
+190,Vilnius,Lithuania,12.7,12,EUR,12,12.7,2*2*3,city tax,VAT,https://www.govilnius.lt/visit-vilnius/plan-your-trip/city-tax,2026-12-15
+193,Aspen,United States,12.0,12.0,USD,12.0,12.0,2/100*600*1,two 1% lodging taxes,"10.35% combined sales tax (city, county, state, districts)",https://aspen.gov/1427/Lodging-and-Short-Term-Rental-Taxes,2026-12-12
+193,Jamaica,Jamaica,12.0,12,USD,12,12.0,4*3,Guest Accommodation Room Tax,General Consumption Tax,https://www.jamaicatax.gov.jm/guest-accommodation-room-tax1,2026-12-12
+195,Riga,Latvia,11.3,10.68,EUR,5.34,5.65,1.78*2*3,"tourist levy, VAT on it included",VAT on the room,https://likumi.lv/ta/id/369811,2026-12-02
+196,Asahikawa,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Asahikawa and Hokkaido accommodation taxes,consumption tax 10%,https://www.city.asahikawa.hokkaido.jp/kurashi/112/113/1145/d081760.html,2026-12-12
+196,Furano,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Furano and Hokkaido accommodation taxes,consumption tax 10%; bathing tax at hot-spring properties,https://www.soumu.go.jp/main_content/001021348.pdf,2026-12-12
+196,Ishigaki,Japan,11.07,1800.0,JPY,0.0,0.0,2/100*15000*2*3,Ishigaki city + Okinawa accommodation tax 2%,consumption tax 10%,https://www.city.ishigaki.okinawa.jp/soshiki/kanko_bunka/ishigakicityaccommodationtax/11996.html,2026-12-12
+196,Miyakojima,Japan,11.07,1800.0,JPY,0.0,0.0,2/100*15000*2*3,Miyakojima city + Okinawa accommodation tax 2%,consumption tax 10%,https://www.city.miyakojima.lg.jp/soshiki/shityo/soumubu/zeimu/oshirase/2026-0310-2107-48.html,2026-12-12
+196,Nagasaki,Japan,11.07,1800,JPY,1200,7.38,300*2*3,accommodation tax,consumption tax 10%,https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html,2026-12-12
+196,Okinawa,Japan,11.07,1800.0,JPY,0.0,0.0,2/100*15000*2*3,Okinawa prefecture accommodation tax 2%,consumption tax 10%,https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html,2026-10-20
+196,Otaru,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Otaru JPY 200 and Hokkaido JPY 100,consumption tax 10%; bathing tax at hot-spring hotels,https://www.city.otaru.lg.jp/docs/2025032800044/,2026-12-12
+196,Sapporo,Japan,11.07,1800,JPY,1800,11.07,300*2*3,Sapporo and Hokkaido accommodation taxes,consumption tax 10%,https://www.city.sapporo.jp/citytax/shukuhakuzei/index.html,2026-10-28
+196,Sendai,Japan,11.07,1800,JPY,1800,11.07,300*2*3,Sendai and Miyagi accommodation tax,consumption tax 10%; bathing tax at hot-spring baths,https://www.city.sendai.jp/shoze/syukuhakuzei/syukuhakuzei_.html,2026-12-12
+196,Wakkanai,Japan,11.07,1800,JPY,600,3.69,(200+100)*2*3,Wakkanai JPY 200 and Hokkaido JPY 100,consumption tax 10%,https://www.city.wakkanai.hokkaido.jp/kurashi/zeikin/shukuhakuzei/gaiyo.html,2026-12-12
+206,Rovinj,Croatia,10.8,10.2,EUR,9.6,10.16,1.70*2*3,tourist tax,VAT 13%,https://istra.hr/downloadf/tp_2026_odluka-o-turistickoj-pristojbi.pdf,2026-12-27
+207,Cardiff,United Kingdom,9.91,7.8,GBP,0.0,0.0,1.30*2*3,"visitor levy GBP 1.30 per person per night, from 1 April 2027",VAT 20% (also on the levy),https://www.gov.wales/visitor-levy-wales,2026-12-09
+208,Penang,Malaysia,9.33,39,MYR,,,(10+3)*3,federal tourism tax RM10 per room-night (foreign guests) + state hotel fee RM3 (4-star and above),"service tax 8%, service charge",https://www.buletinmutiara.com/penang-implements-hotel-fee-online-system-to-streamline-payment-process/,2026-12-29
+209,Beppu,Japan,9.23,1500,JPY,1500,9.23,250*2*3,bathing tax,consumption tax 10%,https://www.city.beppu.oita.jp/seikatu/zeikin/nyuutouzei/nyuto_index.html,2026-12-12
+209,Karuizawa,Japan,9.23,1500,JPY,0.0,0.0,250*2*3,accommodation tax,consumption tax 10%; bathing tax at hot-spring properties,https://www.town.karuizawa.lg.jp/site/syukuhakuzei/17149.html,2026-12-12
+211,Fukuoka,Japan,7.38,1200,JPY,1200,7.38,200*2*3,Fukuoka city and prefecture accommodation tax,consumption tax 10%,https://www.pref.fukuoka.lg.jp/contents/syukuhakuzei.html,2026-10-28
+211,Hakodate,Japan,7.38,1200,JPY,1200,7.38,200*2*3,Hakodate and Hokkaido accommodation taxes,consumption tax 10%; bathing tax at hot-spring properties,https://www.city.hakodate.hokkaido.jp/docs/2025030700209/,2026-12-12
+211,Hakuba,Japan,7.38,1200,JPY,0.0,0.0,200*2*3,village + prefecture accommodation tax,consumption tax 10%,https://www.vill.hakuba.lg.jp/gyosei/soshikikarasagasu/zeimuka/kazeigakari/2/syukuhakuzei/13525.html,2026-10-28
+211,Hirosaki,Japan,7.38,1200,JPY,1200,7.38,200*2*3,accommodation tax,consumption tax 10%,https://city.hirosaki.aomori.jp/kurashi/zeikin/syukuhakuzeinogaiyou.html,2026-12-12
+211,Hiroshima,Japan,7.38,1200,JPY,1200,7.38,200*2*3,Hiroshima Prefecture accommodation tax,consumption tax 10%,https://www.pref.hiroshima.lg.jp/site/zei/hiroshima-syukuhakuzei01.html,2026-10-21
+211,Kagoshima,Japan,7.38,1200,JPY,0.0,0.0,200*2*3,accommodation tax,consumption tax 10%; bathing tax at hot-spring properties,https://www.city.kagoshima.lg.jp/kan-senryaku/syukuhakuzei04.html,2026-12-12
+211,Kanazawa,Japan,7.38,1200,JPY,1200,7.38,200*2*3,accommodation tax,consumption tax 10%,https://www4.city.kanazawa.lg.jp/soshikikarasagasu/shiminzeika/gyomuannai/1/4/28700.html,2026-10-28
+211,Kitakyushu,Japan,7.38,1200,JPY,1200,7.38,200*2*3,Kitakyushu and Fukuoka Prefecture accommodation tax,consumption tax 10%,https://www.city.kitakyushu.lg.jp/contents/08801084.html,2026-12-12
+211,Kumamoto,Japan,7.38,1200,JPY,0.0,0.0,200*2*3,accommodation tax,consumption tax 10%,https://www.city.kumamoto.jp/kiji00357587/index.html,2026-12-12
+211,Lake Kawaguchiko (Fujikawaguchiko),Japan,7.38,1200,JPY,0.0,0.0,200*2*3,town lodging tax,consumption tax 10%; bathing tax JPY 150 at hot-spring properties,https://www.town.fujikawaguchiko.lg.jp/upload/file/kanko/syukuhakuzei/251110_4.pdf,2026-12-12
+211,Matsumoto,Japan,7.38,1200,JPY,0.0,0.0,200*2*3,Matsumoto + Nagano accommodation tax,consumption tax 10%,https://www.city.matsumoto.nagano.jp/soshiki/76/177678.html,2026-12-12
+211,Miyajima (Hatsukaichi visitor tax),Japan,7.38,1200,JPY,1200,7.38,200*2*3,Hiroshima Prefecture accommodation tax,consumption tax 10%; Miyajima visitor tax JPY 100 per crossing,https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/59551.html,2026-12-12
+211,Nagano,Japan,7.38,1200,JPY,0.0,0.0,200*2*3,Nagano Prefecture accommodation tax,consumption tax 10%,https://www.pref.nagano.lg.jp/kankoki/syukuhakuzei/zei_gaiyou.html,2026-12-12
+224,Kuala Lumpur,Malaysia,7.18,30,MYR,30,7.18,10*3,tourism tax (foreign guests),service tax 8%,https://www.myttx.customs.gov.my/about-myttx/,2026-10-05
+224,Langkawi,Malaysia,7.18,30,MYR,30,7.18,10*3,tourism tax (foreign guests),service tax 8%,https://www.myttx.customs.gov.my/about-myttx/,2026-12-12
+226,Kraków,Poland,7.14,30,PLN,0.0,0.0,5*2*3,local fee (oplata miejscowa),VAT 8%,https://bip.krakow.pl/?news_id=265963,2026-12-25
+227,Istanbul,Turkey,6.0,311.03,TRY,311.03,6.0,1/100*600*51.838,accommodation tax (konaklama vergisi),VAT 10%,https://www.resmigazete.gov.tr/eskiler/2026/05/20260501-6.pdf,2026-12-04
+228,Arima Onsen (Kobe),Japan,5.54,900,JPY,900,5.54,150*2*3,bathing tax (onsen inn),consumption tax 10%,https://www.city.kobe.lg.jp/a35984/kurashi/tax/yu.html,2026-12-12
+228,Hakone,Japan,5.54,900,JPY,900,5.54,150*2*3,bathing tax (onsen inn),consumption tax 10%,https://www.town.hakone.kanagawa.jp/www/contents/1100000000874/index.html,2026-10-28
+228,Kawazu,Japan,5.54,900,JPY,900,5.54,150*2*3,onsen (bathing) tax,consumption tax 10%,https://www.town.kawazu.shizuoka.jp/choumin/life10/nyuutouzei/,2026-12-12
+228,Kinosaki Onsen,Japan,5.54,900,JPY,900,5.54,150*2*3,bathing tax (onsen inn),consumption tax 10%,https://www.city.toyooka.lg.jp/kurashi/zeikin/shizei/1000812.html,2026-12-12
+228,Kusatsu Onsen,Japan,5.54,900,JPY,900,5.54,150*2*3,bathing tax (onsen inn),consumption tax 10%,https://www.town.kusatsu.gunma.jp/s005/010/040/010/1566518201194/index.html,2026-12-12
+233,Hokkaido (prefectural tax),Japan,3.69,600,JPY,600,3.69,100*2*3,Hokkaido accommodation tax (prefectural share only),consumption tax 10%,https://www.pref.hokkaido.lg.jp/sm/zim/tax/218623.html,2026-12-12
+233,Kitahiroshima,Japan,3.69,600,JPY,600,3.69,100*2*3,Hokkaido accommodation tax,consumption tax 10%,https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00158839.html,2026-12-12
+,Bangkok,Thailand,0.0,0.0,THB,0,0.0,,,"VAT 7%, service charge",https://www.rd.go.th/english/6043.html,2026-10-19
+,Busan,South Korea,0.0,0.0,KRW,0,0.0,,,VAT,https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=489&vcontsId=248765,2026-10-20
+,Cape Town,South Africa,0.0,0.0,ZAR,0,0.0,,,"TOMSA 1% levy, VAT 15%",https://tomsa.co.za/levy-faq/,2026-10-22
+,Chiang Mai,Thailand,0.0,0.0,THB,0,0.0,,,"VAT 7%, service charge",https://www.rd.go.th/english/6043.html,2026-10-19
+,Copenhagen,Denmark,0.0,0.0,DKK,0,0.0,,,VAT,https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-20062024/referat/punkt-6,2026-10-14
+,Da Nang,Vietnam,0.0,0.0,VND,0,,,,VAT,https://en.vietnamplus.vn/2-vat-reduction-extends-to-end-of-2026-post321798.vnp,2026-10-17
+,Dublin,Ireland,0.0,0.0,EUR,0,0.0,,,VAT,https://www.revenue.ie/en/vat/vat-on-services/accommodation/guest-and-holiday/index.aspx,2026-10-14
+,Hanoi,Vietnam,0.0,0.0,VND,0,,,,VAT,https://en.vietnamplus.vn/2-vat-reduction-extends-to-end-of-2026-post321798.vnp,2026-10-17
+,Ho Chi Minh City,Vietnam,0.0,0.0,VND,0,,,,VAT,https://en.vietnamplus.vn/2-vat-reduction-extends-to-end-of-2026-post321798.vnp,2026-10-18
+,Ise,Japan,0.0,0.0,JPY,0,0.0,,,consumption tax; bathing tax at hot-spring baths,https://www.city.ise.mie.jp/kankou/keikaku/1021139/index.html,2026-12-27
+,Jeju,South Korea,0.0,0.0,KRW,0,0.0,,,VAT,https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_000000000022574&menuId=DOM_700000000010784,2026-10-20
+,Kamakura,Japan,0.0,0.0,JPY,0,0.0,,,consumption tax; bathing tax at hot-spring baths,https://www.city.kamakura.kanagawa.jp/shiminzei/syukuhakuzei.html,2026-12-12
+,London,United Kingdom,0.0,0.0,GBP,0,0.0,,,VAT 20%,https://www.gov.uk/government/news/local-leaders-handed-powers-to-drive-investment-in-communities,2026-10-13
+,Madrid,Spain,0.0,0.0,EUR,0,0.0,,,VAT 10%,https://www.hacienda.gob.es/ca-ES/Areas%20Tematicas/Financiacion%20Autonomica/Paginas/tributiosPropiosMadrid.aspx,2026-10-14
+,Melbourne,Australia,0.0,0.0,AUD,0,0.0,,,GST 10%,https://www.sro.vic.gov.au/owning-property/short-stay-levy/understanding-short-stay-levy,2026-10-28
+,Munich,Germany,0.0,0.0,EUR,0,0.0,,,VAT,https://www.gesetze-bayern.de/Content/Document/BayKAG-3,2026-12-12
+,Nara,Japan,0.0,0.0,JPY,0,0.0,,,consumption tax; bathing tax JPY 150 at hot-spring properties,https://www.city.nara.lg.jp/soshiki/13/6401.html,2026-12-12
+,Nikko,Japan,0.0,0.0,JPY,0,0.0,,,consumption tax; bathing tax JPY 150 at hot-spring properties,https://www.city.nikko.lg.jp/material/files/group/9/nyutouzeitebiki.pdf,2026-12-12
+,Nuremberg,Germany,0.0,0.0,EUR,0,0.0,,,VAT,https://www.gesetze-bayern.de/Content/Document/BayKAG-3,2026-12-12
+,Phuket,Thailand,0.0,0.0,THB,0,0.0,,,"VAT 7%, service charge",https://www.rd.go.th/english/6043.html,2026-10-19
+,Queenstown,New Zealand,0.0,0.0,NZD,0,0.0,,,GST 15%; visitor levy at visa stage,https://www.qldc.govt.nz/your-council/council-projects/proposed-visitor-levy,2026-10-22
+,Rovaniemi,Finland,0.0,0.0,EUR,0,0.0,,,VAT,https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/rates-of-vat/,2026-10-22
+,Seoul,South Korea,0.0,0.0,KRW,0,0.0,,,VAT,https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=489&vcontsId=248765,2026-10-20
+,Seville,Spain,0.0,0.0,EUR,0,0.0,,,VAT 10%,https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/areas/tributos-juego/tributos/paginas/impuestos-propios.html,2026-10-19
+,Shanghai,China,0.0,0.0,CNY,0,0.0,,,VAT,https://english.shanghai.gov.cn/en-TravelYourWay/20251010/6f1beb560360472b8edaffd6187f4988.html,2026-10-20
+,Singapore,Singapore,0.0,0.0,SGD,0,0.0,,,"GST, service charge",https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/specific-business-sectors/hotel-and-food-beverage,2026-10-05
+,Stockholm,Sweden,0.0,0.0,SEK,0,0.0,,,VAT 12%,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/en-aktiv-industri-och-landsbygdspolitik_hd022817/html/,2026-10-14
+,Sydney,Australia,0.0,0.0,AUD,0,0.0,,,GST 10%,https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties,2026-10-28
+,Taipei,Taiwan,0.0,0.0,TWD,0,,,,service charge 10%,https://eng.taiwan.net.tw/m1.aspx?sNo=0002064,2026-10-05
+,Valencia,Spain,0.0,0.0,EUR,0,0.0,,,VAT,https://dogv.gva.es/datos/2023/11/14/pdf/2023_11345.pdf,2026-12-12
+,York,United Kingdom,0.0,0.0,GBP,0,0.0,,,VAT 20%,https://democracy.york.gov.uk/mgAi.aspx?ID=68547,2026-12-12
+,Zurich,Switzerland,0.0,0.0,CHF,0,0.0,,,"City Tax CHF 3.50 (industry agreement), VAT 3.8%",https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2024/11/der-tourismus-bleibt-der-stadt-zuerich-wichtig.html,2026-10-14

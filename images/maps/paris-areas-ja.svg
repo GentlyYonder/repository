@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介するパリの7つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M896.2,496.3 C874.0,485.7 796.3,454.1 763.0,433.0 C729.7,411.9 716.4,386.6 696.4,369.7 C676.4,352.8 662.0,340.2 643.1,331.7 C624.3,323.3 602.1,325.4 583.2,319.1 C564.3,312.8 549.9,300.1 529.9,293.8 C509.9,287.5 487.7,285.3 463.3,281.1 C438.9,276.9 411.2,272.7 383.4,268.5 C355.7,264.3 322.4,255.8 296.8,255.8 C271.3,255.8 250.2,261.1 230.2,268.5 C210.3,275.9 193.6,286.4 177.0,300.1 C160.3,313.8 143.7,333.9 130.3,350.7 C117.0,367.6 113.7,387.6 97.0,401.3 C80.4,415.1 41.5,427.7 30.4,433.0" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="663" cy="281" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="483" cy="313" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="577" cy="357" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="503" cy="237" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="204" cy="281" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="537" cy="110" rx="44" ry="30" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="690" cy="193" rx="44" ry="30" fill="#CCFBF1" fill-opacity=".82" stroke="#0F766E" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="277" y="382" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">セーヌ川</text>
+<rect x="711" y="266" width="111" height="30" rx="8" fill="#DB2777"/><text x="767" y="287" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① マレ地区</text>
+<rect x="356" y="298" width="255" height="30" rx="8" fill="#16A34A"/><text x="483" y="319" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② サン・ジェルマン・デ・プレ</text>
+<rect x="489" y="391" width="175" height="30" rx="8" fill="#B45309"/><text x="577" y="412" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ カルチェ・ラタン</text>
+<rect x="416" y="173" width="175" height="30" rx="8" fill="#0284C7"/><text x="503" y="194" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ ルーヴル・オペラ</text>
+<rect x="84" y="217" width="239" height="30" rx="8" fill="#9333EA"/><text x="204" y="238" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ エッフェル塔・トロカデロ</text>
+<rect x="465" y="46" width="143" height="30" rx="8" fill="#E11D48"/><text x="537" y="67" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑥ モンマルトル</text>
+<rect x="594" y="129" width="191" height="30" rx="8" fill="#0F766E"/><text x="690" y="149" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑦ サン・マルタン運河</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Africa: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Sout
+ h Africa that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1203f8b03b8acb58@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:South Africa: Online customs declaration required for everyone ente
+ ring or leaving
+DESCRIPTION:Since 1 July 2026 all travellers entering or leaving South Afri
+ ca are required to submit an online customs traveller declaration before t
+ ravelling. SARS says nobody is refused entry or departure solely for not h
+ aving done it.\n\nOfficial source: https://www.sars.gov.za/latest-news/req
+ uired-online-traveller-declarations-from-1-july-2026-2/\nLast checked: 202
+ 6-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d87bbe2ceb215f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:South Africa: The AARTO traffic-fine system now covers 62 municipal
+ ities
+DESCRIPTION:From 1 July 2026 the AARTO traffic-infringement system was roll
+ ed out to 62 municipalities\, building on the earlier implementation in Jo
+ hannesburg and Tshwane.\n\nOfficial source: https://www.sanews.gov.za/sout
+ h-africa/implementation-aarto-continues\nLast checked: 2026-12-26\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cba6a8fa16557ec6@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Cape Town: MyCiTi bus passes cost more: R130 for one day\, R290 for
+  three
+DESCRIPTION:On 1 July 2026 Cape Town raised MyCiTi bus fares because of hig
+ her fuel prices: a One Day Pass is R130 and a Three Day Pass R290.\n\nOffi
+ cial source: https://www.myciti.org.za/en/contact/media-releases/fare-adju
+ stments-2026/\nLast checked: 2026-12-26\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5c4aa2302e3fe8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:South Africa: Duty-free goods allowance is now R10\,000 per person
+DESCRIPTION:A customs amendment dated 14 August 2026 sets the duty-free all
+ owance for travellers to South Africa at R10\,000 of goods per person\, pl
+ us up to R40\,000 of additional goods at a reduced flat rate.\n\nOfficial 
+ source: https://www.sars.gov.za/wp-content/uploads/2026/Legal-LSec-CE-TA-2
+ 026-058-Sch4-P1-4-1386-Adjust-the-traveller-allowances-according-to-inflat
+ ion-14-August-2026.pdf\nLast checked: 2026-12-26\nConfirm with the source 
+ before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3059f8b633c01fe4@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:South Africa: ETA applications now cost R500
+DESCRIPTION:Since 17 August 2026 South Africa charges a R500 electronic pro
+ cessing fee for an Electronic Travel Authorisation (ETA) application.\n\nO
+ fficial source: https://www.gov.za/sites/default/files/gcis_document/20260
+ 8/55209rg12036gon7834.pdf\nLast checked: 2026-12-26\nConfirm with the sour
+ ce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f34e5cf718e3d3a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Timbavati: Tanda Tula's published sustainability levy rises from ZA
+ R 1\,815 to ZAR 1\,955 per adult per night in its 2027 rates.
+DESCRIPTION:Tanda Tula's sustainability levy is R1\,815 per adult (12+) and
+  R910 per child (6-11) per night in 2026\, and R1\,955 and R1\,085 in 2027
+ .\n\nOfficial source: https://www.tandatula.com/rates/\nLast checked: 2026
+ -12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad615a297abb135e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Sabi Sabi Private Reserve: Sabi Sabi's Sabie Game Reserve Conservat
+ ion Levy rises from R450 to R495 per person per night on 1 March 2027.
+DESCRIPTION:Sabi Sabi charges a Sabie Game Reserve Conservation Levy of R45
+ 0 per person per night (VAT inclusive) from 1 March 2026 to 28 February 20
+ 27 and R495 from 1 March 2027.\n\nOfficial source: https://www.sabisabi.co
+ m/rates\nLast checked: 2026-12-10\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3849d48b4dd4d651@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:South Africa: Online travel authorisation (ETA) planned for all cou
+ ntries
+DESCRIPTION:The Presidency's reform programme sets March 2027 as the milest
+ one to expand South Africa's Electronic Travel Authorisation to all countr
+ ies and other visa categories\; it was live for tourist applications from 
+ 53 countries. This is a planned target.\n\nOfficial source: https://www.th
+ epresidency.gov.za/sites/default/files/2026-10/Operation%20Vulindlela%20Pr
+ ogress%20Report%20Q2%20-%202026-27.pdf\nLast checked: 2026-12-26\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

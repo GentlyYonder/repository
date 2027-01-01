@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bulgaria: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Bulg
+ aria that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a028693f4f77ef02@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Sofia: Sofia's tourist tax is set in euros\, €0.51 to €1.53 per
+  night by star category\, from the date the euro was introduced.
+DESCRIPTION:Sofia Municipal Council Decision No. 1042 of 18 December 2025 s
+ ets the tourist tax per night of stay in euros: 0.51 (1 star)\, 0.77 (2)\,
+  1.02 (3)\, 1.28 (4)\, 1.53 (5 stars) in categorised class A and B places\
+ , and 0.51 in registered third-class (В) places.\n\nOfficial source: http
+ s://council.sofia.bg/documents/d/guest/r-1042-2025\nLast checked: 2026-12-
+ 15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bd32b517d8f80a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Bulgaria: Bulgaria now uses the euro\; 1 euro replaced 1.95583 lev
+DESCRIPTION:Bulgaria adopted the euro on 1 January 2026\, at a fixed rate o
+ f 1.95583 lev to the euro.\n\nOfficial source: https://economy-finance.ec.
+ europa.eu/euro/eu-countries-and-euro/bulgaria-and-euro_en\nLast checked: 2
+ 026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a27b57e008f7d074@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Sofia: Sofia fares in euros: 30-minute ticket EUR 0.80\, day card E
+ UR 2
+DESCRIPTION:Sofia public transport fares set from 1 January 2026 are EUR 0.
+ 80 for the 30-minute ticket and EUR 2 for a one-day card.\n\nOfficial sour
+ ce: https://www.metropolitan.bg/en/information-for-citizens/trip-cards-sof
+ ia-metro\nLast checked: 2026-12-31\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e08a328bee257ce@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Bulgaria: Non-EU visitors are registered by the Entry/Exit System i
+ nstead of stamps
+DESCRIPTION:The EU Entry/Exit System became fully operational on 10 April 2
+ 026. For non-EU short-stay visitors it replaces passport stamping.\n\nOffi
+ cial source: https://home-affairs.ec.europa.eu/policies/schengen/smart-bor
+ ders/entry-exit-system_en\nLast checked: 2026-12-31\nConfirm with the sour
+ ce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:066660df3489a2b8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Bulgaria: Banks may charge a fee to change old lev into euro
+DESCRIPTION:Since 1 July 2026\, commercial banks and post offices in Bulgar
+ ia may charge a fee to change leftover lev into euro.\n\nOfficial source: 
+ https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html\nLas
+ t checked: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bae13a12ab0134f1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Bulgaria: Road vignettes cost 30% more
+DESCRIPTION:Bulgaria raised road vignette fees by 30% from 1 August 2026.\n
+ \nOfficial source: https://economy-finance.ec.europa.eu/document/download/
+ efafab61-9647-40f6-8912-6cda9c96964b_en?filename=2027_dbp_bg_bg.pdf\nLast 
+ checked: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:033ed103316c8d9d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:Bulgaria: Shops no longer have to show prices in lev as well as eur
+ o
+DESCRIPTION:The compulsory display of prices in both lev and euro applied u
+ ntil 8 August 2026.\n\nOfficial source: https://economy-finance.ec.europa.
+ eu/euro/eu-countries-and-euro/bulgaria-and-euro_en\nLast checked: 2026-12-
+ 31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37e9c0b16d324b7d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bulgaria: Banks no longer have to change old lev\; the national ban
+ k still does\, free
+DESCRIPTION:From 1 January 2027\, commercial banks and post offices are no 
+ longer obliged to exchange lev. The Bulgarian National Bank still exchange
+ s it free of charge with no deadline.\n\nOfficial source: https://www.ecb.
+ europa.eu/euro/changeover/bulgaria/html/index.en.html\nLast checked: 2026-
+ 12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11658b58241a7e3d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Bulgaria: Tobacco duty rises again\, after an August 2026 step
+DESCRIPTION:Bulgaria's excise calendar raises tobacco duty from 1 August 20
+ 26\, again from 1 March 2027 and from 1 January 2028.\n\nOfficial source: 
+ https://economy-finance.ec.europa.eu/document/download/efafab61-9647-40f6-
+ 8912-6cda9c96964b_en?filename=2027_dbp_bg_bg.pdf\nLast checked: 2026-12-31
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

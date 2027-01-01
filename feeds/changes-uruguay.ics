@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uruguay: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Urug
+ uay that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a31d51a6b9fc9f1c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Montevideo: Montevideo charges non-resident guests US$1 per person 
+ over 11 per night\, capped at US$5 per person per stay.
+DESCRIPTION:Montevideo's departmental decree sets a tourist tax of US$1 per
+  night per person over 11 in hotels and tourist properties\, capped at US$
+ 5 per person per stay\, payable by non-residents\, enforceable from 1 Octo
+ ber 2025.\n\nOfficial source: https://imnube.montevideo.gub.uy/share/s/mdt
+ 5j1ezTbicbF3nQhcRhA\nLast checked: 2026-12-15\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b49e0e106337e50@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Uruguay: VAT reduction for non-resident tourists on restaurant meal
+ s\, catering\, events and car hire\, 15 Nov 2026 to 30 Apr 2027\; it does 
+ not cover lodging.
+DESCRIPTION:Decree 271/2026 extends the VAT reduction of Decree 279/2024 (r
+ estaurant meals not part of lodging\, catering\, events\, car hire) for no
+ n-resident tourists to operations between 15 November 2026 and 30 April 20
+ 27 inclusive\; Decree 279/2024 excludes meals that form part of lodging.\n
+ \nOfficial source: https://impo.com.uy/bases/decretos/271-2026\nLast check
+ ed: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

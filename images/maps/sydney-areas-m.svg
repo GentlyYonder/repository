@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 940" role="img" aria-label="Illustrated map of the six Sydney areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="600" height="600"/></clipPath></defs>
+<rect width="600" height="940" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="600" height="600" fill="#FBFAF7"/>
+<path d="M493.1,-278.9 L493.1,3.5 L457.3,104.3 C457.3,131.2 484.2,148.0 493.1,164.9 C502.0,181.7 518.7,188.4 511.0,205.2 C503.2,222.0 455.5,245.5 446.6,265.7 C437.7,285.9 458.5,302.7 457.3,326.2 C456.1,349.8 446.6,380.0 439.5,406.9 C432.3,433.8 423.4,464.1 414.4,487.6 L385.8,548.1 L357.2,649.0 L850.7,770.0 L850.7,-278.9 L493.1,-278.9Z" fill="#DCEBFB"/>
+<path d="M-43.3,306.1 L64.0,318.2 L121.2,334.3 C137.3,339.0 146.2,344.4 160.5,346.4 C174.8,348.4 187.4,349.1 207.0,346.4 C226.7,343.7 255.9,337.0 278.5,330.3 C301.2,323.5 322.1,314.8 342.9,306.1 C363.8,297.3 384.6,287.9 403.7,277.8 C422.8,267.7 441.2,253.6 457.3,245.5 C473.4,237.5 493.1,232.1 500.2,229.4" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M393.0,269.7 C391.8,257.6 381.6,220.0 385.8,197.1 C390.0,174.3 412.6,143.3 418.0,132.6" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="176" cy="419" rx="46" ry="34" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="187" cy="334" rx="46" ry="34" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="89" cy="381" rx="46" ry="34" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="212" cy="498" rx="46" ry="34" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="404" cy="492" rx="46" ry="34" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="439" cy="116" rx="46" ry="34" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="250" y="298" font-size="21" fill="#1D4ED8" font-weight="600" text-anchor="middle">Sydney Harbour</text>
+<text x="493" y="367" font-size="21" fill="#1D4ED8" font-weight="600" text-anchor="middle">Pacific Ocean</text>
+<text x="176" y="430" font-size="32" font-weight="700" fill="#DB2777" text-anchor="middle">①</text>
+<text x="187" y="345" font-size="32" font-weight="700" fill="#16A34A" text-anchor="middle">②</text>
+<text x="89" y="392" font-size="32" font-weight="700" fill="#B45309" text-anchor="middle">③</text>
+<text x="212" y="509" font-size="32" font-weight="700" fill="#0284C7" text-anchor="middle">④</text>
+<text x="404" y="503" font-size="32" font-weight="700" fill="#9333EA" text-anchor="middle">⑤</text>
+<text x="439" y="127" font-size="32" font-weight="700" fill="#E11D48" text-anchor="middle">⑥</text>
+</g>
+<line x1="0" y1="600" x2="600" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+<text x="22" y="654" font-size="28" font-weight="700" fill="#DB2777">①</text><text x="62" y="653" font-size="24" fill="#172033">City centre</text>
+<text x="22" y="700" font-size="28" font-weight="700" fill="#16A34A">②</text><text x="62" y="699" font-size="24" fill="#172033">Circular Quay &amp; The Rocks</text>
+<text x="22" y="746" font-size="28" font-weight="700" fill="#B45309">③</text><text x="62" y="745" font-size="24" fill="#172033">Darling Harbour &amp; Barangaroo</text>
+<text x="22" y="792" font-size="28" font-weight="700" fill="#0284C7">④</text><text x="62" y="791" font-size="24" fill="#172033">Surry Hills &amp; Woolloomooloo</text>
+<text x="22" y="838" font-size="28" font-weight="700" fill="#9333EA">⑤</text><text x="62" y="837" font-size="24" fill="#172033">Bondi</text>
+<text x="22" y="884" font-size="28" font-weight="700" fill="#E11D48">⑥</text><text x="62" y="883" font-size="24" fill="#172033">Manly</text>
+<text x="592" y="930" font-size="16" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

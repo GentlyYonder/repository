@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brazil: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Braz
+ il that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a96105d5ca098add@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Brazil: Tax refunds for tourists are allowed by law\, but the rules
+  that start them are still missing
+DESCRIPTION:Brazil's tax reform law lets the government refund the new IBS 
+ and CBS taxes on goods that non-residents staying under 90 days carry out 
+ by air or sea. It is not automatic: a joint act of the Finance Ministry an
+ d the IBS committee is needed\, and no refund start date is set here.\n\nO
+ fficial source: https://www2.camara.leg.br/legin/fed/leicom/2025/leicomple
+ mentar-214-16-janeiro-2025-796905-publicacaooriginal-174141-pl.html\nLast 
+ checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2842ea266fb30c0@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Brazil: Chinese visitors keep visa-free entry for up to 30 days\, n
+ ow until 31 December 2028
+DESCRIPTION:Brazil and China announced on 1 December 2026 that their mutual
+  visa exemption for visits of up to 30 days\, due to end after 2026\, now 
+ runs until 31 December 2028.\n\nOfficial source: https://www.gov.br/mre/pt
+ -br/canais_atendimento/imprensa/notas-a-imprensa/extensao-da-isencao-recip
+ roca-de-vistos-entre-brasil-e-china\nLast checked: 2026-12-26\nConfirm wit
+ h the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f04bc99b923680f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Brazil: Drone pilots covered by rule RBAC 100 must pass a theory ex
+ am
+DESCRIPTION:From 1 January 2027 every remote pilot of a drone covered by AN
+ AC's RBAC 100 rule must pass ANAC's theory exam.\n\nOfficial source: https
+ ://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/licenca-h
+ abilitacao-e-certificado-medico-aeronautico\nLast checked: 2026-12-26\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fff3d6e9bf94f69@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Brazil: A new federal sales tax\, the CBS at 10.4%\, replaces PIS a
+ nd Cofins
+DESCRIPTION:From 1 January 2027 Brazil charges the new federal CBS tax on g
+ oods and services in place of PIS and Cofins\; the standard CBS rate for 2
+ 027 is 10.4%.\n\nOfficial source: https://www.gov.br/fazenda/pt-br/assunto
+ s/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/\nLast
+  checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:748cc9dd01bc18f5@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Rio de Janeiro: New tourist tax: R$20 per person per night for visi
+ tors from abroad\, up to 7 nights (earliest start day)
+DESCRIPTION:Rio de Janeiro's tourist tax (TPFT) was signed by the mayor and
+  published on 23 December 2026. Visitors who live abroad pay R$20 per pers
+ on per night and visitors from other Brazilian states half\, for at most s
+ even nights\; children under 12 are exempt. The law gives at least 90 days
+  before the first charge\, so from about 23 March 2027.\n\nOfficial source
+ : https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-ri
+ o-sanciona-taxa-do-turismo-na-cidade-0\nLast checked: 2026-12-26\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

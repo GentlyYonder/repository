@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Croatia: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Croa
+ tia that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:655a930334cfa392@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Split: 2026 rates in Split: EUR 2.65 per person per night April-Sep
+ tember\, EUR 1.86 October-March\; the 2027 decision was not yet found in D
+ ecember 2026.
+DESCRIPTION:For 2026 the tourist tax in the City of Split is EUR 2.65 per p
+ erson per night from 1 April to 30 September and EUR 1.86 from 1 October t
+ o 31 March at hotels and other catering accommodation (campsites EUR 1.99 
+ and EUR 1.33)\, set by the Split-Dalmatia County Assembly on 23 December 2
+ 024\; the Split tourist board's guidance for providers gives the same rate
+ s.\n\nOfficial source: https://www.dalmacija.hr/DesktopModules/EasyDNNNews
+ /DocumentDownload.ashx?portalid=0&moduleid=1746&articleid=47563&documentid
+ =16111\nLast checked: 2026-12-03\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7c00f05635547a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Croatia: EU Entry/Exit System: biometrics for non-EU short-stay vis
+ itors at the border
+DESCRIPTION:Since 10 April 2026 the EU Entry/Exit System has been fully ope
+ rational across the Schengen area\, including Croatia: non-EU nationals on
+  short stays provide biometric data at the external border.\n\nOfficial so
+ urce: https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0241d8552b6f179b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Croatia: No energy drinks for under-18s\; towns may stop shop alcoh
+ ol sales 21:00-06:00
+DESCRIPTION:Croatia's amended Trade Act (NN 59/2026\, in force 17 June 2026
+ ) bans shop sales of energy drinks to under-18s and lets towns and municip
+ alities ban shop sales of alcohol between 21:00 and 06:00.\n\nOfficial sou
+ rce: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_59_729.html\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b488a9d89d815222@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Split: Jadrolinija's seasonal Split-Bol-Hvar-Vis fast catamaran ran
+  19 June to 13 September 2026\; 2027 dates not yet published.
+DESCRIPTION:Jadrolinija's seasonal fast catamaran Split - Bol - Hvar - Vis 
+ ran daily from June to September 2026 (19 June to 13 September)\, with Spl
+ it to Vis in 1 hour 55 minutes\; 2027 dates not yet published.\n\nOfficial
+  source: https://www.jadrolinija.hr/hr/putovanje/split_-_bol_-_hvar_-_vis_
+ 2\nLast checked: 2026-12-03\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c7dc1c02dc14e09@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Dubrovnik: The 2027 tourist tax decision keeps Dubrovnik at EUR 2.6
+ 5 a night from 1 April to 30 September and EUR 1.85 otherwise.
+DESCRIPTION:For 2027 the tourist tax in the City of Dubrovnik is EUR 2.65 p
+ er person per night from 1 April to 30 September and EUR 1.85 for the rest
+  of the year\, set by the Dubrovnik-Neretva County Assembly on 5 December 
+ 2025 (same as 2026).\n\nOfficial source: https://www.dnz.hr/wp-content/upl
+ oads/2025/10/Odluka-o-turistickoj-pristojbi-za-2027.pdf\nLast checked: 202
+ 6-12-12\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:291d929e2c73efc9@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hvar: Tourist tax rises from EUR 2.00 to EUR 2.50 a night in season
+ \, EUR 1.80 otherwise
+DESCRIPTION:Hvar: From 1 January 2027\, per person per night at hotels: EUR
+  2.50 from April to September and EUR 1.80 otherwise (campsites EUR 1.50 a
+ nd EUR 1.00).\n\nOfficial source: https://tz-marina.hr/media/document/641/
+ odluka-o-visini-turisticke-pristojbe-za-2027-godinu-za-opcine-i-gradove-na
+ -podrucju-splitsko-dalmatinske-zupanije.pdf\nLast checked: 2026-12-25\nCon
+ firm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9952caefe556bff3@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Krka National Park: Krka 2027: adults EUR 40 in June-September\, EU
+ R 7 in winter
+DESCRIPTION:Krka National Park's 2027 price list sets adult entry to all la
+ nd sites at EUR 40 from June to September (EUR 30 after 15:00)\, EUR 20 in
+  April\, May and October\, and EUR 7 from January to March and November to
+  December.\n\nOfficial source: https://npkrka.hr/wp-content/uploads/cjenik
+ -2027-eng.pdf\nLast checked: 2026-12-25\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3d4d073d63407b1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Mljet National Park: Mljet 2027: adults EUR 30 in June-September\, 
+ EUR 20 otherwise
+DESCRIPTION:Mljet National Park's 2027 price list sets adult entry at EUR 3
+ 0 from 1 June to 30 September and EUR 20 in the rest of the year\, the sam
+ e adult rates as its 2026 list.\n\nOfficial source: https://np-mljet.hr/wp
+ -content/uploads/2026/11/Cjenik-ulaznica-za-posjetitelje-2027-eng.pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87d407b4f79931c8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Croatia: Motorway toll booths replaced by barrier-free electronic t
+ olling
+DESCRIPTION:From 1 March 2027 Croatia is due to replace motorway toll booth
+ s with barrier-free electronic tolling on the whole network\; light vehicl
+ es need an on-board unit or their number plate and a payment method regist
+ ered in the system. The Toll Collection Act is adopted.\n\nOfficial source
+ : https://narodne-novine.nn.hr/eli/sluzbeni/2025/156/2346\nLast checked: 2
+ 026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

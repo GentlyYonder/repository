@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Morocco: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Moro
+ cco that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c01bce909547b468@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Morocco: Clocks returned to GMT\; Morocco is no longer on GMT+1
+DESCRIPTION:Since 2:00 a.m. on 20 September 2026 Morocco's legal time is GM
+ T again\; the extra 60 minutes introduced in 2018 were repealed.\n\nOffici
+ al source: https://www.cg.gov.ma/en/node/13036\nLast checked: 2026-12-26\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

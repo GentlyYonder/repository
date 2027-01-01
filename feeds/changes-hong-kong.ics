@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hong Kong: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Hong
+  Kong that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ea5089dd96b6e726@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Hong Kong: Smoking in a queue is banned\; the fixed penalty is now 
+ HK$3\,000
+DESCRIPTION:Since 1 January 2026 Hong Kong bans smoking while queuing. The 
+ fixed penalty for smoking offences has risen from HK$1\,500 to HK$3\,000.\
+ n\nOfficial source: https://www.news.gov.hk/eng/2025/12/20251229/20251229_
+ 115005_396.html\nLast checked: 2026-12-26\nConfirm with the source before 
+ you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:985c25b553a526c8@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Hong Kong: Taxis must take electronic payment\, one QR and one othe
+ r\; cash still works
+DESCRIPTION:Since 1 April 2026 every Hong Kong taxi driver must offer at le
+ ast two kinds of e-payment\, one QR code and one non-QR. Passengers may st
+ ill pay cash.\n\nOfficial source: https://www.info.gov.hk/gia/general/2026
+ 03/15/P2026031300594.htm\nLast checked: 2026-12-26\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:163386c6b3957a84@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Hong Kong: Carrying vapes or heat sticks in public is banned\, visi
+ tors included: HK$3\,000 penalty
+DESCRIPTION:Since 30 April 2026 possessing e-cigarette capsules\, e-liquid\
+ , heat sticks or other specified alternative smoking products in public pl
+ aces in Hong Kong is banned\, visitors included\, with a HK$3\,000 fixed p
+ enalty.\n\nOfficial source: https://www.news.gov.hk/eng/2026/04/20260430/2
+ 0260430_181730_790.html\nLast checked: 2026-12-26\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:969b95f7310d4ba7@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Hong Kong: Franchised bus fares rise: KMB 7.3%\, Citybus 9%\, New L
+ antao Bus 8.5% on average
+DESCRIPTION:From 3 January 2027 Hong Kong's KMB\, Citybus (urban and New Te
+ rritories franchise) and New Lantao Bus fares rise by weighted averages of
+  7.3%\, 9% and 8.5%. Long Win Bus's application was rejected.\n\nOfficial 
+ source: https://www.info.gov.hk/gia/general/202612/08/P2026120800385.htm\n
+ Last checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5e1f3539438470@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Hong Kong: Star Ferry fares rise: adults up to HK$6 on weekdays\, H
+ K$8.3 at weekends
+DESCRIPTION:From 25 January 2027 Star Ferry's Central and Wan Chai to Tsim 
+ Sha Tsui fares rise\, with adult fares capped at HK$6.0 on weekdays and HK
+ $8.3 at weekends.\n\nOfficial source: https://www.info.gov.hk/gia/general/
+ 202610/21/P2026102100477.htm\nLast checked: 2026-12-26\nConfirm with the s
+ ource before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33ec4adb5308756b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Hong Kong: Duty stamps and plain packs planned for cigarettes\; a f
+ lavour ban is to follow
+DESCRIPTION:Hong Kong targets December 2027 for full use of cigarette duty 
+ stamps\, with plain packaging planned at the same time. A ban on flavoured
+  conventional smoking products is to follow\, with no date yet.\n\nOfficia
+ l source: https://www.taco.gov.hk/t/english/legislation/legislation_tcl.ht
+ ml\nLast checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

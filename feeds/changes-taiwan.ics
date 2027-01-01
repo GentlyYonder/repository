@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Taiwan: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Taiw
+ an that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:25ba224891fcca21@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:Taiwan: eVisa opened to Russian ordinary passports\, until 6 July 2
+ 027
+DESCRIPTION:Russian holders of ordinary passports can apply for a Taiwan eV
+ isa from 7 July 2026 to 6 July 2027.\n\nOfficial source: https://www.boca.
+ gov.tw/cp-181-8051-69fbd-2.html\nLast checked: 2026-12-26\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f4e1a4e4eb161a1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Taiwan: Airport service fee NT$750 per departing passenger\, was NT
+ $500
+DESCRIPTION:Since 1 September 2026 Taiwan's airport service fee for each de
+ parting passenger is NT$750\, up from NT$500.\n\nOfficial source: https://
+ www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=37845262-85f
+ 9-4333-83f8-2a469d84eb86\nLast checked: 2026-12-26\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ccc1b3e6753ce8b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Taiwan: Last day of the visa-free trial for Thai\, Bruneian and Fil
+ ipino visitors
+DESCRIPTION:Taiwan's trial visa-free entry for nationals of Thailand\, Brun
+ ei and the Philippines runs from 1 August 2026 to 31 July 2027.\n\nOfficia
+ l source: https://www.boca.gov.tw/cp-220-8253-ff790-2.html\nLast checked: 
+ 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68af1104553385f1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Taiwan: Simpler group visas end\; online travel authorisation stays
+  for India and four other nationalities
+DESCRIPTION:Taiwan's Travel Authorization Certificate scheme stays for elig
+ ible nationals of India\, Indonesia\, Vietnam\, Myanmar and Laos\, and hig
+ h-end group visa simplification runs to 31 December 2027. Cambodians lost 
+ eligibility on 1 August 2026.\n\nOfficial source: https://www.boca.gov.tw/
+ cp-220-8253-ff790-2.html\nLast checked: 2026-12-26\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caed150a5b0c752d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Taiwan: Airport service fee rises again\, to NT$1\,000
+DESCRIPTION:From 1 September 2028 Taiwan's airport service fee for departin
+ g passengers is set to rise from NT$750 to NT$1\,000.\n\nOfficial source: 
+ https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=3784
+ 5262-85f9-4333-83f8-2a469d84eb86\nLast checked: 2026-12-26\nConfirm with t
+ he source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

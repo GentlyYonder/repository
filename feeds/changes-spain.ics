@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spain: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Spai
+ n that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8f6b7140a4b7c0bd@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Barcelona: Tourist tax up to €12 a night with the €5 city surch
+ arge
+DESCRIPTION:From 1 April 2026 to 31 March 2027 Barcelona's tourist tax (Cat
+ alan rate + €5 city surcharge) is €12 a person a night at five-star an
+ d grand luxe hotels\, €8.40 at four-star\, €9.50 in tourist flats\, 
+ €6 in youth hostels and €7 in other establishments\, including three-s
+ tar hotels.\n\nOfficial source: https://atc.gencat.cat/ca/tributs/ieet/quo
+ ta-tributaria/\nLast checked: 2026-10-13\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48083e6d89c0fedb@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Barcelona area: El Prat and L'Hospitalet add municipal surcharges t
+ o the Catalan tax
+DESCRIPTION:From 1 October 2026 El Prat de Llobregat and L'Hospitalet de Ll
+ obregat (among others) add municipal surcharges\; a four-star there pays 
+ €1.80 + €1.80 = €3.60 a person a night.\n\nOfficial source: https://
+ atc.gencat.cat/ca/tributs/ieet/quota-tributaria/\nLast checked: 2026-10-13
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26b951bc1b823b62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:L'Hospitalet de Llobregat: New municipal tourist-tax rates apply in
+  L'Hospitalet de Llobregat: 4-star 3.60 EUR\, 5-star 8.50 EUR per person p
+ er night.
+DESCRIPTION:L'Hospitalet de Llobregat tourist tax per person per night as o
+ f 1 October 2026: 5-star 8.50\, 4-star 3.60\, tourist dwelling 3.50\, host
+ el 1.60\, other 1.80 EUR (general rate plus municipal surcharge).\n\nOffic
+ ial source: https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents
+ /IEET-info-rates-en.pdf\nLast checked: 2026-12-09\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c40edad9f56e6146@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bilbao: Bizkaia's tourist stay tax applies in Bilbao and every Bizk
+ aia municipality from 1 January 2027\, per person per night.
+DESCRIPTION:Norma Foral 3/2026 (BOB 26 June 2026) makes the tourist stay ta
+ x compulsory in all Bizkaia municipalities from 1 January 2027\; at most 6
+  nights per person per continuous stay\; under-18s exempt\; stays booked b
+ efore 5 February 2026 exempt\; the accommodation operator is the taxpayer'
+ s substitute and files quarterly self-assessments.\n\nOfficial source: htt
+ ps://www.bizkaia.eus/es/impuesto-estancias-turisticas-municipios-territori
+ o-historico-bizkaia\nLast checked: 2026-12-20\nConfirm with the source bef
+ ore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a288408e2f10c7f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Barcelona: City surcharge rises from €5 to €6 a night (then €
+ 7 in 2028\, €8 in 2029)
+DESCRIPTION:Barcelona's ordinance 2.2 (approved 30 January 2026) phases the
+  city surcharge in: €5 from 1 April 2026\, €6 from 1 April 2027\, €7
+  from 1 April 2028\, reaching the €8 maximum from 1 April 2029.\n\nOffic
+ ial source: https://ajuntament.barcelona.cat/hisenda/sites/default/files/n
+ ormativa/2026-02/2.2-ordenanca-recarrec-turistic.pdf\nLast checked: 2026-1
+ 0-13\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d2c3849b0381102@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Barcelona: The Barcelona city surcharge on the Catalan tourist tax 
+ rises from 5 to 6 EUR per person per night.
+DESCRIPTION:Barcelona's tourist-tax city surcharge is 5 EUR for 1 April 202
+ 6 to 31 March 2027 and 6 EUR for 1 April 2027 to 31 March 2028.\n\nOfficia
+ l source: https://ajuntament.barcelona.cat/hisenda/sites/default/files/nor
+ mativa/2026-02/2.2-ordenanca-recarrec-turistic.pdf\nLast checked: 2026-12-
+ 09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:747dc8391c5f042a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Barcelona: Barcelona's city tourist-tax surcharge rises from 5 EUR 
+ to 6 EUR per person per night from 1 April 2027.
+DESCRIPTION:Barcelona's city surcharge is 5 EUR from 1 April 2026 to 31 Mar
+ ch 2027 and 6 EUR from 1 April 2027 to 31 March 2028.\n\nOfficial source: 
+ https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/202
+ 6-02/2.2-ordenanca-recarrec-turistic.pdf\nLast checked: 2026-12-09\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f733e917f892871@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Salou and Vila-seca\, Catalonia: Catalonia's tourist stay tax outsi
+ de Barcelona rises from €1.80 to €2.40 per person per night at 4-star 
+ hotels on 1 April 2027.
+DESCRIPTION:Catalonia's tourist stay tax outside Barcelona: €4.50 (5-star
+ ) and €1.80 (4-star) per person per night from 1 April 2026 to 31 March 
+ 2027\; €6.00 and €2.40 from 1 April 2027\; max 7 stays per person\; ag
+ ed 16 or under exempt.\n\nOfficial source: https://www.hacienda.gob.es/sgf
+ al/financiacionterritorial/autonomica/tributospropios/normativa/2026/impue
+ sto-estancias-en-establecimientos-turisticos-cataluna-nuevo-formato-2026-1
+ 4-7.pdf\nLast checked: 2026-12-18\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a21b6f4317d37ba6@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Ibiza and the Balearic Islands: The ITS is €4 per person per nigh
+ t in five-star hotels from 1 May to 31 October\, shown without 10% VAT\; n
+ o 2027 schedule found.
+DESCRIPTION:The Balearic sustainable tourism tax (ITS) in five-star\, five-
+ star gran lujo and four-star superior hotels is €4 per person per night 
+ in high season (1 May to 31 October)\, shown without 10% VAT.\n\nOfficial 
+ source: https://illessostenibles.travel/es/calculadora-its\nLast checked: 
+ 2026-12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64da1a5de92e27eb@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Mallorca: Regional parliament passed a law enabling a cap and fee o
+ n non-resident vehicles including hire cars\; the regional government prom
+ ises it from 1 June 2027 (news report).
+DESCRIPTION:Regional parliament passed (24 Nov 2026) a law letting the Cons
+ ell cap non-resident vehicles incl. hire cars\; PP promises start 1 June 2
+ 027 (Majorca Daily Bulletin report\; planned\, not in force).\n\nOfficial 
+ source: https://www.majorcadailybulletin.com/news/local/2026/11/24/147709/
+ mallorca-approves-new-law-restricting-vehicles-entering-the-island-here-wh
+ en-starts.html\nLast checked: 2026-12-14\nConfirm with the source before y
+ ou travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f458a8be0a77bec@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Madrid: UEFA schedules the 2027 final at the Estadio Metropolitano 
+ on Saturday 5 June 2027\; the city page marks the date to be confirmed.
+DESCRIPTION:UEFA lists the 2027 Champions League final for Saturday 5 June 
+ 2027 at the Estadio Metropolitano\, Madrid\, capacity about 70\,000\; the 
+ city tourism page lists the same date marked 'Date to be confirmed'.\n\nOf
+ ficial source: https://www.uefa.com/uefachampionsleague/news/029d-1eb2d802
+ 5bd9-7d47da8e4b35-1000--final-de-la-uefa-champions-league-2027-estadio-met
+ ropolit/\nLast checked: 2026-12-08\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

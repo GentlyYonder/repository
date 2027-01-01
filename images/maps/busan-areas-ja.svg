@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="このガイドで紹介する釜山の4つのエリアのイラスト地図" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M-813.5,388.1 L28.8,406.6 L155.2,377.0 C184.7,364.6 188.2,344.9 205.7,332.6 C223.3,320.2 240.8,310.3 260.5,302.9 C280.1,295.5 302.6,283.2 323.6,288.1 C344.7,293.1 362.3,317.7 386.8,332.6 C411.4,347.4 447.9,381.9 471.1,377.0 C494.2,372.0 520.9,328.9 525.8,302.9 C530.7,277.0 501.9,241.2 500.5,221.5 C499.1,201.7 510.4,194.3 517.4,184.5 C524.4,174.6 532.8,169.7 542.7,162.3 C552.5,154.9 560.2,140.7 576.4,140.0 C592.5,139.4 623.4,153.0 639.5,158.6 C655.7,164.1 660.6,174.0 673.2,173.4 C685.9,172.7 699.9,158.6 715.3,154.9 C730.8,151.1 745.5,153.6 765.9,151.1 C786.2,148.7 816.4,153.0 837.5,140.0 L892.2,73.4 L1292.4,-185.7 L2134.7,-370.9 L2134.7,1850.4 L-813.5,1850.4 L-813.5,388.1Z" fill="#DCEBFB"/>
+<ellipse cx="703" cy="144" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="526" cy="170" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="282" cy="155" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="206" cy="314" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="158" cy="382" r="5" fill="#111827"/><text x="168" y="387" font-size="13" fill="#111827">チャガルチ市場</text>
+<text x="661" y="303" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">海</text>
+<text x="10" y="120" font-size="13" fill="#4B5563" text-anchor="start">← 金海空港</text>
+<rect x="655" y="80" width="95" height="30" rx="8" fill="#DB2777"/><text x="703" y="101" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① 海雲台</text>
+<rect x="478" y="106" width="95" height="30" rx="8" fill="#16A34A"/><text x="526" y="126" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② 広安里</text>
+<rect x="242" y="91" width="79" height="30" rx="8" fill="#B45309"/><text x="282" y="112" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ 西面</text>
+<rect x="158" y="250" width="95" height="30" rx="8" fill="#0284C7"/><text x="206" y="271" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ 釜山駅</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">イラストです（縮尺は正確ではありません）</text>
+</svg>

@@ -1,0 +1,355 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United Kingdom: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Unit
+ ed Kingdom that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d8e36f7207cfb425@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:London: London Congestion Charge up from £15 to £18 a day
+DESCRIPTION:London's Congestion Charge is £18 a day if paid on the day or 
+ in advance\, payable for driving in the zone 7:00-18:00 Monday-Friday and 
+ 12:00-18:00 at weekends and bank holidays.\n\nOfficial source: https://tfl
+ .gov.uk/modes/driving/congestion-charge\nLast checked: 2026-12-02\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42c2ca71e0dbc1f1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:United Kingdom: UK strictly enforces the ETA requirement
+DESCRIPTION:The Government of Canada says the UK began strict enforcement o
+ f the ETA requirement for all travellers on 25 February 2026.\n\nOfficial 
+ source: https://travel.gc.ca/destinations/united-kingdom\nLast checked: 20
+ 26-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99d44eb7cf742166@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:United Kingdom: Dual British citizens should fly in with a British 
+ passport or risk refused boarding
+DESCRIPTION:Since 25 February 2026\, British and Irish citizens\, including
+  dual citizens\, are exempt from the ETA\; the UK government strongly advi
+ ses dual British citizens to travel with a British passport or certificate
+  of entitlement to avoid being denied boarding.\n\nOfficial source: https:
+ //www.gov.uk/government/news/no-permission-no-travel-uk-set-to-enforce-eta
+ -scheme\nLast checked: 2026-12-31\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2491abaf74bc3b69@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:United Kingdom: UK adult passport fee up from £94.50 to £102 onli
+ ne
+DESCRIPTION:Since 8 April 2026 a standard online UK adult passport applicat
+ ion costs £102\, up from £94.50.\n\nOfficial source: https://www.gov.uk/
+ government/news/new-fees-for-passport-applications\nLast checked: 2026-12-
+ 26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:376ff977b72e85bd@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:United Kingdom: UK ETA fee up from £16 to £20
+DESCRIPTION:The UK ETA fee rose from £16 to £20 on 8 April 2026.\n\nOffic
+ ial source: https://www.gov.uk/government/publications/visa-regulations-re
+ vised-table/home-office-immigration-and-nationality-fees-8-april-2026\nLas
+ t checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d19a8d7b20c5cb40@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:United Kingdom: UK six-month visit visa up from £127 to £135
+DESCRIPTION:From 8 April 2026\, a UK visit visa of up to 6 months costs £1
+ 35 (was £127). This applies to people who need a visa rather than an ETA.
+ \n\nOfficial source: https://www.gov.uk/government/publications/visa-regul
+ ations-revised-table/home-office-immigration-and-nationality-fees-8-april-
+ 2026\nLast checked: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff9ad37d41f62243@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:Edinburgh: Scotland's first visitor levy: 5% on the first five nigh
+ ts
+DESCRIPTION:Edinburgh Visitor Levy: 5% of the cost of paid overnight accomm
+ odation (accommodation-only portion\, net of VAT)\, charged on the first 5
+  consecutive nights only\, for stays from 24 July 2026\, at the same rate 
+ every day of the year\; applies to hotels\, B&Bs\, guest houses\, hostels\
+ , aparthotels\, self-catering and short-term lets\, caravan/camp sites\; n
+ ot charged on extras like parking\, meals\, drinks or transport\; the coun
+ cil called it Scotland's first visitor levy.\n\nOfficial source: https://w
+ ww.edinburgh.gov.uk/business/visitor-levy-edinburgh\nLast checked: 2026-10
+ -14\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c27c2784f88d62ba@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:United Kingdom: Arrivals in Great Britain may bring only 50ml of va
+ ping liquid duty-free
+DESCRIPTION:Since 1 October 2026\, a traveller aged 17 or over arriving in 
+ Great Britain can bring 50ml of vaping liquid without paying UK duty\; abo
+ ve that it must be declared and tax paid on the full amount.\n\nOfficial s
+ ource: https://www.gov.uk/government/publications/travelling-to-the-uk/tra
+ velling-to-the-uk\nLast checked: 2026-12-31\nConfirm with the source befor
+ e you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06d943b56a055b7f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:London: A bill to let mayors of English strategic authorities\, inc
+ luding London\, introduce a visitor levy on overnight stays had its First 
+ Reading on 4 November 2026\; no levy is in force.
+DESCRIPTION:As of the House of Commons Library briefing of 12 Nov 2026 ther
+ e is no power to establish a visitor levy in any part of England\; the Vis
+ itor Levy (England) Bill had First Reading 4 Nov 2026\, Second Reading sch
+ eduled 16 Nov 2026\, and would let mayors incl. London introduce a levy on
+  commercially let overnight stays. No rate or start date.\n\nOfficial sour
+ ce: https://commonslibrary.parliament.uk/research-briefings/cbp-12288/\nLa
+ st checked: 2026-12-08\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9dc0253cb6e48af@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:United Kingdom: No tobacco sales in the UK to anyone born on or aft
+ er 1 January 2009
+DESCRIPTION:From 1 January 2027\, it is an offence in the UK to sell tobacc
+ o\, herbal smoking products or cigarette papers to anyone born on or after
+  1 January 2009. Vapes are not covered by this rule.\n\nOfficial source: h
+ ttps://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cig
+ arette-papers\nLast checked: 2026-12-31\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8741ef1ee6088d17@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:United Kingdom: Visitors who need a UK ETA must also hold one when 
+ they enter the UK through Ireland
+DESCRIPTION:An Order in force from 5 January 2027 excludes from Common Trav
+ el Area entry through Ireland an ETA national who requires but does not ho
+ ld an ETA.\n\nOfficial source: https://www.legislation.gov.uk/uksi/2026/13
+ 44/made\nLast checked: 2026-12-31\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e99ec0abdbb8890@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Glasgow: Visitor levy of 5% of the accommodation cost
+DESCRIPTION:Glasgow's visitor levy starts on 25 January 2027: 5% of the acc
+ ommodation cost for every night of the stay\, as VisitScotland lists it an
+ d STV News reported when councillors approved it.\n\nOfficial source: http
+ s://www.visitscotland.com/planning/travel-information/visitor-levy\nLast c
+ hecked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7c2b5a8c05419d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Aberdeen: Visitor levy of 7% of the accommodation cost
+DESCRIPTION:Aberdeen's visitor levy is 7% of accommodation cost on any stay
+ \, from April 2027\, per VisitScotland.\n\nOfficial source: https://www.vi
+ sitscotland.com/planning/travel-information/visitor-levy\nLast checked: 20
+ 26-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1196fb602ea70ef1@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:United Kingdom: New Air Passenger Duty rates on flights departing t
+ he UK
+DESCRIPTION:GOV.UK lists Air Passenger Duty rates for flights starting in t
+ he UK from 1 April 2027: domestic reduced rate £8.26\, standard £16.52\;
+  Band A (0 to 2\,000 miles) reduced rate £15.49\, standard £33.04\; the 
+ rates from 1 April 2026 were £8 and £16 domestic.\n\nOfficial source: ht
+ tps://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty\nLas
+ t checked: 2026-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02a42188cab7ef1a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Wales: Wales visitor levy starts: £1.30 a person a night\, 75p for
+  hostels and tents
+DESCRIPTION:Wales introduces a national visitor levy for stays from 1 April
+  2027: 75p per person per night for shared hostel\, bunkhouse\, bothy or d
+ ormitory rooms and tent pitches\, and £1.30 per person per night for all 
+ other accommodation. The 75p rate does not apply to children under 18.\n\n
+ Official source: https://www.gov.wales/visitor-levy-wales\nLast checked: 2
+ 026-12-23\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a93edd585e9ac9e@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:United Kingdom: UK long-haul flight tax from April 2027: £251.95 o
+ r £261.25 standard rate
+DESCRIPTION:GOV.UK lists Air Passenger Duty rates for flights starting in t
+ he UK from 1 April 2027: Band B (2\,001 to 5\,500 miles) reduced rate £10
+ 5.33\, standard £251.95\; Band C (over 5\,500 miles) reduced rate £109.4
+ 6\, standard £261.25.\n\nOfficial source: https://www.gov.uk/guidance/rat
+ es-and-allowances-for-air-passenger-duty\nLast checked: 2026-12-04\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ea3f9552a936e6b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Cardiff: Cardiff's Visitor Levy applies to new bookings for stays f
+ rom 1 April 2027.
+DESCRIPTION:Cardiff Council's Visitor Levy applies to new bookings for stay
+ s from 1 April 2027\, so it does not apply to the 20 February and 6 March 
+ 2027 Wales home matches.\n\nOfficial source: https://www.gov.wales/visitor
+ -levy-wales\nLast checked: 2026-12-09\nConfirm with the source before you 
+ travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7415d5a14ef52af@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Cardiff: Cardiff Visitor Levy: £1.30 per person per night\; 75p fo
+ r hostels\, dormitories and camping pitches.
+DESCRIPTION:The Cardiff Visitor Levy is £1.30 per person per night for mos
+ t accommodation and 75p per person per night for hostels\, dormitories and
+  camping pitches.\n\nOfficial source: https://www.gov.wales/visitor-levy-w
+ ales\nLast checked: 2026-12-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7526f584971c5517@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Wales: Cardiff Council starts the Welsh visitor levy on 1 April 202
+ 7\; GOV.WALES lists no other council charging.
+DESCRIPTION:In December 2026 GOV.WALES lists Cardiff Council as the council
+  that will charge the visitor levy\, from 1 April 2027\, and lists no coun
+ cils consulting.\n\nOfficial source: https://www.gov.wales/visitor-levy-ac
+ commodation-providers-steps/check\nLast checked: 2026-12-20\nConfirm with 
+ the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a601c6f406544bb5@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Stirling: Visitor levy of 3% on the first 7 nights
+DESCRIPTION:Stirling's visitor levy is 3% of accommodation cost on the firs
+ t 7 nights only\, from June 2027\, per VisitScotland.\n\nOfficial source: 
+ https://www.visitscotland.com/planning/travel-information/visitor-levy\nLa
+ st checked: 2026-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2376db9878ca33b4@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:West Dunbartonshire: Visitor levy of 5% of the accommodation cost
+DESCRIPTION:West Dunbartonshire's visitor levy is 5% of accommodation cost 
+ for any stay\, from July 2027\, per VisitScotland.\n\nOfficial source: htt
+ ps://www.visitscotland.com/planning/travel-information/visitor-levy\nLast 
+ checked: 2026-12-04\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51b41eb8d19916d3@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:United Kingdom: Refundable deposit on drink bottles and cans in Eng
+ land and Northern Ireland
+DESCRIPTION:From 1 October 2027\, shoppers pay a refundable deposit on cert
+ ain single-use drink containers in England and Northern Ireland\, under th
+ e Deposit Return Scheme. Scotland's scheme is run separately.\n\nOfficial 
+ source: https://www.gov.uk/guidance/deposit-return-scheme-drinks-producer-
+ and-retailer-responsibilities\nLast checked: 2026-12-31\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68d49914f0f60afe@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:United Kingdom: UK flight tax to rise with inflation again in April
+  2028
+DESCRIPTION:The UK Budget 2026 says all Air Passenger Duty rates will rise 
+ in line with RPI inflation from 1 April 2028.\n\nOfficial source: https://
+ www.gov.uk/government/publications/budget-2026-document/budget-2026-html\n
+ Last checked: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

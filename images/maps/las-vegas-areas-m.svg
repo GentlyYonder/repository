@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 940" role="img" aria-label="Illustrated map of the six Las Vegas areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="600" height="600"/></clipPath></defs>
+<rect width="600" height="940" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="600" height="600" fill="#FBFAF7"/>
+<path d="M300.0,536.0 C300.0,519.0 299.5,462.7 300.0,434.2 C300.5,405.7 298.6,386.4 302.8,364.8 C306.9,343.2 313.9,323.9 325.0,304.6 C336.1,285.3 354.6,269.9 369.4,249.1 C384.2,228.3 396.3,204.4 413.8,179.7 C431.4,155.0 464.7,114.1 474.9,101.0" fill="none" stroke="#D6D3CE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="292" cy="364" rx="46" ry="34" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="286" cy="449" rx="46" ry="34" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="358" cy="258" rx="46" ry="34" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="464" cy="110" rx="46" ry="34" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="397" cy="397" rx="46" ry="34" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="54" cy="170" rx="46" ry="34" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="3" stroke-dasharray="10 6"/>
+<circle cx="404" cy="508" r="6" fill="#111827"/><text x="414" y="513" font-size="19" fill="#111827">Airport</text>
+<text x="303" y="480" font-size="21" fill="#6B7280" font-weight="600" text-anchor="middle">Las Vegas Blvd (the Strip)</text>
+<text x="292" y="375" font-size="32" font-weight="700" fill="#DB2777" text-anchor="middle">①</text>
+<text x="286" y="460" font-size="32" font-weight="700" fill="#16A34A" text-anchor="middle">②</text>
+<text x="358" y="269" font-size="32" font-weight="700" fill="#B45309" text-anchor="middle">③</text>
+<text x="464" y="121" font-size="32" font-weight="700" fill="#0284C7" text-anchor="middle">④</text>
+<text x="397" y="408" font-size="32" font-weight="700" fill="#9333EA" text-anchor="middle">⑤</text>
+<text x="54" y="181" font-size="32" font-weight="700" fill="#E11D48" text-anchor="middle">⑥</text>
+</g>
+<line x1="0" y1="600" x2="600" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+<text x="22" y="654" font-size="28" font-weight="700" fill="#DB2777">①</text><text x="62" y="653" font-size="24" fill="#172033">Center Strip</text>
+<text x="22" y="700" font-size="28" font-weight="700" fill="#16A34A">②</text><text x="62" y="699" font-size="24" fill="#172033">South Strip</text>
+<text x="22" y="746" font-size="28" font-weight="700" fill="#B45309">③</text><text x="62" y="745" font-size="24" fill="#172033">North Strip</text>
+<text x="22" y="792" font-size="28" font-weight="700" fill="#0284C7">④</text><text x="62" y="791" font-size="24" fill="#172033">Downtown</text>
+<text x="22" y="838" font-size="28" font-weight="700" fill="#9333EA">⑤</text><text x="62" y="837" font-size="24" fill="#172033">Off the Strip</text>
+<text x="22" y="884" font-size="28" font-weight="700" fill="#E11D48">⑥</text><text x="62" y="883" font-size="24" fill="#172033">Summerlin</text>
+<text x="592" y="930" font-size="16" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 940" role="img" aria-label="Illustrated map of the six Rome areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="600" height="600"/></clipPath></defs>
+<rect width="600" height="940" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="600" height="600" fill="#FBFAF7"/>
+<path d="M211.5,-164.8 L226.3,6.8 L226.3,121.2 C221.3,152.2 205.4,171.3 196.7,192.7 C188.1,214.2 174.6,233.3 174.6,249.9 C174.6,266.6 189.4,278.5 196.7,292.8 C204.1,307.2 207.8,321.5 218.9,335.8 C229.9,350.1 252.1,364.4 263.1,378.7 C274.2,393.0 282.8,402.5 285.2,421.6 C287.7,440.6 282.8,466.9 277.9,493.1 L255.7,578.9 L226.3,693.3" fill="none" stroke="#BFDBFE" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="248" cy="279" rx="46" ry="34" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="300" cy="178" rx="46" ry="34" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="396" cy="336" rx="46" ry="34" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="219" cy="422" rx="46" ry="34" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="153" cy="164" rx="46" ry="34" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="470" cy="271" rx="46" ry="34" fill="#FFE4E6" fill-opacity=".82" stroke="#E11D48" stroke-width="3" stroke-dasharray="10 6"/>
+<circle cx="390" cy="404" r="6" fill="#111827"/><text x="400" y="409" font-size="19" fill="#111827">Colosseum</text>
+<circle cx="108" cy="233" r="6" fill="#111827"/><text x="118" y="238" font-size="19" fill="#111827">St Peter&#x27;s</text>
+<text x="300" y="500" font-size="21" fill="#1D4ED8" font-weight="600" text-anchor="middle">Tiber</text>
+<text x="248" y="290" font-size="32" font-weight="700" fill="#DB2777" text-anchor="middle">①</text>
+<text x="300" y="189" font-size="32" font-weight="700" fill="#16A34A" text-anchor="middle">②</text>
+<text x="396" y="347" font-size="32" font-weight="700" fill="#B45309" text-anchor="middle">③</text>
+<text x="219" y="433" font-size="32" font-weight="700" fill="#0284C7" text-anchor="middle">④</text>
+<text x="153" y="175" font-size="32" font-weight="700" fill="#9333EA" text-anchor="middle">⑤</text>
+<text x="470" y="282" font-size="32" font-weight="700" fill="#E11D48" text-anchor="middle">⑥</text>
+</g>
+<line x1="0" y1="600" x2="600" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+<text x="22" y="654" font-size="28" font-weight="700" fill="#DB2777">①</text><text x="62" y="653" font-size="24" fill="#172033">Centro Storico</text>
+<text x="22" y="700" font-size="28" font-weight="700" fill="#16A34A">②</text><text x="62" y="699" font-size="24" fill="#172033">Spanish Steps &amp; Tridente</text>
+<text x="22" y="746" font-size="28" font-weight="700" fill="#B45309">③</text><text x="62" y="745" font-size="24" fill="#172033">Monti</text>
+<text x="22" y="792" font-size="28" font-weight="700" fill="#0284C7">④</text><text x="62" y="791" font-size="24" fill="#172033">Trastevere</text>
+<text x="22" y="838" font-size="28" font-weight="700" fill="#9333EA">⑤</text><text x="62" y="837" font-size="24" fill="#172033">Prati</text>
+<text x="22" y="884" font-size="28" font-weight="700" fill="#E11D48">⑥</text><text x="62" y="883" font-size="24" fill="#172033">Termini &amp; Esquilino</text>
+<text x="592" y="930" font-size="16" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Illustrated map of the five New York areas in this guide" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="map"><rect width="900" height="480"/></clipPath></defs>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<g clip-path="url(#map)">
+<rect width="900" height="480" fill="#FBFAF7"/>
+<path d="M452.3,165.1 C442.8,183.9 465.3,191.5 485.8,176.6 C506.2,161.7 565.6,94.4 575.0,75.6 C584.5,56.9 562.7,49.2 542.3,64.1 C521.8,79.0 461.7,146.4 452.3,165.1Z" fill="#E3EFD9"/>
+<path d="M271.1,407.8 C276.1,400.0 291.8,381.9 301.2,361.2 C310.6,340.5 316.9,312.0 327.6,283.5 C338.3,255.0 346.4,221.4 365.3,190.3 C384.1,159.2 417.4,125.6 440.6,97.1 C463.8,68.6 493.9,32.3 504.6,19.4" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M354.0,386.0 C365.3,381.9 401.0,368.9 421.8,361.2 C442.5,353.4 466.3,355.0 478.2,339.4 C490.2,323.9 486.4,287.6 493.3,268.0 C500.2,248.3 507.8,236.9 519.7,221.4 C531.6,205.8 549.8,192.9 564.9,174.7 C579.9,156.6 596.3,130.7 610.1,112.6 C623.9,94.5 641.5,73.8 647.7,66.0" fill="none" stroke="#BFDBFE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="441" cy="196" rx="44" ry="30" fill="#FCE7F3" fill-opacity=".82" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="350" cy="356" rx="44" ry="30" fill="#DCFCE7" fill-opacity=".82" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="385" cy="286" rx="44" ry="30" fill="#FEF3C7" fill-opacity=".82" stroke="#B45309" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="478" cy="106" rx="44" ry="30" fill="#E0F2FE" fill-opacity=".82" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="8 5"/>
+<ellipse cx="452" cy="395" rx="44" ry="30" fill="#F3E8FF" fill-opacity=".82" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="301" y="237" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">Hudson River</text>
+<text x="535" y="249" font-size="16" fill="#1D4ED8" font-weight="600" text-anchor="middle">East River</text>
+<text x="514" y="120" font-size="16" fill="#6B7280" font-weight="500" text-anchor="middle">Central Park</text>
+<text x="407" y="246" font-size="16" fill="#6B7280" font-weight="500" text-anchor="middle">Manhattan</text>
+<rect x="489" y="181" width="244" height="30" rx="8" fill="#DB2777"/><text x="611" y="202" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">① Midtown &amp; Times Square</text>
+<rect x="94" y="341" width="208" height="30" rx="8" fill="#16A34A"/><text x="198" y="361" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">② Financial District</text>
+<rect x="433" y="271" width="262" height="30" rx="8" fill="#B45309"/><text x="564" y="292" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">③ SoHo &amp; Greenwich Village</text>
+<rect x="388" y="42" width="181" height="30" rx="8" fill="#0284C7"/><text x="478" y="63" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">④ Upper West Side</text>
+<rect x="393" y="429" width="119" height="30" rx="8" fill="#9333EA"/><text x="452" y="450" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">⑤ Brooklyn</text>
+</g>
+<text x="892" y="470" font-size="12" fill="#6B7280" text-anchor="end">Illustration, not to scale</text>
+</svg>

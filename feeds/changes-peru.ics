@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Peru: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Peru
+  that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7ce6b8728855c127@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:Peru: Moroccans with a Schengen or US visa need no tourist visa
+DESCRIPTION:Since July 2026 Moroccan ordinary-passport holders who have a v
+ alid Schengen or US visa need no tourist visa for Peru\, for up to 183 day
+ s in a year.\n\nOfficial source: https://www.gob.pe/institucion/rree/norma
+ s-legales/8433751-033-2026-re\nLast checked: 2026-12-26\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d02b73cb5054768@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Machu Picchu: Ministry of Culture starts continuous sale of 2027 Ma
+ chu Picchu and Inca Trail tickets\, up to 365 days ahead.
+DESCRIPTION:From 15 December 2026 the Ministry of Culture starts selling 20
+ 27 Machu Picchu and Inca Trail tickets in a continuous system\, up to 365 
+ calendar days ahead.\n\nOfficial source: https://www.gob.pe/institucion/cu
+ ltura/noticias/1484987-ministerio-de-cultura-anuncia-nuevo-sistema-de-vent
+ a-de-boletos-a-machupicchu-con-hasta-un-ano-de-anticipacion\nLast checked:
+  2026-12-10\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee54e02cca5d6969@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: Regular routes cost foreign adults S/163\, was S/152:
+  the S/11 rise is the protected-area fee
+DESCRIPTION:From 1 January 2027 a foreign adult's regular-route Machu Picch
+ u ticket rises from S/152 to S/163\, per state radio.\n\nOfficial source: 
+ https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-tarifas-
+ aumentaran-desde-el-1-de-enero-del-2027\nLast checked: 2026-12-10\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa95b9d2d320d137@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: Circuits with a mountain climb go up to S/221 from S/
+ 200\, foreign adult price
+DESCRIPTION:From 1 January 2027 a foreign adult's ticket for circuits inclu
+ ding a mountain rises from S/200 to S/221\, per state radio.\n\nOfficial s
+ ource: https://www.radionacional.gob.pe/noticias/nacionales/machu-picchu-t
+ arifas-aumentaran-desde-el-1-de-enero-del-2027\nLast checked: 2026-12-10\n
+ Confirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f251d5c1daf7dd4c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Inca Trail\, Peru: Continuous Inca Trail and Machu Picchu ticket sa
+ les up to 365 days ahead start 1 January 2027.
+DESCRIPTION:The Ministry of Culture began selling 2027 Inca Trail dates on 
+ 15 December 2026\, in stages to 24 December\, with continuous sales up to 
+ 365 days ahead from 1 January 2027.\n\nOfficial source: https://www.gob.pe
+ /institucion/cultura/noticias/1485799-desde-el-15-de-diciembre-se-inicia-l
+ a-venta-de-boletos-de-ingreso-a-machupicchu-y-camino-inka-para-el-2027-seg
+ un-cronograma\nLast checked: 2026-12-16\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:35ee10d835c3a072@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: Daily cap set at 4\,500 visitors\, and 5\,600 on 147 
+ named days
+DESCRIPTION:For 2027 the citadel's cap is 5\,600 visitors a day on 147 name
+ d days and 4\,500 a day on all other dates (RM 408-2026-MC).\n\nOfficial s
+ ource: https://www.gob.pe/institucion/cultura/normas-legales/8777990-408-2
+ 026-mc\nLast checked: 2026-12-16\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2934cd15af382c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Peru: Tax at small hotels and restaurants rises from 10.5% to 15%
+DESCRIPTION:From 1 January 2027 the reduced sales tax charged by qualifying
+  micro and small hotels\, lodgings and restaurants rises from 10.5% to 15%
+  (12% IGV plus 3% municipal tax)\, until 31 December 2027. Larger business
+ es are not covered.\n\nOfficial source: https://orientacion.sunat.gob.pe/n
+ ode/1981\nLast checked: 2026-12-26\nConfirm with the source before you tra
+ vel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16e4085ba9adef17@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Lima: Fee for international connections at Lima airport US$12.30\, 
+ was US$11.86
+DESCRIPTION:Lima Airport lists its international connection fee\, which inc
+ ludes VAT\, at US$11.86 for 2026 and US$12.30 from 1 January 2027. It appl
+ ies to passengers connecting through Jorge Chavez International Airport.\n
+ \nOfficial source: https://www.lima-airport.com/en/cms/pasajeros/tarifa-ae
+ roportuaria\nLast checked: 2026-12-26\nConfirm with the source before you 
+ travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:090ec09d1025e80c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: The Machu Picchu ticket now includes the S/11 protect
+ ed-area fee\, paid in one purchase
+DESCRIPTION:From 1 January 2027 the protected-area fee (S/11 for adult fore
+ ign visitors) is added to the Machu Picchu archaeological ticket and both 
+ are paid in one purchase on the TuBoleto platform.\n\nOfficial source: htt
+ ps://www.gob.pe/institucion/cultura/noticias/1484150-ministerio-de-cultura
+ -y-sernanp-unifican-el-pago-por-ingreso-a-machupicchu-para-mejorar-la-expe
+ riencia-y-los-servicios-al-visitante\nLast checked: 2026-12-26\nConfirm wi
+ th the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f77905e2c9702baa@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Machu Picchu: Lower Machu Picchu fares for citizens of Bolivia\, Co
+ lombia and Ecuador\, and residents
+DESCRIPTION:The Ministry of Culture has approved promotional Machu Picchu f
+ ares for 2027 for Peruvians\, foreign residents of Peru and citizens of th
+ e Andean Community (Bolivia\, Colombia\, Ecuador).\n\nOfficial source: htt
+ ps://www.gob.pe/institucion/cultura/normas-legales/8926125-434-2026-mc\nLa
+ st checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

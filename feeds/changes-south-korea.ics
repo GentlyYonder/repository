@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Korea: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Sout
+ h Korea that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cd91342b69e4840d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:South Korea: K-ETA exemption for currently exempt countries extende
+ d to 31 December 2027
+DESCRIPTION:Korea's Ministry of Justice has extended the temporary K-ETA ex
+ emption by one year\, from 1 January 2027 to 31 December 2027 (KST)\, for 
+ the countries and regions currently exempt\; exempt travellers may still a
+ pply for K-ETA voluntarily and the application fee is then charged.\n\nOff
+ icial source: https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822\n
+ Last checked: 2026-12-03\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fce72e804dd3850@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:South Korea: Visa-free entry for Chinese and Indonesian tour groups
+  runs through 2027
+DESCRIPTION:The government announced that visa-free entry for Chinese and I
+ ndonesian tour groups will be extended to December 2027.\n\nOfficial sourc
+ e: https://www.korea.kr/news/policyNewsView.do?newsId=148977388\nLast chec
+ ked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5687f17c015117d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:South Korea: Group-tour visa fee waiver for six countries extended 
+ through 2027
+DESCRIPTION:The government announced that the visa fee waiver for group tou
+ rists from six countries\, including China and Vietnam\, will be extended 
+ to December 2027.\n\nOfficial source: https://www.korea.kr/news/policyNews
+ View.do?newsId=148977388\nLast checked: 2026-12-25\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52f2be88398b0102@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:South Korea: Individual cruise passengers: landing permit returns i
+ n Q1 2027
+DESCRIPTION:The government plans to bring back the tourist landing permit f
+ or individual cruise passengers in the first quarter of 2027\; the date sh
+ own is the start of that quarter.\n\nOfficial source: https://www.korea.kr
+ /news/policyNewsView.do?newsId=148977388\nLast checked: 2026-12-25\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea88e3f3ae803895@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Seoul: N Seoul Tower observatory closed for remodelling from Januar
+ y to March 2027
+DESCRIPTION:The N Seoul Tower observatory is temporarily closed for remodel
+ ling from January to March 2027\; the restaurants and cafes in Seoul Tower
+  Plaza stay open.\n\nOfficial source: https://english.visitkorea.or.kr/svc
+ /contents/contentsView.do?vcontsId=88026\nLast checked: 2026-12-26\nConfir
+ m with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4fad0940e48d3a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:South Korea: Hotel VAT refund for foreign tourists to end after 30 
+ June 2027
+DESCRIPTION:The government's 2026 tax plan ends the VAT refund on foreigner
+ s' stays at designated hotels after 30 June 2027 instead of 31 December 20
+ 28. The Assembly's finance committee approved the tax bills on 30 November
+  2026\; check the final law.\n\nOfficial source: https://mofe.go.kr/com/cm
+ m/fms/FileDown.do?atchFileId=ATCH_000000000032335&fileSn=4\nLast checked: 
+ 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6320f534d6ba11f6@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:South Korea: More automated immigration gates at Cheongju and Gimha
+ e airports
+DESCRIPTION:The government plans to add automated immigration gates at Cheo
+ ngju Airport (4) and Gimhae Airport (3) in the second half of 2027.\n\nOff
+ icial source: https://www.korea.kr/news/policyNewsView.do?newsId=148977388
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25f354106378eeff@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:South Korea: Filipino tour groups to get visa-free entry from Septe
+ mber 2027
+DESCRIPTION:The government announced new visa-free entry for Filipino tour 
+ groups from September 2027\; no exact day has been published.\n\nOfficial 
+ source: https://www.korea.kr/news/policyNewsView.do?newsId=148977388\nLast
+  checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea31b953bc14fd90@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:South Korea: British nationals travelling visa-free are temporarily
+  exempt from K-ETA until 31 December 2027\, per UK FCDO.
+DESCRIPTION:The UK government says British nationals travelling visa-free t
+ o South Korea are temporarily exempt from requiring a K-ETA until 31 Decem
+ ber 2027.\n\nOfficial source: https://www.gov.uk/foreign-travel-advice/sou
+ th-korea/entry-requirements\nLast checked: 2026-12-17\nConfirm with the so
+ urce before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Egypt: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Egyp
+ t that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2abc267d8fd0e4c7@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cairo: Cairo airport departure fee rises from US$25 to US$30\, incl
+ uded in the ticket
+DESCRIPTION:From 1 January 2027 the departing passenger service fee at Cair
+ o International Airport rises from 25 to 30 US dollars\, rising to 35 from
+  1 January 2030. The ministry says it is included in the ticket price.\n\n
+ Official source: https://www.civilaviation.gov.eg/Media/NewsDetails?NewsID
+ =2814\nLast checked: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

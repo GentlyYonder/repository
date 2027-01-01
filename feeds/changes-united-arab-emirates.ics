@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United Arab Emirates: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Unit
+ ed Arab Emirates that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:92e34261d3713086@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:United Arab Emirates: Sweet drink tax now tiered by sugar content
+DESCRIPTION:Since 1 January 2026 the UAE's excise tax on sweetened drinks i
+ s charged by volume in tiers according to sugar content.\n\nOfficial sourc
+ e: https://mof.gov.ae/en/news/ministry-of-finance-announces-new-amendments
+ -to-the-excise-tax-for-the-tiered-volumetric-model-on-sweetened-beverages/
+ \nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb7548c77b0e0cc6@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Dubai: Single-use plastic cups\, plates and cutlery banned
+DESCRIPTION:Since 1 January 2026 Dubai's ban on single-use plastics also co
+ vers plates\, cutlery\, chopsticks\, beverage cups and lids.\n\nOfficial s
+ ource: https://www.dm.gov.ae/dubai-to-enforce-final-phase-of-single-use-pl
+ astic-ban-from-2026/\nLast checked: 2026-12-25\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9931392533d7e1da@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:United Arab Emirates: Visa on arrival opened to six more nationalit
+ ies
+DESCRIPTION:Since June 2026 nationals of Indonesia\, Vietnam\, Thailand\, t
+ he Philippines\, Kenya and South Africa with ordinary passports can get a 
+ UAE visa on arrival\, subject to the conditions of the scheme.\n\nOfficial
+  source: https://www.mofa.gov.ae/en/MediaHub/News/2026/6/25/UAE-Grants-Vis
+ a-on-Arrival\nLast checked: 2026-12-25\nConfirm with the source before you
+  travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68dbc058a902b91c@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:United Arab Emirates: Passenger trains now link Abu Dhabi\, Dubai\,
+  Al Dhaid and Fujairah
+DESCRIPTION:Etihad Rail passenger trains link Abu Dhabi\, Dubai\, Al Dhaid 
+ and Fujairah from 30 September 2026.\n\nOfficial source: https://visitabud
+ habi.ae/en/plan-your-trip/etihad-rail\nLast checked: 2026-12-26\nConfirm w
+ ith the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58774b0fb8723086@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:United Arab Emirates: Tourist VAT refunds now take one business day
+  on a new platform
+DESCRIPTION:Since October 2026 the UAE's tourist VAT refund runs on a new A
+ I-powered platform\, and the Federal Tax Authority says refunds now take o
+ ne business day instead of about nine.\n\nOfficial source: https://tax.gov
+ .ae/en/media.centre/news/federal.tax.authority.launches.worlds.firstofitsk
+ ind.aipowered.digital.platform.for.tourist.tax.refunds.aspx\nLast checked:
+  2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a510b9c88160d29@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Dubai: Tourist visa applications also open on the Visit Dubai websi
+ te
+DESCRIPTION:Dubai announced on 1 November 2026 that single-entry and multip
+ le-entry tourist visas can be applied for through Visit Dubai\, to be impl
+ emented during November 2026\; GDRFA Dubai still decides applications\, an
+ d service details were still to be announced.\n\nOfficial source: https://
+ mediaoffice.ae/en/news/2026/novemebr/01-11/hamdan-bin-mohammed\nLast check
+ ed: 2026-12-26\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb7ea9a62121a83@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Abu Dhabi: Guggenheim Abu Dhabi opens: from AED 70\, free under 18 
+ and over 60
+DESCRIPTION:Guggenheim Abu Dhabi was set to open on 11 December 2026 on Saa
+ diyat Island\; tickets start at AED 70\, and children under 18 and seniors
+  over 60 enter free.\n\nOfficial source: https://www.mediaoffice.abudhabi/
+ en/arts-culture/department-of-culture-and-tourism-abu-dhabi-announces-open
+ ing-of-guggenheim-abu-dhabi-on-11-december-2026/\nLast checked: 2026-12-26
+ \nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:823dc2b61363fe77@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Abu Dhabi: Passenger trains reach Al Dhafra Station from 30 Decembe
+ r 2026
+DESCRIPTION:Etihad Rail lists Al Dhafra Station as joining the passenger ne
+ twork from 30 December 2026.\n\nOfficial source: https://visitabudhabi.ae/
+ en/plan-your-trip/etihad-rail\nLast checked: 2026-12-30\nConfirm with the 
+ source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61b69a8c8964ba13@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:United Arab Emirates: New detailed traffic rules cover licences\, c
+ hild seats and e-scooters
+DESCRIPTION:Cabinet Resolution No. 174 of 2026\, the executive regulations 
+ of the federal traffic law\, takes effect on 1 January 2027\; it covers dr
+ iving licences\, child safety seats and personal mobility devices such as 
+ e-scooters.\n\nOfficial source: https://u.ae/en/information-and-services/j
+ ustice-safety-and-the-law/Safety/road-safety\nLast checked: 2026-12-26\nCo
+ nfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d152dbcca519d82@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Sharjah: Passenger trains reach Sharjah from 30 March 2027
+DESCRIPTION:Etihad Rail lists Sharjah Station as joining the passenger netw
+ ork from 30 March 2027.\n\nOfficial source: https://visitabudhabi.ae/en/pl
+ an-your-trip/etihad-rail\nLast checked: 2026-12-26\nConfirm with the sourc
+ e before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3101ead55732d8ad@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Abu Dhabi: Abu Dhabi hotels to adopt Emirati hospitality standards 
+ in Q1 2027
+DESCRIPTION:Abu Dhabi plans to have its Emirati hospitality standards\, cov
+ ering the guest's stay from pre-arrival to departure\, fully in place in h
+ otels across the emirate in the first quarter of 2027.\n\nOfficial source:
+  https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-an
+ d-tourism-abu-dhabi-launches-emirati-dhiyafa-standards-framework-for-hotel
+ s-and-hotel-apartments-across-emirate/\nLast checked: 2026-12-25\nConfirm 
+ with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e859ba143a2486@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Abu Dhabi: Restaurants must show calories on their menus
+DESCRIPTION:From 1 June 2027 Abu Dhabi restaurants\, cafes\, food trucks an
+ d entertainment venues must show calories for each item on printed and dig
+ ital menus\, after a six-month grace period.\n\nOfficial source: https://w
+ ww.mediaoffice.abudhabi/en/health/healthy-living-and-abu-dhabi-registratio
+ n-authority-introduce-menu-labelling-policy-to-support-informed-consumer-c
+ hoices/\nLast checked: 2026-12-26\nConfirm with the source before you trav
+ el.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

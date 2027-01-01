@@ -1,0 +1,336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gently Yonder//Rule changes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Germany: travel rule changes (Gently Yonder)
+X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Germ
+ any that change\, each from an official page.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dd604f155612e59b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:Cologne: Business stays taxed by the Kulturförderabgabe since 1 Ju
+ ly 2024.
+DESCRIPTION:Cologne's Kulturförderabgabe is generally 5% of the amount the
+  guest pays for the accommodation\, VAT included\; overnight stays for wor
+ k are taxed from 1 July 2024\; platform bookings use the amount paid minus
+  the fee the guest pays\; 7% VAT on short-term lodging.\n\nOfficial source
+ : https://www.stadt-koeln.de/service/produkte/01051/index.html\nLast check
+ ed: 2026-12-02\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b38e2539a8222f4d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Hannover: Beherbergungsteuer rates raised to a 3 euro tier from 25 
+ euros and capped at 12 euros above 450 euros per guest and night.
+DESCRIPTION:From 1 January 2026 Hannover charges per adult guest per night 
+ 3 euros (over 25 to 50 euros gross)\, 4 euros (over 50 to 100)\, plus 1 eu
+ ro per further started 50 euros\, and 12 euros above 450 euros.\n\nOfficia
+ l source: https://hannover.gov.de/Beherbergungsteuer\nLast checked: 2026-1
+ 2-09\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:983d9ce5d6f2786f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Stuttgart: Stuttgart charges an overnight tax of €3 per person pe
+ r night.
+DESCRIPTION:Stuttgart charges an overnight tax of 3 euros per person per ni
+ ght from 1 July 2026\, for tourist and business stays.\n\nOfficial source:
+  https://www.stuttgart.de/rathaus/finanzen/steuern-und-abgaben/uebernachtu
+ ngssteuer\nLast checked: 2026-12-20\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f27b533bc846096d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Germany: Air passenger tax cut: now EUR 13.03 to 59.43 per passenge
+ r
+DESCRIPTION:Germany cut its air passenger tax on 1 July 2026: short haul 15
+ .53 to 13.03 euros\, medium 39.34 to 33.01\, long haul 70.83 to 59.43 per 
+ passenger.\n\nOfficial source: https://www.bundesregierung.de/breg-de/bund
+ esregierung/bundesministerien/senkung-luftverkehrsteuer-2418542\nLast chec
+ ked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:90d31b209abd078d@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Cologne: Cologne Cathedral now charges tourists EUR 12
+DESCRIPTION:Since 1 July 2026 tourists pay to visit Cologne Cathedral\; the
+  regular fee is 12 euros\, with worshippers not charged.\n\nOfficial sourc
+ e: https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-
+ juli-2026\nLast checked: 2026-12-25\nConfirm with the source before you tr
+ avel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12a672f6a68a69e7@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Kiel: Kiel charges 5 per cent of the net room price on overnight st
+ ays.
+DESCRIPTION:Kiel's accommodation tax took effect on 1 October 2026: 5 per c
+ ent of the net room price\; the hotel operator is the taxpayer.\n\nOfficia
+ l source: https://kiel.de/de/politik_verwaltung/service/uebernachtungssteu
+ er.php\nLast checked: 2026-12-20\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3bb86826ab9f11f@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Kiel: Kiel exempts bookings made before 1 October 2026 for travel u
+ p to 30 June 2027.
+DESCRIPTION:Kiel exempts bookings made before 1 October 2026 for travel up 
+ to 30 June 2027\; children are taxed\; operators may deduct flat meal amou
+ nts of €10 (breakfast) and €20 each (lunch\, dinner) per guest per day
+ \; parking and paid wifi are not part of the taxable price\; no tax is due
+  on cancellation fees.\n\nOfficial source: https://kiel.de/de/politik_verw
+ altung/service/uebernachtungssteuer.php\nLast checked: 2026-12-20\nConfirm
+  with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13b6c3617b0e1561@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bielefeld: New lodging tax of €3 per person a night
+DESCRIPTION:Bielefeld levies EUR 3 per person per paid night from 1 January
+  2027\, on private and business stays.\n\nOfficial source: https://www.bie
+ lefeld.de/node/37861\nLast checked: 2026-12-31\nConfirm with the source be
+ fore you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c58c0f9780acdec@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kleve: Lodging tax rises from 5% to 6% of the overnight price
+DESCRIPTION:Kleve's lodging tax rises from 5% to 6% of the overnight price 
+ on 1 January 2027.\n\nOfficial source: https://www.kleve.de/beherbergungss
+ teuer\nLast checked: 2026-12-31\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8db5495c5fc5532@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Heidelberg: The Heidelberg Castle palace ticket rises from EUR 11 t
+ o EUR 12 for adults on 1 January 2027.
+DESCRIPTION:The castle's page lists the palace ticket (including the funicu
+ lar\, courtyard\, Great Tun and German Apothecary Museum) at EUR 11 for ad
+ ults until 31 December 2026 and EUR 12 (reduced EUR 6) from 1 January 2027
+ .\n\nOfficial source: https://www.schloss-heidelberg.de/en/visitor-informa
+ tion\nLast checked: 2026-12-15\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de7401fdfc5bc068@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Germany: Deutschlandticket rises from EUR 63 to EUR 66.80 a month
+DESCRIPTION:The Deutschlandticket rises from 63 to 66.80 euros a month on 1
+  January 2027.\n\nOfficial source: https://www.bundesregierung.de/breg-de/
+ aktuelles/deutschlandticket-2134074\nLast checked: 2026-12-25\nConfirm wit
+ h the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3745806151618a9@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Berlin: Berlin ABC single EUR 5.20\, short trip EUR 2.90\; AB uncha
+ nged
+DESCRIPTION:From 1 January 2027 Berlin's short-trip ticket rises to 2.90 eu
+ ros and the ABC single to 5.20 euros\; the AB single is unchanged.\n\nOffi
+ cial source: https://www.vbb.de/news/neue-fahrpreise-im-vbb-zum-1-januar-2
+ 027/\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37115d004107202a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Munich: Munich fares up 4.9% on average\; zone M single unchanged
+DESCRIPTION:Munich-area fares rise 4.9% on average from 1 January 2027\; th
+ e short-trip and zone M singles are unchanged and monthly cards rise about
+  4.8%.\n\nOfficial source: https://www.mvv-muenchen.de/en/mvv-im-ueberblic
+ k/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-0101202
+ 7/\nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5033eb231c0b617@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Hamburg: Tourist tax bands rise about 25%: EUR 3 a guest a night on
+  rooms up to EUR 100 per guest (from EUR 2.40)
+DESCRIPTION:Hamburg: Per guest per night by net price per guest: EUR 0 up t
+ o 15\, 0.80 up to 35\, 1.50 up to 50\, 3.00 up to 100\, 4.50 up to 150\, 6
+ .00 up to 200\, then EUR 1.50 per further started EUR 50. Applies to stays
+  agreed from 1 January 2027.\n\nOfficial source: https://www.luewu.de/wp-c
+ ontent/uploads/2026/03/GVBL_HH_2026-9.pdf\nLast checked: 2026-12-25\nConfi
+ rm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:893343a3a30c3a09@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Germany: Stricter e-scooter rules\; pavement riding fine rises to E
+ UR 25
+DESCRIPTION:New German e-scooter rules take effect in early 2027\; the usua
+ l warning fine for riding on the pavement\, or with more than one person\,
+  becomes 25 euros.\n\nOfficial source: https://www.bundesregierung.de/breg
+ -de/aktuelles/regeln-e-scooter-verschaerft-2388042\nLast checked: 2026-12-
+ 25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0eedec50833c11@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Leipzig: Overnight tax rises from 5% to 6%\, as reported after the 
+ council vote
+DESCRIPTION:Leipzig: 6% of the price paid for the night including VAT\, rou
+ nded down to the cent (5% until 28 February 2027). (Voted by the council i
+ n December 2026 according to the Leipziger Zeitung\; the amended by-law wa
+ s not yet published.)\n\nOfficial source: https://www.l-iz.de/politik/leip
+ zig/2026/12/der-stadtrat-tagte-beherbergungssteuer-steigt-1-marz-6-prozent
+ -video-681966\nLast checked: 2026-12-25\nConfirm with the source before yo
+ u travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de2f745867bdd7ae@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Kassel: 15% Deutsche Bahn discount on long-distance journeys to Kas
+ sel for documenta 16\, 12 June to 19 September 2027.
+DESCRIPTION:In cooperation with Deutsche Bahn\, visitors get a 15% discount
+  on long-distance train journeys to Kassel (ICE\, IC/EC) from 12 June to 1
+ 9 September 2027.\n\nOfficial source: https://documentasixteen.com/visit/f
+ aq\nLast checked: 2026-12-14\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cefe9954cc9bb53@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS is now planned to start in the second quarter
+  of 2027\; no exact date yet
+DESCRIPTION:The European Commission's communication COM(2026) 682 of 1 Dece
+ mber 2026 says the start of ETIAS operations is currently planned for the 
+ second quarter of 2027. No exact date is published.\n\nOfficial source: ht
+ tps://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf\nLas
+ t checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42f6b9011aab4f62@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
+DESCRIPTION:The official ETIAS website says the fee is EUR 20\, is not refu
+ nded\, and is not charged to applicants under 18 or over 70 or to qualifyi
+ ng family members. ETIAS is not yet in operation.\n\nOfficial source: http
+ s://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en\
+ nLast checked: 2026-12-25\nConfirm with the source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cedcdda97d4e738@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
+ es will need ETIAS in 30 European countries
+DESCRIPTION:The official ETIAS website says nationals of 59 visa-exempt cou
+ ntries and territories will need ETIAS for short stays in 30 European coun
+ tries.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery/
+ pages/v1/etias/ltr/about-etias/news-corner/5-things-travel-agents-should-k
+ now-about-ETIAS?lang=en\nLast checked: 2026-12-25\nConfirm with the source
+  before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433b872320d4d8a@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: ETIAS will be valid for three years or until the pa
+ ssport expires
+DESCRIPTION:The official ETIAS website says an ETIAS is valid for three yea
+ rs or until the passport used in the application expires\, whichever comes
+  first.\n\nOfficial source: https://travel-europe.europa.eu/.rest/delivery
+ /pages/v1/etias/ltr/faq?lang=en\nLast checked: 2026-12-25\nConfirm with th
+ e source before you travel.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a524464e0970545b@gentlyyonder.com
+DTSTAMP:20270101T040325Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:European Union: No ETIAS applications are being collected yet
+DESCRIPTION:ETIAS is not in operation and no applications are collected\; t
+ he EU will announce the start date several months before launch. Read on 2
+ 5 December 2026.\n\nOfficial source: https://home-affairs.ec.europa.eu/pol
+ icies/schengen/smart-borders/european-travel-information-authorisation-sys
+ tem_en\nLast checked: 2026-12-25\nConfirm with the source before you trave
+ l.
+URL:https://gentlyyonder.com/travel-changes.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
