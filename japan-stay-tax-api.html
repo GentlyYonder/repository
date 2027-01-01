@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Japan Stay Tax API: The Accommodation Tax of Any Booking, With Its Source</title>
+<meta name="description" content="Town, dates, guests and room price in; Japan's accommodation tax out, line by line, with the official page behind each yen. 67 tax authorities, every 2027 change." />
+<link rel="canonical" href="https://gentlyyonder.com/japan-stay-tax-api.html" />
+<meta name="robots" content="index, follow" />
+<link rel="stylesheet" href="style-v2.css?v=69c05aa4" />
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var gyCfg = { anonymize_ip: true }, gyOwn = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
+  try {
+    if (location.hash === '#gy-internal') localStorage.setItem('gy_internal', '1');
+    if (location.hash === '#gy-public') localStorage.removeItem('gy_internal');
+    if (localStorage.getItem('gy_internal') === '1') gyOwn = true;
+  } catch (e) {}
+  if (!navigator.webdriver && !gyOwn) gtag('config', 'G-JRGK9CN3B1', gyCfg);
+</script>
+</head>
+<body>
+<a class="gy-skip" href="#main">Skip to content</a><nav aria-label="Primary" class="gy-topnav" data-gy-root=""><div class="gy-topnav-inner"><a class="gy-topnav-brand" href="index.html">Gently Yonder</a><div class="gy-topnav-links"><a class="gy-nav-m" href="stay/index.html">Stay</a><a class="gy-nav-m" href="things-to-do/index.html">Tickets &amp; tours</a><a class="gy-nav-m" href="articles/best-travel-esim-2026.html">eSIM</a><a href="flights/index.html">Flights</a><a href="trains/index.html">Trains</a><a href="getting-around/index.html">Car hire</a><a href="articles/best-travel-insurance-2026.html">Insurance</a><a class="gy-nav-m" href="travel-changes.html">2027 rules</a><a href="plan.html">Plan a trip</a><a class="gy-nav-m" href="https://app.gentlyyonder.com/">My trips</a><a href="tours/index.html">Tours</a><a href="cruises/index.html">Cruises</a><a href="all-guides.html">Trip ideas</a><a href="globe.html">Map</a><a href="food/index.html">Food &amp; drink</a><a href="tools/index.html">Tools</a><a href="field-notes.html">Field notes</a><a href="ready-score-pro.html">Pro</a></div><form action="search.html" class="gy-search-box" method="get" role="search"><svg aria-hidden="true" class="gy-search-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="15"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input aria-label="Search guides" autocomplete="off" name="q" placeholder="Search guides…" type="search"/><div class="gy-search-panel" hidden="" role="listbox"></div></form></div></nav>
+<script defer="" src="js/gy-search.js?v=30126acf"></script>
+<header class="hero article-hero">
+<h1>Japan’s stay taxes, worked out for your booking system</h1>
+<p class="subtitle">Town, dates, guests and room price in. The accommodation tax out, line by line, with the official page behind it.</p>
+</header>
+<main id="main">
+<section class="article">
+<p class="article-lede">67 tax authorities in Japan charge for a night’s sleep in 2027, each in its own way, and Tokyo moves from fixed amounts to 3% on 1 April. One address answers for all of them.</p>
+
+<h2>Try it: four places, no key</h2>
+<form class="gy-st" id="st">
+<label><span>Place</span><select name="place"><option value='tokyo'>Tokyo</option><option value='kyoto'>Kyoto</option><option value='osaka'>Osaka</option><option value='kutchan'>Kutchan</option></select></label>
+<label><span>Check-in</span><input type="date" name="checkin" value="2027-03-31" min="2027-01-01" required /></label>
+<label><span>Nights</span><input type="number" name="nights" value="2" min="1" max="30" required /></label>
+<label><span>Adults</span><input type="number" name="adults" value="2" min="1" max="20" required /></label>
+<label><span>Room a night, yen, before consumption tax</span><input type="number" name="room_price" value="30000" min="0" step="1" required /></label>
+</form>
+<div class="gy-st-out" id="st-out" aria-live="polite"><noscript>The demo needs JavaScript. The sample answer below shows what comes back.</noscript></div>
+
+<h2>Why “3%” in a settings field is not enough</h2>
+<p>One room, sold at 32,550 yen for two guests, on the night of 1 November 2027. Four places charge 3%. None of them asks for the plain 976.5 yen:</p>
+<div class="table-scroll"><table class="gy-st-narrow">
+<thead><tr><th>Place</th><th>What the 3% is taken of</th><th>Tax for the night</th></tr></thead>
+<tbody><tr><td>Tokyo</td><td>each guest&#x27;s share, cut to full 100 yen</td><td>972 yen</td></tr><tr><td>Kutchan (Niseko area)</td><td>the room&#x27;s price, cut to full 100 yen</td><td>975 yen</td></tr><tr><td>Kitahiroshima</td><td>each guest&#x27;s share, only the tax itself cut to a full yen</td><td>976 yen</td></tr><tr><td>Yamagata</td><td>the room&#x27;s price, cut to full 1,000 yen</td><td>960 yen</td></tr></tbody>
+</table></div>
+<p>Each rule is the place’s own, from its handbook for hotels. We ran the calculator against 51 worked examples with a nightly price that the authorities print themselves: it returns every one of them.</p>
+
+<h2>What starts or changes in 2027</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>From</th><th>Who charges</th><th>How much</th><th>Source</th></tr></thead>
+<tbody><tr><td>1 February 2027</td><td>Chatan Town</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 February 2027</td><td>Ishigaki City</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 February 2027</td><td>Miyakojima City</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 February 2027</td><td>Motobu Town</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 February 2027</td><td>Nago City</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 February 2027</td><td>Okinawa Prefecture</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 February 2027</td><td>Onna Village</td><td>2% of the room-only price, cut to full 1,000 yen first; 2,000 yen at most</td><td><a href='https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 March 2027</td><td>Shirahama Town</td><td>200 yen, 300 yen from 10,000, 500 yen from 20,000, 1,000 yen from 50,000 (by price a person and night)</td><td><a href='https://www.town.shirahama.wakayama.jp/soshiki/zeimu/kazei/gyomu/syukuhakuzei/3959.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 March 2027</td><td>Wakkanai City</td><td>200 yen a person and night</td><td><a href='https://www.city.wakkanai.hokkaido.jp/kurashi/zeikin/shukuhakuzei/gaiyo.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Fujikawaguchiko Town</td><td>200 yen a person and night</td><td><a href='https://www.town.fujikawaguchiko.lg.jp/upload/file/zeimu/syukuhakuzei/tebiki/tebiki0911.pdf' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Fujiyoshida City</td><td>200 yen a person and night</td><td><a href='https://www.soumu.go.jp/main_content/001080175.pdf' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Ibusuki City</td><td>200 yen a person and night</td><td><a href='https://www.soumu.go.jp/main_content/001093327.pdf' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Kagoshima City</td><td>200 yen a person and night</td><td><a href='https://www.city.kagoshima.lg.jp/kan-senryaku/syukuhakuzei04.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Nagasaki City</td><td>100 yen, 300 yen from 6,000, 500 yen from 20,000 (by price a person and night)</td><td><a href='https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Tokyo Metropolis</td><td>3% of the room-only price, cut to full 100 yen first; nothing under 13,000 yen a person</td><td><a href='https://www.tax.metro.tokyo.lg.jp/documents/d/tax/tebiki_03' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Tomakomai City</td><td>3% of the room-only price, cut to full 100 yen first</td><td><a href='https://www.city.tomakomai.hokkaido.jp/files/00070100/00070170/20260914094138.pdf' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Unzen City</td><td>100 yen, 350 yen from 5,000 (by price a person and night)</td><td><a href='https://www.city.unzen.nagasaki.jp/kiji0038691/index.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 April 2027</td><td>Yamagata City</td><td>3% of the room-only price, cut to full 1,000 yen first</td><td><a href='https://www.city.yamagata-yamagata.lg.jp/kurashi/zeikin/1018323/1018324.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 June 2027</td><td>Oita Prefecture</td><td>100 yen, 200 yen from 5,000, 500 yen from 20,000, 2,000 yen from 100,000 (by price a person and night)</td><td><a href='https://www.pref.oita.jp/site/shukuhakuzei/system.html' rel='noopener' target='_blank'>Official page</a></td></tr><tr><td>1 October 2027</td><td>Kitahiroshima City</td><td>3% of the room-only price</td><td><a href='https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00159945.html' rel='noopener' target='_blank'>Official page</a></td></tr></tbody>
+</table></div>
+
+<h2>What comes back</h2>
+<p>Two nights in Tokyo across the change of 1 April 2027, two adults, 30,000 yen a night:</p>
+<pre class="gy-st-code"><code>GET /v1/quote?place=tokyo&amp;checkin=2027-03-31&amp;nights=2&amp;adults=2&amp;room_price=30000
+
+{
+  &quot;place&quot;: &quot;tokyo&quot;,
+  &quot;currency&quot;: &quot;JPY&quot;,
+  &quot;total&quot;: 1300,
+  &quot;nights&quot;: [
+    {
+      &quot;date&quot;: &quot;2027-03-31&quot;,
+      &quot;price_per_person&quot;: 15000,
+      &quot;amount&quot;: 400
+    },
+    {
+      &quot;date&quot;: &quot;2027-04-01&quot;,
+      &quot;price_per_person&quot;: 15000,
+      &quot;amount&quot;: 900
+    }
+  ],
+  &quot;lines&quot;: [
+    {
+      &quot;tax&quot;: &quot;tokyo&quot;,
+      &quot;authority&quot;: &quot;Tokyo Metropolis&quot;,
+      &quot;rule_from&quot;: &quot;2002-10-01&quot;,
+      &quot;rule_to&quot;: &quot;2027-03-31&quot;,
+      &quot;nights&quot;: 1,
+      &quot;amount&quot;: 400,
+      &quot;source&quot;: {
+        &quot;url&quot;: &quot;https://www.tax.metro.tokyo.lg.jp/kazei/leisure/shuk&quot;,
+        &quot;checked&quot;: &quot;2027-01-01&quot;
+      }
+    },
+    {
+      &quot;tax&quot;: &quot;tokyo-2027-04&quot;,
+      &quot;authority&quot;: &quot;Tokyo Metropolis&quot;,
+      &quot;rule_from&quot;: &quot;2027-04-01&quot;,
+      &quot;rule_to&quot;: null,
+      &quot;nights&quot;: 1,
+      &quot;amount&quot;: 900,
+      &quot;source&quot;: {
+        &quot;url&quot;: &quot;https://www.tax.metro.tokyo.lg.jp/documents/d/tax/tebiki_03&quot;,
+        &quot;checked&quot;: &quot;2027-01-01&quot;
+      }
+    }
+  ],
+  &quot;next_change&quot;: null,
+  &quot;notes&quot;: []
+}</code></pre>
+<p>Prices may differ from night to night, be given for the room or for each guest, and include consumption tax or not. Children are given by age, because some towns exempt them. Licensed private homes (minpaku) can be asked for on their own.</p>
+
+<h2>Places</h2>
+<p>Abashiri, Achi, Akaigawa, Asahikawa, Atami, Chatan, Fujikawaguchiko, Fujiyoshida, Fukuoka, Furano, Gero, Gifu, Hakodate, Hakuba, Hirosaki, Hiroshima, Hiroshima City, Ibusuki, Ishigaki, Kagoshima, Kanazawa, Karuizawa, Kitahiroshima, Kitakyushu, Kitami, Koshimizu, Kumamoto, Kushiro, Kutchan, Kyoto, Matsue, Matsumoto, Miyajima, Miyakojima, Miyazaki, Morioka, Motobu, Nagano City, Nagasaki, Nago, Naha, Nasu, Niseko, Noboribetsu, Nozawa Onsen, Obihiro, Oita, Onna, Osaka, Otaru, Otofuke, Rusutsu, Sapporo, Sendai, Shimukappu Village (Tomamu), Shintoku, Shirahama, Takayama, Toba, Tokoname, Tokyo, Tomakomai, Toyako, Unzen, Wakkanai, Yamagata, Yugawara; and the rest of Hokkaido, Miyagi, Nagano, Fukuoka and Okinawa at the prefecture’s own rate. Where no tax is charged, such as Hakone or Nara in 2027, the answer is zero with the reason.</p>
+
+<h2>Price and terms, in plain words</h2>
+<ul>
+<li><b>US$299 a month</b>, by invoice: every place, every change, a mail before a rate changes, and towns added when they start to charge.</li>
+<li>Cancel at the end of any month.</li>
+<li>Each amount carries its official page and the day we last read it. Where a page leaves something open, the answer says so.</li>
+<li>It covers accommodation taxes. Bathing tax, school-trip and other exemptions that need a certificate are not worked out.</li>
+<li>It is a calculation from published rules, not tax advice. If we get a figure wrong, we correct it and say so; our liability ends at the fees you paid us.</li>
+</ul>
+<p><a class="gy-cta-link" href="mailto:gentlyyonder@gmail.com?subject=Japan%20stay%20tax%20API"><b>Ask for a key or a question answered</b></a></p>
+<p>The rates themselves stay free to read in our <a href="tools/tourist-taxes.html">tourist tax tables</a> and <a href="open-data.html">open data</a>. What you pay for is the calculation and its upkeep.</p>
+<p class="gy-method-note">Rules read on the authorities’ own pages on 1 January 2027; for a few towns only the prefecture’s or the ministry’s page could be read, and the answer says which.</p>
+</section>
+</main>
+<footer class="gy-footer">
+<div class="gy-footer-inner">
+<div class="gy-footer-brand"><a class="gy-footer-logo" href="index.html">Gently Yonder</a><p>An independent travel-preparation publication. We check what we publish against primary sources, and date every guide when it changes.</p></div>
+<nav aria-label="Footer" class="gy-footer-cols"><div class="gy-footer-col"><h2>This season</h2><a href="articles/where-to-stay-in-dublin-st-patricks-day.html">Dublin hotels, St Patrick’s Day</a><a href="articles/where-to-stay-in-chicago-st-patricks-day.html">Chicago hotels, St Patrick’s Day</a><a href="articles/where-to-stay-in-hong-kong-chinese-new-year.html">Hong Kong hotels, Chinese New Year</a><a href="articles/where-to-stay-in-ginzan-onsen-snow.html">Ginzan Onsen hotels</a><a href="articles/where-to-stay-in-zao-onsen-snow-monsters.html">Zao Onsen hotels</a><a href="articles/where-to-stay-for-wm-phoenix-open.html">Phoenix Open hotels</a><a href="articles/where-to-stay-for-indian-wells-tennis.html">Indian Wells tennis hotels</a><a href="articles/where-to-stay-for-nfl-draft-washington-dc.html">NFL Draft 2027 hotels</a><a href="articles/where-to-book-hobbiton-tour.html">Hobbiton tours compared</a><a href="articles/where-to-book-tromso-northern-lights-tour.html">Tromsø northern lights tours</a></div><div class="gy-footer-col"><h2>New rules for 2027</h2><a href="articles/travel-changes-january-2027.html">January 2027 changes</a><a href="articles/europe-travel-rule-changes-2027.html">Europe’s new rules</a><a href="articles/asia-travel-rule-changes-2027.html">Asia’s new rules</a><a href="articles/new-travel-rules-2027-us-travellers.html">For Americans</a><a href="articles/new-travel-rules-2027-canadian-travellers.html">For Canadians</a><a href="articles/new-travel-rules-2027-uk-travellers.html">For UK travellers</a><a href="articles/new-travel-rules-2027-australian-travellers.html">For Australians</a><a href="articles/new-tourist-taxes-2027.html">Tourist taxes</a><a href="articles/attraction-ticket-price-changes-2027.html">Ticket prices</a><a href="articles/etias-start-date-2027.html">ETIAS start date</a></div><div class="gy-footer-col"><h2>Guides</h2><a href="all-guides.html">All guides</a><a href="flights/index.html">Flights</a><a href="trains/index.html">Trains</a><a href="getting-around/index.html">Car hire and transfers</a><a href="cruises/index.html">Cruises</a><a href="stay/index.html">Where to stay</a><a href="food/index.html">Food &amp; drink</a><a href="articles/klook-vs-viator-vs-getyourguide.html">Booking tours</a><a href="articles/best-travel-esim-2026.html">Travel eSIMs</a><a href="articles/best-travel-insurance-2026.html">Travel insurance</a><a href="index.html#map">Destinations</a></div><div class="gy-footer-col"><h2>Tools</h2><a href="tools/index.html">All tools</a><a href="index.html#ready">Ready Score</a><a href="checklist-generator.html">Checklist generator</a><a href="tools/stay-finder.html">Stay finder</a><a href="tools/ticket-prices.html">Ticket price index</a><a href="tools/esim-prices.html">eSIM price index</a><a href="travel-changes.html">Rule changes 2027</a><a href="tools/esim-finder.html">eSIM finder</a><a href="gear.html">Gear directory</a></div><div class="gy-footer-col"><h2>About</h2><a href="promise.html">Our promise</a><a href="corrections.html">Corrections</a><a href="about.html">About Gently Yonder</a><a href="contact.html">Contact</a><a href="editors.html">Editors</a><a href="editorial.html">Editorial guidelines</a><a href="methodology.html">How we verify</a><a href="press.html">For journalists</a><a href="open-data.html">Open data</a><a href="field-notes.html">Field notes</a><a href="hosts.html">For hosts</a><a href="partners.html">Partners (earn 25%)</a><a href="advertise.html">Advertise</a><a href="event-organisers.html">Event organisers</a><a href="for-business.html">For business</a><a href="privacy.html">Privacy</a></div></nav>
+</div>
+<div class="gy-footer-legal"><p>Disclosure: some links on this site are affiliate links. If you book or buy through them we may earn a commission, at no extra cost to you; it never decides what we recommend. As an Amazon Associate, Gently Yonder earns from qualifying purchases.</p><p>© 2026 Gently Yonder · <a href="https://x.com/GentlyYonder">@GentlyYonder on X</a> · <a href="https://www.tiktok.com/@gentlyyonder">@gentlyyonder on TikTok</a> · <a href="https://www.instagram.com/gentlyyonder/">@gentlyyonder on Instagram</a></p></div>
+</footer>
+<script defer src="js/stay-tax-demo.js"></script>
+</body>
+</html>

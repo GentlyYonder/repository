@@ -10,7 +10,7 @@
 <meta property="og:title" content="Gently Yonder Japan Rules API" />
 <meta property="og:description" content="The Gently Yonder Japan Rules API gives booking sites, OTAs and hotels the rules a guest in Japan meets, as structured data: 467 rules from the Gently Yonder Travel Rules Ledger, 223 of them taxes and 132 short-term rental rules, each tied to the official page it rests on, 439 with a verbatim quote," />
 <meta property="og:url" content="https://gentlyyonder.com/japan-rules-api.html" />
-<link rel="stylesheet" href="style-v2.css?v=5295fb77" />
+<link rel="stylesheet" href="style-v2.css?v=69c05aa4" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "Gently Yonder Japan Rules API", "url": "https://gentlyyonder.com/japan-rules-api.html", "description": "The Gently Yonder Japan Rules API gives booking sites, OTAs and hotels the rules a guest in Japan meets, as structured data: 467 rules from the Gently Yonder Travel Rules Ledger, 223 of them taxes and 132 short-term rental rules, each tied to the official page it rests on, 439 with a verbatim quote, and each with the date it was checked.", "documentation": "https://gentlyyonder.com/schema/travel-rules/v1/", "provider": {"@type": "Organization", "name": "Gently Yonder", "url": "https://gentlyyonder.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JRGK9CN3B1"></script>
 <script>
@@ -72,6 +72,8 @@ logged in <a href="api/v1/jp/changes.json"><code>/api/v1/jp/changes.json</code><
 of polling every place. A recheck that finds nothing new is not logged as a change. The log started on 7 December 2026.</p>
 <p>How long a change takes to reach the ledger, from the date its official source gives, is kept in a public log:
 <a href="rule-change-speed.html">how fast we record rule changes</a>.</p>
+<h2>Have the tax worked out</h2>
+<p>The rules are free to read. If your system needs the amount, the <a href="japan-stay-tax-api.html">Japan stay tax API</a> calculates the accommodation tax of any stay: town, dates, guests and price in, yen out, each line with its official page.</p>
 <h2>Read it as JSON</h2>
 <ul>
 <li><a href="data/travel-rules-v1-jp.json"><code>/data/travel-rules-v1-jp.json</code></a>: every Japan rule in the

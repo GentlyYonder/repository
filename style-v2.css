@@ -6154,3 +6154,12 @@ body:has(:is(.article-hero, .gy-arch-head)) .article .gy-verdict .gy-verdict-hea
   .article .gy-verdict .gy-hold .gy-hold-dates[hidden] { display: grid; }
   .gy-now-count:empty::after { content: ", 000 days away"; visibility: hidden; }
 }
+.article .gy-st { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; align-items: end; margin: 8px 0 14px; }
+.article .gy-st label { display: flex; flex-direction: column; gap: 4px; font: 600 .86rem/1.35 var(--sans); color: var(--ts-ink); }
+.article .gy-st :is(input, select) { width: 100%; min-width: 0; height: 46px; box-sizing: border-box; padding: 6px 10px; border: 1px solid #CBD5E1; border-radius: 10px; background: #fff; font: 400 1rem var(--sans); color: var(--ts-ink); }
+.article .gy-st-out { padding: 16px 18px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); background: var(--ts-soft, #F7F8FA); font: 400 1rem/1.55 var(--sans); }
+.article .gy-st-out p { margin: 0; }
+.article .gy-st-out .gy-st-total { font: 700 1.9rem/1.2 var(--sans); letter-spacing: -.02em; color: var(--ts-ink); }
+.article .gy-st-narrow td:first-child { overflow-wrap: normal; hyphens: manual; font-size: .95em; }
+.article .gy-st-out ul { margin: 10px 0 0; padding-left: 1.1em; }
+.article .gy-st-code { overflow: auto; max-height: 420px; padding: 14px 16px; border: 1px solid var(--ts-line); border-radius: var(--ts-r); background: #fff; font-size: .84rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
