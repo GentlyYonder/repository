@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1eaa11abc9fff35e@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:Vietnam: Visa fees: US$25 single entry\, US$50 multiple entry under
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23d2c8bc78a75f0a@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Vietnam: New rules for the departure VAT refund for foreigners (Cir
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cfdfb96044b2d401@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Vietnam: No routine health declaration for international travellers
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d1264069b415a99f@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Hanoi: Low-emission zone pilot limits petrol motorbikes around the 
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:278e995eafb750f1@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Khanh Hoa: Chinese tour groups visa-free to Khanh Hoa until end-202
@@ -86,45 +86,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad88e663e3dc88b9@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Vietnam: The reduced 8% VAT rate on most goods and services runs un
  til 31 December 2026 (normal rate 10%)
-DESCRIPTION:Vietnam's VAT is normally 10%\; under Resolution 204/2025/QH15 
- it is reduced to 8% for goods and services otherwise taxed at 10%\, from 1
-  July 2025 to 31 December 2026\, excluding telecommunications\, finance\, 
- banking\, securities\, insurance\, real estate\, metal products\, mining p
- roducts other than coal and excise goods\; accommodation is not named amon
- g the exclusions in these reports\, but the decree's appendices were not r
- eadable.\n\nOfficial source: https://en.vietnamplus.vn/2-vat-reduction-ext
- ends-to-end-of-2026-post321798.vnp\nLast checked: 2026-10-17\nConfirm with
-  the source before you travel.
+DESCRIPTION:Vietnam's VAT is 10% from 1 January 2027\; the temporary 8% rat
+ e under Resolution 204/2025/QH15 ran from 1 July 2025 to 31 December 2026 
+ and was not extended.\n\nOfficial source: https://english.news.cn/20261225
+ /20cbdc50a9f2463da0e571e52ce4200a/c.html\nLast checked: 2027-01-01\nConfir
+ m with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38b68e3806c0d7ef@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Vietnam: Vietnam's 2% VAT cut (8% instead of 10% on many goods and 
  services) is set to end on 31 December 2026\, and rates revert on 1 Januar
  y 2027 if no extension is provided.
-DESCRIPTION:Under Resolution 204/2025/QH15 the National Assembly reduces th
- e VAT rate by 2% (to 8%) for listed goods and services\, applying only thr
- ough 31 December 2026\; from 1 January 2027\, if no extension is provided\
- , they revert to the rates in the VAT law. Whether hotel rooms are covered
-  is not stated in the reports read.\n\nOfficial source: https://english.lu
- atvietnam.vn/legal-news/2-tax-reduction-policies-expire-on-january-1-2027-
- 4729-116649-article.html\nLast checked: 2026-12-10\nConfirm with the sourc
- e before you travel.
+DESCRIPTION:The 2% VAT cut under Resolution 204/2025/QH15 ended on 31 Decem
+ ber 2026\; the standard 10% rate applies from 1 January 2027.\n\nOfficial 
+ source: https://english.news.cn/20261225/20cbdc50a9f2463da0e571e52ce4200a/
+ c.html\nLast checked: 2027-01-01\nConfirm with the source before you trave
+ l.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7627724bf2f392f@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Phu Quoc: Famiana Resort & Spa moves its check-in time from 14:00 t
@@ -139,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87a55aa2d6350740@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Vietnam: Beer and spirits excise rises from 65% to 70%
@@ -153,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c95b5f863543ad12@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Hanoi: Old-centre zone widens\; petrol app motorbike taxis banned i
@@ -169,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c8742605b8d27c31@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Vietnam: Two new public holidays: 27 July and 24 November (13 a yea
@@ -184,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3309f48ec746c02a@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Hanoi: Low-emission zone to cover all of Ring Road 1 from 2028
@@ -197,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:097e979f09b5f642@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280315
 SUMMARY:Vietnam: Current 45-day visa-free period for 12 countries ends
@@ -212,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baafca6e4c31ca16@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20280814
 DTEND;VALUE=DATE:20280815
 SUMMARY:Vietnam: 45-day tourist visa waiver for 12 European countries ends

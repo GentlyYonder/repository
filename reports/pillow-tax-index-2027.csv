@@ -193,17 +193,17 @@ rank,city,country,usd_2027,local_2027,currency,local_2026,usd_2026,formula,taxes
 190,Vilnius,Lithuania,12.7,12,EUR,12,12.7,2*2*3,city tax,VAT,https://www.govilnius.lt/visit-vilnius/plan-your-trip/city-tax,2026-12-15
 193,Aspen,United States,12.0,12.0,USD,12.0,12.0,2/100*600*1,two 1% lodging taxes,"10.35% combined sales tax (city, county, state, districts)",https://aspen.gov/1427/Lodging-and-Short-Term-Rental-Taxes,2026-12-12
 193,Jamaica,Jamaica,12.0,12,USD,12,12.0,4*3,Guest Accommodation Room Tax,General Consumption Tax,https://www.jamaicatax.gov.jm/guest-accommodation-room-tax1,2026-12-12
-195,Riga,Latvia,11.3,10.68,EUR,5.34,5.65,1.78*2*3,"tourist levy, VAT on it included",VAT on the room,https://likumi.lv/ta/id/369811,2026-12-02
-196,Asahikawa,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Asahikawa and Hokkaido accommodation taxes,consumption tax 10%,https://www.city.asahikawa.hokkaido.jp/kurashi/112/113/1145/d081760.html,2026-12-12
-196,Furano,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Furano and Hokkaido accommodation taxes,consumption tax 10%; bathing tax at hot-spring properties,https://www.soumu.go.jp/main_content/001021348.pdf,2026-12-12
-196,Ishigaki,Japan,11.07,1800.0,JPY,0.0,0.0,2/100*15000*2*3,Ishigaki city + Okinawa accommodation tax 2%,consumption tax 10%,https://www.city.ishigaki.okinawa.jp/soshiki/kanko_bunka/ishigakicityaccommodationtax/11996.html,2026-12-12
-196,Miyakojima,Japan,11.07,1800.0,JPY,0.0,0.0,2/100*15000*2*3,Miyakojima city + Okinawa accommodation tax 2%,consumption tax 10%,https://www.city.miyakojima.lg.jp/soshiki/shityo/soumubu/zeimu/oshirase/2026-0310-2107-48.html,2026-12-12
-196,Nagasaki,Japan,11.07,1800,JPY,1200,7.38,300*2*3,accommodation tax,consumption tax 10%,https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html,2026-12-12
-196,Okinawa,Japan,11.07,1800.0,JPY,0.0,0.0,2/100*15000*2*3,Okinawa prefecture accommodation tax 2%,consumption tax 10%,https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html,2026-10-20
-196,Otaru,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Otaru JPY 200 and Hokkaido JPY 100,consumption tax 10%; bathing tax at hot-spring hotels,https://www.city.otaru.lg.jp/docs/2025032800044/,2026-12-12
-196,Sapporo,Japan,11.07,1800,JPY,1800,11.07,300*2*3,Sapporo and Hokkaido accommodation taxes,consumption tax 10%,https://www.city.sapporo.jp/citytax/shukuhakuzei/index.html,2026-10-28
-196,Sendai,Japan,11.07,1800,JPY,1800,11.07,300*2*3,Sendai and Miyagi accommodation tax,consumption tax 10%; bathing tax at hot-spring baths,https://www.city.sendai.jp/shoze/syukuhakuzei/syukuhakuzei_.html,2026-12-12
-196,Wakkanai,Japan,11.07,1800,JPY,600,3.69,(200+100)*2*3,Wakkanai JPY 200 and Hokkaido JPY 100,consumption tax 10%,https://www.city.wakkanai.hokkaido.jp/kurashi/zeikin/shukuhakuzei/gaiyo.html,2026-12-12
+195,Ishigaki,Japan,11.81,1920.0,JPY,0.0,0.0,2/100*16000*2*3,Ishigaki city + Okinawa accommodation tax 2%,consumption tax 10%,https://www.city.ishigaki.okinawa.jp/soshiki/kanko_bunka/ishigakicityaccommodationtax/11996.html,2026-12-12
+195,Miyakojima,Japan,11.81,1920.0,JPY,0.0,0.0,2/100*16000*2*3,Miyakojima city + Okinawa accommodation tax 2%,consumption tax 10%,https://www.city.miyakojima.lg.jp/soshiki/shityo/soumubu/zeimu/oshirase/2026-0310-2107-48.html,2026-12-12
+195,Okinawa,Japan,11.81,1920.0,JPY,0.0,0.0,2/100*16000*2*3,Okinawa prefecture accommodation tax 2%,consumption tax 10%,https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html,2026-10-20
+198,Riga,Latvia,11.3,10.68,EUR,5.34,5.65,1.78*2*3,"tourist levy, VAT on it included",VAT on the room,https://likumi.lv/ta/id/369811,2026-12-02
+199,Asahikawa,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Asahikawa and Hokkaido accommodation taxes,consumption tax 10%,https://www.city.asahikawa.hokkaido.jp/kurashi/112/113/1145/d081760.html,2026-12-12
+199,Furano,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Furano and Hokkaido accommodation taxes,consumption tax 10%; bathing tax at hot-spring properties,https://www.soumu.go.jp/main_content/001021348.pdf,2026-12-12
+199,Nagasaki,Japan,11.07,1800,JPY,1200,7.38,300*2*3,accommodation tax,consumption tax 10%,https://www.city.nagasaki.lg.jp/shimin/130000/131000/p038550.html,2026-12-12
+199,Otaru,Japan,11.07,1800,JPY,1800,11.07,(200+100)*2*3,Otaru JPY 200 and Hokkaido JPY 100,consumption tax 10%; bathing tax at hot-spring hotels,https://www.city.otaru.lg.jp/docs/2025032800044/,2026-12-12
+199,Sapporo,Japan,11.07,1800,JPY,1800,11.07,300*2*3,Sapporo and Hokkaido accommodation taxes,consumption tax 10%,https://www.city.sapporo.jp/citytax/shukuhakuzei/index.html,2026-10-28
+199,Sendai,Japan,11.07,1800,JPY,1800,11.07,300*2*3,Sendai and Miyagi accommodation tax,consumption tax 10%; bathing tax at hot-spring baths,https://www.city.sendai.jp/shoze/syukuhakuzei/syukuhakuzei_.html,2026-12-12
+199,Wakkanai,Japan,11.07,1800,JPY,600,3.69,(200+100)*2*3,Wakkanai JPY 200 and Hokkaido JPY 100,consumption tax 10%,https://www.city.wakkanai.hokkaido.jp/kurashi/zeikin/shukuhakuzei/gaiyo.html,2026-12-12
 206,Rovinj,Croatia,10.8,10.2,EUR,9.6,10.16,1.70*2*3,tourist tax,VAT 13%,https://istra.hr/downloadf/tp_2026_odluka-o-turistickoj-pristojbi.pdf,2026-12-27
 207,Cardiff,United Kingdom,9.91,7.8,GBP,0.0,0.0,1.30*2*3,"visitor levy GBP 1.30 per person per night, from 1 April 2027",VAT 20% (also on the levy),https://www.gov.wales/visitor-levy-wales,2026-12-09
 208,Penang,Malaysia,9.33,39,MYR,,,(10+3)*3,federal tourism tax RM10 per room-night (foreign guests) + state hotel fee RM3 (4-star and above),"service tax 8%, service charge",https://www.buletinmutiara.com/penang-implements-hotel-fee-online-system-to-streamline-payment-process/,2026-12-29

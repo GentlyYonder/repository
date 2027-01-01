@@ -9,25 +9,24 @@ X-WR-CALDESC:Entry rules\, tourist taxes\, customs and other rules for Braz
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a96105d5ca098add@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+UID:821c36571f1f18ba@gentlyyonder.com
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
-SUMMARY:Brazil: Tax refunds for tourists are allowed by law\, but the rules
-  that start them are still missing
-DESCRIPTION:Brazil's tax reform law lets the government refund the new IBS 
- and CBS taxes on goods that non-residents staying under 90 days carry out 
- by air or sea. It is not automatic: a joint act of the Finance Ministry an
- d the IBS committee is needed\, and no refund start date is set here.\n\nO
- fficial source: https://www2.camara.leg.br/legin/fed/leicom/2025/leicomple
- mentar-214-16-janeiro-2025-796905-publicacaooriginal-174141-pl.html\nLast 
- checked: 2026-12-26\nConfirm with the source before you travel.
+SUMMARY:Brazil: Brazil tourist tax refund is in law but the act that would 
+ start it is not issued
+DESCRIPTION:Brazil's law lets a joint act of the Finance Ministry and the I
+ BS committee refund IBS and CBS on goods taken out by non-residents stayin
+ g under 90 days\; no such act or start date was found.\n\nOfficial source:
+  https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-j
+ aneiro-2025-796905-publicacaooriginal-174141-pl.html\nLast checked: 2027-0
+ 1-01\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d2842ea266fb30c0@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Brazil: Chinese visitors keep visa-free entry for up to 30 days\, n
@@ -43,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7f04bc99b923680f@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Brazil: Drone pilots covered by rule RBAC 100 must pass a theory ex
@@ -58,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8fff3d6e9bf94f69@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Brazil: A new federal sales tax\, the CBS at 10.4%\, replaces PIS a
@@ -73,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:748cc9dd01bc18f5@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Rio de Janeiro: New tourist tax: R$20 per person per night for visi

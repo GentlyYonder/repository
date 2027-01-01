@@ -2,7 +2,7 @@
  "name": "Travel rules 2028",
  "url": "https://gentlyyonder.com/reports/travel-rules-2028.html",
  "license": "CC BY 4.0",
- "cite": "Gently Yonder (2027). Travel rules 2028: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2028.html (data checked to 2026-12-31).",
+ "cite": "Gently Yonder (2027). Travel rules 2028: the tax, fee and entry changes on our tracker. https://gentlyyonder.com/reports/travel-rules-2028.html (data checked to 2027-01-01).",
  "count": 21,
  "changes": [
   {
@@ -237,10 +237,10 @@
    "kind": "Tourist or accommodation tax",
    "status": "proposed",
    "change": "A draft ¥200 a night tax (city plus Chiba Prefecture), aimed for September 2028",
-   "claim": "Urayasu levies no accommodation tax today; its June 2026 draft (comments closed 24 July 2026) would charge 50 yen city plus 150 yen Chiba Prefecture, 200 yen per person per night, no minimum rate, school trips exempt, council bill planned for December 2026 and introduction aimed for September 2028; Chiba Prefecture's scheme and a Chiba City add-on are still proposals (seven municipalities studying their own, per the prefecture's June 2026 notice).",
-   "source": "https://www.city.urayasu.lg.jp/shisei/kocho/public/boshu/1048578.html",
+   "claim": "Urayasu levies no accommodation tax today; its council passed an ordinance on 17 December 2026 (reported) for 50 yen city plus 150 yen Chiba Prefecture, 200 yen per person per night, aimed for September 2028; the start day is to be set by city rule.",
+   "source": "https://jimoharu.net/urayasu-lodging-tax-bill-50yen-2026/",
    "source_kind": "official",
-   "checked": "2026-10-30",
+   "checked": "2027-01-01",
    "fact": "jp.urayasu.accommodation-tax-draft"
   },
   {

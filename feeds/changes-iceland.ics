@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:813ad878cb1beeef@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Iceland: All vehicles\, rentals included\, now pay a per-kilometre 
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a3cc886dbba3db@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Iceland: Own-vehicle visitors pay a driving fee from ISK 13\,900 on
@@ -38,56 +38,54 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d9721ac9ac1c7275@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+UID:f9a8fad69969f638@gentlyyonder.com
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Iceland: Lagoon and spa admission VAT proposed to rise from 11% to 
- 24%
-DESCRIPTION:The 2027 budget bill moves admission to geothermal lagoons and 
- saunas from the reduced 11% VAT rate to the standard 24%. This is the gove
- rnment's proposal\; final adoption was not confirmed from an official page
- .\n\nOfficial source: https://www.stjornarradid.is/verkefni/opinber-fjarma
- l/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-riki
- ssjods/\nLast checked: 2026-12-25\nConfirm with the source before you trav
- el.
+SUMMARY:Iceland: VAT on lagoon and spa admission is 24% (was 11%) from 1 Ja
+ nuary 2027
+DESCRIPTION:At the turn of 2027 admission to bathing lagoons and similar se
+ rvices moved from the reduced VAT rate to the standard rate (11% to 24%).\
+ n\nOfficial source: https://www.stjornarradid.is/efst-a-baugi/frettir/stok
+ -frett/2026-12-28-skattabreytingar-a-arinu-2027/\nLast checked: 2027-01-01
+ \nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bb360978982775e5@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+UID:5389ab0bdc5a0dc2@gentlyyonder.com
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Iceland: Accommodation tax\, cruise fee and alcohol duty set to ris
- e 5.2%
-DESCRIPTION:The 2027 budget bill raises fixed-amount duties\, including the
-  accommodation tax (now ISK 800 per hotel unit a night)\, the cruise infra
- structure fee and alcohol duty\, by 5.2%.\n\nOfficial source: https://www.
- stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/
- greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/\nLast checked: 2026-12-25\
- nConfirm with the source before you travel.
+SUMMARY:Iceland: Accommodation tax up 2.5% to ISK 820\; cruise fee up 5.2% 
+ to ISK 1\,680
+DESCRIPTION:From the turn of 2027 the accommodation tax for hotels and gues
+ thouses rose 2.5%\, from ISK 800 to ISK 820 a unit a night\; the cruise in
+ frastructure fee rose 5.2% to ISK 1\,680\; alcohol duty rose 2.5%.\n\nOffi
+ cial source: https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/
+ 2026-12-28-skattabreytingar-a-arinu-2027/\nLast checked: 2027-01-01\nConfi
+ rm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3c3d537bd1b82171@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+UID:a23614a4941642f8@gentlyyonder.com
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Iceland: Kilometre road fee proposed to rise by more than inflation
-DESCRIPTION:The 2027 budget bill raises the kilometre fee beyond price inde
- xation\, to bring in ISK 4 billion more. This is the government's proposal
- \; final adoption was not confirmed from an official page.\n\nOfficial sou
- rce: https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog
- -fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/\nLast che
- cked: 2026-12-25\nConfirm with the source before you travel.
+SUMMARY:Iceland: Kilometre fee up 15.9%: cars up to 3\,500 kg pay ISK 8.05 
+ a km (was 6.95)
+DESCRIPTION:From the turn of 2027 the kilometre road fee rose 15.9%\; for p
+ assenger cars up to 3\,500 kg it went from ISK 6.95 to ISK 8.05 a kilometr
+ e.\n\nOfficial source: https://www.stjornarradid.is/efst-a-baugi/frettir/s
+ tok-frett/2026-12-28-skattabreytingar-a-arinu-2027/\nLast checked: 2027-01
+ -01\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c43ccb8bfe298a89@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Reykjavik: Reykjavik single bus fare up from ISK 690 to ISK 700
@@ -101,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0cefe9954cc9bb53@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS is now planned to start in the second quarter
@@ -116,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42f6b9011aab4f62@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS fee EUR 20\; free under 18 and over 70
@@ -130,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cedcdda97d4e738@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: Nationals of 59 visa-exempt countries and territori
@@ -146,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4433b872320d4d8a@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: ETIAS will be valid for three years or until the pa
@@ -161,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a524464e0970545b@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:European Union: No ETIAS applications are being collected yet

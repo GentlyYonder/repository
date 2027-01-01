@@ -10,22 +10,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b2ba8660fc29f40b@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Malaysia: East Coast Rail Link\, Kota Bharu to Gombak\, due to open
   December 2026
-DESCRIPTION:Malaysia's East Coast Rail Link from Kota Bharu to the Gombak t
- erminal near Kuala Lumpur was expected to start operating in December 2026
- \, per the Budget 2027 speech of 9 October 2026.\n\nOfficial source: https
- ://mof.gov.my/portal/images/2026/10/09/Budget-2027-Speech.pdf\nLast checke
- d: 2026-12-25\nConfirm with the source before you travel.
+DESCRIPTION:Malaysia's East Coast Rail Link began commercial service betwee
+ n Kota Bharu and the Gombak terminal near Kuala Lumpur on 12 December 2026
+ .\n\nOfficial source: https://www.bernama.com/en/general/news.php?id=26471
+ 89\nLast checked: 2027-01-01\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19f871227f3fa461@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Mount Kinabalu: Sabah Parks opened bookings on 15 Dec 2026 for clim
@@ -39,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1ac78c21e4940a@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Malaysia: Indian visitors need a visa again
@@ -51,24 +50,8 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a811868d845d95ba@gentlyyonder.com
-DTSTAMP:20270101T051819Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Malaysia: Airport passenger charge under review for change from 202
- 7
-DESCRIPTION:The Civil Aviation Authority of Malaysia's second consultation 
- paper says a planned adjustment to the airport passenger service charge wo
- uld take effect from 2027. No final rate is set.\n\nOfficial source: https
- ://www.caam.gov.my/wp-content/uploads/2026/09/Second-Consultation-Paper-fo
- r-the-Regulation-of-Aviation-Services-Charges-in-Malaysia.pdf\nLast checke
- d: 2026-12-25\nConfirm with the source before you travel.
-URL:https://gentlyyonder.com/travel-changes.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:8aee0f38331897b7@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Malaysia: Johor Bahru-Singapore rail link targeted to open in Febru
@@ -84,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2aeb40f6e5f91028@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Malaysia: East Coast Rail Link to extend from Gombak to Port Klang 

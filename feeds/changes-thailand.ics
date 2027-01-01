@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:8dcfec92ac15040e@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Thailand: Departing passenger charge rises from 730 to 1\,120 baht 
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b4a74a8c342ba5c@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Thailand: Visa-free tourist stay cut from 60 to 30 days
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:680f6a6c15f8c656@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Thailand: Visa-free land-border entry limited to twice per calendar
@@ -57,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a70755780caa5917@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Thailand: Visa on arrival now only for Azerbaijan\, Belarus and Ser
@@ -72,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5f671b84fefdf1fb@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Thailand: Screeners may open checked bags without the passenger pre
@@ -87,40 +87,38 @@ URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a5e95fee64afc072@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+UID:bbcff6b7e27d870e@gentlyyonder.com
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Thailand: Cabinet approves a 450-baht fee for foreign tourists\; st
- art date not yet set
-DESCRIPTION:On 15 December 2026 the Cabinet approved a draft announcement f
- or a 450-baht fee per foreign tourist\, covering re-entries within 30 days
- . It takes effect 180 days after Royal Gazette publication\, air arrivals 
- first\; it is not yet collected.\n\nOfficial source: https://prd.go.th/mai
- n/article/b67dcde1-107c-47f3-a6c2-c003eb4120e6\nLast checked: 2026-12-25\n
- Confirm with the source before you travel.
+SUMMARY:Thailand: 450-baht fee approved by Cabinet\; not in the Royal Gazet
+ te as far as found\, not collected
+DESCRIPTION:The Cabinet approved a 450-baht fee on 15 December 2026. It app
+ lies 180 days after publication in the Royal Gazette\, air arrivals first\
+ ; no publication was found and it is not collected.\n\nOfficial source: ht
+ tps://www.nationthailand.com/news/tourism/40074674\nLast checked: 2027-01-
+ 01\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a3003c67ec5c717f@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+UID:618cee53dbcc7ae3@gentlyyonder.com
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Bangkok: A single 17-45 baht fare across connected rail lines\, sti
- ll awaiting Cabinet approval
-DESCRIPTION:The Thai government plans a single fare of 17-45 baht across co
- nnected Bangkok rail lines from 1 January 2027 (Thairath\, 23 June 2026)\;
-  Khaosod reported on 21 October 2026 that the scheme was heading to Cabine
- t and remained subject to approval.\n\nOfficial source: https://en.thairat
- h.co.th/news/politic/2941345\nLast checked: 2026-12-02\nConfirm with the s
- ource before you travel.
+SUMMARY:Bangkok: 17-45 baht common rail fare runs in 2027\, for registered 
+ Thai nationals only
+DESCRIPTION:From 1 January to 31 December 2027 a common fare of 17 baht to 
+ at most 45 baht a trip applies on eight Bangkok rail lines. It needs regis
+ tration in the Paotang app and is open to Thai nationals only.\n\nOfficial
+  source: https://www.thansettakij.com/general-news/676965\nLast checked: 2
+ 027-01-01\nConfirm with the source before you travel.
 URL:https://gentlyyonder.com/travel-changes.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:002338a4cceb1aeb@gentlyyonder.com
-DTSTAMP:20270101T051819Z
+DTSTAMP:20270101T090800Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Thailand: The reduced 7% VAT rate\, extended for a year\, runs unti
