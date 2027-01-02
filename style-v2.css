@@ -6192,6 +6192,7 @@ body:has(:is(.article-hero, .gy-arch-head)) .article .gy-verdict .gy-verdict-hea
 .gy-weekly .gy-weekly-s { margin: 12px 0 0; font-weight: 600; font-size: 1rem; }
 .gy-weekly .gy-weekly-n { margin: 12px 0 0; font-size: .85rem; line-height: 1.5; color: var(--ts-mute); }
 .gy-weekly .gy-weekly-n a { color: var(--ts-mute); text-decoration: underline; }
+.article .gy-weekly-sample { margin: 8px 0 26px; padding: 18px 22px; border: 1px solid var(--ts-line); border-left: 1px solid var(--ts-line); border-radius: var(--ts-r); background: var(--ts-soft, #F7F8FA); font-style: normal; }
 @media (max-width: 760px) { .gy-weekly { margin: 32px 16px 24px; padding: 18px 16px; } .article .gy-weekly { margin-inline: 0; } .gy-weekly button { flex: 1 1 100%; } }
 .gy-dock--card .gy-dock-card--w { padding-top: 6px; }
 .gy-dock-card--w .gy-dock-h { padding-right: 30px; line-height: 1.3; }
