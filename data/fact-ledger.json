@@ -162469,7 +162469,7 @@
    "id": "it.lake-como.nlc-car-ferry",
    "place": "Italy",
    "topic": "fare",
-   "claim": "Car ferries on Lake Como run on ordinary services between Cadenabbia, Bellagio, Menaggio and Varenna; from 1 April 2026 a single trip for a car up to 3.50 m long costs €4.60 for the vehicle only or €10.10 with the driver.",
+   "claim": "Car ferries on Lake Como run on ordinary services between Cadenabbia, Bellagio, Menaggio and Varenna; from 1 April 2026 a single trip with the driver costs €10.10 for a car up to 3.50 m long, €12.70 up to 4.50 m and €16.80 above that. The vehicle-only price (from €4.60) applies only if the driver already holds a valid ticket.",
    "value": null,
    "sources": [
     {
