@@ -171,6 +171,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Mainz Carnival 2027, Mainz, Germany](https://gentlyyonder.com/articles/where-to-stay-in-mainz-carnival.html): 4 to 10 February 2027
 - [Sapporo Snow Festival, Sapporo, Japan](https://gentlyyonder.com/articles/where-to-stay-in-sapporo-snow-festival.html): 4 to 11 February
 - [Cádiz Carnival, Cádiz, Spain](https://gentlyyonder.com/articles/where-to-stay-in-cadiz-carnival.html): 4 to 14 February 2027
+- [Pensacola Mardi Gras, Pensacola, United States](https://gentlyyonder.com/articles/where-to-stay-in-pensacola-mardi-gras.html): 5 to 9 February 2027
 - [Quebec Winter Carnival, Quebec City, Canada](https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-winter-carnival.html): 5 to 14 February
 - [Six Nations in Dublin, Dublin, Ireland](https://gentlyyonder.com/articles/where-to-stay-for-six-nations-dublin.html): Ireland v England 5 February, Ireland v France 13 March 2027
 - [Chinese New Year in Yaowarat, Bangkok, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-bangkok-chinese-new-year.html): Saturday 6 February 2027
@@ -179,6 +180,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Kuala Lumpur Chinese New Year, Kuala Lumpur, Malaysia](https://gentlyyonder.com/articles/where-to-stay-in-kuala-lumpur-chinese-new-year.html): 6 and 7 February 2027, replacement holiday 8 February
 - [Carnaval de Barranquilla, Barranquilla, Colombia](https://gentlyyonder.com/articles/where-to-stay-for-barranquilla-carnival.html): 6 to 9 February 2027
 - [St. Louis Mardi Gras, St. Louis, United States](https://gentlyyonder.com/articles/where-to-stay-in-st-louis-mardi-gras.html): Grand Parade 6 February 2027, Fat Tuesday 9 February
+- [Biloxi Mardi Gras, Biloxi, United States](https://gentlyyonder.com/articles/where-to-stay-in-biloxi-mardi-gras.html): 6 to 9 February 2027
 - [Otaru Snow Light Path, Otaru, Japan](https://gentlyyonder.com/articles/where-to-stay-for-otaru-snow-light-path.html): 6 to 13 February 2027, 17:00 to 21:00
 - [ABN AMRO Open, Rotterdam, Netherlands](https://gentlyyonder.com/articles/where-to-stay-for-rotterdam-open-tennis.html): 6-14 February 2027
 - [Nexo Dallas Open, Frisco, United States](https://gentlyyonder.com/articles/where-to-stay-for-dallas-open-tennis.html): 6 to 14 February 2027
@@ -256,19 +258,28 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Nyepi (Balinese Day of Silence) 2027, Bali, Indonesia](https://gentlyyonder.com/articles/where-to-stay-in-bali-nyepi.html): Eve of Nyepi Sunday 7 March, Nyepi Monday 8 March 2027, silence expected 06:00 to 06:00
 - [The Players Championship, Ponte Vedra Beach, USA](https://gentlyyonder.com/articles/where-to-stay-for-players-championship.html): 9 to 14 March 2027
 - [SEC Men's Basketball Tournament, Nashville, United States](https://gentlyyonder.com/articles/where-to-stay-for-sec-tournament-nashville.html): March 10-14, 2027
+- [Indianapolis St Patrick's Day Celebration, Indianapolis, United States](https://gentlyyonder.com/articles/where-to-stay-in-indianapolis-st-patricks-day.html): Thursday 11 to Saturday 13 March 2027
 - [Bahrain Grand Prix, Sakhir, Bahrain](https://gentlyyonder.com/articles/where-to-stay-for-bahrain-grand-prix.html): 12 to 14 March 2027, the season opener
+- [Easter in Vienna, Vienna, Austria](https://gentlyyonder.com/articles/where-to-stay-in-vienna-easter.html): 12 to 29 March 2027 (old-town Easter markets; Easter Sunday 28 March)
 - [Chicago St Patrick's Day, Chicago, USA](https://gentlyyonder.com/articles/where-to-stay-in-chicago-st-patricks-day.html): parade on 13 March
+- [Denver St. Patrick's Day Parade, Denver, USA](https://gentlyyonder.com/articles/where-to-stay-in-denver-st-patricks-day.html): 13 March 2027
+- [Milwaukee St. Patrick's Day Parade, Milwaukee, USA](https://gentlyyonder.com/articles/where-to-stay-in-milwaukee-st-patricks-day.html): Saturday, March 13, 2027, noon
+- [Scranton St Patrick's Parade, Scranton, USA](https://gentlyyonder.com/articles/where-to-stay-in-scranton-st-patricks-parade.html): Saturday March 13th 2027
 - [BTS World Tour Arirang, Bulacan, Bocaue, Philippines](https://gentlyyonder.com/articles/where-to-stay-for-bts-manila-2027.html): 13, 14 and 16 March 2027
 - [St Patrick’s Festival, Dublin, Ireland](https://gentlyyonder.com/articles/where-to-stay-in-dublin-st-patricks-day.html): 13 to 17 March; parade on 17 March
 - [New Orleans St Patrick's Day, New Orleans, United States](https://gentlyyonder.com/articles/where-to-stay-in-new-orleans-st-patricks-day.html): Irish Channel parade Saturday 13 March 2027; St Patrick's Day 17 March
 - [Pittsburgh St Patrick's Day, Pittsburgh, United States](https://gentlyyonder.com/articles/where-to-stay-in-pittsburgh-st-patricks-day.html): Parade Saturday 13 March 2027; St Patrick's Day 17 March
+- [St. Louis St. Patrick's Day, St. Louis, USA](https://gentlyyonder.com/articles/where-to-stay-in-st-louis-st-patricks-day.html): 13 March (downtown run) and 17 March (Dogtown)
 - [TEFAF Maastricht, Maastricht, Netherlands](https://gentlyyonder.com/articles/where-to-stay-for-tefaf-maastricht.html): 13 to 18 March 2027
 - [Prague Easter Markets, Prague, Czechia](https://gentlyyonder.com/articles/where-to-stay-in-prague-easter.html): 13 March to 4 April 2027
 - [Barcelona Marathon, Barcelona, Spain](https://gentlyyonder.com/articles/where-to-stay-for-barcelona-marathon.html): 14 March
 - [Rome Marathon, Rome, Italy](https://gentlyyonder.com/articles/where-to-stay-for-rome-marathon.html): 14 March
 - [Cape Town Cycle Tour, Cape Town, South Africa](https://gentlyyonder.com/articles/where-to-stay-for-cape-town-cycle-tour.html): Sunday, 14 March 2027
 - [Nagoya Women's Marathon, Nagoya, Japan](https://gentlyyonder.com/articles/where-to-stay-for-nagoya-womens-marathon.html): 14 March 2027
+- [Philadelphia St. Patrick's Day Parade, Philadelphia, USA](https://gentlyyonder.com/articles/where-to-stay-in-philadelphia-st-patricks-day.html): Sunday March 14, 2027
+- [London St Patrick's Festival, London, UK](https://gentlyyonder.com/articles/where-to-stay-in-london-st-patricks-day.html): Sunday 14 March 2027
 - [Boston St Patrick's Day, Boston, United States](https://gentlyyonder.com/articles/where-to-stay-in-boston-st-patricks-day.html): Parade Sunday 14 March 2027; St Patrick's Day 17 March
+- [Limerick St Patrick's Festival dates, Limerick, Ireland](https://gentlyyonder.com/articles/where-to-stay-in-limerick-st-patricks-day.html): Sunday 14th March 2027
 - [Miami Open tennis, Miami, USA](https://gentlyyonder.com/articles/where-to-stay-for-miami-open-tennis.html): 14 to 28 March 2027
 - [Las Fallas, Valencia, Spain](https://gentlyyonder.com/articles/where-to-stay-in-valencia-fallas.html): 15 to 19 March
 - [Gulfood, Dubai, United Arab Emirates](https://gentlyyonder.com/articles/where-to-stay-for-gulfood-dubai.html): 15 to 19 March 2027
@@ -285,14 +296,23 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Galway St Patrick's Day, Galway, Ireland](https://gentlyyonder.com/articles/where-to-stay-in-galway-st-patricks-day.html): Wednesday 17 March 2027
 - [Cork St Patrick's Day, Cork, Ireland](https://gentlyyonder.com/articles/where-to-stay-in-cork-st-patricks-day.html): 17 March 2027 (programme not yet announced)
 - [Belfast St Patrick's Day, Belfast, UK](https://gentlyyonder.com/articles/where-to-stay-in-belfast-st-patricks-day.html): 17 March 2027 (programme not yet announced)
+- [St. Patrick's Day, San Francisco, USA](https://gentlyyonder.com/articles/where-to-stay-in-san-francisco-st-patricks-day.html): Wednesday 17 March 2027
+- [St. Patrick's Day, Kansas City, USA](https://gentlyyonder.com/articles/where-to-stay-in-kansas-city-st-patricks-day.html): Wednesday 17 March 2027
+- [Cleveland St Patrick's Day Parade, Cleveland, United States](https://gentlyyonder.com/articles/where-to-stay-in-cleveland-st-patricks-day.html): Wednesday 17 March 2027, 1:04pm
+- [Charleston St Patrick's Day, Charleston, USA](https://gentlyyonder.com/articles/where-to-stay-in-charleston-st-patricks-day.html): Wednesday, March 17, 2027
+- [World's Shortest St Patrick's Day Parade, Hot Springs, USA](https://gentlyyonder.com/articles/where-to-stay-in-hot-springs-st-patricks-day.html): Wednesday, March 17, 2027
+- [Killarney St Patrick's Day, Killarney, Ireland](https://gentlyyonder.com/articles/where-to-stay-in-killarney-st-patricks-day.html): Wednesday 17 March 2027
 - [12 Hours of Sebring, Sebring, United States](https://gentlyyonder.com/articles/where-to-stay-for-sebring-12-hours.html): 17 to 20 March 2027
 - [CMC Rocks QLD, Ipswich, Australia](https://gentlyyonder.com/articles/where-to-stay-for-cmc-rocks.html): 17 to 21 March 2027
 - [SXM Festival, Grand Case, Saint Martin](https://gentlyyonder.com/articles/where-to-stay-for-sxm-festival.html): 17 to 21 March 2027, closing party 22 March
 - [Cosmoprof Worldwide Bologna, Bologna, Italy](https://gentlyyonder.com/articles/where-to-stay-for-cosmoprof-bologna.html): 18 to 21 March 2027
 - [Planica Ski Flying World Cup Finals, Planica, Slovenia](https://gentlyyonder.com/articles/where-to-stay-for-planica-ski-flying.html): 18-21 March 2027
 - [Audi FIS Ski World Cup Finals, Sun Valley, United States](https://gentlyyonder.com/articles/where-to-stay-for-sun-valley-world-cup-finals.html): 18-25 March 2027
+- [Holy Week in Zamora, Zamora, Spain](https://gentlyyonder.com/articles/where-to-stay-in-zamora-holy-week.html): Thursday of Passion to Easter Sunday, 18 to 28 March 2027 on the usual pattern
 - [Keukenhof, Lisse, Netherlands](https://gentlyyonder.com/articles/where-to-stay-for-keukenhof.html): 18 March to 9 May
 - [Birkebeinerrennet, Lillehammer, Norway](https://gentlyyonder.com/articles/where-to-stay-for-birkebeinerrennet.html): 19 to 21 March 2027
+- [Holy Week in Cartagena, Cartagena, Spain](https://gentlyyonder.com/articles/where-to-stay-in-cartagena-spain-holy-week.html): Friday of Sorrows to Easter Sunday, 19 to 28 March 2027
+- [Holy Week in Madrid, Madrid, Spain](https://gentlyyonder.com/articles/where-to-stay-in-madrid-easter.html): 19 to 28 March 2027
 - [Sydney Royal Easter Show, Sydney, Australia](https://gentlyyonder.com/articles/where-to-stay-for-sydney-royal-easter-show.html): 19 – 30 March 2027
 - [Expo 2027 Yokohama, Yokohama, Japan](https://gentlyyonder.com/articles/where-to-stay-for-expo-2027-yokohama.html): 19 March to 26 September 2027
 - [Tomorrowland Winter, Alpe d'Huez, France](https://gentlyyonder.com/articles/where-to-stay-for-tomorrowland-winter.html): 20 to 27 March 2027
@@ -305,6 +325,12 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Holy Week and Easter at the Vatican, Rome, Italy](https://gentlyyonder.com/articles/where-to-stay-in-rome-easter.html): 21 to 28 March; Easter Sunday 28 March
 - [Holy Week in Seville, Seville, Spain](https://gentlyyonder.com/articles/where-to-stay-in-seville-holy-week-april-fair.html): 21 to 28 March
 - [Holy Week in Granada, Granada, Spain](https://gentlyyonder.com/articles/where-to-stay-in-granada-holy-week.html): 21 to 28 March 2027
+- [Holy Week in Córdoba, Córdoba, Spain](https://gentlyyonder.com/articles/where-to-stay-in-cordoba-holy-week.html): 21 to 28 March 2027
+- [Holy Week in Valladolid, Valladolid, Spain](https://gentlyyonder.com/articles/where-to-stay-in-valladolid-holy-week.html): Palm Sunday to Easter Sunday, 21 to 28 March 2027
+- [Holy Week in León, León, Spain](https://gentlyyonder.com/articles/where-to-stay-in-leon-holy-week.html): Palm Sunday to Easter Sunday, 21 to 28 March 2027
+- [Holy Week in Braga, Braga, Portugal](https://gentlyyonder.com/articles/where-to-stay-in-braga-holy-week.html): Palm Sunday to Easter Sunday, 21 to 28 March 2027
+- [Holy Week in San Miguel de Allende, San Miguel de Allende, Mexico](https://gentlyyonder.com/articles/where-to-stay-in-san-miguel-de-allende-holy-week.html): 21 to 28 March 2027 (Palm Sunday to Easter Sunday)
+- [Easter in Barcelona, Barcelona, Spain](https://gentlyyonder.com/articles/where-to-stay-in-barcelona-easter.html): 21 to 29 March 2027 (Palm Sunday to Easter Monday)
 - [Fukuoka cherry blossom, Fukuoka, Japan](https://gentlyyonder.com/articles/where-to-stay-in-fukuoka-cherry-blossom.html): normally opens around 22 March and peaks around 31 March; 2027 festival dates not announced (typical window, not a fixed date)
 - [Holi in Jaipur, Jaipur, India](https://gentlyyonder.com/articles/where-to-stay-in-jaipur-holi.html): 23 March
 - [Cherry blossom in Tokyo, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-in-tokyo-cherry-blossom.html): usually opens around 24 March and peaks around 31 March (typical window, not a fixed date)
@@ -315,11 +341,13 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Kawaguchiko cherry blossom, Kawaguchiko, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kawaguchiko-cherry-blossom.html): normally opens around 25 March and peaks around 2 April (typical window, not a fixed date)
 - [Hiroshima cherry blossom, Hiroshima, Japan](https://gentlyyonder.com/articles/where-to-stay-in-hiroshima-cherry-blossom.html): normally opens around 25 March and peaks around 3 April (typical window, not a fixed date)
 - [Beyond Wonderland SoCal, San Bernardino, USA](https://gentlyyonder.com/articles/where-to-stay-for-beyond-wonderland-socal.html): March 26 + 27, 2027
+- [Processione dei Misteri, Trapani, Italy](https://gentlyyonder.com/articles/where-to-stay-in-trapani-holy-week.html): Good Friday 26 March into Saturday 27 March 2027 (held every Good Friday)
 - [Ultra Miami, Miami, USA](https://gentlyyonder.com/articles/where-to-stay-for-ultra-miami.html): 26 to 28 March 2027
 - [WonderCon, Anaheim, United States](https://gentlyyonder.com/articles/where-to-stay-for-wondercon-anaheim.html): March 26-28, 2027
 - [AnimeJapan, Osaka, Japan](https://gentlyyonder.com/articles/where-to-stay-for-anime-japan.html): 26-28 March 2027 (business days 26-27, public days 27-28)
 - [Sakura-Con, Seattle, USA](https://gentlyyonder.com/articles/where-to-stay-for-sakura-con.html): 26 to 28 March 2027
 - [Easter in London, London, United Kingdom](https://gentlyyonder.com/articles/where-to-stay-in-london-easter.html): Good Friday 26 March to Easter Monday 29 March 2027
+- [Easter in Budapest, Budapest, Hungary](https://gentlyyonder.com/articles/where-to-stay-in-budapest-easter.html): 26 to 29 March 2027 (Good Friday to Easter Monday)
 - [Cherry blossom in Kyoto, Kyoto, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kyoto-cherry-blossom.html): usually opens around 26 March and peaks around 4 April (typical window, not a fixed date)
 - [Dubai World Cup, Dubai, United Arab Emirates](https://gentlyyonder.com/articles/where-to-stay-for-dubai-world-cup.html): 27 March 2027
 - [Easter in Florence (Scoppio del Carro), Florence, Italy](https://gentlyyonder.com/articles/where-to-stay-in-florence-easter.html): 28 March 2027
@@ -377,8 +405,11 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Songkran, Bangkok, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-bangkok-songkran.html): 13 to 15 April
 - [Songkran in Chiang Mai, Chiang Mai, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-songkran.html): 13 to 15 April
 - [Songkran in Phuket, Phuket, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html): 13 to 15 April
+- [Songkran, Pattaya, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-pattaya-songkran.html): 13 to 15 April 2027
+- [Songkran, Ayutthaya, Thailand](https://gentlyyonder.com/articles/where-to-stay-in-ayutthaya-songkran.html): 13 to 15 April 2027
 - [Milan Design Week, Milan, Italy](https://gentlyyonder.com/articles/where-to-stay-for-milan-design-week.html): 13 to 18 April 2027
 - [Takayama Spring Festival, Takayama, Japan](https://gentlyyonder.com/articles/where-to-stay-in-takayama-spring-festival.html): 14 to 15 April
+- [Lao New Year (Pi Mai), Luang Prabang, Laos](https://gentlyyonder.com/articles/where-to-stay-in-luang-prabang-lao-new-year.html): 14 to 16 April 2027
 - [Fiesta San Antonio, San Antonio, USA](https://gentlyyonder.com/articles/where-to-stay-for-fiesta-san-antonio.html): 15 to 25 April 2027, River Parade on Monday 19 April
 - [Canton Fair (spring session), Guangzhou, China](https://gentlyyonder.com/articles/where-to-stay-for-canton-fair.html): Phase 1 15 to 19 April, Phase 2 23 to 27 April, Phase 3 1 to 5 May 2027
 - [Hitachi Seaside Park nemophila, Hitachinaka, Japan](https://gentlyyonder.com/articles/where-to-stay-for-hitachi-seaside-park-nemophila.html): 2027 dates not announced; viewing season is mid-April to early May each year, varying with the weather (typical window, not a fixed date)
@@ -411,6 +442,8 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Big Sur International Marathon, Carmel, United States](https://gentlyyonder.com/articles/where-to-stay-for-big-sur-marathon.html): 25 April 2027
 - [Haspa Marathon Hamburg, Hamburg, Germany](https://gentlyyonder.com/articles/where-to-stay-for-hamburg-marathon.html): Sunday 25 April 2027
 - [King's Day, Amsterdam, Netherlands](https://gentlyyonder.com/articles/where-to-stay-in-amsterdam-kings-day.html): King's Night Monday 26 April, King's Day Tuesday 27 April
+- [King's Day, Utrecht, Netherlands](https://gentlyyonder.com/articles/where-to-stay-in-utrecht-kings-day.html): 27 April 2027 (King's Night 26 April)
+- [King's Night and King's Day, The Hague, Netherlands](https://gentlyyonder.com/articles/where-to-stay-in-the-hague-kings-day.html): 27 April 2027 (King's Night 26 April)
 - [U2 The Greatest Show On Earth, Stockholm, Solna, Sweden](https://gentlyyonder.com/articles/where-to-stay-for-u2-stockholm-2027.html): 26, 28 and 30 April 2027
 - [Italian Open tennis, Rome, Italy](https://gentlyyonder.com/articles/where-to-stay-for-italian-open-tennis.html): 27 April to 16 May
 - [Hakodate cherry blossom, Hakodate, Japan](https://gentlyyonder.com/articles/where-to-stay-in-hakodate-cherry-blossom.html): normally opens around 28 April and peaks around 2 May (typical window, not a fixed date)
@@ -419,6 +452,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [The CJ Cup Byron Nelson, McKinney, United States](https://gentlyyonder.com/articles/where-to-stay-for-byron-nelson-golf.html): 29 April to 2 May 2027
 - [Kyoto Golden Week, Kyoto, Japan](https://gentlyyonder.com/articles/where-to-stay-in-kyoto-golden-week.html): 29 April to 5 May 2027
 - [Golden Week 2027, Tokyo, Japan](https://gentlyyonder.com/articles/where-to-stay-in-tokyo-golden-week.html): 29 April to 5 May 2027 (Showa Day to Children's Day)
+- [Golden Week, Osaka, Japan](https://gentlyyonder.com/articles/where-to-stay-in-osaka-golden-week.html): 29 April to 5 May 2027
 - [University of Florida spring commencement, Gainesville, United States](https://gentlyyonder.com/articles/where-to-stay-for-university-of-florida-graduation.html): 30 April 2027
 - [Kentucky Derby, Louisville, US](https://gentlyyonder.com/articles/where-to-stay-for-kentucky-derby.html): Kentucky Oaks Friday 30 April, Derby Saturday 1 May
 - [Miami Grand Prix, Miami, USA](https://gentlyyonder.com/articles/where-to-stay-for-miami-grand-prix.html): 30 April to 2 May
@@ -503,6 +537,12 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Edinburgh Marathon Festival, Edinburgh, UK](https://gentlyyonder.com/articles/where-to-stay-for-edinburgh-marathon.html): 29-30 May 2027
 - [Movement Music Festival, Detroit, USA](https://gentlyyonder.com/articles/where-to-stay-for-movement-detroit.html): 29 to 31 May 2027
 - [Memorial Day weekend in Miami Beach, Miami Beach, USA](https://gentlyyonder.com/articles/where-to-stay-in-miami-beach-memorial-day-weekend.html): 29 to 31 May 2027; Memorial Day is Monday 31 May
+- [Memorial Day weekend in Washington, Washington, United States](https://gentlyyonder.com/articles/where-to-stay-in-washington-dc-memorial-day-weekend.html): 29 to 31 May 2027
+- [Memorial Day weekend in Myrtle Beach, Myrtle Beach, United States](https://gentlyyonder.com/articles/where-to-stay-in-myrtle-beach-memorial-day-weekend.html): 29 to 31 May 2027
+- [Memorial Day weekend in Ocean City, Ocean City, United States](https://gentlyyonder.com/articles/where-to-stay-in-ocean-city-memorial-day-weekend.html): 29 to 31 May 2027
+- [Memorial Day weekend in Nashville, Nashville, United States](https://gentlyyonder.com/articles/where-to-stay-in-nashville-memorial-day-weekend.html): 29 to 31 May 2027
+- [Memorial Day weekend in San Diego, San Diego, United States](https://gentlyyonder.com/articles/where-to-stay-in-san-diego-memorial-day-weekend.html): 29 to 31 May 2027
+- [Memorial Day weekend in Key West, Key West, United States](https://gentlyyonder.com/articles/where-to-stay-in-key-west-memorial-day-weekend.html): 29 to 31 May 2027
 - [The Memorial Tournament, Dublin, USA](https://gentlyyonder.com/articles/where-to-stay-for-memorial-tournament.html): May 31 - June 6, 2027
 - [Isle of Man TT, Douglas, Isle of Man](https://gentlyyonder.com/articles/where-to-stay-for-isle-of-man-tt.html): 31 May to 12 June 2027
 - [COMPUTEX Taipei, Taipei, Taiwan](https://gentlyyonder.com/articles/where-to-stay-for-computex-taipei.html): 1 to 4 June 2027
@@ -561,6 +601,7 @@ Hotels near these dates fill first. Each line is the event, then the dates as it
 - [Lexus Eastbourne Open, Eastbourne, UK](https://gentlyyonder.com/articles/where-to-stay-for-eastbourne-tennis.html): 19 to 26 June 2027
 - [Bad Homburg Open, Bad Homburg, Germany](https://gentlyyonder.com/articles/where-to-stay-for-bad-homburg-open.html): 19 to 26 June 2027
 - [Kiel Week, Kiel, Germany](https://gentlyyonder.com/articles/where-to-stay-for-kiel-week.html): 19 to 27 June 2027
+- [Hogueras de San Juan, Alicante, Spain](https://gentlyyonder.com/articles/where-to-stay-in-alicante-hogueras.html): 20 to 24 June 2027, cremà at midnight on 24 June
 - [Tanglewood Popular Artist concerts, Lenox, USA](https://gentlyyonder.com/articles/where-to-stay-for-tanglewood.html): Popular Artist concerts 20 June to 4 July 2027
 - [Fête de la Musique in Paris, Paris, France](https://gentlyyonder.com/articles/where-to-stay-in-paris-fete-de-la-musique.html): Monday 21 June 2027
 - [Cannes Lions, Cannes, France](https://gentlyyonder.com/articles/where-to-stay-for-cannes-lions.html): 21 to 25 June 2027
@@ -1158,6 +1199,127 @@ Each guide compares a city's areas first, then names hotels checked as open in S
 - [Where to Stay in Hakuba](https://gentlyyonder.com/articles/where-to-stay-in-hakuba.html): six areas of Hakuba Valley (Happo and Wadano, Echoland, Goryu and Hakuba47, Iwatake, Tsugaike, Norikura and Cortina) and 10 hotels (Hakuba Tokyu Hotel, Phoenix Hotel, Morino Lodge Hakuba, Courtyard by Marriott Hakuba, Hotel La Vigne Hakuba, Hotel Stelle Belle, B&D HAKUBA IWATAKE, Hotel Hakuba Berghaus, The Alps Hotel Hakuba from 15 December 2026, Hotel Green Plaza Hakuba); the 2026/27 season (ABLE Hakuba GORYU from 21 November 2026, Happo-one 1 December 2026 to 5 May 2027), the Hakuba Valley All-Mountain Day Pass (adult ¥11,100, child ¥6,400) against Happo-one's own ¥9,800 peak ticket, the accommodation taxes since 1 June 2026 (Hakuba Village ¥200 to ¥1,900 a person a night with Nagano's share; Otari Village only Nagano's ¥200), and Tokyo to Hakuba by Shinkansen and the Alpico bus (¥3,500 in winter)
 - [Where to Stay in Paris](https://gentlyyonder.com/articles/where-to-stay-in-paris.html): seven areas (Le Marais, Saint-Germain-des-Prés, the Latin Quarter, Louvre and Opéra, Eiffel Tower and Trocadéro, Montmartre, Canal Saint-Martin and Gare de l'Est) and 15 hotels from Le Pavillon de la Reine on Place des Vosges to Generator Paris; Paris's taxe de séjour from 1 January 2026 (per person a night: €8.45 at four-star, €5.53 three-star, €11.70 five-star, €15.93 palaces; under-18s exempt), the Louvre's €32 non-EEA price (€22 EEA), the CDG Express from 28 March 2027 (Gare de l'Est to CDG in 20 minutes, from €25), the RER B (about 30 minutes) and metro line 14 to Orly (about 25) on the €14 airport ticket, and ETIAS not yet in operation
 - [Where to Stay in New York](https://gentlyyonder.com/articles/where-to-stay-in-new-york.html): six areas (Midtown and Times Square, the Financial District, SoHo and Greenwich Village, Chelsea, the Upper West Side, Brooklyn) and 12 hotels from The Knickerbocker on Times Square to Ace Hotel Brooklyn; the hotel tax (8.875% sales tax, the city's 5.875% hotel room occupancy tax, a $2 city charge on rooms of $40 or more and the state's $1.50 unit fee: 14.75% plus $3.50 a room a night, so a $300 room costs $347.75), the AirTrain from JFK and to Newark ($8.75), the free Q70 bus from LaGuardia, the $3 subway fare, the Congestion Relief Zone charge on taxis ($0.75) and app cars ($1.50) at and below 60th Street, and two weeknights in February against mid-November at every hotel
+- [Where to Stay for Buenos Aires New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-buenos-aires-new-years-eve.html): Subte hours, Puerto Madero, taxes and 8 hotels.
+- [Where to Stay for Hobart New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-hobart-new-years-eve.html): fireworks, waterfront closures, free buses and 9 hotels.
+- [Where to Stay for Brisbane New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-brisbane-new-years-eve.html): fireworks precincts, free transport, bridge closures and 9 hotels.
+- [Where to Stay in Perth for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-perth-new-years-eve.html): fireworks, free trains after midnight, closures and 8 hotels.
+- [Where to Stay in Goa for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-goa-new-years-eve.html): beach areas, the midnight music rule, Baga traffic, GST and 9 hotels.
+- [Where to Stay in Phuket for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-phuket-new-years-eve.html): Patong, Old Town, Karon and Bang Tao countdowns, closures, buses, tax and 9 hotels.
+- [Where to Stay in Koh Samui for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-koh-samui-new-years-eve.html): areas, nine hotels, the 2026 parties, Koh Phangan boats and the tax.
+- [Where to Stay in Pattaya for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-pattaya-new-years-eve.html): areas, nine hotels, the 2026 countdown shuttles and closures, and the tax.
+- [Where to Stay in Chiang Mai for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai-new-years-eve.html): areas, nine hotels, the 2026 lantern ban, bridge closure and the tax.
+- [Where to Stay in Manila for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-manila-new-years-eve.html): areas, nine hotels, the 2026 countdowns, last trains and the VAT.
+- [Where to Stay in Ho Chi Minh City for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-ho-chi-minh-city-new-years-eve.html): areas, nine hotels, the 2026 road bans, late metro trains and the VAT.
+- [Where to Stay in Hanoi for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-hanoi-new-years-eve.html): areas, nine hotels, the 2026 road closures round Hoan Kiem Lake and the VAT.
+- [Where to Stay in Busan for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-busan-new-years-eve.html): Gwangalli, Haeundae and line 1 hotels, the 2026 closures and late trains, and the VAT refund ending.
+- [Where to Stay in Malta for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-malta-new-years-eve.html): areas, nine hotels, the 2026 night buses and ferries, and the 2027 eco-contribution.
+- [Where to Stay in Athens for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-athens-new-years-eve.html): Syntagma show, early last trains, hotels and the climate fee.
+- [Where to Stay in Porto for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-porto-new-years-eve.html): Aliados concerts, closures, night buses, hotels and tax.
+- [Where to Stay in Malaga for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-malaga-new-years-eve.html): the square party, the metro gap, hotels and tax.
+- [Where to Stay in Valencia for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-valencia-new-years-eve.html): the square, the riverbed show, all-night metro, hotels and tax.
+- [Where to Stay in Seville for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-seville-new-years-eve.html): Plaza Nueva, night buses, old town access rules, hotels and tax.
+- [Where to Stay in Florence for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-florence-new-years-eve.html): the last edition's programme, night trams, bans, areas, hotels and city tax.
+- [Where to Stay in Milan for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-milan-new-years-eve.html): the Duomo concert rules, late metro, the 2027 tourist tax and 9 hotels.
+- [Where to Stay in Salzburg for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-salzburg-new-years-eve.html): the free Old Town party, fortress fireworks, late buses, levies and 8 hotels.
+- [Where to Stay in Zurich for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-zurich-new-years-eve.html): Silvesterzauber timing, night transport, City Tax and 9 hotels.
+- [Where to Stay in Brussels for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-brussels-new-years-eve.html): Atomium fireworks, free late transit, the city tax and 9 hotels.
+- [Where to Stay in Hamburg for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-hamburg-new-years-eve.html): the Binnenalster firework ban, all-night trains, new 2027 tax rates and 9 hotels.
+- [Where to Stay in Munich for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-munich-new-years-eve.html): the 2026 firework ban zone, Tollwood party, all-night U-Bahn and 9 hotels.
+- [Where to Stay for New Year's Eve 2027 in Krakow](https://gentlyyonder.com/articles/where-to-stay-in-krakow-new-years-eve.html): areas, ten hotels, night trams and the new local fee.
+- [Where to Stay for New Year's Eve 2027 in Tallinn](https://gentlyyonder.com/articles/where-to-stay-in-tallinn-new-years-eve.html): areas, ten hotels, the 2026 closures and late transport.
+- [Where to Stay for New Year's Eve 2027 in Stockholm](https://gentlyyonder.com/articles/where-to-stay-in-stockholm-new-years-eve.html): areas, ten hotels, night trains and the fireworks permit rule.
+- [Where to Stay for New Year's Eve 2027 in Copenhagen](https://gentlyyonder.com/articles/where-to-stay-in-copenhagen-new-years-eve.html): areas, ten hotels, fireworks rules and the night metro.
+- [Where to Stay for New Year's Eve 2027 in Manchester](https://gentlyyonder.com/articles/where-to-stay-in-manchester-new-years-eve.html): areas, ten hotels, the 2026 closures and the City Visitor Charge.
+- [Where to Stay in Dublin for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-dublin-new-years-eve.html): areas, ten hotels, the 2026 Night Luas times and the tax position.
+- [Where to Stay in Mexico City for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-mexico-city-new-years-eve.html): areas, 8 hotels, 2026 Reforma party and early Metro close, lodging taxes.
+- [Where to Stay in Honolulu for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-honolulu-new-years-eve.html): areas, 9 hotels, 2026 midnight show and transit, hotel taxes.
+- [Where to Stay in Quebec City for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-quebec-city-new-years-eve.html): areas, 9 hotels, the 2026 party and buses, Quebec lodging tax.
+- [Where to Stay in Vancouver for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-vancouver-new-years-eve.html): no downtown fireworks, areas, 9 hotels, 2026 free transit and the room taxes.
+- [Where to Stay in Montreal for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-montreal-new-years-eve.html): areas, 8 hotels, 2026 metro extension, Quebec lodging tax.
+- [Where to Stay in Toronto for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-toronto-new-years-eve.html): areas, 8 hotels, 2026 transit and closures, accommodation tax for 2027.
+- [Where to Stay in Gatlinburg for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-gatlinburg-new-years-eve.html): downtown and Pigeon Forge hotels, the ball drop, closures, trolley hours and the tax.
+- [Where to Stay in San Antonio for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-san-antonio-new-years-eve.html): River Walk and Alamo hotels, the Hemisfair party, parking and the 17% tax.
+- [Where to Stay in Atlanta for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-atlanta-new-years-eve.html): Downtown hotels, the Peach Drop, MARTA, the 1 January Peach Bowl and the tax.
+- [Where to Stay in Key West for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-key-west-new-years-eve.html): Old Town hotels, the midnight drops, transport on 1 January and the tax.
+- [Where to Stay in Charleston for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-charleston-new-years-eve.html): downtown or Folly Beach, the flip-flop drop, closures and the accommodations tax.
+- [Where to Stay in Savannah for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-savannah-new-years-eve.html): hotels near River Street, the 2026 closures, shuttle and ferry hours and the hotel tax.
+- [Where to Stay in Washington, DC for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-washington-dc-new-years-eve.html): areas, 9 hotels, Alexandria fireworks, Metro hours and hotel taxes.
+- [Where to Stay in Philadelphia for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-philadelphia-new-years-eve.html): areas, 9 hotels, the two 2026 fireworks shows, Mummers closures and hotel tax.
+- [Where to Stay in Boston for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-boston-new-years-eve.html): areas, 9 hotels, First Night times, free MBTA and the 14.95% tax.
+- [Where to Stay in Seattle for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-seattle-new-years-eve.html): areas, 9 hotels, monorail and Link hours in 2026 and the lodging tax.
+- [Where to Stay in San Francisco for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-san-francisco-new-years-eve.html): areas, 8 hotels, 2026 Muni and rideshare rules, 14% hotel tax.
+- [Where to Stay in Los Angeles for New Year's Eve 2027](https://gentlyyonder.com/articles/where-to-stay-in-los-angeles-new-years-eve.html): areas, 8 hotels, the cancelled 2026 countdown, Metro hours and hotel tax.
+- [Where to Stay for the Rugby World Cup 2027 in Newcastle](https://gentlyyonder.com/articles/where-to-stay-in-newcastle-rugby-world-cup.html): match times, the stadium shuttle, three areas, nine hotels and the GST.
+- [Where to Stay for the Rugby World Cup 2027 in Townsville](https://gentlyyonder.com/articles/where-to-stay-in-townsville-rugby-world-cup.html): match times, the walk to the stadium, four areas, hotels and the GST.
+- [Where to Stay for the Rugby World Cup 2027 in Adelaide](https://gentlyyonder.com/articles/where-to-stay-in-adelaide-rugby-world-cup.html): match dates at Adelaide Oval, the way there, four areas, nine hotels and the GST.
+- [Where to Stay in Brisbane for the Rugby World Cup 2027](https://gentlyyonder.com/articles/where-to-stay-in-brisbane-rugby-world-cup.html): Lang Park fixtures and kick-off times, ticket-included transport, the 4 October holiday, four areas and 9 hotels.
+- [Where to Stay in Melbourne for the Rugby World Cup 2027](https://gentlyyonder.com/articles/where-to-stay-in-melbourne-rugby-world-cup.html): Docklands Stadium fixtures and kick-off times, Southern Cross and free trams, GST and the short stay levy, and 9 hotels.
+- [Where to Stay in Sydney for the Rugby World Cup 2027](https://gentlyyonder.com/articles/where-to-stay-in-sydney-rugby-world-cup.html): Both Sydney stadiums' fixtures and kick-off times, trains and light rail, the 4 October holiday, four areas and 9 hotels.
+- [Where to Stay in Perth for the Rugby World Cup 2027](https://gentlyyonder.com/articles/where-to-stay-in-perth-rugby-world-cup.html): Perth Stadium fixtures including the 1 October opener, transport included with tickets, four areas and 9 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Salvador](https://gentlyyonder.com/articles/where-to-stay-in-salvador-womens-world-cup.html): Fonte Nova fixtures, the metro on match nights, the 2 July holiday, three areas and 8 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Recife](https://gentlyyonder.com/articles/where-to-stay-in-recife-womens-world-cup.html): Arena de Pernambuco fixtures, the metro and shuttle route, three areas and 8 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Porto Alegre](https://gentlyyonder.com/articles/where-to-stay-in-porto-alegre-womens-world-cup.html): Beira-Rio fixtures with kick-off times, match bus, train hours, areas and 9 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Fortaleza](https://gentlyyonder.com/articles/where-to-stay-in-fortaleza-womens-world-cup.html): Castelão fixtures with kick-off times, the new bus terminals, three areas and 8 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Brasília](https://gentlyyonder.com/articles/where-to-stay-in-brasilia-womens-world-cup.html): stadium fixtures with kick-off times, metro hours, hotel sectors and 8 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Belo Horizonte](https://gentlyyonder.com/articles/where-to-stay-in-belo-horizonte-womens-world-cup.html): Mineirão fixtures with kick-off times, bus pattern, four areas and 9 hotels.
+- [Where to Stay for the Women's World Cup 2027 in São Paulo](https://gentlyyonder.com/articles/where-to-stay-in-sao-paulo-womens-world-cup.html): Itaquera fixtures with kick-off times, metro hours, four areas and 10 hotels.
+- [Where to Stay for the Women's World Cup 2027 in Rio](https://gentlyyonder.com/articles/where-to-stay-in-rio-womens-world-cup.html): Maracanã fixtures with kick-off times, metro home, four areas, 10 hotels and the tourist tax.
+- [Where to Stay in Williamsburg for Thanksgiving 2027](https://gentlyyonder.com/articles/where-to-stay-in-williamsburg-thanksgiving.html): eight hotels, the Grand Illumination pattern and lodging taxes for 25 November 2027.
+- [Where to Stay for the Philadelphia Thanksgiving Day Parade 2027](https://gentlyyonder.com/articles/where-to-stay-for-philadelphia-thanksgiving-parade.html): nine hotels, route closures, SEPTA and hotel tax for 25 November 2027.
+- [Where to Stay for Thanksgiving 2027 in Plymouth](https://gentlyyonder.com/articles/where-to-stay-in-plymouth-thanksgiving.html): six hotels, parade dates, Thanksgiving transport and room tax.
+- [Where to Stay for Halloween 2027 in Savannah](https://gentlyyonder.com/articles/where-to-stay-in-savannah-halloween.html): ten hotels, shuttle hours and hotel tax for Sunday 31 October 2027.
+- [Where to Stay for Derry Halloween 2027](https://gentlyyonder.com/articles/where-to-stay-in-derry-halloween.html): eight hotels, road closures, Peace Bridge timing and tax for the 31 October festival.
+- [Where to Stay in San Miguel de Allende for Day of the Dead 2027](https://gentlyyonder.com/articles/where-to-stay-in-san-miguel-de-allende-day-of-the-dead.html): eight hotels, the 2025 parade route and the lodging tax for 1-2 November 2027.
+- [Where to Stay in Merida for Day of the Dead 2027](https://gentlyyonder.com/articles/where-to-stay-in-merida-day-of-the-dead.html): nine hotels, 2026 procession and bus facts and the lodging tax for Hanal Pixán 2027.
+- [Where to Stay for Dev Deepawali 2027](https://gentlyyonder.com/articles/where-to-stay-for-dev-deepawali-varanasi.html): ghat and Cantonment hotels, road and boat rules and GST for 13 November 2027.
+- [Where to Stay for Bastille Day 2027 in Nice](https://gentlyyonder.com/articles/where-to-stay-in-nice-bastille-day.html): remembrance, rules, tax and 10 hotels.
+- [Where to Stay for Bastille Day 2027 in Carcassonne](https://gentlyyonder.com/articles/where-to-stay-in-carcassonne-bastille-day.html): fireworks, closures, trains, tax and 9 hotels.
+- [Where to Stay for Sant Joan 2027 in Barcelona](https://gentlyyonder.com/articles/where-to-stay-in-barcelona-sant-joan.html): beaches, night metro, tax and 10 hotels.
+- [Where to Stay for Sant Joan 2027 in Ciutadella](https://gentlyyonder.com/articles/where-to-stay-in-menorca-sant-joan-ciutadella.html): dates, buses, horse advice, tax and 9 hotels.
+- [Where to Stay for the Hogueras de Alicante 2027](https://gentlyyonder.com/articles/where-to-stay-in-alicante-hogueras.html): dates, night trams, tax and 10 hotels.
+- [Where to Stay for Dalarna Midsummer 2027](https://gentlyyonder.com/articles/where-to-stay-for-dalarna-midsummer.html): Leksand's maypole, four areas, nine hotels and Swedish VAT.
+- [Where to Stay in Helsinki for Midsummer 2027](https://gentlyyonder.com/articles/where-to-stay-in-helsinki-midsummer.html): Seurasaari bonfires, buses, four areas, nine hotels and VAT.
+- [Where to Stay for Stonehenge Summer Solstice 2027](https://gentlyyonder.com/articles/where-to-stay-for-stonehenge-summer-solstice.html): Amesbury or Salisbury, nine hotels, the 2026 access rules and VAT.
+- [Where to Stay for Memorial Day Weekend 2027 in Key West](https://gentlyyonder.com/articles/where-to-stay-in-key-west-memorial-day-weekend.html): Old Town, getting around without the Duval Loop, 10 hotels and the tax.
+- [Where to Stay for Memorial Day Weekend 2027 in San Diego](https://gentlyyonder.com/articles/where-to-stay-in-san-diego-memorial-day-weekend.html): downtown or beach, Monday services, 10 hotels and the tax.
+- [Where to Stay for Memorial Day Weekend 2027 in Nashville](https://gentlyyonder.com/articles/where-to-stay-in-nashville-memorial-day-weekend.html): SoBro or further out, holiday buses, 10 hotels and the tax.
+- [Where to Stay for Memorial Day Weekend 2027 in Ocean City, Maryland](https://gentlyyonder.com/articles/where-to-stay-in-ocean-city-memorial-day-weekend.html): lifeguard start, Beach Bus, 10 hotels and the tax.
+- [Where to Stay for Memorial Day Weekend 2027 in Myrtle Beach](https://gentlyyonder.com/articles/where-to-stay-in-myrtle-beach-memorial-day-weekend.html): the one-way traffic stretch, 10 hotels and the tax.
+- [Where to Stay for Memorial Day Weekend 2027 in Washington](https://gentlyyonder.com/articles/where-to-stay-in-washington-dc-memorial-day-weekend.html): concert and parade times, Metro, 9 hotels and the tax.
+- [Where to Stay in Osaka for Golden Week 2027](https://gentlyyonder.com/articles/where-to-stay-in-osaka-golden-week.html): dates, five areas, 9 hotels, Nozomi reservations and the tax.
+- [Where to Stay for King's Night in The Hague 2027](https://gentlyyonder.com/articles/where-to-stay-in-the-hague-kings-day.html): dates, night buses, 8 hotels and the 8.80 euro tourist tax.
+- [Where to Stay for King's Day in Utrecht 2027](https://gentlyyonder.com/articles/where-to-stay-in-utrecht-kings-day.html): dates, free market hours, closures, 9 hotels and the tax.
+- [Where to Stay for Lao New Year in Luang Prabang 2027](https://gentlyyonder.com/articles/where-to-stay-in-luang-prabang-lao-new-year.html): dates, road rules, three areas, 10 hotels and the VAT.
+- [Where to Stay for Ayutthaya Songkran 2027](https://gentlyyonder.com/articles/where-to-stay-in-ayutthaya-songkran.html): dates, the old island, trains back to Bangkok, 7 hotels and the VAT.
+- [Where to Stay for Pattaya Songkran 2027](https://gentlyyonder.com/articles/where-to-stay-in-pattaya-songkran.html): dates, Wan Lai road closures, four areas, 10 hotels and the VAT.
+- [Where to Stay for Biloxi Mardi Gras 2027](https://gentlyyonder.com/articles/where-to-stay-in-biloxi-mardi-gras.html): 6 and 9 February parades, the route, county room taxes and 10 hotels.
+- [Where to Stay for Pensacola Mardi Gras 2027](https://gentlyyonder.com/articles/where-to-stay-in-pensacola-mardi-gras.html): the 6 and 7 February parades, downtown or beach hotels, the bridge toll and tax.
+- [Where to Stay in Budapest for Easter 2027](https://gentlyyonder.com/articles/where-to-stay-in-budapest-easter.html): ten hotels, the 26 and 29 March holidays, 2026 shop and metro arrangements and the 4% tax.
+- [Where to Stay in Madrid for Easter 2027](https://gentlyyonder.com/articles/where-to-stay-in-madrid-easter.html): ten hotels, the 19-28 March procession dates, airport metro hours and no tourist tax.
+- [Where to Stay in Barcelona for Easter 2027](https://gentlyyonder.com/articles/where-to-stay-in-barcelona-easter.html): nine hotels, the 2027 holidays, late metro hours and the tourist tax.
+- [Where to Stay in Vienna for Easter 2027](https://gentlyyonder.com/articles/where-to-stay-in-vienna-easter.html): ten hotels, the 12-29 March market dates, night U-Bahn and local tax.
+- [Where to Stay in San Miguel de Allende for Holy Week 2027](https://gentlyyonder.com/articles/where-to-stay-in-san-miguel-de-allende-holy-week.html): eight hotels, past street closures and the lodging tax for 21-28 March 2027.
+- [Where to Stay for Trapani's Misteri 2027](https://gentlyyonder.com/articles/where-to-stay-in-trapani-holy-week.html): eight hotels, the 2026 night buses and the tourist tax for Good Friday, 26 March 2027.
+- [Where to Stay for Holy Week in Braga 2027](https://gentlyyonder.com/articles/where-to-stay-in-braga-holy-week.html): processions, last train, tax and 9 hotels.
+- [Where to Stay for Holy Week in Leon 2027](https://gentlyyonder.com/articles/where-to-stay-in-leon-holy-week.html): Los Pasos, station hours and 8 hotels.
+- [Where to Stay for Holy Week in Valladolid 2027](https://gentlyyonder.com/articles/where-to-stay-in-valladolid-holy-week.html): Good Friday processions, station hours and 8 hotels.
+- [Where to Stay for Holy Week in Zamora 2027](https://gentlyyonder.com/articles/where-to-stay-in-zamora-holy-week.html): night processions, station hours and 7 hotels.
+- [Where to Stay for Holy Week in Cartagena 2027](https://gentlyyonder.com/articles/where-to-stay-in-cartagena-spain-holy-week.html): night processions, trains and 8 hotels.
+- [Where to Stay for Holy Week in Cordoba 2027](https://gentlyyonder.com/articles/where-to-stay-in-cordoba-holy-week.html): dates, night buses, tax and 9 hotels near the Mosque-Cathedral.
+- [Where to Stay for London St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-london-st-patricks-day.html): festival and parade on Sunday 14 March, closures, no Night Tube and nine hotels.
+- [Where to Stay for Killarney St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-killarney-st-patricks-day.html): 17 March, past parade times and road closures, trains and ten hotels.
+- [Where to Stay for Limerick St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-limerick-st-patricks-day.html): band championship 14 March, parade closures, no tourist tax and eight hotels.
+- [Where to Stay for the Scranton St Patrick's Parade 2027](https://gentlyyonder.com/articles/where-to-stay-in-scranton-st-patricks-parade.html): 13 March 2027, route and towing rules, 13% lodging tax and nine hotels.
+- [Where to Stay for the Hot Springs St Patrick's Day Parade 2027](https://gentlyyonder.com/articles/where-to-stay-in-hot-springs-st-patricks-day.html): 17 March schedule, watching rules, lodging taxes and nine hotels.
+- [Where to Stay for Charleston St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-charleston-st-patricks-day.html): the 17 March parade, closures, free DASH shuttle, 14% lodging tax and nine hotels.
+- [Where to Stay for Indianapolis St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-indianapolis-st-patricks-day.html): the 11 March canal greening, the 12 March parade, 10 hotels and the tax.
+- [Where to Stay for Cleveland St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-cleveland-st-patricks-day.html): the new 17 March route, RTA trains, bed taxes and 10 hotels.
+- [Where to Stay in Milwaukee for St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-milwaukee-st-patricks-day.html): parade on 13 March 2027, eight hotels, the free Hop and the 17.9% tax.
+- [Where to Stay in Kansas City for St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-kansas-city-st-patricks-day.html): Broadway parade areas, eight hotels, the free streetcar and hotel taxes.
+- [Where to Stay in St. Louis for St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-st-louis-st-patricks-day.html): downtown on 13 March, Dogtown on 17 March, eight hotels, MetroLink and tax.
+- [Where to Stay in San Francisco for St Patrick's Day 2027](https://gentlyyonder.com/articles/where-to-stay-in-san-francisco-st-patricks-day.html): Market Street areas, nine hotels, the 2026 parade plan and the 14% hotel tax.
+- [Where to Stay for St Patrick's Day Denver 2027](https://gentlyyonder.com/articles/where-to-stay-in-denver-st-patricks-day.html): parade on Saturday 13 March 2027, areas, nine hotels, RTD and the 15.75% hotel tax.
+- [Where to Stay for St Patrick's Day Philadelphia 2027](https://gentlyyonder.com/articles/where-to-stay-in-philadelphia-st-patricks-day.html): parade on Sunday 14 March 2027, areas, nine hotels and the 15.5% hotel tax.
 - [Where to Stay in Miami Beach for Memorial Day Weekend 2027](https://gentlyyonder.com/articles/where-to-stay-in-miami-beach-memorial-day-weekend.html): air show dates, traffic rules, ten hotels and the tax.
 - [Where to Stay for Chicago Thanksgiving Parade 2027](https://gentlyyonder.com/articles/where-to-stay-for-chicago-thanksgiving-parade.html): the date, route, closures, ten hotels and the hotel tax.
 - [Where to Stay for Nikko Toshogu Grand Festival 2027](https://gentlyyonder.com/articles/where-to-stay-for-nikko-toshogu-festival.html): May and October dates, areas, ten hotels, trains and the bathing tax.
