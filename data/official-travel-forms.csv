@@ -1,0 +1,41 @@
+place,form,official_price,free,official_address,when,checked,source
+British Virgin Islands,Online ED Card,Free,True,bviedcard.gov.vg,Not stated,2027-01-02,https://gov.vg/sites/default/files/2026-02/bulletin_public_advisory_fraudulent_ed_card_website.pdf
+"Cambodia, by air",Cambodia e-Arrival (air arrivals),Free,True,arrival.gov.kh,Within 7 days before arrival,2027-01-02,https://recberlin.mfaic.gov.kh/en-us/faqs
+China,Online arrival card (paper still accepted),Free,True,s.nia.gov.cn,"Before travel, or at the port on arrival",2027-01-02,https://en.nia.gov.cn/n147418/n147463/c191530/content.html
+Colombia,"Check-Mig, optional",Free,True,apps.migracioncolombia.gov.co,72 hours to 1 hour before,2027-01-02,https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig
+Dominican Republic,E-Ticket,Free,True,eticket.migracion.gob.do,From 7 days before arrival,2027-01-02,https://presidencia.gob.do/noticias/gobierno-implementa-nuevo-formulario-electronico-para-entrar-y-salir-de-republica
+Indonesia,All Indonesia arrival declaration,Free,True,allindonesia.imigrasi.go.id,Within 3 days before arrival,2027-01-02,https://batam.imigrasi.go.id/berita/2025/09/arrival-passengers-at-three-international-airports-and-ports-in-batam-are-required-to-declare-their-arrival-through-the-all-indonesia-application
+Jamaica,C5 passenger declaration,Free,True,enterjamaica.gov.jm,From 30 days before arrival,2027-01-02,https://jca.gov.jm/individual/passenger/
+Japan,"Visit Japan Web (recommended, not a visa)",Free,True,services.digital.go.jp,Not stated,2027-01-02,https://www.customs.go.jp/english/news/20260528e.html
+Malaysia,Malaysia Digital Arrival Card (MDAC),Free,True,imigresen-online.imi.gov.my,Within 3 days before arrival,2027-01-02,https://www.kln.gov.my/web/srb_belgrade/post/-13
+Maldives,Traveller Declaration (IMUGA),Free,True,imuga.immigration.gov.mv,Within 96 hours before arrival,2027-01-02,https://www.immigration.gov.mv/traveller-declaration
+Mauritius,All in One travel form,Free,True,safemauritius.govmu.org,Not stated,2027-01-02,https://mauritiusnow.com/mauritius-travel-advice/
+New Zealand,New Zealand Traveller Declaration (NZTD),Free,True,www.travellerdeclaration.govt.nz,From 24 hours before the trip to passport control,2027-01-02,https://www.travellerdeclaration.govt.nz/
+Philippines,eTravel registration,Free,True,etravel.gov.ph,Within 72 hours before arrival,2027-01-02,https://www.etravel.gov.ph/frequently-asked-questions
+Singapore,SG Arrival Card with health declaration,Free,True,www.ica.gov.sg,"Within 3 days, arrival day included",2027-01-02,https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration
+South Korea,e-Arrival card (not needed with a K-ETA),Free,True,www.e-arrivalcard.go.kr,From 3 days before arrival,2027-01-02,https://www.moj.go.kr/bbs/immigration_eng/229/593239/artclView.do
+Taiwan,Taiwan Arrival Card (TWAC),Free,True,twac.immigration.gov.tw,Within 7 days before arrival,2027-01-02,https://www.immigration.gov.tw/5475/5478/141457/142068/404193/
+Thailand,Thailand Digital Arrival Card (TDAC),Free,True,tdac.immigration.go.th,Within 3 days before arrival,2027-01-02,https://prd.go.th/main/article/41ee25a2-a077-4695-8f62-7c01ad263f55
+Australia,"ETA (601), or eVisitor (651)",AUD 20 (app service fee); eVisitor free,False,immi.homeaffairs.gov.au (ETA: app only),Up to 3 months a stay; most results at once,2027-01-02,https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601
+"Bali, Indonesia",Bali tourist levy,"IDR 150,000 a person, once per trip",False,lovebali.baliprov.go.id,Not stated,2027-01-02,https://lovebali.baliprov.go.id/faq
+Bhutan,Bhutan visa,"US$40, plus US$100 a day per adult",False,bhutan.travel,Not stated,2027-01-02,https://bhutan.travel/visa
+Brazil,e-Visa,US$80.90,False,brazil.vfsevisa.com,Not stated,2027-01-02,https://www.gov.br/mre/pt-br/embaixada-ottawa/english/visitor-visas
+Canada,"eTA, for arrivals by air",CAN$7,False,canada.ca,Before booking; valid up to 5 years,2027-01-02,https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html
+Cuba,Digital tourist visa and D’Viajeros form,Visa CAD 32 (Cuban consulates in Canada),False,consular.cu,Form from 7 days before; visa 90 days,2027-01-02,https://misiones.cubaminrex.cu/en/canada/consular-services
+Egypt,e-Visa,"US$30 single, US$65 multiple entry",False,www.visa2egypt.gov.eg,At least 7 days before departure,2027-01-02,https://www.visa2egypt.gov.eg/eVisa/FAQ
+European Union,"ETIAS, not in operation yet",EUR 20 once it starts,False,travel-europe.europa.eu,Planned for spring 2027; valid 3 years,2027-01-02,https://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en
+India,"e-Tourist Visa (30 days, 1 year or 5 years)","30 days: US$10 Apr-Jun, US$25 Jul-Mar; plus 3%",False,indianvisaonline.gov.in,120 to 4 days before arrival,2027-01-02,https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf
+Indonesia,"Visa on arrival, or e-VOA online","IDR 500,000",False,evisa.imigrasi.go.id,Valid 30 days; one 30-day extension,2027-01-02,https://kemlu.go.id/en/toronto/pelayanan-perwakilan/visa-/visa-on-arrival
+Kenya,eTA,US$30; US$100 more for express,False,etakenya.go.ke,3 working days; travel within 90 days,2027-01-02,https://etakenya.go.ke/faqs
+Mexico,"FMM, automatic for arrivals by air","MXN 1,158 for 2027 (983 in 2026)",False,www.inm.gob.mx,"Up to 180 days, one entry",2027-01-02,https://www.gob.mx/cms/uploads/attachment/file/1070838/GU_A_HP_SEMANA_SANTA_2026.pdf
+Nepal,"Tourist visa on arrival, form online","US$30 (15 days), US$50 (30), US$125 (90)",False,nepaliport.immigration.gov.np,Not stated,2027-01-02,https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa
+New Zealand,NZeTA (Electronic Travel Authority),"NZ$17 in the app, NZ$23 online; most pay a NZ$100 levy too",False,www.immigration.govt.nz,Not stated,2027-01-02,https://www.customs.govt.nz/media/elbktvir/schedule-of-fees.pdf
+Seychelles,Travel Authorisation,EUR 10 standard,False,seychelles.govtas.com,From 30 days before; 24 hours standard,2027-01-02,https://tourism.gov.sc/?p=7643
+South Africa,"ETA, for visa-required countries first",R500,False,eta.dha.gov.za,Within 24 hours if approved,2027-01-02,https://www.gov.za/sites/default/files/gcis_document/202608/55209rg12036gon7834.pdf
+South Korea,K-ETA (many countries exempt to 31 Dec 2027),"KRW 10,000",False,www.k-eta.go.kr,At least 72 hours before boarding; valid 3 years,2027-01-02,https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761233
+Sri Lanka,Electronic Travel Authorization (ETA),Free for 40 nationalities since 25 May 2026,True,eta.gov.lk,"Before arrival; valid 30 days, two entries",2027-01-02,https://www.eta.gov.lk/
+Tanzania,"e-Visa, mainland and Zanzibar",US$50; US$100 for US passports; insurance US$44 an adult on top,False,visa.immigration.go.tz,Not stated,2027-01-02,https://visa.immigration.go.tz/guidelines
+Uganda,Tourist e-visa,US$50 plus bank charge,False,visas.immigration.go.ug,Travel within 90 days of approval,2027-01-02,https://immigration.go.ug/services/tourist-visa
+United Kingdom,ETA,£20,False,gov.uk/eta,Up to 3 working days; lasts 2 years,2027-01-02,https://www.gov.uk/eta
+United States,ESTA,US$40.62,False,esta.cbp.dhs.gov,Apply when booking; valid 2 years,2027-01-02,https://esta.cbp.dhs.gov/assets/i18n/en.json
+Vietnam,Vietnam e-visa,"US$25 single entry, US$50 multiple",False,evisa.gov.vn,3 to 5 working days; valid up to 90 days,2027-01-02,https://vietnam.travel/plan-your-trip/visa-requirements/

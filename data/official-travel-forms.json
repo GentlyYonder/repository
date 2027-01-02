@@ -1,0 +1,408 @@
+{
+ "name": "Gently Yonder Official Form List 2027",
+ "licence": "CC BY 4.0",
+ "url": "https://gentlyyonder.com/tools/official-travel-forms.html",
+ "updated": "2027-01-02",
+ "forms": [
+  {
+   "place": "British Virgin Islands",
+   "form": "Online ED Card",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "bviedcard.gov.vg",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://gov.vg/sites/default/files/2026-02/bulletin_public_advisory_fraudulent_ed_card_website.pdf"
+  },
+  {
+   "place": "Cambodia, by air",
+   "form": "Cambodia e-Arrival (air arrivals)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "arrival.gov.kh",
+   "when": "Within 7 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://recberlin.mfaic.gov.kh/en-us/faqs"
+  },
+  {
+   "place": "China",
+   "form": "Online arrival card (paper still accepted)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "s.nia.gov.cn",
+   "when": "Before travel, or at the port on arrival",
+   "checked": "2027-01-02",
+   "source": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html"
+  },
+  {
+   "place": "Colombia",
+   "form": "Check-Mig, optional",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "apps.migracioncolombia.gov.co",
+   "when": "72 hours to 1 hour before",
+   "checked": "2027-01-02",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig"
+  },
+  {
+   "place": "Dominican Republic",
+   "form": "E-Ticket",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "eticket.migracion.gob.do",
+   "when": "From 7 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://presidencia.gob.do/noticias/gobierno-implementa-nuevo-formulario-electronico-para-entrar-y-salir-de-republica"
+  },
+  {
+   "place": "Indonesia",
+   "form": "All Indonesia arrival declaration",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "allindonesia.imigrasi.go.id",
+   "when": "Within 3 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://batam.imigrasi.go.id/berita/2025/09/arrival-passengers-at-three-international-airports-and-ports-in-batam-are-required-to-declare-their-arrival-through-the-all-indonesia-application"
+  },
+  {
+   "place": "Jamaica",
+   "form": "C5 passenger declaration",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "enterjamaica.gov.jm",
+   "when": "From 30 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://jca.gov.jm/individual/passenger/"
+  },
+  {
+   "place": "Japan",
+   "form": "Visit Japan Web (recommended, not a visa)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "services.digital.go.jp",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://www.customs.go.jp/english/news/20260528e.html"
+  },
+  {
+   "place": "Malaysia",
+   "form": "Malaysia Digital Arrival Card (MDAC)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "imigresen-online.imi.gov.my",
+   "when": "Within 3 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://www.kln.gov.my/web/srb_belgrade/post/-13"
+  },
+  {
+   "place": "Maldives",
+   "form": "Traveller Declaration (IMUGA)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "imuga.immigration.gov.mv",
+   "when": "Within 96 hours before arrival",
+   "checked": "2027-01-02",
+   "source": "https://www.immigration.gov.mv/traveller-declaration"
+  },
+  {
+   "place": "Mauritius",
+   "form": "All in One travel form",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "safemauritius.govmu.org",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://mauritiusnow.com/mauritius-travel-advice/"
+  },
+  {
+   "place": "New Zealand",
+   "form": "New Zealand Traveller Declaration (NZTD)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "www.travellerdeclaration.govt.nz",
+   "when": "From 24 hours before the trip to passport control",
+   "checked": "2027-01-02",
+   "source": "https://www.travellerdeclaration.govt.nz/"
+  },
+  {
+   "place": "Philippines",
+   "form": "eTravel registration",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "etravel.gov.ph",
+   "when": "Within 72 hours before arrival",
+   "checked": "2027-01-02",
+   "source": "https://www.etravel.gov.ph/frequently-asked-questions"
+  },
+  {
+   "place": "Singapore",
+   "form": "SG Arrival Card with health declaration",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "www.ica.gov.sg",
+   "when": "Within 3 days, arrival day included",
+   "checked": "2027-01-02",
+   "source": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration"
+  },
+  {
+   "place": "South Korea",
+   "form": "e-Arrival card (not needed with a K-ETA)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "www.e-arrivalcard.go.kr",
+   "when": "From 3 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://www.moj.go.kr/bbs/immigration_eng/229/593239/artclView.do"
+  },
+  {
+   "place": "Taiwan",
+   "form": "Taiwan Arrival Card (TWAC)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "twac.immigration.gov.tw",
+   "when": "Within 7 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://www.immigration.gov.tw/5475/5478/141457/142068/404193/"
+  },
+  {
+   "place": "Thailand",
+   "form": "Thailand Digital Arrival Card (TDAC)",
+   "official_price": "Free",
+   "free": true,
+   "official_address": "tdac.immigration.go.th",
+   "when": "Within 3 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://prd.go.th/main/article/41ee25a2-a077-4695-8f62-7c01ad263f55"
+  },
+  {
+   "place": "Australia",
+   "form": "ETA (601), or eVisitor (651)",
+   "official_price": "AUD 20 (app service fee); eVisitor free",
+   "free": false,
+   "official_address": "immi.homeaffairs.gov.au (ETA: app only)",
+   "when": "Up to 3 months a stay; most results at once",
+   "checked": "2027-01-02",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+  },
+  {
+   "place": "Bali, Indonesia",
+   "form": "Bali tourist levy",
+   "official_price": "IDR 150,000 a person, once per trip",
+   "free": false,
+   "official_address": "lovebali.baliprov.go.id",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://lovebali.baliprov.go.id/faq"
+  },
+  {
+   "place": "Bhutan",
+   "form": "Bhutan visa",
+   "official_price": "US$40, plus US$100 a day per adult",
+   "free": false,
+   "official_address": "bhutan.travel",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://bhutan.travel/visa"
+  },
+  {
+   "place": "Brazil",
+   "form": "e-Visa",
+   "official_price": "US$80.90",
+   "free": false,
+   "official_address": "brazil.vfsevisa.com",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://www.gov.br/mre/pt-br/embaixada-ottawa/english/visitor-visas"
+  },
+  {
+   "place": "Canada",
+   "form": "eTA, for arrivals by air",
+   "official_price": "CAN$7",
+   "free": false,
+   "official_address": "canada.ca",
+   "when": "Before booking; valid up to 5 years",
+   "checked": "2027-01-02",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html"
+  },
+  {
+   "place": "Cuba",
+   "form": "Digital tourist visa and D’Viajeros form",
+   "official_price": "Visa CAD 32 (Cuban consulates in Canada)",
+   "free": false,
+   "official_address": "consular.cu",
+   "when": "Form from 7 days before; visa 90 days",
+   "checked": "2027-01-02",
+   "source": "https://misiones.cubaminrex.cu/en/canada/consular-services"
+  },
+  {
+   "place": "Egypt",
+   "form": "e-Visa",
+   "official_price": "US$30 single, US$65 multiple entry",
+   "free": false,
+   "official_address": "www.visa2egypt.gov.eg",
+   "when": "At least 7 days before departure",
+   "checked": "2027-01-02",
+   "source": "https://www.visa2egypt.gov.eg/eVisa/FAQ"
+  },
+  {
+   "place": "European Union",
+   "form": "ETIAS, not in operation yet",
+   "official_price": "EUR 20 once it starts",
+   "free": false,
+   "official_address": "travel-europe.europa.eu",
+   "when": "Planned for spring 2027; valid 3 years",
+   "checked": "2027-01-02",
+   "source": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en"
+  },
+  {
+   "place": "India",
+   "form": "e-Tourist Visa (30 days, 1 year or 5 years)",
+   "official_price": "30 days: US$10 Apr-Jun, US$25 Jul-Mar; plus 3%",
+   "free": false,
+   "official_address": "indianvisaonline.gov.in",
+   "when": "120 to 4 days before arrival",
+   "checked": "2027-01-02",
+   "source": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf"
+  },
+  {
+   "place": "Indonesia",
+   "form": "Visa on arrival, or e-VOA online",
+   "official_price": "IDR 500,000",
+   "free": false,
+   "official_address": "evisa.imigrasi.go.id",
+   "when": "Valid 30 days; one 30-day extension",
+   "checked": "2027-01-02",
+   "source": "https://kemlu.go.id/en/toronto/pelayanan-perwakilan/visa-/visa-on-arrival"
+  },
+  {
+   "place": "Kenya",
+   "form": "eTA",
+   "official_price": "US$30; US$100 more for express",
+   "free": false,
+   "official_address": "etakenya.go.ke",
+   "when": "3 working days; travel within 90 days",
+   "checked": "2027-01-02",
+   "source": "https://etakenya.go.ke/faqs"
+  },
+  {
+   "place": "Mexico",
+   "form": "FMM, automatic for arrivals by air",
+   "official_price": "MXN 1,158 for 2027 (983 in 2026)",
+   "free": false,
+   "official_address": "www.inm.gob.mx",
+   "when": "Up to 180 days, one entry",
+   "checked": "2027-01-02",
+   "source": "https://www.gob.mx/cms/uploads/attachment/file/1070838/GU_A_HP_SEMANA_SANTA_2026.pdf"
+  },
+  {
+   "place": "Nepal",
+   "form": "Tourist visa on arrival, form online",
+   "official_price": "US$30 (15 days), US$50 (30), US$125 (90)",
+   "free": false,
+   "official_address": "nepaliport.immigration.gov.np",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa"
+  },
+  {
+   "place": "New Zealand",
+   "form": "NZeTA (Electronic Travel Authority)",
+   "official_price": "NZ$17 in the app, NZ$23 online; most pay a NZ$100 levy too",
+   "free": false,
+   "official_address": "www.immigration.govt.nz",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://www.customs.govt.nz/media/elbktvir/schedule-of-fees.pdf"
+  },
+  {
+   "place": "Seychelles",
+   "form": "Travel Authorisation",
+   "official_price": "EUR 10 standard",
+   "free": false,
+   "official_address": "seychelles.govtas.com",
+   "when": "From 30 days before; 24 hours standard",
+   "checked": "2027-01-02",
+   "source": "https://tourism.gov.sc/?p=7643"
+  },
+  {
+   "place": "South Africa",
+   "form": "ETA, for visa-required countries first",
+   "official_price": "R500",
+   "free": false,
+   "official_address": "eta.dha.gov.za",
+   "when": "Within 24 hours if approved",
+   "checked": "2027-01-02",
+   "source": "https://www.gov.za/sites/default/files/gcis_document/202608/55209rg12036gon7834.pdf"
+  },
+  {
+   "place": "South Korea",
+   "form": "K-ETA (many countries exempt to 31 Dec 2027)",
+   "official_price": "KRW 10,000",
+   "free": false,
+   "official_address": "www.k-eta.go.kr",
+   "when": "At least 72 hours before boarding; valid 3 years",
+   "checked": "2027-01-02",
+   "source": "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761233"
+  },
+  {
+   "place": "Sri Lanka",
+   "form": "Electronic Travel Authorization (ETA)",
+   "official_price": "Free for 40 nationalities since 25 May 2026",
+   "free": true,
+   "official_address": "eta.gov.lk",
+   "when": "Before arrival; valid 30 days, two entries",
+   "checked": "2027-01-02",
+   "source": "https://www.eta.gov.lk/"
+  },
+  {
+   "place": "Tanzania",
+   "form": "e-Visa, mainland and Zanzibar",
+   "official_price": "US$50; US$100 for US passports; insurance US$44 an adult on top",
+   "free": false,
+   "official_address": "visa.immigration.go.tz",
+   "when": "Not stated",
+   "checked": "2027-01-02",
+   "source": "https://visa.immigration.go.tz/guidelines"
+  },
+  {
+   "place": "Uganda",
+   "form": "Tourist e-visa",
+   "official_price": "US$50 plus bank charge",
+   "free": false,
+   "official_address": "visas.immigration.go.ug",
+   "when": "Travel within 90 days of approval",
+   "checked": "2027-01-02",
+   "source": "https://immigration.go.ug/services/tourist-visa"
+  },
+  {
+   "place": "United Kingdom",
+   "form": "ETA",
+   "official_price": "£20",
+   "free": false,
+   "official_address": "gov.uk/eta",
+   "when": "Up to 3 working days; lasts 2 years",
+   "checked": "2027-01-02",
+   "source": "https://www.gov.uk/eta"
+  },
+  {
+   "place": "United States",
+   "form": "ESTA",
+   "official_price": "US$40.62",
+   "free": false,
+   "official_address": "esta.cbp.dhs.gov",
+   "when": "Apply when booking; valid 2 years",
+   "checked": "2027-01-02",
+   "source": "https://esta.cbp.dhs.gov/assets/i18n/en.json"
+  },
+  {
+   "place": "Vietnam",
+   "form": "Vietnam e-visa",
+   "official_price": "US$25 single entry, US$50 multiple",
+   "free": false,
+   "official_address": "evisa.gov.vn",
+   "when": "3 to 5 working days; valid up to 90 days",
+   "checked": "2027-01-02",
+   "source": "https://vietnam.travel/plan-your-trip/visa-requirements/"
+  }
+ ]
+}

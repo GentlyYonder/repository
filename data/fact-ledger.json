@@ -3,7 +3,7 @@
  "version": "2027-01-02",
  "license": "CC BY 4.0",
  "cite": "https://gentlyyonder.com/open-data.html",
- "count": 45027,
+ "count": 45227,
  "facts": [
   {
    "id": "al.customs.goods-allowance",
@@ -16702,6 +16702,131 @@
    ]
   },
   {
+   "id": "au.form.name",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Holders of ETA-eligible passports apply for the Electronic Travel Authority (subclass 601) in the Australian ETA app; European and some other passports can use the eVisitor (subclass 651).",
+   "value": {
+    "text": "ETA (601), or eVisitor (651)"
+   },
+   "sources": [
+    {
+     "url": "https://bruneidarussalam.embassy.gov.au/bnei/Visa_Scams.html",
+     "title": "Australian High Commission, Brunei Darussalam: Australian Visa Scams",
+     "kind": "official"
+    },
+    {
+     "url": "https://noumea.embassy.gov.au/nmea/Visas_and_Immigration.html",
+     "title": "Australian Consulate-General, Noumea: Visas and Immigration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.form.fee",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Australia's ETA has no visa charge, but the official app charges AUD 20 for its use.",
+   "value": {
+    "text": "AUD 20 (app service fee)"
+   },
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+     "title": "Department of Home Affairs: Subclass 601 Electronic Travel Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.form.fee-evisitor",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "Australia's eVisitor visa (subclass 651), for European and some other passports, is free.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://noumea.embassy.gov.au/nmea/Visas_and_Immigration.html",
+     "title": "Australian Consulate-General, Noumea: Visas and Immigration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The Home Affairs page for subclass 651 gives 'Cost: Free' (read in a browser on 2 January 2027).",
+   "pages": []
+  },
+  {
+   "id": "au.form.site",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "The Department of Home Affairs handles Australian visas at immi.homeaffairs.gov.au; the ETA itself is applied for only in the Australian ETA app.",
+   "value": {
+    "text": "immi.homeaffairs.gov.au (ETA: app only)"
+   },
+   "sources": [
+    {
+     "url": "https://bruneidarussalam.embassy.gov.au/bnei/Visa_Scams.html",
+     "title": "Australian High Commission, Brunei Darussalam: Australian Visa Scams",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "au.form.when",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "An ETA allows stays in Australia of up to 3 months at a time, and Home Affairs says it gives most results immediately.",
+   "value": {
+    "text": "Up to 3 months a stay; most results at once"
+   },
+   "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+     "title": "Department of Home Affairs: Subclass 601 Electronic Travel Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The same page, read in a browser on 2 January 2027, adds: 'Visit Australia as often as you wish in a 12-month period.' ETA holders apply from outside Australia.",
+   "pages": []
+  },
+  {
+   "id": "au.form.warning",
+   "place": "Australia",
+   "topic": "entry",
+   "claim": "The Australian High Commission in Brunei says third-party websites pose as Home Affairs and charge exorbitant fees for ETAs, and that paying more than AUD 20 or applying on a website means being scammed.",
+   "value": {
+    "text": "More than AUD 20, or via a website: a scam"
+   },
+   "sources": [
+    {
+     "url": "https://bruneidarussalam.embassy.gov.au/bnei/Visa_Scams.html",
+     "title": "Australian High Commission, Brunei Darussalam: Australian Visa Scams",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "at.vienna.ortstaxe",
    "place": "Austria",
    "topic": "tax",
@@ -30920,6 +31045,66 @@
    ]
   },
   {
+   "id": "bt.form.name",
+   "place": "Bhutan",
+   "topic": "entry",
+   "claim": "All visitors need a visa before travelling to Bhutan, except those from India, Bangladesh and the Maldives, who have their own process.",
+   "value": {
+    "text": "Bhutan visa"
+   },
+   "sources": [
+    {
+     "url": "https://bhutan.travel/visa",
+     "title": "Department of Tourism, Bhutan: Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "bt.form.fee",
+   "place": "Bhutan",
+   "topic": "entry",
+   "claim": "Bhutan charges a one-off visa application fee of US$40, not refunded, and a Sustainable Development Fee of US$100 a day per adult.",
+   "value": {
+    "text": "US$40, plus US$100 a day per adult"
+   },
+   "sources": [
+    {
+     "url": "https://bhutan.travel/visa",
+     "title": "Department of Tourism, Bhutan: Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The page read gives no end date for the US$100 rate.",
+   "pages": []
+  },
+  {
+   "id": "bt.form.site",
+   "place": "Bhutan",
+   "topic": "entry",
+   "claim": "Bhutan's visa can be applied for online through the tourism department's site, bhutan.travel.",
+   "value": {
+    "text": "bhutan.travel"
+   },
+   "sources": [
+    {
+     "url": "https://bhutan.travel/visa",
+     "title": "Department of Tourism, Bhutan: Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bo.fcdo.chapare",
    "place": "Bolivia",
    "topic": "place",
@@ -36791,6 +36976,151 @@
    ]
   },
   {
+   "id": "br.form.name",
+   "place": "Brazil",
+   "topic": "entry",
+   "claim": "The Brazilian e-Visa is the electronic visitor visa for citizens of Australia, Canada and the United States, required since 10 April 2025.",
+   "value": {
+    "text": "e-Visa"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/consulado-miami/information-about-visas-in-english/electronic-visitor-visa-e-visa",
+     "title": "Electronic Visitor Visa (e-Visa), Consulate General of Brazil in Miami",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "br.form.fee",
+   "place": "Brazil",
+   "topic": "entry",
+   "claim": "The Brazilian embassy in Ottawa gives the total cost of the e-visa as US$80.90, payable only on the e-visa website.",
+   "value": {
+    "text": "US$80.90"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/embaixada-ottawa/english/visitor-visas",
+     "title": "Visitor visas, Embassy of Brazil in Ottawa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "br.form.site",
+   "place": "Brazil",
+   "topic": "entry",
+   "claim": "Brazilian consulates say all e-Visa requests must be made on brazil.vfsevisa.com.",
+   "value": {
+    "text": "brazil.vfsevisa.com"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.br/mre/pt-br/consulado-miami/information-about-visas-in-english/electronic-visitor-visa-e-visa",
+     "title": "Electronic Visitor Visa (e-Visa), Consulate General of Brazil in Miami",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.gov.br/mre/pt-br/embaixada-ottawa/english/visitor-visas",
+     "title": "Visitor visas, Embassy of Brazil in Ottawa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The portal itself answered with a block page, so it is not used as a source.",
+   "pages": []
+  },
+  {
+   "id": "vg.form.name",
+   "place": "British Virgin Islands",
+   "topic": "entry",
+   "claim": "The Online ED Card is the entry card for the British Virgin Islands.",
+   "value": {
+    "text": "Online ED Card"
+   },
+   "sources": [
+    {
+     "url": "https://gov.vg/sites/default/files/2026-02/bulletin_public_advisory_fraudulent_ed_card_website.pdf",
+     "title": "Public Advisory: Fraudulent Online ED Card Website (Government of the Virgin Islands, 2 February 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vg.form.fee",
+   "place": "British Virgin Islands",
+   "topic": "entry",
+   "claim": "The government of the Virgin Islands says there is no charge for the Online ED Card.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://gov.vg/sites/default/files/2026-02/bulletin_public_advisory_fraudulent_ed_card_website.pdf",
+     "title": "Public Advisory: Fraudulent Online ED Card Website (Government of the Virgin Islands, 2 February 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vg.form.site",
+   "place": "British Virgin Islands",
+   "topic": "entry",
+   "claim": "The only official website for the Online ED Card is bviedcard.gov.vg.",
+   "value": {
+    "text": "bviedcard.gov.vg"
+   },
+   "sources": [
+    {
+     "url": "https://gov.vg/sites/default/files/2026-02/bulletin_public_advisory_fraudulent_ed_card_website.pdf",
+     "title": "Public Advisory: Fraudulent Online ED Card Website (Government of the Virgin Islands, 2 February 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vg.form.warning",
+   "place": "British Virgin Islands",
+   "topic": "entry",
+   "claim": "On 2 February 2026 the immigration department warned of a fraudulent website that posed as the official platform and charged a fee to enter the territory.",
+   "value": {
+    "text": "Fraudulent site charged for the free card"
+   },
+   "sources": [
+    {
+     "url": "https://gov.vg/sites/default/files/2026-02/bulletin_public_advisory_fraudulent_ed_card_website.pdf",
+     "title": "Public Advisory: Fraudulent Online ED Card Website (Government of the Virgin Islands, 2 February 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "bg.driving.limit-alcohol",
    "place": "Bulgaria",
    "topic": "driving",
@@ -38873,6 +39203,111 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-phnom-penh.html"
    ]
+  },
+  {
+   "id": "kh.form.name",
+   "place": "Cambodia",
+   "topic": "entry",
+   "claim": "The Cambodia e-Arrival replaces the paper immigration, health and customs forms for arrivals by air; it is not a visa and visa holders submit it too.",
+   "value": {
+    "text": "Cambodia e-Arrival (air arrivals)"
+   },
+   "sources": [
+    {
+     "url": "https://recberlin.mfaic.gov.kh/en-us/faqs",
+     "title": "Royal Embassy of Cambodia in Berlin: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.form.fee",
+   "place": "Cambodia",
+   "topic": "entry",
+   "claim": "The Cambodian embassy in Berlin says the e-Arrival system is free via the official website or mobile application.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://recberlin.mfaic.gov.kh/en-us/faqs",
+     "title": "Royal Embassy of Cambodia in Berlin: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.form.site",
+   "place": "Cambodia",
+   "topic": "entry",
+   "claim": "The Cambodia e-Arrival is submitted at arrival.gov.kh or in its app; the site itself says submission is free.",
+   "value": {
+    "text": "arrival.gov.kh"
+   },
+   "sources": [
+    {
+     "url": "https://arrival.gov.kh/",
+     "title": "Cambodia e-Arrival (official site)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Read in a browser on 2 January 2027: the page is built by script, so the scripted checker sees almost no text. Recheck by hand.",
+   "pages": []
+  },
+  {
+   "id": "kh.form.when",
+   "place": "Cambodia",
+   "topic": "entry",
+   "claim": "The Cambodia e-Arrival can be completed no earlier than 7 days before arrival.",
+   "value": {
+    "text": "Within 7 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://recberlin.mfaic.gov.kh/en-us/faqs",
+     "title": "Royal Embassy of Cambodia in Berlin: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kh.form.site-evisa",
+   "place": "Cambodia",
+   "topic": "entry",
+   "claim": "Cambodia's e-visa is applied for at evisa.gov.kh, run by the Ministry of Foreign Affairs and not by its embassies.",
+   "value": {
+    "text": "evisa.gov.kh"
+   },
+   "sources": [
+    {
+     "url": "https://recberlin.mfaic.gov.kh/en-us/e-visa",
+     "title": "Royal Embassy of Cambodia in Berlin: e-Visa",
+     "kind": "official"
+    },
+    {
+     "url": "https://recberlin.mfaic.gov.kh/en-us/faqs",
+     "title": "Royal Embassy of Cambodia in Berlin: FAQs",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The price is left out: evisa.gov.kh answered scripted reading with a redirect check, and no embassy page read states the e-visa price.",
+   "pages": []
   },
   {
    "id": "ca.quebec.tax-on-lodging",
@@ -52910,6 +53345,106 @@
    ]
   },
   {
+   "id": "ca.form.name",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "The eTA (Electronic Travel Authorization) is the entry requirement for visa-exempt foreign nationals travelling to Canada by air; U.S. citizens are exempt.",
+   "value": {
+    "text": "eTA, for arrivals by air"
+   },
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+     "title": "Facts about eTA, Government of Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "canada.ca did not answer the project fetcher in time but answers plain curl; recheck with curl.",
+   "pages": []
+  },
+  {
+   "id": "ca.form.fee",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "The Government of Canada charges CAN$7 for an eTA.",
+   "value": {
+    "text": "CAN$7"
+   },
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+     "title": "Electronic travel authorization (eTA): How to apply, Government of Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "canada.ca did not answer the project fetcher in time but answers plain curl; recheck with curl.",
+   "pages": []
+  },
+  {
+   "id": "ca.form.site",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "The Government of Canada's official website to apply for an eTA is on canada.ca.",
+   "value": {
+    "text": "canada.ca"
+   },
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+     "title": "Electronic travel authorization (eTA): How to apply, Government of Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "canada.ca did not answer the project fetcher in time but answers plain curl; recheck with curl.",
+   "pages": []
+  },
+  {
+   "id": "ca.form.when",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "Canada says it is best to get an eTA before booking the flight; most approvals come within minutes, some take several days, and an eTA is valid for up to five years or until the passport expires.",
+   "value": {
+    "text": "Before booking; valid up to 5 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+     "title": "Facts about eTA, Government of Canada",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "canada.ca did not answer the project fetcher in time but answers plain curl; recheck with curl.",
+   "pages": []
+  },
+  {
+   "id": "ca.form.warning",
+   "place": "Canada",
+   "topic": "entry",
+   "claim": "Immigration, Refugees and Citizenship Canada says third-party companies charge extra for the eTA, do not operate on behalf of the government, and that it does not refund their fees.",
+   "value": {
+    "text": "Third-party fees are not refunded"
+   },
+   "sources": [
+    {
+     "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1233",
+     "title": "IRCC Help Centre: I have been charged more than CAN$7 my eTA on another website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "cl.customs.alcohol",
    "place": "Chile",
    "topic": "customs",
@@ -59567,6 +60102,106 @@
    ]
   },
   {
+   "id": "cn.form.name",
+   "place": "China",
+   "topic": "entry",
+   "claim": "Since 20 November 2025 foreign nationals may fill in China's arrival card online before travelling; those exempt include group-visa holders, passengers in 24-hour direct transit and cruise passengers leaving on the same ship.",
+   "value": {
+    "text": "Online arrival card (paper still accepted)"
+   },
+   "sources": [
+    {
+     "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202512/t20251203_11765346.htm",
+     "title": "Chinese Embassy in the United States: China Launches Online Arrival Card",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.form.fee",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's National Immigration Administration says filling in the online arrival card is free of charge (5 December 2025).",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+     "title": "National Immigration Administration: Beware of Fraudulent Websites for Arrival Card Filling (5 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.form.site",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's National Immigration Administration gives s.nia.gov.cn as its official web address for the online arrival card.",
+   "value": {
+    "text": "s.nia.gov.cn"
+   },
+   "sources": [
+    {
+     "url": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+     "title": "National Immigration Administration: Beware of Fraudulent Websites for Arrival Card Filling (5 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.form.when",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's arrival card can be filled in online before the trip, or at the port on a smart device or on paper; the pages read give no earliest or latest time.",
+   "value": {
+    "text": "Before travel, or at the port on arrival"
+   },
+   "sources": [
+    {
+     "url": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+     "title": "National Immigration Administration: Beware of Fraudulent Websites for Arrival Card Filling (5 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cn.form.warning",
+   "place": "China",
+   "topic": "entry",
+   "claim": "China's National Immigration Administration says overseas fraudsters have taken fees from travellers through counterfeit websites posing as the official arrival card platform (5 December 2025).",
+   "value": {
+    "text": "Counterfeit sites have taken fees from travellers"
+   },
+   "sources": [
+    {
+     "url": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+     "title": "National Immigration Administration: Beware of Fraudulent Websites for Arrival Card Filling (5 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "co.nomad.income",
    "place": "Colombia",
    "topic": "visa-long",
@@ -62067,6 +62702,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-guatape-day-trip.html"
    ]
+  },
+  {
+   "id": "co.form.name",
+   "place": "Colombia",
+   "topic": "entry",
+   "claim": "Check-Mig is Migración Colombia’s online pre-registration for national and foreign travellers entering or leaving Colombia; its use is not compulsory.",
+   "value": {
+    "text": "Check-Mig, optional"
+   },
+   "sources": [
+    {
+     "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+     "title": "CheckMig, Migración Colombia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "co.form.fee",
+   "place": "Colombia",
+   "topic": "entry",
+   "claim": "Migración Colombia says the Check-Mig service is completely free.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+     "title": "CheckMig, Migración Colombia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "co.form.site",
+   "place": "Colombia",
+   "topic": "entry",
+   "claim": "Check-Mig is filled in on apps.migracioncolombia.gov.co.",
+   "value": {
+    "text": "apps.migracioncolombia.gov.co"
+   },
+   "sources": [
+    {
+     "url": "https://apps.migracioncolombia.gov.co/pre-registro/",
+     "title": "Check-Mig pre-registration, Migración Colombia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "co.form.when",
+   "place": "Colombia",
+   "topic": "entry",
+   "claim": "Check-Mig can be filled in from 72 hours to one hour before the trip.",
+   "value": {
+    "text": "72 hours to 1 hour before"
+   },
+   "sources": [
+    {
+     "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+     "title": "CheckMig, Migración Colombia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "co.form.warning",
+   "place": "Colombia",
+   "topic": "entry",
+   "claim": "On 25 August 2026 Migración Colombia warned of false agents on social media and said none of its procedures need an intermediary; some send links or forms that look like its own.",
+   "value": {
+    "text": "No procedure needs an intermediary"
+   },
+   "sources": [
+    {
+     "url": "https://www.migracioncolombia.gov.co/noticias/agenda-migcol/comunicaciones-y-prensa/ojo-con-las-estafas-migracion-colombia-reitera-la-advertencia-sobre-falsos-tramitadores",
+     "title": "¡Ojo con las estafas! Migración Colombia reitera la advertencia sobre falsos tramitadores",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The warning is about migration procedures in general and does not name Check-Mig.",
+   "pages": []
   },
   {
    "id": "cr.iva.tourism",
@@ -68858,6 +69593,116 @@
    "checked": "2026-12-07",
    "recheck_days": 90,
    "note": "",
+   "pages": []
+  },
+  {
+   "id": "cu.form.name",
+   "place": "Cuba",
+   "topic": "entry",
+   "claim": "Tourists to Cuba need a tourist visa issued in digital format, and every traveller arriving through an airport fills in the D’Viajeros form.",
+   "value": {
+    "text": "Digital tourist visa and D’Viajeros form"
+   },
+   "sources": [
+    {
+     "url": "https://misiones.cubaminrex.cu/en/canada/consular-services",
+     "title": "Consular Services, Cuba in Canada (Cuban Ministry of Foreign Affairs)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.dviajeros.mitrans.gob.cu/assets/i18n/en.json",
+     "title": "D’Viajeros, official site text file (Cuban Ministry of Transport)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cu.form.fee",
+   "place": "Cuba",
+   "topic": "entry",
+   "claim": "The Cuban consulates in Canada give the price of the online tourist visa as CAD 32; with Canadian airlines from Canada the visa is included in the air ticket.",
+   "value": {
+    "text": "Visa CAD 32 (Cuban consulates in Canada)"
+   },
+   "sources": [
+    {
+     "url": "https://misiones.cubaminrex.cu/en/canada/consular-services",
+     "title": "Consular Services, Cuba in Canada (Cuban Ministry of Foreign Affairs)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "The official pages read do not state whether D’Viajeros is free. Prices of consulates in other countries were not found on an official page.",
+   "pages": []
+  },
+  {
+   "id": "cu.form.site",
+   "place": "Cuba",
+   "topic": "entry",
+   "claim": "The Cuban consulates in Canada send visa applicants to consular.cu.",
+   "value": {
+    "text": "consular.cu"
+   },
+   "sources": [
+    {
+     "url": "https://misiones.cubaminrex.cu/en/canada/consular-services",
+     "title": "Consular Services, Cuba in Canada (Cuban Ministry of Foreign Affairs)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "The link behind that text on the page still points to evisacuba.cu, the earlier portal.",
+   "pages": []
+  },
+  {
+   "id": "cu.form.site-arrival",
+   "place": "Cuba",
+   "topic": "entry",
+   "claim": "The D’Viajeros form is at www.dviajeros.mitrans.gob.cu.",
+   "value": {
+    "text": "www.dviajeros.mitrans.gob.cu"
+   },
+   "sources": [
+    {
+     "url": "https://www.dviajeros.mitrans.gob.cu/assets/i18n/en.json",
+     "title": "D’Viajeros, official site text file (Cuban Ministry of Transport)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "cu.form.when",
+   "place": "Cuba",
+   "topic": "entry",
+   "claim": "D’Viajeros can be filled in from 7 days before arrival until immigration control; the consulates in Canada ask for it between 7 days and 48 hours before the flight. The tourist visa is for one entry and 90 days, extendable by 90.",
+   "value": {
+    "text": "Form from 7 days before; visa 90 days"
+   },
+   "sources": [
+    {
+     "url": "https://www.dviajeros.mitrans.gob.cu/assets/i18n/en.json",
+     "title": "D’Viajeros, official site text file (Cuban Ministry of Transport)",
+     "kind": "official"
+    },
+    {
+     "url": "https://misiones.cubaminrex.cu/en/canada/consular-services",
+     "title": "Consular Services, Cuba in Canada (Cuban Ministry of Foreign Affairs)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The consulate in London still describes a 30-day tourist card.",
    "pages": []
   },
   {
@@ -75720,6 +76565,96 @@
    ]
   },
   {
+   "id": "do.form.name",
+   "place": "Dominican Republic",
+   "topic": "entry",
+   "claim": "The E-Ticket is the single electronic entry and exit form (migration, customs and health) that all travellers of every nationality fill in.",
+   "value": {
+    "text": "E-Ticket"
+   },
+   "sources": [
+    {
+     "url": "https://presidencia.gob.do/noticias/gobierno-implementa-nuevo-formulario-electronico-para-entrar-y-salir-de-republica",
+     "title": "Gobierno implementa nuevo formulario electrónico, Presidencia de la República Dominicana",
+     "kind": "official"
+    },
+    {
+     "url": "https://viajerodigital.mitur.gob.do/english/",
+     "title": "E-Ticket, Ministry of Tourism of the Dominican Republic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "do.form.fee",
+   "place": "Dominican Republic",
+   "topic": "entry",
+   "claim": "The Dominican presidency says the E-Ticket is mandatory and free for travellers of all nationalities.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://presidencia.gob.do/noticias/gobierno-implementa-nuevo-formulario-electronico-para-entrar-y-salir-de-republica",
+     "title": "Gobierno implementa nuevo formulario electrónico, Presidencia de la República Dominicana",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "do.form.site",
+   "place": "Dominican Republic",
+   "topic": "entry",
+   "claim": "The E-Ticket is filled in at eticket.migracion.gob.do.",
+   "value": {
+    "text": "eticket.migracion.gob.do"
+   },
+   "sources": [
+    {
+     "url": "https://presidencia.gob.do/noticias/gobierno-implementa-nuevo-formulario-electronico-para-entrar-y-salir-de-republica",
+     "title": "Gobierno implementa nuevo formulario electrónico, Presidencia de la República Dominicana",
+     "kind": "official"
+    },
+    {
+     "url": "https://viajerodigital.mitur.gob.do/english/",
+     "title": "E-Ticket, Ministry of Tourism of the Dominican Republic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The portal and the migration directorate site refuse scripted requests, so their own pages (and any warning on them) were not read.",
+   "pages": []
+  },
+  {
+   "id": "do.form.when",
+   "place": "Dominican Republic",
+   "topic": "entry",
+   "claim": "The tourism ministry says the E-Ticket can be filled in from one week before arrival until just before immigration; one form is needed for entry and one for departure.",
+   "value": {
+    "text": "From 7 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://viajerodigital.mitur.gob.do/english/",
+     "title": "E-Ticket, Ministry of Tourism of the Dominican Republic",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The presidency page recommends completing it before reaching the airport, up to 72 hours before the trip.",
+   "pages": []
+  },
+  {
    "id": "ec.galapagos.reserve-fee",
    "place": "Ecuador",
    "topic": "place",
@@ -80009,6 +80944,86 @@
    "pages": []
   },
   {
+   "id": "eg.form.name",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egyptian e-Visa is the electronic visa for citizens of the countries listed on the official portal.",
+   "value": {
+    "text": "e-Visa"
+   },
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+     "title": "FAQ, Egypt e-Visa Portal (Ministry of Interior)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.form.fee",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egyptian portal lists the tourism e-Visa at US$30 for a single entry and US$65 for multiple entries.",
+   "value": {
+    "text": "US$30 single, US$65 multiple entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+     "title": "FAQ, Egypt e-Visa Portal (Ministry of Interior)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.form.site",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egyptian Ministry of Interior runs the e-Visa portal at www.visa2egypt.gov.eg.",
+   "value": {
+    "text": "www.visa2egypt.gov.eg"
+   },
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/Home",
+     "title": "Egypt e-Visa Portal, Ministry of Interior",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eg.form.when",
+   "place": "Egypt",
+   "topic": "entry",
+   "claim": "The Egyptian portal asks for the application at least 7 days before departure.",
+   "value": {
+    "text": "At least 7 days before departure"
+   },
+   "sources": [
+    {
+     "url": "https://www.visa2egypt.gov.eg/eVisa/Home",
+     "title": "Egypt e-Visa Portal, Ministry of Interior",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "esim.airalo.validity-start",
    "place": "eSIM activation rules",
    "topic": "transport",
@@ -81365,16 +82380,21 @@
    "id": "eu.entry.etias-status",
    "place": "European Union",
    "topic": "entry",
-   "claim": "The European Commission page on ETIAS says it is currently not in operation and no applications for travel authorisations are collected at this point; the EU will announce the start date several months before launch. A separate Commission news item says the start is expected at the end of 2026. Checked 2026-12-03.",
+   "claim": "ETIAS is not in operation on 2 January 2027 and no applications are collected; the EU will announce the start date several months before launch and, in a Commission communication of 1 December 2026, plans it for the second quarter of 2027.",
    "value": null,
    "sources": [
     {
      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
      "title": "European Commission, Migration and Home Affairs: ETIAS",
      "kind": "official"
+    },
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf",
+     "title": "Communication COM(2026) 682",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-03",
+   "checked": "2027-01-02",
    "recheck_days": 90,
    "note": "",
    "pages": [
@@ -81804,6 +82824,156 @@
    "pages": [
     "https://gentlyyonder.com/articles/etias-start-date-2027.html"
    ]
+  },
+  {
+   "id": "eu.form.name",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "ETIAS is a travel authorisation that visa-free travellers will need for short stays in 30 European countries; on 2 January 2027 it is not in operation and no applications are collected.",
+   "value": {
+    "text": "ETIAS, not in operation yet"
+   },
+   "sources": [
+    {
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+     "title": "European Travel Information and Authorisation System (ETIAS), European Commission",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.form.fee",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The official ETIAS website says an application will cost EUR 20; applicants under 18 or over 70 are exempt. Nothing is charged today because the system has not started.",
+   "value": {
+    "text": "EUR 20 once it starts"
+   },
+   "sources": [
+    {
+     "url": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en",
+     "title": "Frequently asked questions about ETIAS, official European Union website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.form.site",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The only official European Union website that will take ETIAS applications directly is travel-europe.europa.eu.",
+   "value": {
+    "text": "travel-europe.europa.eu"
+   },
+   "sources": [
+    {
+     "url": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en",
+     "title": "Frequently asked questions about ETIAS, official European Union website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.form.when",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "ETIAS has no start date: the EU says it will announce one several months before the launch, and a document of 1 December 2026 plans it for the second quarter of 2027. An authorisation will be valid for three years or until the passport expires.",
+   "value": {
+    "text": "Planned for spring 2027; valid 3 years"
+   },
+   "sources": [
+    {
+     "url": "https://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf",
+     "title": "Communication COM(2026) 682 (Council document ST 16713/26)",
+     "kind": "official"
+    },
+    {
+     "url": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en",
+     "title": "Frequently asked questions about ETIAS, official European Union website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.form.warning",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The official ETIAS website says intermediary websites may require additional fees, and that any fee on top of EUR 20 goes to the intermediary.",
+   "value": {
+    "text": "Anything above EUR 20 goes to an agent"
+   },
+   "sources": [
+    {
+     "url": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/etias/ltr/faq?lang=en",
+     "title": "Frequently asked questions about ETIAS, official European Union website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.form.name-arrival",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The Entry/Exit System (EES) registers non-EU nationals travelling for a short stay each time they cross the external borders; it has been fully operational since 10 April 2026 and the registration is made at the border.",
+   "value": {
+    "text": "EES, registered at the border"
+   },
+   "sources": [
+    {
+     "url": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/ees/ltr/what-is-the-ees?lang=en",
+     "title": "What is the EES?, official European Union website",
+     "kind": "official"
+    },
+    {
+     "url": "https://travel-europe.europa.eu/.rest/delivery/pages/v1/ees/ltr/faq?lang=en",
+     "title": "Frequently asked questions about the EES, official European Union website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "eu.form.fee-arrival",
+   "place": "European Union",
+   "topic": "entry",
+   "claim": "The UK government says there is no cost for EES registration and nothing has to be done before arriving at the border.",
+   "value": {
+    "text": "EES: no cost"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/guidance/eu-entryexit-system",
+     "title": "EU Entry/Exit System, GOV.UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The EU pages read today do not state a price; this is the UK government speaking, not the EU.",
+   "pages": []
   },
   {
    "id": "fj.tst.rate-start",
@@ -98864,16 +100034,21 @@
    "id": "fr.paris.sainte-chapelle.price",
    "place": "France",
    "topic": "price",
-   "claim": "The Sainte-Chapelle ticket page showed a price of EUR 22 and free admission for under-26 residents of the EU.",
+   "claim": "The Sainte-Chapelle charges EUR 23 in 2027 (EUR 22 in 2026) for visitors from outside the European Economic Area and EUR 16 for residents of it, without refund or exchange; under-26 residents of the EU enter free.",
    "value": null,
    "sources": [
+    {
+     "url": "https://tickets.monuments-nationaux.fr/en-GB/terms-of-sales",
+     "title": "Centre des monuments nationaux: terms of sale",
+     "kind": "official"
+    },
     {
      "url": "https://www.sainte-chapelle.fr/en/?toolbox=tickets",
      "title": "Sainte-Chapelle tickets",
      "kind": "official"
     }
    ],
-   "checked": "2026-12-20",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -134571,6 +135746,31 @@
    ]
   },
   {
+   "id": "hk.form.name",
+   "place": "Hong Kong",
+   "topic": "entry",
+   "claim": "Hong Kong ended arrival and departure cards for visitors on 16 October 2024, and GovHK says no visitor has to complete one.",
+   "value": {
+    "text": "None: arrival cards ended on 16 October 2024"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.hk/en/residents/immigration/control/clearance.htm",
+     "title": "GovHK: Immigration Clearance",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.immd.gov.hk/publications/a_report_2024/en/chapter3.html",
+     "title": "Immigration Department Annual Report 2024",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Indian nationals do a separate online pre-arrival registration (immd.gov.hk visa page).",
+   "pages": []
+  },
+  {
    "id": "chains.hilton.third-party-no-points",
    "place": "Hotel chains",
    "topic": "price",
@@ -147088,6 +148288,141 @@
    ]
   },
   {
+   "id": "in.form.name",
+   "place": "India",
+   "topic": "entry",
+   "claim": "India's e-Tourist Visa comes for 30 days, one year or five years and is open to passports on the official list; travellers also file the separate e-Arrival card.",
+   "value": {
+    "text": "e-Tourist Visa (30 days, 1 year or 5 years)"
+   },
+   "sources": [
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "title": "Government of India: e-Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.form.fee",
+   "place": "India",
+   "topic": "entry",
+   "claim": "For US, UK and Australian passports India's 30-day e-Tourist Visa costs US$10 from April to June and US$25 from July to March; one year costs US$40. Five years costs US$160 (US), 484 (UK) or 200 (Australia). Bank charges of 3% are added.",
+   "value": {
+    "text": "30 days: US$10 Apr-Jun, US$25 Jul-Mar; plus 3%"
+   },
+   "sources": [
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+     "title": "Government of India: Country/Territory Wise e-Tourist Visa Fee",
+     "kind": "official"
+    },
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "title": "Government of India: e-Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The fee depends on the passport: Japan pays US$25 for one or five years, and some nationalities pay nothing. The PDF carries no date.",
+   "pages": []
+  },
+  {
+   "id": "in.form.site",
+   "place": "India",
+   "topic": "entry",
+   "claim": "India's e-visa and its e-Arrival card are both on indianvisaonline.gov.in.",
+   "value": {
+    "text": "indianvisaonline.gov.in"
+   },
+   "sources": [
+    {
+     "url": "https://www.cgisf.gov.in/page/important-advisory-on-fake-indian-e-visa-websites/",
+     "title": "Consulate General of India, San Francisco: Important Advisory on Fake Indian E-Visa Websites",
+     "kind": "official"
+    },
+    {
+     "url": "https://boi.gov.in/boi/contents/travelling-to-india/general-guidelines",
+     "title": "Bureau of Immigration, India: General Guidelines",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.form.when",
+   "place": "India",
+   "topic": "entry",
+   "claim": "India's e-Tourist Visa is applied for at least 4 days and at most 120 days before travel.",
+   "value": {
+    "text": "120 to 4 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "title": "Government of India: e-Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "in.form.warning",
+   "place": "India",
+   "topic": "entry",
+   "claim": "India's consulate in San Francisco says a number of fake e-visa websites copy the look of the government's site, and asks applicants to use no other website.",
+   "value": {
+    "text": "Fake sites copy the look of the official one"
+   },
+   "sources": [
+    {
+     "url": "https://www.cgisf.gov.in/page/important-advisory-on-fake-indian-e-visa-websites/",
+     "title": "Consulate General of India, San Francisco: Important Advisory on Fake Indian E-Visa Websites",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The e-visa site adds that the government charges no extra fee for an express or emergency e-visa.",
+   "pages": []
+  },
+  {
+   "id": "in.form.when-arrival",
+   "place": "India",
+   "topic": "entry",
+   "claim": "Foreigners complete India's e-Arrival card online within 72 hours before arrival; it is arrival information, not a visa.",
+   "value": {
+    "text": "e-Arrival card: within 72 hours before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://boi.gov.in/boi/contents/travelling-to-india/general-guidelines",
+     "title": "Bureau of Immigration, India: General Guidelines",
+     "kind": "official"
+    },
+    {
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "title": "Government of India: e-Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The pages read do not state a price for the e-Arrival card.",
+   "pages": []
+  },
+  {
    "id": "id.bali.tourist-levy",
    "place": "Indonesia",
    "topic": "tax",
@@ -150526,6 +151861,251 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-bali-new-years-eve.html"
    ]
+  },
+  {
+   "id": "id.form.name",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Tourists from countries on Indonesia's visa-on-arrival list can buy the visa at the border or apply online before the trip for the electronic version, the e-VOA.",
+   "value": {
+    "text": "Visa on arrival, or e-VOA online"
+   },
+   "sources": [
+    {
+     "url": "https://kemlu.go.id/en/toronto/pelayanan-perwakilan/visa-/visa-on-arrival",
+     "title": "Consulate General of Indonesia, Toronto: Visa on Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Read in a browser on 2 January 2027: the page is built by script, so the scripted checker sees almost no text. Recheck by hand.",
+   "pages": []
+  },
+  {
+   "id": "id.form.fee",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's visa on arrival costs 500,000 rupiah, the consulate in Toronto says (read 2 January 2027).",
+   "value": {
+    "text": "IDR 500,000"
+   },
+   "sources": [
+    {
+     "url": "https://kemlu.go.id/en/toronto/pelayanan-perwakilan/visa-/visa-on-arrival",
+     "title": "Consulate General of Indonesia, Toronto: Visa on Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Read in a browser on 2 January 2027: the page is built by script, so the scripted checker sees almost no text. Recheck by hand.",
+   "pages": []
+  },
+  {
+   "id": "id.form.site",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's official e-visa website, where the e-VOA is applied for, is evisa.imigrasi.go.id.",
+   "value": {
+    "text": "evisa.imigrasi.go.id"
+   },
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/",
+     "title": "Directorate General of Immigration: The Official eVisa website for Indonesia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.when",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's visa on arrival is valid for 30 days and can be extended for another 30 days.",
+   "value": {
+    "text": "Valid 30 days; one 30-day extension"
+   },
+   "sources": [
+    {
+     "url": "https://kemlu.go.id/en/toronto/pelayanan-perwakilan/visa-/visa-on-arrival",
+     "title": "Consulate General of Indonesia, Toronto: Visa on Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Read in a browser on 2 January 2027: the page is built by script, so the scripted checker sees almost no text. Recheck by hand.",
+   "pages": []
+  },
+  {
+   "id": "id.form.warning",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's consulate in Toronto says some third-party websites sell Indonesian e-visa services at higher fees and the government is not responsible for applications made through them.",
+   "value": {
+    "text": "Third-party sites charge higher fees"
+   },
+   "sources": [
+    {
+     "url": "https://kemlu.go.id/en/toronto/pelayanan-perwakilan/visa-/visa-on-arrival",
+     "title": "Consulate General of Indonesia, Toronto: Visa on Arrival",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Read in a browser on 2 January 2027: the page is built by script, so the scripted checker sees almost no text. Recheck by hand.",
+   "pages": []
+  },
+  {
+   "id": "id.form.name-arrival",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "All travellers must submit an arrival card before arriving in Indonesia; the All Indonesia form joins the immigration, customs, health and quarantine declarations.",
+   "value": {
+    "text": "All Indonesia arrival declaration"
+   },
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/",
+     "title": "Directorate General of Immigration: The Official eVisa website for Indonesia",
+     "kind": "official"
+    },
+    {
+     "url": "https://batam.imigrasi.go.id/berita/2025/09/arrival-passengers-at-three-international-airports-and-ports-in-batam-are-required-to-declare-their-arrival-through-the-all-indonesia-application",
+     "title": "Immigration Office Batam: All Indonesia declaration (September 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.fee-arrival",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's immigration service says filling in the All Indonesia arrival declaration is free of charge.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://batam.imigrasi.go.id/berita/2025/09/arrival-passengers-at-three-international-airports-and-ports-in-batam-are-required-to-declare-their-arrival-through-the-all-indonesia-application",
+     "title": "Immigration Office Batam: All Indonesia declaration (September 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.site-arrival",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's immigration service gives allindonesia.imigrasi.go.id as the website for the All Indonesia arrival declaration, beside its app.",
+   "value": {
+    "text": "allindonesia.imigrasi.go.id"
+   },
+   "sources": [
+    {
+     "url": "https://batam.imigrasi.go.id/berita/2025/09/arrival-passengers-at-three-international-airports-and-ports-in-batam-are-required-to-declare-their-arrival-through-the-all-indonesia-application",
+     "title": "Immigration Office Batam: All Indonesia declaration (September 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.when-arrival",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Indonesia's arrival card is submitted within 3 days before arrival.",
+   "value": {
+    "text": "Within 3 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://evisa.imigrasi.go.id/",
+     "title": "Directorate General of Immigration: The Official eVisa website for Indonesia",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.fee-bali",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Foreign tourists in Bali pay a provincial levy of 150,000 rupiah a person, once per trip, before leaving Indonesia; card issuers may add charges.",
+   "value": {
+    "text": "IDR 150,000 a person, once per trip"
+   },
+   "sources": [
+    {
+     "url": "https://lovebali.baliprov.go.id/faq",
+     "title": "Love Bali: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.site-bali",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Bali's tourist levy is paid on the provincial government's Love Bali website or app, or at counters at the airport and port in Bali.",
+   "value": {
+    "text": "lovebali.baliprov.go.id"
+   },
+   "sources": [
+    {
+     "url": "https://lovebali.baliprov.go.id/faq",
+     "title": "Love Bali: FAQ",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "id.form.warning-bali",
+   "place": "Indonesia",
+   "topic": "entry",
+   "claim": "Love Bali's terms say levy payments cannot be refunded and that fraud in levy payments is beyond the province's responsibility.",
+   "value": {
+    "text": "No refunds, no liability for fraud"
+   },
+   "sources": [
+    {
+     "url": "https://lovebali.baliprov.go.id/terms",
+     "title": "Love Bali: Terms & Conditions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "ie.vat.hotel-accommodation",
@@ -154526,16 +156106,21 @@
    "id": "ie.dublin.guinness.price",
    "place": "Ireland",
    "topic": "price",
-   "claim": "The Guinness Storehouse booking page shows the Guinness Storehouse Experience from EUR 24 per person, about 90 minutes, self-guided.",
+   "claim": "The Guinness Storehouse's own shop charges by the hour: EUR 28 at 11:00 and EUR 24 at 10:45 for 20 January 2027, a pint included; tickets are not refunded, but the visit can be moved until 24 hours before.",
    "value": null,
    "sources": [
     {
      "url": "https://www.guinness-storehouse.com/en/booking",
      "title": "Guinness Storehouse booking",
      "kind": "official"
+    },
+    {
+     "url": "https://www.guinness-storehouse.com/en/faqs",
+     "title": "Guinness Storehouse: questions",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-20",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -158278,6 +159863,116 @@
     "https://gentlyyonder.com/articles/where-to-stay-in-jerusalem.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-tel-aviv.html"
    ]
+  },
+  {
+   "id": "il.form.name",
+   "place": "Israel",
+   "topic": "entry",
+   "claim": "The ETA-IL is the electronic travel authorization that nationals of visa-exempt countries have needed before departure for Israel since 1 January 2025.",
+   "value": {
+    "text": "ETA-IL"
+   },
+   "sources": [
+    {
+     "url": "https://new.embassies.gov.il/usa/en/node/7328",
+     "title": "Important Information for Travelers to Israel: ETA-IL Requirement, Embassy of Israel in Washington",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Form facts only; our dated travel-advice notice for Israel applies.",
+   "pages": []
+  },
+  {
+   "id": "il.form.fee",
+   "place": "Israel",
+   "topic": "entry",
+   "claim": "The ETA-IL costs 25 Israeli shekels.",
+   "value": {
+    "text": "ILS 25"
+   },
+   "sources": [
+    {
+     "url": "https://new.embassies.gov.il/usa/en/node/7328",
+     "title": "Important Information for Travelers to Israel: ETA-IL Requirement, Embassy of Israel in Washington",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Form facts only; our dated travel-advice notice for Israel applies.",
+   "pages": []
+  },
+  {
+   "id": "il.form.site",
+   "place": "Israel",
+   "topic": "entry",
+   "claim": "The ETA-IL is applied for at israel-entry.piba.gov.il; the Israeli embassy says the official address ends with gov.il.",
+   "value": {
+    "text": "israel-entry.piba.gov.il"
+   },
+   "sources": [
+    {
+     "url": "https://new.embassies.gov.il/usa/en/node/7328",
+     "title": "Important Information for Travelers to Israel: ETA-IL Requirement, Embassy of Israel in Washington",
+     "kind": "official"
+    },
+    {
+     "url": "https://israel-entry.piba.gov.il/",
+     "title": "Israel Entry, Population and Immigration Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Form facts only; our dated travel-advice notice for Israel applies. The embassy page links to this host.",
+   "pages": []
+  },
+  {
+   "id": "il.form.when",
+   "place": "Israel",
+   "topic": "entry",
+   "claim": "A reply to an ETA-IL application is expected within 72 hours; it is valid for up to 2 years or until the passport expires, for stays of up to 90 days.",
+   "value": {
+    "text": "Reply within 72 hours; valid up to 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://new.embassies.gov.il/usa/en/node/7328",
+     "title": "Important Information for Travelers to Israel: ETA-IL Requirement, Embassy of Israel in Washington",
+     "kind": "official"
+    },
+    {
+     "url": "https://new.embassies.gov.il/japan/en/node/5717",
+     "title": "Important Update: ETA-IL System, Embassy of Israel in Tokyo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Form facts only; our dated travel-advice notice for Israel applies.",
+   "pages": []
+  },
+  {
+   "id": "il.form.warning",
+   "place": "Israel",
+   "topic": "entry",
+   "claim": "The Israeli embassy in Washington says a traveller who gets no payment receipt from the population authority has not used the official ETA-IL website.",
+   "value": {
+    "text": "No receipt means it was not the official site"
+   },
+   "sources": [
+    {
+     "url": "https://new.embassies.gov.il/usa/en/node/7328",
+     "title": "Important Information for Travelers to Israel: ETA-IL Requirement, Embassy of Israel in Washington",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Form facts only; our dated travel-advice notice for Israel applies.",
+   "pages": []
   },
   {
    "id": "it.rome.tourist-tax",
@@ -181078,6 +182773,106 @@
    ],
    "checked": "2026-12-12",
    "recheck_days": null,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.form.name",
+   "place": "Jamaica",
+   "topic": "entry",
+   "claim": "The C5 is the electronic passenger declaration (immigration and customs) that all arriving passengers complete.",
+   "value": {
+    "text": "C5 passenger declaration"
+   },
+   "sources": [
+    {
+     "url": "https://jca.gov.jm/individual/passenger/",
+     "title": "Passenger, Jamaica Customs Agency",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.form.fee",
+   "place": "Jamaica",
+   "topic": "entry",
+   "claim": "The Jamaica Customs Agency says the C5 is free of charge to visitors and residents.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://jca.gov.jm/individual/passenger/",
+     "title": "Passenger, Jamaica Customs Agency",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.form.site",
+   "place": "Jamaica",
+   "topic": "entry",
+   "claim": "The C5 is filled in at enterjamaica.gov.jm.",
+   "value": {
+    "text": "enterjamaica.gov.jm"
+   },
+   "sources": [
+    {
+     "url": "https://jca.gov.jm/individual/passenger/",
+     "title": "Passenger, Jamaica Customs Agency",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.form.when",
+   "place": "Jamaica",
+   "topic": "entry",
+   "claim": "Jamaica’s immigration agency said in May 2024 that the C5 can be completed up to 30 days before landing, or on arrival.",
+   "value": {
+    "text": "From 30 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://jis.gov.jm/?p=355962",
+     "title": "Travellers Urged to Complete C5 Form Before Arrival, Jamaica Information Service",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jm.form.warning",
+   "place": "Jamaica",
+   "topic": "entry",
+   "claim": "In September 2023 Jamaica’s Minister of National Security told travellers to steer clear of websites charging fees for the C5 form, calling them illegal sites.",
+   "value": {
+    "text": "Government: “illegal sites” charge for a free form"
+   },
+   "sources": [
+    {
+     "url": "https://jis.gov.jm/avoid-websites-charging-to-complete-online-immigration-form-dr-chang/",
+     "title": "Avoid Websites Charging to Complete Online Immigration Form, Jamaica Information Service",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -231583,6 +233378,111 @@
    ]
   },
   {
+   "id": "jp.form.name",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Visit Japan Web is the Digital Agency's online service for immigration and customs procedures on arrival; Japan Customs recommends it to travellers entering or returning to Japan (read 2 January 2027).",
+   "value": {
+    "text": "Visit Japan Web (recommended, not a visa)"
+   },
+   "sources": [
+    {
+     "url": "https://services.digital.go.jp/en/visit-japan-web/",
+     "title": "Digital Agency: Visit Japan Web",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.customs.go.jp/english/news/20260528e.html",
+     "title": "Japan Customs: Beware of Fake Websites Related to Customs Procedures",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The official pages recommend the service; none of those read calls it compulsory.",
+   "pages": []
+  },
+  {
+   "id": "jp.form.fee",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Japan Customs says Visit Japan Web is available free of charge and that no payment to Japan Customs is required for customs procedures on arrival (notice of 28 May 2026).",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/news/20260528e.html",
+     "title": "Japan Customs: Beware of Fake Websites Related to Customs Procedures",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.form.site",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "The Digital Agency's page for Visit Japan Web is at services.digital.go.jp, with the service itself opened from there.",
+   "value": {
+    "text": "services.digital.go.jp"
+   },
+   "sources": [
+    {
+     "url": "https://services.digital.go.jp/en/visit-japan-web/",
+     "title": "Digital Agency: Visit Japan Web",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The start button on this page leads to www.vjw.digital.go.jp; that host stands only in the link, not in the visible text.",
+   "pages": []
+  },
+  {
+   "id": "jp.form.warning",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Japan Customs says fake websites posing as Visit Japan Web have asked travellers for money or personal data as processing fees, and that private sites charge for creating its QR codes (28 May 2026).",
+   "value": {
+    "text": "Fake sites ask for processing fees"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.go.jp/english/news/20260528e.html",
+     "title": "Japan Customs: Beware of Fake Websites Related to Customs Procedures",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "jp.form.when-jesta",
+   "place": "Japan",
+   "topic": "entry",
+   "claim": "Japan's law creating the JESTA electronic travel authorisation was promulgated on 5 June 2026; it starts on a date to be set by government order, no later than 31 March 2029. No application is open.",
+   "value": {
+    "text": "JESTA: not in force; by 31 March 2029 at the latest"
+   },
+   "sources": [
+    {
+     "url": "https://www.moj.go.jp/isa/01_00643.html",
+     "title": "Immigration Services Agency: 2026 amendment of the Immigration Control Act (Japanese)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The page gives no fee for JESTA. \"No application is open\" follows from the law not being in force.",
+   "pages": []
+  },
+  {
    "id": "jo.petra.reserve-rule-passport",
    "place": "Jordan",
    "topic": "place",
@@ -234636,6 +236536,111 @@
    "pages": [
     "https://gentlyyonder.com/articles/travel-insurance-kenya.html"
    ]
+  },
+  {
+   "id": "ke.form.name",
+   "place": "Kenya",
+   "topic": "entry",
+   "claim": "The eTA (Electronic Travel Authorisation) must be approved before the journey for visitors to Kenya, infants and children included; the site lists the exempt nationalities.",
+   "value": {
+    "text": "eTA"
+   },
+   "sources": [
+    {
+     "url": "https://etakenya.go.ke/form/apply/how-to-apply",
+     "title": "How to Apply, Kenya eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Since 2026 the site also asks for inbound travel health insurance (our fact ke.entry.eta-notice); its price was not found on an official page.",
+   "pages": []
+  },
+  {
+   "id": "ke.form.fee",
+   "place": "Kenya",
+   "topic": "entry",
+   "claim": "Kenya’s eTA starts at US$30 (standard, one entry); immediate processing adds US$100.",
+   "value": {
+    "text": "US$30; US$100 more for express"
+   },
+   "sources": [
+    {
+     "url": "https://etakenya.go.ke/faqs",
+     "title": "FAQs, Electronic Travel Authorisation, Kenya Directorate of Immigration Services",
+     "kind": "official"
+    },
+    {
+     "url": "https://etakenya.go.ke/eligibility",
+     "title": "Eligibility, Kenya eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ke.form.site",
+   "place": "Kenya",
+   "topic": "entry",
+   "claim": "Kenya’s eTA is applied for at etakenya.go.ke.",
+   "value": {
+    "text": "etakenya.go.ke"
+   },
+   "sources": [
+    {
+     "url": "https://etakenya.go.ke/faqs",
+     "title": "FAQs, Electronic Travel Authorisation, Kenya Directorate of Immigration Services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ke.form.when",
+   "place": "Kenya",
+   "topic": "entry",
+   "claim": "Processing takes three working days, sometimes longer; the eTA is valid for travel within 90 days of its issue.",
+   "value": {
+    "text": "3 working days; travel within 90 days"
+   },
+   "sources": [
+    {
+     "url": "https://etakenya.go.ke/form/apply/how-to-apply",
+     "title": "How to Apply, Kenya eTA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ke.form.warning",
+   "place": "Kenya",
+   "topic": "entry",
+   "claim": "Kenya’s immigration service says eTA applications must be completed only through its official website or its “Kenya Travel Authorisation” mobile application.",
+   "value": {
+    "text": "Only the official site or app"
+   },
+   "sources": [
+    {
+     "url": "https://etakenya.go.ke/faqs",
+     "title": "FAQs, Electronic Travel Authorisation, Kenya Directorate of Immigration Services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "kr.keta.exemption-2026",
@@ -240987,6 +242992,221 @@
    ]
   },
   {
+   "id": "kr.form.name",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Visitors from visa-free countries need a K-ETA unless their country is exempt; the temporary exemption for the countries now exempt runs from 1 January to 31 December 2027 (notice of 24 November 2026).",
+   "value": {
+    "text": "K-ETA (many countries exempt to 31 Dec 2027)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+     "title": "Embassy of Korea in Canada: Extension of the Temporary K-ETA Exemption (until 2027.12.31)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.fee",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The K-ETA costs 10,000 won, and a fee is also charged to exempt travellers who choose to apply (embassy pages read 2 January 2027).",
+   "value": {
+    "text": "KRW 10,000"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761233",
+     "title": "Embassy of Korea in Denmark: K-ETA",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+     "title": "Embassy of Korea in Canada: Extension of the Temporary K-ETA Exemption (until 2027.12.31)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.site",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's Ministry of Justice names www.k-eta.go.kr and the K-ETA mobile app as the official channels for the K-ETA.",
+   "value": {
+    "text": "www.k-eta.go.kr"
+   },
+   "sources": [
+    {
+     "url": "https://www.moj.go.kr/bbs/immigration_eng/229/598009/artclView.do",
+     "title": "Ministry of Justice: Beware of Unofficial K-ETA Websites (18 August 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.when",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The Korean embassy in Denmark says to apply for a K-ETA at least 72 hours before boarding; an approved K-ETA is valid for 3 years, or until the passport expires if sooner.",
+   "value": {
+    "text": "At least 72 hours before boarding; valid 3 years"
+   },
+   "sources": [
+    {
+     "url": "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761233",
+     "title": "Embassy of Korea in Denmark: K-ETA",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.warning",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's Ministry of Justice says the government has designated no agencies for K-ETA; its embassy in Ireland (25 November 2026) reports fake K-ETA sites charging more than US$100.",
+   "value": {
+    "text": "No agencies designated; fakes charge over US$100"
+   },
+   "sources": [
+    {
+     "url": "https://www.moj.go.kr/bbs/immigration_eng/229/598009/artclView.do",
+     "title": "Ministry of Justice: Beware of Unofficial K-ETA Websites (18 August 2025)",
+     "kind": "official"
+    },
+    {
+     "url": "https://overseas.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699",
+     "title": "Embassy of Korea in Ireland: K-ETA (25 November 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.name-arrival",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "The e-Arrival card is the online version of Korea's entry declaration form, for the same travellers who must hand in the paper form; holders of an approved K-ETA do not have to submit an arrival card.",
+   "value": {
+    "text": "e-Arrival card (not needed with a K-ETA)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761673",
+     "title": "Consulate of Korea in Hagatna: e-Arrival card system",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+     "title": "Embassy of Korea in Canada: Extension of the Temporary K-ETA Exemption (until 2027.12.31)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.fee-arrival",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's Ministry of Justice says the official e-Arrival card website never charges a fee.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.moj.go.kr/bbs/immigration_eng/229/593239/artclView.do",
+     "title": "Ministry of Justice: Beware of Fake 'e-Arrival Card' Websites (21 March 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.site-arrival",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's Ministry of Justice says the only official e-Arrival card website is www.e-arrivalcard.go.kr (9 March 2026).",
+   "value": {
+    "text": "www.e-arrivalcard.go.kr"
+   },
+   "sources": [
+    {
+     "url": "https://www.moj.go.kr/bbs/immigration_eng/229/604164/artclView.do",
+     "title": "Ministry of Justice: Beware of Fake e-Arrival Card Websites (9 March 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.when-arrival",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's e-Arrival card can be submitted online from 3 days before arrival.",
+   "value": {
+    "text": "From 3 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://www.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761673",
+     "title": "Consulate of Korea in Hagatna: e-Arrival card system",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "kr.form.warning-arrival",
+   "place": "South Korea",
+   "topic": "entry",
+   "claim": "Korea's Ministry of Justice warned on 9 March 2026 of fake e-Arrival card websites and says any website that asks for payment information is not an official service.",
+   "value": {
+    "text": "A site asking for payment is not official"
+   },
+   "sources": [
+    {
+     "url": "https://www.moj.go.kr/bbs/immigration_eng/229/604164/artclView.do",
+     "title": "Ministry of Justice: Beware of Fake e-Arrival Card Websites (9 March 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "my.klia-ekspres",
    "place": "Kuala Lumpur",
    "topic": "transport",
@@ -241066,7 +243286,7 @@
    "id": "my.mdac",
    "place": "Kuala Lumpur",
    "topic": "entry",
-   "claim": "The Malaysia Digital Arrival Card is submitted on the Immigration Department's site; its registration form says the trip must be within 3 days (including the date of submission). The pages no longer state that it is free.",
+   "claim": "The Malaysia Digital Arrival Card is submitted on the Immigration Department's site; its registration form says the trip must be within 3 days (including the date of submission). It is free, the Embassy of Malaysia in Belgrade says (3 December 2026).",
    "value": null,
    "sources": [
     {
@@ -241080,7 +243300,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -242045,6 +244265,66 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-luang-prabang-lao-new-year.html"
    ]
+  },
+  {
+   "id": "la.form.name",
+   "place": "Laos",
+   "topic": "entry",
+   "claim": "The Lao eVisa is a single-entry visa that nationals of the countries on the official list can apply for online.",
+   "value": {
+    "text": "Lao eVisa"
+   },
+   "sources": [
+    {
+     "url": "https://laoevisa.gov.la/faq",
+     "title": "Lao eVisa: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "la.form.site",
+   "place": "Laos",
+   "topic": "entry",
+   "claim": "The official address of the Lao eVisa is laoevisa.gov.la.",
+   "value": {
+    "text": "laoevisa.gov.la"
+   },
+   "sources": [
+    {
+     "url": "https://laoevisa.gov.la/faq",
+     "title": "Lao eVisa: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "No price in the table: the official site prices by passport through a calculator and shows no list. The fee is 'non-refundable under any circumstances'.",
+   "pages": []
+  },
+  {
+   "id": "la.form.when",
+   "place": "Laos",
+   "topic": "entry",
+   "claim": "The Lao eVisa can be applied for from 60 to 5 days before arrival; processing usually takes 3 working days and the stay is 30 days.",
+   "value": {
+    "text": "60 to 5 days before arrival; stay 30 days"
+   },
+   "sources": [
+    {
+     "url": "https://laoevisa.gov.la/faq",
+     "title": "Lao eVisa: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "lv.nomad.income",
@@ -243933,6 +246213,26 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-macau-grand-prix.html"
    ]
+  },
+  {
+   "id": "mo.form.name",
+   "place": "Macau",
+   "topic": "entry",
+   "claim": "Macau has no arrival card for passengers to fill in: since 10 July 2013 the border issues a printed Slip of Authorization to Stay instead.",
+   "value": {
+    "text": "None: the border prints a slip for you"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.mo/en/services/ps-1474/faqs",
+     "title": "Macao SAR Government Portal: Immigration (FAQs)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "my.customs.goods-allowance",
@@ -246422,6 +248722,106 @@
    ]
   },
   {
+   "id": "my.form.name",
+   "place": "Malaysia",
+   "topic": "entry",
+   "claim": "The Malaysia Digital Arrival Card (MDAC) is completed online before arrival; the Malaysian consulate in Hong Kong says travellers must show both a passport and a completed MDAC.",
+   "value": {
+    "text": "Malaysia Digital Arrival Card (MDAC)"
+   },
+   "sources": [
+    {
+     "url": "https://www.kln.gov.my/web/chn_hong-kong/requirement_foreigner",
+     "title": "Consulate General of Malaysia, Hong Kong: Requirement for Foreigner",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.form.fee",
+   "place": "Malaysia",
+   "topic": "entry",
+   "claim": "The Embassy of Malaysia in Belgrade says MDAC submission is free of charge (notice of 3 December 2026).",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.kln.gov.my/web/srb_belgrade/post/-13",
+     "title": "Embassy of Malaysia, Belgrade: Important Notice on MDAC (3 December 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.form.site",
+   "place": "Malaysia",
+   "topic": "entry",
+   "claim": "Malaysian missions give imigresen-online.imi.gov.my as the official MDAC portal.",
+   "value": {
+    "text": "imigresen-online.imi.gov.my"
+   },
+   "sources": [
+    {
+     "url": "https://www.kln.gov.my/web/srb_belgrade/post/-13",
+     "title": "Embassy of Malaysia, Belgrade: Important Notice on MDAC (3 December 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "my.form.when",
+   "place": "Malaysia",
+   "topic": "entry",
+   "claim": "Malaysia's MDAC form says the trip must be within 3 days, counting the day of submission.",
+   "value": {
+    "text": "Within 3 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://imigresen-online.imi.gov.my/mdac/register",
+     "title": "Immigration Department of Malaysia: MDAC registration form",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The consulate in Hong Kong words it differently ('no later than THREE (3) DAYS BEFORE'); the form itself is followed here.",
+   "pages": []
+  },
+  {
+   "id": "my.form.warning",
+   "place": "Malaysia",
+   "topic": "entry",
+   "claim": "The Embassy of Malaysia in Belgrade warns of fraudulent websites and misleading links that may charge fees for the MDAC or misuse personal information (3 December 2026).",
+   "value": {
+    "text": "Fraudulent sites may charge or misuse your data"
+   },
+   "sources": [
+    {
+     "url": "https://www.kln.gov.my/web/srb_belgrade/post/-13",
+     "title": "Embassy of Malaysia, Belgrade: Important Notice on MDAC (3 December 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "mv.green-tax",
    "place": "Maldives",
    "topic": "tax",
@@ -247035,6 +249435,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/travel-insurance-maldives.html"
    ]
+  },
+  {
+   "id": "mv.form.name",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Every traveller to the Maldives, children included, submits the electronic Traveller Declaration on the IMUGA portal.",
+   "value": {
+    "text": "Traveller Declaration (IMUGA)"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+     "title": "Maldives Immigration: Tourist Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.form.fee",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Maldives Immigration says the Traveller Declaration is completely free of charge (page updated 17 August 2026).",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/traveller-declaration",
+     "title": "Maldives Immigration: Traveller Declaration (updated 17 August 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.form.site",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Maldives Immigration says to submit the Traveller Declaration only via imuga.immigration.gov.mv.",
+   "value": {
+    "text": "imuga.immigration.gov.mv"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/traveller-declaration",
+     "title": "Maldives Immigration: Traveller Declaration (updated 17 August 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.form.when",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "The Maldives Traveller Declaration can be submitted up to 96 hours (4 days) before arrival.",
+   "value": {
+    "text": "Within 96 hours before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+     "title": "Maldives Immigration: Tourist Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mv.form.warning",
+   "place": "Maldives",
+   "topic": "entry",
+   "claim": "Maldives Immigration reports websites and individuals charging to submit the Traveller Declaration, and says no agents or middlemen are required.",
+   "value": {
+    "text": "Some charge for it; no agent is needed"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.mv/traveller-declaration",
+     "title": "Maldives Immigration: Traveller Declaration (updated 17 August 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "mt.nomad.income",
@@ -249095,6 +251595,86 @@
    "pages": []
   },
   {
+   "id": "mu.form.name",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "The All in One travel form is the online arrival form recommended to all travellers to Mauritius; foreign nationals who have not filled it in complete a disembarkation card at the airport.",
+   "value": {
+    "text": "All in One travel form"
+   },
+   "sources": [
+    {
+     "url": "https://mauritiusnow.com/mauritius-travel-advice/",
+     "title": "Travel information, Mauritius Tourism Promotion Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.form.fee",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "The Mauritius Tourism Promotion Authority says the form is entirely free of charge.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://mauritiusnow.com/mauritius-travel-advice/",
+     "title": "Travel information, Mauritius Tourism Promotion Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mu.form.site",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "The form is at safemauritius.govmu.org.",
+   "value": {
+    "text": "safemauritius.govmu.org"
+   },
+   "sources": [
+    {
+     "url": "https://mauritiusnow.com/mauritius-travel-advice/",
+     "title": "Travel information, Mauritius Tourism Promotion Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The host is the address behind the link on the page.",
+   "pages": []
+  },
+  {
+   "id": "mu.form.warning",
+   "place": "Mauritius",
+   "topic": "entry",
+   "claim": "The Mauritius Tourism Promotion Authority says any third party offering to process the form as a paid service is not endorsed by it or by the Mauritian authorities.",
+   "value": {
+    "text": "Paid processing is not endorsed"
+   },
+   "sources": [
+    {
+     "url": "https://mauritiusnow.com/mauritius-travel-advice/",
+     "title": "Travel information, Mauritius Tourism Promotion Authority",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "mx.cancun.lodging-tax",
    "place": "Mexico",
    "topic": "tax",
@@ -250423,16 +253003,21 @@
    "id": "mx.dnr.2026",
    "place": "Mexico",
    "topic": "tax",
-   "claim": "Mexico's non-resident fee (DNR) is MXN 983 in 2026; MXN 1,158 for 2027 was backed by a committee (proposal).",
+   "claim": "Mexico's non-resident fee (DNR) was MXN 983 in 2026 and is MXN 1,158 for 2027 in the law that Congress approved and sent to the Executive; its publication in the federal gazette was not read.",
    "value": null,
    "sources": [
     {
      "url": "https://www.gob.mx/sectur/articulos/sectur-destaca-actualizacion-del-dnr-atiende-planteamientos-del-sector-y-mantiene-la-competitividad-de-mexico",
      "title": "Sectur: DNR update",
      "kind": "official"
+    },
+    {
+     "url": "https://www.canaldelcongreso.gob.mx/noticias/10343",
+     "title": "Canal del Congreso: Senate approval of the Ley Federal de Derechos",
+     "kind": "official"
     }
    ],
-   "checked": "2026-11-29",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -252032,16 +254617,21 @@
    "id": "mx.los-cabos-luxury.dnr",
    "place": "Mexico",
    "topic": "tax",
-   "claim": "Mexico's non-resident fee (DNR) is MXN 983 in 2026; MXN 1,158 for 2027 was backed by a committee (proposal).",
+   "claim": "Mexico's non-resident fee (DNR) was MXN 983 in 2026 and is MXN 1,158 for 2027 in the law that Congress approved and sent to the Executive; its publication in the federal gazette was not read.",
    "value": null,
    "sources": [
     {
      "url": "https://www.gob.mx/sectur/articulos/sectur-destaca-actualizacion-del-dnr-atiende-planteamientos-del-sector-y-mantiene-la-competitividad-de-mexico",
      "title": "Sectur: DNR update",
      "kind": "official"
+    },
+    {
+     "url": "https://www.canaldelcongreso.gob.mx/noticias/10343",
+     "title": "Canal del Congreso: Senate approval of the Ley Federal de Derechos",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -256946,6 +259536,101 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-mexico-city-new-years-eve.html"
    ]
+  },
+  {
+   "id": "mx.form.name",
+   "place": "Mexico",
+   "topic": "entry",
+   "claim": "The FMM (Forma Migratoria Múltiple) is the entry record of foreign visitors: by air it is generated automatically when entry is authorised, by land it can be obtained on the immigration institute website.",
+   "value": {
+    "text": "FMM, automatic for arrivals by air"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/1070838/GU_A_HP_SEMANA_SANTA_2026.pdf",
+     "title": "Guía Héroes Paisanos, Semana Santa 2026 (Gobierno de México)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.inm.gob.mx/fmme/publico/en/solicitud.html",
+     "title": "Multiple Immigration Form (FMM), Instituto Nacional de Migración",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.form.fee",
+   "place": "Mexico",
+   "topic": "entry",
+   "claim": "The visitor fee (Derecho de Visitante) was MXN 983 in 2026 and is MXN 1,158 for 2027 in the reform that Congress approved and sent to the Executive; foreigners who enter by land and stay under 7 days do not pay it.",
+   "value": {
+    "text": "MXN 1,158 for 2027 (983 in 2026)"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/1070838/GU_A_HP_SEMANA_SANTA_2026.pdf",
+     "title": "Guía Héroes Paisanos, Semana Santa 2026 (Gobierno de México)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.gob.mx/sectur/articulos/sectur-destaca-actualizacion-del-dnr-atiende-planteamientos-del-sector-y-mantiene-la-competitividad-de-mexico",
+     "title": "Sectur destaca actualización del DNR, Secretaría de Turismo",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.canaldelcongreso.gob.mx/noticias/10343",
+     "title": "Senate approval of the Ley Federal de Derechos, Canal del Congreso",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 14,
+   "note": "Publication in the federal gazette was not read: dof.gob.mx did not resolve from this network. The fee is paid for the visit, not for the form.",
+   "pages": []
+  },
+  {
+   "id": "mx.form.site",
+   "place": "Mexico",
+   "topic": "entry",
+   "claim": "Mexico’s immigration institute (INM) offers the FMM and its payment on www.inm.gob.mx.",
+   "value": {
+    "text": "www.inm.gob.mx"
+   },
+   "sources": [
+    {
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/1070838/GU_A_HP_SEMANA_SANTA_2026.pdf",
+     "title": "Guía Héroes Paisanos, Semana Santa 2026 (Gobierno de México)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "mx.form.when",
+   "place": "Mexico",
+   "topic": "entry",
+   "claim": "The FMM is valid for a maximum of 180 calendar days and for one entry only.",
+   "value": {
+    "text": "Up to 180 days, one entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.inm.gob.mx/fmme/publico/en/solicitud.html",
+     "title": "Multiple Immigration Form (FMM), Instituto Nacional de Migración",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "mc.gp.2027.dates",
@@ -262289,6 +264974,66 @@
    "pages": [
     "https://gentlyyonder.com/articles/travel-insurance-nepal-trekking.html"
    ]
+  },
+  {
+   "id": "np.form.name",
+   "place": "Nepal",
+   "topic": "entry",
+   "claim": "Nepal's tourist visa is issued on arrival, and the application form can be filled in online before the trip.",
+   "value": {
+    "text": "Tourist visa on arrival, form online"
+   },
+   "sources": [
+    {
+     "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+     "title": "Nepal Tourism Board: Tourist Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "np.form.fee",
+   "place": "Nepal",
+   "topic": "entry",
+   "claim": "Nepal's tourist visa costs US$30 for 15 days, US$50 for 30 days and US$125 for 90 days, all with multiple entry.",
+   "value": {
+    "text": "US$30 (15 days), US$50 (30), US$125 (90)"
+   },
+   "sources": [
+    {
+     "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+     "title": "Nepal Tourism Board: Tourist Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Children under 10 pay nothing, except US citizens.",
+   "pages": []
+  },
+  {
+   "id": "np.form.site",
+   "place": "Nepal",
+   "topic": "entry",
+   "claim": "The Nepal Tourism Board gives nepaliport.immigration.gov.np as the address of the online visa form.",
+   "value": {
+    "text": "nepaliport.immigration.gov.np"
+   },
+   "sources": [
+    {
+     "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+     "title": "Nepal Tourism Board: Tourist Visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "nl.amsterdam.tourist-tax",
@@ -275331,6 +278076,171 @@
    ]
   },
   {
+   "id": "nz.form.name",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "People who are not New Zealand or Australian citizens may need a visa or an NZeTA (New Zealand Electronic Travel Authority) to enter New Zealand (page updated 14 August 2026).",
+   "value": {
+    "text": "NZeTA (Electronic Travel Authority)"
+   },
+   "sources": [
+    {
+     "url": "https://www.travellerdeclaration.govt.nz/before-you-travel/",
+     "title": "New Zealand Traveller Declaration: Before you travel (updated 14 August 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The NZeTA address, its validity and the Immigration New Zealand warning about third-party sites are left out: immigration.govt.nz and mbie.govt.nz answered with a bot check.",
+   "pages": []
+  },
+  {
+   "id": "nz.form.fee",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "New Zealand's NZeTA costs NZ$17 in the official app or NZ$23 online (fees table of 30 June 2026); most visitors also pay the NZ$100 visitor levy.",
+   "value": {
+    "text": "NZ$17 in the app, NZ$23 online"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.govt.nz/media/elbktvir/schedule-of-fees.pdf",
+     "title": "New Zealand Customs Service: Government border-related fees and levies, 30 June 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The table is headed 'Fee and levy rates exclude GST'. Immigration New Zealand's own pages refused scripted reading on 2 January 2027 and were left alone.",
+   "pages": []
+  },
+  {
+   "id": "nz.form.site",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "The New Zealand Traveller Declaration site sends travellers who need an NZeTA to Immigration New Zealand at www.immigration.govt.nz.",
+   "value": {
+    "text": "www.immigration.govt.nz"
+   },
+   "sources": [
+    {
+     "url": "https://www.travellerdeclaration.govt.nz/before-you-travel/",
+     "title": "New Zealand Traveller Declaration: Before you travel",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.form.fee-levy",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "The International Visitor Conservation and Tourism Levy is NZ$100, paid with the visa or NZeTA application; New Zealanders, Australians and most Pacific islanders are exempt.",
+   "value": {
+    "text": "NZ$100, paid with the NZeTA"
+   },
+   "sources": [
+    {
+     "url": "https://www.customs.govt.nz/media/elbktvir/schedule-of-fees.pdf",
+     "title": "New Zealand Customs Service: Government border-related fees and levies, 30 June 2026",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.customs.govt.nz/media/dlghdio4/aviation-border-costs-description-summary.pdf",
+     "title": "New Zealand Customs Service: Description of government border-related aviation fees and levies, July 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The amount stands in the table row of the first source: International Visitor Conservation and Tourism Levy, $100.00.",
+   "pages": []
+  },
+  {
+   "id": "nz.form.name-arrival",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "Everyone travelling into New Zealand completes the New Zealand Traveller Declaration, visa and NZeTA holders, children and New Zealand citizens included.",
+   "value": {
+    "text": "New Zealand Traveller Declaration (NZTD)"
+   },
+   "sources": [
+    {
+     "url": "https://www.travellerdeclaration.govt.nz/",
+     "title": "New Zealand Traveller Declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.form.fee-arrival",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "The New Zealand Traveller Declaration is free, on the online form or in the app.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.travellerdeclaration.govt.nz/",
+     "title": "New Zealand Traveller Declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.form.site-arrival",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "The official address of the New Zealand Traveller Declaration is travellerdeclaration.govt.nz.",
+   "value": {
+    "text": "www.travellerdeclaration.govt.nz"
+   },
+   "sources": [
+    {
+     "url": "https://www.travellerdeclaration.govt.nz/",
+     "title": "New Zealand Traveller Declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "nz.form.when-arrival",
+   "place": "New Zealand",
+   "topic": "entry",
+   "claim": "By air the New Zealand Traveller Declaration can be submitted from 24 hours before the trip starts until passport control in New Zealand.",
+   "value": {
+    "text": "From 24 hours before the trip to passport control"
+   },
+   "sources": [
+    {
+     "url": "https://www.travellerdeclaration.govt.nz/",
+     "title": "New Zealand Traveller Declaration",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "no.vat.accommodation-rate",
    "place": "Norway",
    "topic": "tax",
@@ -280718,6 +283628,51 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-muscat.html"
    ]
+  },
+  {
+   "id": "om.form.name",
+   "place": "Oman",
+   "topic": "entry",
+   "claim": "Visitors from more than 100 countries are exempt from a visa for stays of up to 14 days in Oman; others apply for an e-visa, usually the unsponsored tourist visit visa.",
+   "value": {
+    "text": "No visa up to 14 days for 100+ countries"
+   },
+   "sources": [
+    {
+     "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+     "title": "Entry visas, Foreign Ministry of Oman",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The e-visa price was not found on a readable official page.",
+   "pages": []
+  },
+  {
+   "id": "om.form.site",
+   "place": "Oman",
+   "topic": "entry",
+   "claim": "The Royal Oman Police run the e-visa website evisa.rop.gov.om.",
+   "value": {
+    "text": "evisa.rop.gov.om"
+   },
+   "sources": [
+    {
+     "url": "https://evisa.rop.gov.om/en/home",
+     "title": "Evisa, Royal Oman Police",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+     "title": "Entry visas, Foreign Ministry of Oman",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "pa.nomad.income",
@@ -286416,6 +289371,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-manila-new-years-eve.html"
    ]
+  },
+  {
+   "id": "ph.form.name",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "Foreign passengers arriving in the Philippines register in eTravel, the government's online travel declaration; diplomats and some visa holders are exempt.",
+   "value": {
+    "text": "eTravel registration"
+   },
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippines eTravel: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.form.fee",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "The Philippine eTravel site says registration is absolutely free of charge and takes no online payment.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippines eTravel: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.form.site",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "The Philippine government says etravel.gov.ph is the only official website of eTravel.",
+   "value": {
+    "text": "etravel.gov.ph"
+   },
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippines eTravel: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.form.when",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "eTravel registration opens 72 hours (3 days) before arrival in the Philippines, and travellers are asked to show proof before boarding.",
+   "value": {
+    "text": "Within 72 hours before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippines eTravel: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ph.form.warning",
+   "place": "Philippines",
+   "topic": "entry",
+   "claim": "The Philippine eTravel site warns of fake, fraudulent or scam websites that ask for payment to register.",
+   "value": {
+    "text": "Sites that ask for payment are scams"
+   },
+   "sources": [
+    {
+     "url": "https://www.etravel.gov.ph/frequently-asked-questions",
+     "title": "Philippines eTravel: Frequently Asked Questions",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "pl.krakow.tourist-fee.2026",
@@ -300018,24 +303073,6 @@
    "pages": []
   },
   {
-   "id": "sc.entry.eta-required",
-   "place": "Seychelles",
-   "topic": "entry",
-   "claim": "The Seychelles Immigration and Civil Status office says all visitors must hold a valid Electronic Travel Authorisation (ETA) before leaving their country of origin, obtained through the Seychelles e-Border app or seychelles.govtas.com.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.ics.gov.sc/permits/visitors-permit",
-     "title": "Seychelles Immigration: Visitors Permit",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-12-03",
-   "recheck_days": 90,
-   "note": "",
-   "pages": []
-  },
-  {
    "id": "sc.entry.visitor-permit",
    "place": "Seychelles",
    "topic": "entry",
@@ -300086,6 +303123,111 @@
    ],
    "checked": "2026-12-04",
    "recheck_days": 90,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.form.name",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "The Travel Authorisation (TA) is a requirement for travel to Seychelles.",
+   "value": {
+    "text": "Travel Authorisation"
+   },
+   "sources": [
+    {
+     "url": "https://seychelles.govtas.com/en",
+     "title": "Seychelles Electronic Border System, official government website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The quote stands in the data embedded in the page, which the site shows after its scripts run.",
+   "pages": []
+  },
+  {
+   "id": "sc.form.fee",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "Tourism Seychelles gives a standard fee of EUR 10 per application on the official site; faster processing costs more and bank fees are added.",
+   "value": {
+    "text": "EUR 10 standard"
+   },
+   "sources": [
+    {
+     "url": "https://tourism.gov.sc/?p=7643",
+     "title": "Tourism Seychelles advises caution with third-party websites for travel authorisations",
+     "kind": "official"
+    },
+    {
+     "url": "https://seychelles.govtas.com/en",
+     "title": "Seychelles Electronic Border System, official government website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The notice appears to date from early 2024; the portal names three tiers (24 hours, 6 hours, 60 minutes) without prices in the text read.",
+   "pages": []
+  },
+  {
+   "id": "sc.form.site",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "The official government website for the Travel Authorisation is seychelles.govtas.com.",
+   "value": {
+    "text": "seychelles.govtas.com"
+   },
+   "sources": [
+    {
+     "url": "https://seychelles.govtas.com/en",
+     "title": "Seychelles Electronic Border System, official government website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sc.form.when",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "The official site recommends applying up to 30 days before the flight; standard processing takes 24 hours.",
+   "value": {
+    "text": "From 30 days before; 24 hours standard"
+   },
+   "sources": [
+    {
+     "url": "https://seychelles.govtas.com/en",
+     "title": "Seychelles Electronic Border System, official government website",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The quote stands in the data embedded in the page, which the site shows after its scripts run. One answer on the same site says up to 10 days before departure.",
+   "pages": []
+  },
+  {
+   "id": "sc.form.warning",
+   "place": "Seychelles",
+   "topic": "entry",
+   "claim": "The Seychelles authorities say applications through a third party may not be accepted and that such sites charge significantly more than the EUR 10 fee.",
+   "value": {
+    "text": "Third-party applications may not be accepted"
+   },
+   "sources": [
+    {
+     "url": "https://tourism.gov.sc/?p=7643",
+     "title": "Tourism Seychelles advises caution with third-party websites for travel authorisations",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
    "note": "",
    "pages": []
   },
@@ -303122,6 +306264,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/student-work-hours-by-country-2027.html"
    ]
+  },
+  {
+   "id": "sg.form.name",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "All travellers submit the SG Arrival Card with electronic health declaration before arriving in Singapore, apart from a short list of exceptions such as some transit passengers.",
+   "value": {
+    "text": "SG Arrival Card with health declaration"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+     "title": "ICA: SG Arrival Card with Electronic Health Declaration (updated 25 November 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.form.fee",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "Singapore's Immigration & Checkpoints Authority says submitting the SG Arrival Card is free (page updated 25 November 2026).",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+     "title": "ICA: SG Arrival Card with Electronic Health Declaration (updated 25 November 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.form.site",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "The SG Arrival Card is submitted through the e-service linked from ICA's own website, ica.gov.sg, or the MyICA Mobile app.",
+   "value": {
+    "text": "www.ica.gov.sg"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+     "title": "ICA: SG Arrival Card with Electronic Health Declaration (updated 25 November 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.form.when",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "The SG Arrival Card must be submitted within 3 days before arrival, counting the day of arrival.",
+   "value": {
+    "text": "Within 3 days, arrival day included"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+     "title": "ICA: SG Arrival Card with Electronic Health Declaration (updated 25 November 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "sg.form.warning",
+   "place": "Singapore",
+   "topic": "entry",
+   "claim": "Singapore's ICA says it does not support or endorse any commercial entity that charges a fee to submit the SG Arrival Card, and that these are not affiliated with it.",
+   "value": {
+    "text": "ICA endorses no one who charges to submit it"
+   },
+   "sources": [
+    {
+     "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+     "title": "ICA: SG Arrival Card with Electronic Health Declaration (updated 25 November 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "sk.driving.vignette",
@@ -309058,6 +312300,86 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-for-durban-july.html"
    ]
+  },
+  {
+   "id": "za.form.name",
+   "place": "South Africa",
+   "topic": "entry",
+   "claim": "The ETA, launched on 12 August 2026, is being made compulsory step by step for short visits from countries that need a visa for South Africa; visa-exempt travellers will be able to use it voluntarily.",
+   "value": {
+    "text": "ETA, for visa-required countries first"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+     "title": "Minister Leon Schreiber: Launch of South Africa’s Electronic Travel Authorisation, 12 August 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "za.form.fee",
+   "place": "South Africa",
+   "topic": "entry",
+   "claim": "Since 17 August 2026 the electronic processing fee for a South African ETA is R500.",
+   "value": {
+    "text": "R500"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202608/55209rg12036gon7834.pdf",
+     "title": "Government Gazette No. 55209, 17 August 2026: Regulations on Fees, Immigration Act",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The gazette table gives R500,00 in the row of the ETA.",
+   "pages": []
+  },
+  {
+   "id": "za.form.site",
+   "place": "South Africa",
+   "topic": "entry",
+   "claim": "Travellers register for the South African ETA at eta.dha.gov.za.",
+   "value": {
+    "text": "eta.dha.gov.za"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+     "title": "Minister Leon Schreiber: Launch of South Africa’s Electronic Travel Authorisation, 12 August 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "za.form.when",
+   "place": "South Africa",
+   "topic": "entry",
+   "claim": "South Africa’s home affairs minister said an approved traveller receives the ETA within 24 hours; visits of up to 90 days can be extended through it by up to 90 more.",
+   "value": {
+    "text": "Within 24 hours if approved"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+     "title": "Minister Leon Schreiber: Launch of South Africa’s Electronic Travel Authorisation, 12 August 2026",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "es.barcelona.tourist-tax-2026",
@@ -331391,6 +334713,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/travel-insurance-sri-lanka.html"
    ]
+  },
+  {
+   "id": "lk.form.name",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Sri Lanka's ETA site says all foreign nationals need an Electronic Travel Authorization before arrival, those who get it free included.",
+   "value": {
+    "text": "Electronic Travel Authorization (ETA)"
+   },
+   "sources": [
+    {
+     "url": "https://www.eta.gov.lk/",
+     "title": "Sri Lanka: Electronic Travel Authorization",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "An older Immigration Department notice (30 October 2025, immigration.gov.lk, nid=139) revoked an earlier 'mandatory ETA' announcement until further notice and is still online; the ETA site's notice, in effect from 25 May 2026, is newer and is followed here.",
+   "pages": []
+  },
+  {
+   "id": "lk.form.fee",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Since 25 May 2026 Sri Lanka's 30-day tourist ETA is free for nationals of 40 countries, among them Australia, Canada, Japan, the United Kingdom, the United States and much of the EU; others pay.",
+   "value": {
+    "text": "Free for 40 nationalities since 25 May 2026"
+   },
+   "sources": [
+    {
+     "url": "https://www.eta.gov.lk/",
+     "title": "Sri Lanka: Electronic Travel Authorization",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The page read gives no price for other nationalities.",
+   "pages": []
+  },
+  {
+   "id": "lk.form.site",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Sri Lanka's High Commission in Canberra gives eta.gov.lk as the official government website for the ETA (29 November 2019).",
+   "value": {
+    "text": "eta.gov.lk"
+   },
+   "sources": [
+    {
+     "url": "https://www.slhcaust.org/important-notice-2/",
+     "title": "Sri Lanka High Commission, Canberra: Important Notice (29 November 2019)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lk.form.when",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Sri Lanka's free tourist ETA is valid for 30 days from first arrival with two entries; an extension is paid for.",
+   "value": {
+    "text": "Before arrival; valid 30 days, two entries"
+   },
+   "sources": [
+    {
+     "url": "https://www.eta.gov.lk/",
+     "title": "Sri Lanka: Electronic Travel Authorization",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "lk.form.warning",
+   "place": "Sri Lanka",
+   "topic": "entry",
+   "claim": "Sri Lanka's High Commission in Canberra warns of unauthorised ETA websites that scam travellers into paying exorbitant fees (notice of 29 November 2019, still on its site).",
+   "value": {
+    "text": "Unauthorised sites charge exorbitant fees"
+   },
+   "sources": [
+    {
+     "url": "https://www.slhcaust.org/important-notice-2/",
+     "title": "Sri Lanka High Commission, Canberra: Important Notice (29 November 2019)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Old notice: give its date wherever it is used.",
+   "pages": []
   },
   {
    "id": "stat.al.arrivals-foreign.2023-01",
@@ -875832,7 +879254,7 @@
    "id": "tw.arrival-card",
    "place": "Taipei",
    "topic": "entry",
-   "claim": "Since 1 October 2025 Taiwan's paper arrival card has been replaced by the online Taiwan Arrival Card (TWAC), which is free and, per the National Immigration Agency (24 December 2025), may be submitted online within three days before arrival (the Taipei office in Seattle's earlier notice said 7 days).",
+   "claim": "Since 1 October 2025 Taiwan's paper arrival card has been replaced by the online Taiwan Arrival Card (TWAC), which is free and can be submitted within seven days before arrival.",
    "value": null,
    "sources": [
     {
@@ -875846,7 +879268,7 @@
      "kind": "official"
     }
    ],
-   "checked": "2026-12-02",
+   "checked": "2027-01-02",
    "recheck_days": null,
    "note": "",
    "pages": [
@@ -878467,6 +881889,111 @@
    ]
   },
   {
+   "id": "tw.form.name",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "The Taiwan Arrival Card (TWAC) is the online arrival card that foreign travellers entering Taiwan have to complete; it has fully replaced the old card since 1 October 2025.",
+   "value": {
+    "text": "Taiwan Arrival Card (TWAC)"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.tw/5475/5478/141457/142068/401867/",
+     "title": "National Immigration Agency: Don't Be Fooled! (21 November 2025)",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.immigration.gov.tw/5475/5478/141457/142068/404193/",
+     "title": "National Immigration Agency: Free to Complete, Stay Scam-Free (24 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.form.fee",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Taiwan's National Immigration Agency says completing the Taiwan Arrival Card is entirely free of charge.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.tw/5475/5478/141457/142068/404193/",
+     "title": "National Immigration Agency: Free to Complete, Stay Scam-Free (24 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.form.site",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Taiwan's National Immigration Agency gives twac.immigration.gov.tw as the official address of the Taiwan Arrival Card.",
+   "value": {
+    "text": "twac.immigration.gov.tw"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.tw/5475/5478/141457/142068/404193/",
+     "title": "National Immigration Agency: Free to Complete, Stay Scam-Free (24 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tw.form.when",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Taiwan's Bureau of Consular Affairs says to complete the arrival card within seven days before arriving; the TWAC site itself also said 7 days when read on 2 January 2027.",
+   "value": {
+    "text": "Within 7 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+     "title": "Bureau of Consular Affairs: Visa-Exempt Entry",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The card's own site (read in a browser on 2 January 2027) says 'Complete and submit within 7 days before arrival.' Immigration Agency news items of November and December 2025 still say three days.",
+   "pages": []
+  },
+  {
+   "id": "tw.form.warning",
+   "place": "Taiwan",
+   "topic": "entry",
+   "claim": "Taiwan's National Immigration Agency says any website that charges a fee for the Taiwan Arrival Card is not an official government website.",
+   "value": {
+    "text": "Any site that charges a fee is not official"
+   },
+   "sources": [
+    {
+     "url": "https://www.immigration.gov.tw/5475/5478/141457/142068/404193/",
+     "title": "National Immigration Agency: Free to Complete, Stay Scam-Free (24 December 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "tz.grumeti.sasakwa.cottages",
    "place": "Tanzania",
    "topic": "hotel",
@@ -879756,6 +883283,131 @@
    ]
   },
   {
+   "id": "tz.form.name",
+   "place": "Tanzania",
+   "topic": "entry",
+   "claim": "The Tanzanian e-visa is the online visa for the whole United Republic, mainland and Zanzibar; tourists apply for the ordinary single-entry visa, holders of US passports for the multiple-entry visa.",
+   "value": {
+    "text": "e-Visa, mainland and Zanzibar"
+   },
+   "sources": [
+    {
+     "url": "https://visa.immigration.go.tz/",
+     "title": "Tanzania Electronic Visa Application System",
+     "kind": "official"
+    },
+    {
+     "url": "https://visa.immigration.go.tz/guidelines",
+     "title": "Visa Guidelines, Tanzania Immigration Services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.form.fee",
+   "place": "Tanzania",
+   "topic": "entry",
+   "claim": "The ordinary tourist visa costs US$50 and the multiple-entry visa, which US passport holders need, US$100.",
+   "value": {
+    "text": "US$50; US$100 for US passports"
+   },
+   "sources": [
+    {
+     "url": "https://visa.immigration.go.tz/guidelines",
+     "title": "Visa Guidelines, Tanzania Immigration Services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "tz.form.fee-insurance",
+   "place": "Tanzania",
+   "topic": "entry",
+   "claim": "Inbound travel insurance is mandatory: for the mainland the National Insurance Corporation sells it at US$44 per adult, half price for ages 3 to 17 and free up to age 2.",
+   "value": {
+    "text": "Insurance US$44 per adult (mainland)"
+   },
+   "sources": [
+    {
+     "url": "https://www.nicinsurance.co.tz/",
+     "title": "National Insurance Corporation of Tanzania (NIC), mainland issuer",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "Reported start for the mainland: 1 October 2026 (no Tanzanian page read today states the date).",
+   "pages": []
+  },
+  {
+   "id": "tz.form.name-zanzibar",
+   "place": "Tanzania",
+   "topic": "entry",
+   "claim": "Since 1 October 2024 all foreign visitors to Zanzibar must have inbound travel insurance, for stays of up to 92 days, from the Zanzibar Insurance Corporation.",
+   "value": {
+    "text": "Zanzibar: own compulsory insurance"
+   },
+   "sources": [
+    {
+     "url": "https://www.eg.tzembassy.go.tz/resources/view/zanzibar-travel-advice-on-mandatory-inbound-travel-insurance-cover-starting-from-1st-october-2024",
+     "title": "Zanzibar travel advice on mandatory inbound travel insurance, Embassy of Tanzania in Cairo",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "The official Zanzibar sales site and the insurer page refused requests today, so the price was not read again; our fact tz.zanzibar.entry.inbound-insurance holds US$44 per adult. How the two insurances combine since October 2026 was not found on a readable official page.",
+   "pages": []
+  },
+  {
+   "id": "tz.form.site",
+   "place": "Tanzania",
+   "topic": "entry",
+   "claim": "The Tanzanian immigration service takes visa applications at visa.immigration.go.tz.",
+   "value": {
+    "text": "visa.immigration.go.tz"
+   },
+   "sources": [
+    {
+     "url": "https://visa.immigration.go.tz/",
+     "title": "Tanzania Electronic Visa Application System",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The guidelines name the parent site, www.immigration.go.tz.",
+   "pages": []
+  },
+  {
+   "id": "tz.form.warning",
+   "place": "Tanzania",
+   "topic": "entry",
+   "claim": "Tanzania’s immigration service advises applying through its official website only and not through any other online links.",
+   "value": {
+    "text": "Only the official site, no other links"
+   },
+   "sources": [
+    {
+     "url": "https://visa.immigration.go.tz/guidelines",
+     "title": "Visa Guidelines, Tanzania Immigration Services",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "th.vat-rate",
    "place": "Thailand",
    "topic": "tax",
@@ -879869,28 +883521,6 @@
     "https://gentlyyonder.com/articles/where-to-stay-in-pattaya.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-new-years-eve.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
-   ]
-  },
-  {
-   "id": "th.entry-fee-status",
-   "place": "Thailand",
-   "topic": "entry",
-   "claim": "Thailand's tourist entry fee is not in force: an earlier plan for 300 baht on air arrivals and 150 baht by land and sea was replaced by a proposal for a flat 450 baht a person for foreign visitors; air arrivals would pay from 180 days after Royal Gazette publication and land and sea about 360 days after that; as of 17 August 2026 the Ministry of Tourism and Sports was preparing a public hearing. No Gazette announcement was found by 19 October 2026.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/532128",
-     "title": "Royal Thai Government PR Department: Thailand proposes new THB450 tourism fee, 17 August 2026",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-12-12",
-   "recheck_days": null,
-   "note": "Check mots.go.th / Royal Gazette before publishing; press reports say consultation ran to 28 September and early 2027 for air arrivals, but only the PRD notice was read as an official source.",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-bangkok-loy-krathong.html",
-    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
   },
@@ -880898,31 +884528,6 @@
    ]
   },
   {
-   "id": "th.tourist-fee.proposal",
-   "place": "Thailand",
-   "topic": "tax",
-   "claim": "As of the Government Public Relations Department's 17 August 2026 page, Thailand's tourism fee for foreign visitors is a proposal: a flat 450 baht per person by air, land or sea (replacing an earlier 300-baht air proposal), with the air phase starting 180 days after the Royal Gazette announcement; foreign visitors are not yet required to pay.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/532128",
-     "title": "Government PRD: proposed 450-baht tourism fee",
-     "kind": "official"
-    },
-    {
-     "url": "https://www.pattayamail.com/news/what-tourists-say-could-decide-thailands-450-baht-entry-fee-561734",
-     "title": "Pattaya Mail: what tourists say could decide Thailand's entry fee",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-12-23",
-   "recheck_days": 30,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-pattaya.html"
-   ]
-  },
-  {
    "id": "th.vat.7pc-2027",
    "place": "Thailand",
    "topic": "tax",
@@ -881221,26 +884826,6 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-koh-samui.html",
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-songkran.html"
-   ]
-  },
-  {
-   "id": "th.entry-fee.status",
-   "place": "Thailand",
-   "topic": "tax",
-   "claim": "A foreign-tourist entry fee, discussed at 300 baht, was still proposed with no start date on 21 May 2026 (news report of the tourism minister).",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://www.nationthailand.com/news/tourism/40066481",
-     "title": "The Nation: entry fee",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-11-29",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-koh-samui.html"
    ]
   },
   {
@@ -882593,26 +886178,6 @@
     {
      "url": "https://tdac.immigration.go.th/",
      "title": "Official Thailand Digital Arrival Card portal",
-     "kind": "official"
-    }
-   ],
-   "checked": "2026-12-09",
-   "recheck_days": null,
-   "note": "",
-   "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-krabi.html"
-   ]
-  },
-  {
-   "id": "th.krabi.entry-fee-proposal",
-   "place": "Thailand",
-   "topic": "entry",
-   "claim": "Thailand's tourism entry fee is a proposal, not in force: the 17 August 2026 government notice proposed a flat 450 baht a person by air, land or sea, with air arrivals paying 180 days after Royal Gazette publication; no Gazette announcement was found by 9 December 2026.",
-   "value": null,
-   "sources": [
-    {
-     "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/532128",
-     "title": "Government Public Relations Department: Thailand Proposes New THB450 Tourism Fee (17 Aug 2026)",
      "kind": "official"
     }
    ],
@@ -885325,7 +888890,12 @@
    "recheck_days": 30,
    "note": "",
    "pages": [
-    "https://gentlyyonder.com/articles/where-to-stay-in-krabi.html"
+    "https://gentlyyonder.com/articles/where-to-stay-in-bangkok-loy-krathong.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-chiang-mai.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-koh-samui.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-krabi.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-pattaya.html",
+    "https://gentlyyonder.com/articles/where-to-stay-in-phuket.html"
    ]
   },
   {
@@ -887075,6 +890645,126 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-phuket-new-years-eve.html"
    ]
+  },
+  {
+   "id": "th.form.name",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "Since 1 May 2025 all non-Thai nationals entering Thailand by air, land or sea complete the Thailand Digital Arrival Card (TDAC), visa-exempt visitors included; it is not a visa.",
+   "value": {
+    "text": "Thailand Digital Arrival Card (TDAC)"
+   },
+   "sources": [
+    {
+     "url": "https://london.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-required-from-1",
+     "title": "Royal Thai Embassy, London: TDAC required from 1 May 2025",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.form.fee",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Thai government says the Thailand Digital Arrival Card is a free service with no fee of any kind (18 October 2025); the official site is titled 'No Fees Required'.",
+   "value": {
+    "text": "Free"
+   },
+   "sources": [
+    {
+     "url": "https://prd.go.th/main/article/41ee25a2-a077-4695-8f62-7c01ad263f55",
+     "title": "Government Public Relations Department: warning about TDAC websites that charge (Thai, 18 October 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The title of tdac.immigration.go.th/arrival-card/ read 'Official Thailand Digital Arrival Card (TDAC) – No Fees Required' on 2 January 2027.",
+   "pages": []
+  },
+  {
+   "id": "th.form.site",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Royal Thai Embassy in London gives tdac.immigration.go.th as the official website of the Thai Immigration Bureau for the TDAC.",
+   "value": {
+    "text": "tdac.immigration.go.th"
+   },
+   "sources": [
+    {
+     "url": "https://london.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-required-from-1",
+     "title": "Royal Thai Embassy, London: TDAC required from 1 May 2025",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.form.when",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Thailand Digital Arrival Card must be filed within 3 days before arrival in Thailand.",
+   "value": {
+    "text": "Within 3 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://london.thaiembassy.org/en/content/thailand-digital-arrival-card-tdac-required-from-1",
+     "title": "Royal Thai Embassy, London: TDAC required from 1 May 2025",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.form.warning",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "The Thai government says websites that charge for the TDAC are not official but run by scammers, and that registration is only at tdac.immigration.go.th (18 October 2025).",
+   "value": {
+    "text": "Sites that charge are run by scammers"
+   },
+   "sources": [
+    {
+     "url": "https://prd.go.th/main/article/41ee25a2-a077-4695-8f62-7c01ad263f55",
+     "title": "Government Public Relations Department: warning about TDAC websites that charge (Thai, 18 October 2025)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "th.form.fee-tourist",
+   "place": "Thailand",
+   "topic": "entry",
+   "claim": "On 15 December 2026 Thailand's Cabinet approved a 450-baht tourism fee per foreign visitor, replacing the drafts of 300 and 150 baht; it starts for air arrivals 180 days after publication in the Royal Gazette, and by land and sea a year later.",
+   "value": {
+    "text": "Planned: THB 450, not charged yet"
+   },
+   "sources": [
+    {
+     "url": "https://prd.go.th/main/article/b67dcde1-107c-47f3-a6c2-c003eb4120e6",
+     "title": "Government Public Relations Department: Cabinet approves 450-baht tourism fee (Thai, 15 December 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "One payment covers several entries within 30 days of the first. No Royal Gazette date was found on an official page on 2 January 2027; eight groups are exempt. Recheck for the Gazette date.",
+   "pages": []
   },
   {
    "id": "tt.carnival.2027-dates",
@@ -897505,6 +901195,86 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-book-gorilla-trekking-tour.html"
    ]
+  },
+  {
+   "id": "ug.form.name",
+   "place": "Uganda",
+   "topic": "entry",
+   "claim": "The Ugandan tourist visa is a single-entry visa for tourism, medical treatment or family visits, applied for online.",
+   "value": {
+    "text": "Tourist e-visa"
+   },
+   "sources": [
+    {
+     "url": "https://immigration.go.ug/services/tourist-visa",
+     "title": "Uganda Tourist Visa, single entry, Directorate of Citizenship and Immigration Control",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ug.form.fee",
+   "place": "Uganda",
+   "topic": "entry",
+   "claim": "The Ugandan tourist visa costs US$50, plus a bank charge, and is not refunded.",
+   "value": {
+    "text": "US$50 plus bank charge"
+   },
+   "sources": [
+    {
+     "url": "https://immigration.go.ug/services/tourist-visa",
+     "title": "Uganda Tourist Visa, single entry, Directorate of Citizenship and Immigration Control",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "ug.form.site",
+   "place": "Uganda",
+   "topic": "entry",
+   "claim": "Uganda’s immigration directorate takes visa applications at visas.immigration.go.ug.",
+   "value": {
+    "text": "visas.immigration.go.ug"
+   },
+   "sources": [
+    {
+     "url": "https://immigration.go.ug/services/tourist-visa",
+     "title": "Uganda Tourist Visa, single entry, Directorate of Citizenship and Immigration Control",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "The host is the address behind the \"Immigration portal\" and \"Apply\" links on the page.",
+   "pages": []
+  },
+  {
+   "id": "ug.form.when",
+   "place": "Uganda",
+   "topic": "entry",
+   "claim": "A Ugandan visa approval lapses 90 days after the day of approval; the visa can be granted for up to 3 months.",
+   "value": {
+    "text": "Travel within 90 days of approval"
+   },
+   "sources": [
+    {
+     "url": "https://immigration.go.ug/services/tourist-visa",
+     "title": "Uganda Tourist Visa, single entry, Directorate of Citizenship and Immigration Control",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "gb.vat.hotel-rooms",
@@ -928972,6 +932742,106 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-london-for-international-students.html"
    ]
+  },
+  {
+   "id": "gb.form.name",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "The ETA (electronic travel authorisation) is usually needed, rather than a visa, by visitors from Europe, the USA, Australia, Canada and certain other countries.",
+   "value": {
+    "text": "ETA"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/eta",
+     "title": "Get an electronic travel authorisation (ETA) to visit the UK, GOV.UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.form.fee",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "GOV.UK gives the price of an ETA as £20.",
+   "value": {
+    "text": "£20"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/eta",
+     "title": "Get an electronic travel authorisation (ETA) to visit the UK, GOV.UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "£16 until 8 April 2026 (our fact gb.eta.fee-20-2026).",
+   "pages": []
+  },
+  {
+   "id": "gb.form.site",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "The UK government takes ETA applications on GOV.UK.",
+   "value": {
+    "text": "gov.uk/eta"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/eta",
+     "title": "Get an electronic travel authorisation (ETA) to visit the UK, GOV.UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.form.when",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "GOV.UK says an ETA decision usually comes by email within a day but can take up to 3 working days; an ETA lasts 2 years or until the passport expires, whichever is sooner.",
+   "value": {
+    "text": "Up to 3 working days; lasts 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/eta/apply",
+     "title": "Get an ETA to visit the UK: Apply for an ETA, GOV.UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "gb.form.warning",
+   "place": "United Kingdom",
+   "topic": "entry",
+   "claim": "GOV.UK says other websites may charge more to apply for an ETA and that websites imitating government services should be avoided.",
+   "value": {
+    "text": "Other websites may charge more"
+   },
+   "sources": [
+    {
+     "url": "https://www.gov.uk/eta",
+     "title": "Get an electronic travel authorisation (ETA) to visit the UK, GOV.UK",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
   },
   {
    "id": "undercover-tourist.wdw.2day-base",
@@ -1063048,6 +1066918,131 @@
    ]
   },
   {
+   "id": "us.form.name",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "The ESTA (Electronic System for Travel Authorization) is the travel authorization that nationals of Visa Waiver Program countries obtain before travelling to the United States without a visa.",
+   "value": {
+    "text": "ESTA"
+   },
+   "sources": [
+    {
+     "url": "https://esta.cbp.dhs.gov/assets/i18n/en.json",
+     "title": "Official ESTA application website, text file (U.S. Customs and Border Protection)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "Text shown by the ESTA website, read in the language file the site itself loads.",
+   "pages": []
+  },
+  {
+   "id": "us.form.fee",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "The official ESTA website charges US$40.62 per application; it was US$40.27 until the fiscal year 2027 adjustment published on 1 October 2026. A denied application is charged US$10.62.",
+   "value": {
+    "text": "US$40.62"
+   },
+   "sources": [
+    {
+     "url": "https://esta.cbp.dhs.gov/assets/i18n/en.json",
+     "title": "Official ESTA application website, text file (U.S. Customs and Border Protection)",
+     "kind": "official"
+    },
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-20185.pdf",
+     "title": "Certain DHS Immigration-Related Fees Required by HR-1; Fiscal Year 2027 Adjustments for Inflation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.form.fee-arrival",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "The I-94 arrival record is not applied for, and not charged, by travellers arriving by air or sea; at a land border port of entry it costs US$30 in fiscal year 2027.",
+   "value": {
+    "text": "I-94: no fee by air or sea, US$30 by land"
+   },
+   "sources": [
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-20185.pdf",
+     "title": "Certain DHS Immigration-Related Fees Required by HR-1; Fiscal Year 2027 Adjustments for Inflation",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.form.site",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "U.S. Customs and Border Protection takes ESTA applications at esta.cbp.dhs.gov.",
+   "value": {
+    "text": "esta.cbp.dhs.gov"
+   },
+   "sources": [
+    {
+     "url": "https://esta.cbp.dhs.gov/assets/i18n/en.json",
+     "title": "Official ESTA application website, text file (U.S. Customs and Border Protection)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "us.form.when",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "CBP recommends applying for the ESTA when the travel is booked; an authorization is valid for two years or until the passport expires, whichever comes first.",
+   "value": {
+    "text": "Apply when booking; valid 2 years"
+   },
+   "sources": [
+    {
+     "url": "https://esta.cbp.dhs.gov/assets/i18n/en.json",
+     "title": "Official ESTA application website, text file (U.S. Customs and Border Protection)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "For Brunei passports the maximum is one year.",
+   "pages": []
+  },
+  {
+   "id": "us.form.warning",
+   "place": "United States",
+   "topic": "entry",
+   "claim": "The ESTA website says a number of third parties run websites that charge a fee for submitting the application, and that CBP cannot refund money paid to a third-party website.",
+   "value": {
+    "text": "Third-party sites charge; CBP cannot refund"
+   },
+   "sources": [
+    {
+     "url": "https://esta.cbp.dhs.gov/assets/i18n/en.json",
+     "title": "Official ESTA application website, text file (U.S. Customs and Border Protection)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
    "id": "uz.fcdo.visa-free-30",
    "place": "Uzbekistan",
    "topic": "entry",
@@ -1068478,6 +1072473,191 @@
    "pages": [
     "https://gentlyyonder.com/articles/where-to-stay-in-ho-chi-minh-city-new-years-eve.html"
    ]
+  },
+  {
+   "id": "vn.form.name",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam issues e-visas to citizens of all countries and territories, and separately exempts some nationalities from a visa for short stays.",
+   "value": {
+    "text": "Vietnam e-visa"
+   },
+   "sources": [
+    {
+     "url": "https://vietnam.travel/plan-your-trip/visa-requirements/",
+     "title": "Vietnam National Authority of Tourism: Vietnam Visa Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.form.fee",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's e-visa costs US$25 for a single entry and US$50 for multiple entries, each valid for up to 90 days.",
+   "value": {
+    "text": "US$25 single entry, US$50 multiple"
+   },
+   "sources": [
+    {
+     "url": "https://vietnam.travel/plan-your-trip/visa-requirements/",
+     "title": "Vietnam National Authority of Tourism: Vietnam Visa Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "evisa.gov.vn itself gives the same prices and says the fee is not refunded if the visa is not granted (read in a browser on 2 January 2027; it is built by script).",
+   "pages": []
+  },
+  {
+   "id": "vn.form.site",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's e-visa portal runs on two official addresses, evisa.gov.vn and thithucdientu.gov.vn.",
+   "value": {
+    "text": "evisa.gov.vn"
+   },
+   "sources": [
+    {
+     "url": "https://vietnamembassydelhi.in/e-visa-application/",
+     "title": "Embassy of Vietnam in India: E-visa",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.form.when",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's tourism authority gives 3 to 5 working days to process an e-visa, which is valid for up to 90 days.",
+   "value": {
+    "text": "3 to 5 working days; valid up to 90 days"
+   },
+   "sources": [
+    {
+     "url": "https://vietnam.travel/plan-your-trip/visa-requirements/",
+     "title": "Vietnam National Authority of Tourism: Vietnam Visa Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.form.warning",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's embassy in India says all e-visa websites other than the two official domains are invalid, and the tourism authority advises against third-party agencies charging inflated fees.",
+   "value": {
+    "text": "Two official domains; all other sites invalid"
+   },
+   "sources": [
+    {
+     "url": "https://vietnamembassydelhi.in/e-visa-application/",
+     "title": "Embassy of Vietnam in India: E-visa",
+     "kind": "official"
+    },
+    {
+     "url": "https://vietnam.travel/plan-your-trip/visa-requirements/",
+     "title": "Vietnam National Authority of Tourism: Vietnam Visa Requirements",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 60,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.form.name-arrival",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's Pre-arrival Information form for foreigners has been on trial at Tan Son Nhat airport since 15 April 2026; the Ministry of Public Security called it optional on 13 May 2026.",
+   "value": {
+    "text": "Pre-arrival Information form (optional)"
+   },
+   "sources": [
+    {
+     "url": "https://en.bocongan.gov.vn/article/immigration-department-launches-pre-arrival-information-system-1778670404",
+     "title": "Ministry of Public Security: Pre-arrival Information System (13 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "The ministry announced more airports would follow; the Vietnamese embassy in Singapore page listing them answered with a server error on 2 January 2027.",
+   "pages": []
+  },
+  {
+   "id": "vn.form.site-arrival",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's Ministry of Public Security names prearrival.immigration.gov.vn as the only official website for the pre-arrival form.",
+   "value": {
+    "text": "prearrival.immigration.gov.vn"
+   },
+   "sources": [
+    {
+     "url": "https://en.bocongan.gov.vn/article/immigration-department-launches-pre-arrival-information-system-1778670404",
+     "title": "Ministry of Public Security: Pre-arrival Information System (13 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
+  },
+  {
+   "id": "vn.form.when-arrival",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's pre-arrival form can be sent within three days before entry.",
+   "value": {
+    "text": "Within 3 days before arrival"
+   },
+   "sources": [
+    {
+     "url": "https://en.bocongan.gov.vn/article/immigration-department-launches-pre-arrival-information-system-1778670404",
+     "title": "Ministry of Public Security: Pre-arrival Information System (13 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "The pages read do not state a price for the form.",
+   "pages": []
+  },
+  {
+   "id": "vn.form.warning-arrival",
+   "place": "Vietnam",
+   "topic": "entry",
+   "claim": "Vietnam's Ministry of Public Security says several fake websites impersonate the pre-arrival system and may defraud applicants' credit cards (13 May 2026).",
+   "value": {
+    "text": "Fake sites may defraud credit cards"
+   },
+   "sources": [
+    {
+     "url": "https://en.bocongan.gov.vn/article/immigration-department-launches-pre-arrival-information-system-1778670404",
+     "title": "Ministry of Public Security: Pre-arrival Information System (13 May 2026)",
+     "kind": "official"
+    }
+   ],
+   "checked": "2027-01-02",
+   "recheck_days": 30,
+   "note": "",
+   "pages": []
   },
   {
    "id": "world.survey.greetwell-ai-2026",
